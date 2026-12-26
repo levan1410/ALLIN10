@@ -1,0 +1,770 @@
+# GIÁO TRÌNH TOÁN 12. Mỗi mục [CHƯƠNG] là một trang riêng, có trong mục lục bên trái.
+
+[MỞ ĐẦU]
+Nhãn: Giáo trình tự học Toán 12 · GDPT 2018
+Tiêu đề: Lộ trình chinh phục //điểm 10//, từ bản chất tới đề thi.
+Tài liệu **tự học chuyên sâu toàn bộ chương trình Toán lớp 12**, không phải bản tóm tắt công thức để ôn lướt. Mạch bài học bám sát 6 chương của bộ sách **"Kết nối tri thức với cuộc sống"**, bộ sách Bộ GD&ĐT lựa chọn sử dụng thống nhất toàn quốc từ năm học 2026–2027 theo Quyết định số 3588/QĐ-BGDĐT ngày 26/12/2025, đồng thời đối chiếu thuật ngữ, ký hiệu với hai bộ sách tham khảo //Chân trời sáng tạo// và //Cánh diều//.
+
+[MA TRẬN]
+Tiêu đề: Đề thi 90 phút (10 điểm)
+- Phần I · 12 câu nhiều lựa chọn | 3,0đ
+- Phần II · 4 câu Đúng/Sai | 4,0đ
+- Phần III · 6 câu trả lời ngắn | 3,0đ
+- Tổng: 22 câu, 34 lệnh hỏi | 10,0đ
+
+[CHƯƠNG]
+Nhãn: PHẦN 1
+Tiêu đề: Bản đồ chiến lược mục tiêu 10 điểm và giải phẫu đề thi tốt nghiệp THPT
+Để đạt điểm 10 tuyệt đối, bạn phải xử lý trọn vẹn cả các bài toán thực tiễn có lời dẫn dài ở Phần II (Đúng/Sai) lẫn 6 câu vận dụng cao không có phương án gợi ý ở Phần III (Trả lời ngắn).
+
+[BÀI HỌC]
+Nhãn: CÁCH DÙNG
+Tiêu đề: Giáo trình này có gì
+Giáo trình chủ động bổ sung bốn trụ cột mà sách giáo khoa cơ bản chỉ dừng ở mức gợi mở:
+
+- Giải thích tường minh **bản chất hình học, vật lý và kinh tế** đằng sau từng định lý.
+- Hệ thống **kỹ thuật phân loại 9–10 điểm**: đọc đồ thị đạo hàm, ghép trục hàm hợp, tích phân hàm ẩn, tọa độ hóa hình không gian, tâm tỉ cự Oxyz, vách ngăn tổ hợp và nghịch lý Bayes.
+- Trọn bộ **3 Chuyên đề học tập Toán 12** cùng cầu nối 30% kiến thức lớp 10–11 thường cài vào đề thi.
+- Quy chuẩn **kiểm chứng bằng máy tính cầm tay** kết hợp chiến thuật làm bài 90 phút.
+
+Mỗi chương đi từ gốc đến ngọn: **bản chất khái niệm**, **hệ thống định lý – công thức**, **ví dụ giải mẫu có phân tích tư duy từng bước**, **mở rộng nâng cao mục tiêu 10** và **bẫy sai lầm chí mạng** cần né tránh. Bạn nên tự làm các ví dụ trước khi mở lời giải, vẽ tay bảng biến thiên trước khi bấm máy, và chỉ dùng máy tính cầm tay ở bước cuối để kiểm chứng độc lập.
+
+[BÀI HỌC]
+Nhãn: 1.1
+Tiêu đề: Bước ngoặt của Chương trình GDPT 2018 và cấu trúc sách giáo khoa thống nhất
+So với chương trình năm 2006, Toán 12 theo Thông tư 32/2018/TT-BGDĐT (sửa đổi bởi Thông tư 13/2022/TT-BGDĐT) dịch chuyển căn bản từ các kỹ thuật biến đổi hàn lâm sang năng lực **mô hình hóa toán học và giải quyết vấn đề thực tiễn**.
+
+- **Bớt đi:** chuyên đề **Số phức** không còn trong chương trình Toán 12; các kỹ thuật nguyên hàm – tích phân biến đổi lắt léo (đổi biến số phức tạp, tích phân từng phần nhiều lớp) đã được giảm tải khỏi yêu cầu cần đạt chính khóa.
+- **Thêm vào:** **các số đặc trưng đo mức độ phân tán của mẫu số liệu ghép nhóm** (Chương III) và **xác suất có điều kiện, công thức xác suất toàn phần, công thức Bayes** (Chương VI).
+- **Trọng tâm mới:** bài toán tối ưu thực tiễn trong Chương I và Chương IV.
+
+Dù từ năm học 2026–2027 cả nước sử dụng thống nhất bộ sách //Kết nối tri thức với cuộc sống// (KNTT), Bộ GD&ĐT nhấn mạnh chương trình GDPT 2018 là chương trình mở, đánh giá theo yêu cầu cần đạt, còn //Chân trời sáng tạo// (CTST) và //Cánh diều// (CD) tiếp tục giữ vai trò học liệu tham khảo quan trọng. Đối chiếu trước những điểm khác nhau giữa ba bộ sách giúp bạn đọc hiểu trơn tru mọi đề kiểm tra định kỳ và đề thi thử liên tỉnh.
+
+| Mạch kiến thức Toán 12 | Kết nối tri thức (SGK thống nhất 2026–2027) | Chân trời sáng tạo (tham khảo) | Cánh diều (tham khảo) | Lưu ý chuẩn hóa ký hiệu và nội dung |
+|---|---|---|---|---|
+| **Chương I: Hàm số & Đạo hàm** | 5 bài (tách riêng Bài 5: Ứng dụng thực tiễn) | 4 bài (lồng ghép ứng dụng thực tiễn) | 4 bài (gộp cực trị vào Bài 1: Tính đơn điệu) | Đều khảo sát 3 họ hàm trọng tâm (bậc 3, phân thức 1/1, phân thức 2/1 có tiệm cận xiên). |
+| **Chương II: Vectơ & Hệ tọa độ** | 3 bài (Bài 6, 7, 8) | 3 bài | 3 bài | Thống nhất tọa độ điểm $M(x; y; z)$ và biểu thức tọa độ tích vô hướng. |
+| **Chương III: Thống kê ghép nhóm** | 2 bài (Bài 9, 10); dùng $m_i, x_i, s^2, s$ | 2 bài; dùng $n_i, c_i, S^2, S$ | 2 bài; dùng $n_i, x_i, s^2, s$ | Công thức chuẩn cả 3 bộ đều **chia cho $n$**; KNTT có chú thích thêm $\hat{s}^2$ chia $n - 1$. |
+| **Chương IV: Nguyên hàm & Tích phân** | 3 bài (Bài 11, 12, 13) | 3 bài | 4 bài (tách Bài 2: Nguyên hàm sơ cấp) | Tập trung bảng nguyên hàm sơ cấp, tích phân xác định, ứng dụng hình học và thực tiễn. |
+| **Chương V: Tọa độ Oxyz** | 4 bài (tách Bài 16: Công thức tính góc) | 3 bài (Mặt phẳng, Đường thẳng, Mặt cầu) | 3 bài | KNTT và CTST đưa **tích có hướng** $[\vec{a}, \vec{b}]$ vào bài Phương trình mặt phẳng. |
+| **Chương VI: Xác suất có điều kiện** | 2 bài (Bài 18, 19) | 2 bài | 2 bài | Trọng tâm sơ đồ hình cây, công thức xác suất toàn phần và công thức Bayes. |
+
+[BÀI HỌC]
+Nhãn: 1.2
+Tiêu đề: Giải phẫu cấu trúc đề thi 3 phần và bài học từ phổ điểm 2025–2026
+Theo Quyết định 764/QĐ-BGDĐT (áp dụng từ kỳ thi năm 2025 và giữ ổn định qua năm 2026), bài thi tốt nghiệp THPT môn Toán kéo dài **90 phút**, gồm **22 câu hỏi (34 lệnh hỏi)** chia thành 3 phần có thang điểm hoàn toàn khác nhau. Tỷ lệ cấp độ tư duy giữ ở khung **40% Nhận biết – 30% Thông hiểu – 30% Vận dụng**, với khoảng **70% kiến thức lớp 12** và **30% kiến thức lớp 10–11**.
+
+Số liệu phổ điểm của hai kỳ thi đầu tiên theo chương trình mới cho thấy rõ luật chơi của nhóm điểm tuyệt đối:
+
+| Môn Toán | Năm 2025 | Năm 2026 |
+|---|---|---|
+| Điểm trung bình toàn quốc | 4,78 | 5,65 (+0,87 điểm) |
+| Tỷ lệ bài dưới trung bình | khoảng 56,4% | 37,98% (452.838 bài) |
+| Số bài điểm 10 | 513 | **4.208** (gấp 8,2 lần) |
+
+Ba hệ quả chiến lược:
+
+1. **Điểm 10 hoàn toàn khả thi khi học đúng bản chất, nhưng áp lực cạnh tranh vào các ngành đại học top đầu đã tăng mạnh.** Theo phân tích của GS.TSKH Đỗ Đức Thái, độ khó đề thi năm 2026 tương đương năm 2025; sự tiến bộ đến từ việc thầy và trò đã thích ứng đúng hướng với mục tiêu đánh giá năng lực. Ở góc độ xét tuyển, một phân tích dữ liệu tuyển sinh của Trường Đại học FPT từ phổ điểm 2026 ước tính rằng khi số điểm 10 tăng vọt, thí sinh có điểm Toán dưới 9,0 sẽ gặp bất lợi rõ rệt trong cuộc đua vào các ngành dẫn đầu khối kỹ thuật và y dược.
+2. **Phần II (4,0 điểm) là nơi sai một ly đi một dặm vì cơ chế chấm lũy tiến phi tuyến.** Trong mỗi câu Đúng/Sai gồm 4 ý (a, b, c, d), giá trị của ý đúng thứ tư là +0,50 điểm, bằng đúng tổng ba ý đầu cộng lại (0,1 → 0,25 → 0,5 → 1,0). Chỉ cần sơ suất đọc lướt một mệnh đề "bẫy", như nhầm giá trị cực đại với giá trị cực tiểu từng xuất hiện trong đề thi 2026, bạn lập tức mất 0,5 điểm, tương đương sai liền 2 câu Phần I.
+3. **Phần III (3,0 điểm) là cửa ải quyết định mốc 9,5–10.** Cả 6 câu trả lời ngắn (0,5 điểm/câu) đều ở mức vận dụng và vận dụng cao, trong đó năm 2026 có tới 5/6 câu gắn bối cảnh thực tiễn (kinh tế, kỹ thuật, hình học không gian, tổ hợp – xác suất). Không có phương án A/B/C/D để thử ngược, và hệ thống chấm chỉ cộng điểm khi đáp số cuối cùng đúng tuyệt đối về đơn vị lẫn quy tắc làm tròn.
+
+[CHƯƠNG]
+Nhãn: CHƯƠNG I
+Tiêu đề: Ứng dụng đạo hàm để khảo sát và vẽ đồ thị hàm số
+Chương I là nền móng trọng yếu của Giải tích 12: theo các bảng phân tích cấu trúc đề thi tốt nghiệp THPT mới, mảng kiến thức này có thể chiếm tới khoảng 25% dung lượng đề, đồng thời cung cấp công cụ tối ưu hóa cho toàn bộ các chương sau. Tư tưởng xuyên suốt của cả chương quy về một nguyên lý duy nhất: **đạo hàm $f'(x)$ biểu diễn tốc độ biến thiên tức thời của $f(x)$**. Khi nắm chắc dấu của tốc độ biến thiên, ta tái dựng được toàn bộ hình dáng tăng, giảm, đỉnh, đáy và hành vi ở vô cực của đồ thị mà không cần tính thử từng điểm.
+
+[BÀI HỌC]
+Nhãn: BÀI 1 · 2.1.1
+Tiêu đề: Tính đơn điệu và định lý mở rộng cho bài toán tham số
+Cho hàm số $y = f(x)$ xác định trên tập $K$ (một khoảng, đoạn hoặc nửa khoảng).
+
+- Hàm số **đồng biến** trên $K$ nếu $\forall x_1, x_2 \in K,\ x_1 < x_2 \implies f(x_1) < f(x_2)$: đồ thị đi lên từ trái sang phải.
+- Hàm số **nghịch biến** trên $K$ nếu $\forall x_1, x_2 \in K,\ x_1 < x_2 \implies f(x_1) > f(x_2)$: đồ thị đi xuống từ trái sang phải.
+- **Điều kiện đủ:** nếu $f'(x) > 0$ (hoặc $f'(x) < 0$) với mọi $x \in K$ thì $f$ đồng biến (hoặc nghịch biến) trên $K$.
+- **Định lý mở rộng** (dùng khi tìm tham số $m$): nếu $f'(x) \ge 0$ (hoặc $f'(x) \le 0$) với mọi $x \in K$ và phương trình $f'(x) = 0$ **chỉ xảy ra tại hữu hạn điểm** trên $K$, thì $f$ vẫn đồng biến (hoặc nghịch biến) trên $K$.
+
+**Bẫy ký hiệu hay gặp ở Phần II:** dùng dấu hợp ($\cup$) khi kết luận khoảng đơn điệu. Chẳng hạn với hàm $y = -\frac{1}{x}$, ta có $y' = \frac{1}{x^2} > 0$ trên từng khoảng $(-\infty; 0)$ và $(0; +\infty)$, nhưng kết luận "hàm số đồng biến trên $(-\infty; 0) \cup (0; +\infty)$" là **sai**, bởi với $x_1 = -1 < x_2 = 1$ ta lại thu được $f(-1) = 1 > f(1) = -1$. Cách phát biểu đúng duy nhất là //"hàm số đồng biến trên từng khoảng $(-\infty; 0)$ và $(0; +\infty)$"//.
+
+[BÀI HỌC]
+Nhãn: BÀI 1 · 2.1.2
+Tiêu đề: Bản chất cực trị, các định lý nhận diện và kỹ năng đọc đồ thị đạo hàm
+Khái niệm cực trị mang tính **địa phương** (chỉ so sánh trong một lân cận nhỏ quanh điểm $x_0$), hoàn toàn khác với giá trị lớn nhất/nhỏ nhất trên cả miền.
+
+- Điểm $x_0 \in K$ là **điểm cực đại** nếu tồn tại khoảng $(a; b) \subset K$ chứa $x_0$ sao cho $f(x) < f(x_0)$ với mọi $x \in (a; b) \setminus \{x_0\}$; khi đó $f(x_0)$ là **giá trị cực đại** ($y_{\text{CĐ}}$), còn điểm $M(x_0; f(x_0))$ là **điểm cực đại của đồ thị hàm số**.
+- Tương tự, $x_0$ là **điểm cực tiểu** nếu $f(x) > f(x_0)$ trên $(a; b) \setminus \{x_0\}$.
+
+**Điều kiện cần (Định lý Fermat):** nếu $f$ đạt cực trị tại $x_0$ và có đạo hàm tại $x_0$ thì $f'(x_0) = 0$. Chiều ngược lại không tự động đúng, và có hai ngoại lệ đề Đúng/Sai thường kiểm tra:
+
+1. Tại nghiệm bội chẵn mà $f'(x_0) = 0$ nhưng $f'(x)$ **không đổi dấu** khi đi qua $x_0$ (như $y = x^3$ tại $x = 0$), thì $x_0$ không phải là điểm cực trị.
+2. Nếu $f'(x_0)$ **không tồn tại** nhưng $f$ vẫn liên tục tại $x_0$ và $f'(x)$ đổi dấu khi qua $x_0$ (như $y = |x|$ tại $x = 0$), thì $x_0$ vẫn là điểm cực trị.
+
+**Hai dấu hiệu khẳng định cực trị:**
+
+- **Dấu hiệu 1 (Lập bảng biến thiên)**, công cụ chuẩn mực: với $f$ liên tục trên $(a; b)$ chứa $x_0$ và có đạo hàm trên $(a; x_0) \cup (x_0; b)$, nếu $f'(x)$ đổi dấu từ dương sang âm khi $x$ tăng qua $x_0$ thì $x_0$ là điểm cực đại; đổi dấu từ âm sang dương thì $x_0$ là điểm cực tiểu.
+- **Dấu hiệu 2 (Đạo hàm cấp hai)**, kiểm chứng nhanh khi tìm tham số $m$ để hàm bậc ba hoặc hàm lượng giác đạt cực đại/cực tiểu tại một điểm $x_0$ cho trước: $f'(x_0) = 0$ và $f''(x_0) < 0$ thì $x_0$ là điểm cực đại; $f'(x_0) = 0$ và $f''(x_0) > 0$ thì $x_0$ là điểm cực tiểu. Nếu $f''(x_0) = 0$ thì không kết luận được, buộc phải quay lại lập bảng biến thiên.
+
+**Đọc đồ thị của hàm đạo hàm $y = f'(x)$** (thay vì đồ thị của $f(x)$). Khi đề cho đồ thị $y = f'(x)$, bạn tuyệt đối không nhìn đỉnh/đáy của đường cong đó để kết luận cực trị của $f(x)$: đỉnh và đáy của $f'(x)$ là điểm uốn của $f(x)$! Hãy tập trung vào vị trí của đồ thị $y = f'(x)$ so với **trục hoành $Ox$**:
+
+- Phần nằm trên $Ox$ tương ứng $f'(x) > 0$ ($f$ đồng biến).
+- Phần nằm dưới $Ox$ tương ứng $f'(x) < 0$ ($f$ nghịch biến).
+- **Số điểm cực trị của $f(x)$ chính là số giao điểm cắt ngang trục $Ox$ (bỏ qua các điểm tiếp xúc)** của đồ thị $y = f'(x)$.
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ MẪU 1
+Tiêu đề: Tìm tham số m cho hàm phân thức, bẫy tiệm cận đứng
+Tìm tất cả giá trị thực của tham số $m$ để hàm số $y = \frac{mx + 4}{x + m}$ đồng biến trên khoảng $(-\infty; 1)$.
+Lời giải:
+1. Tập xác định $D = \mathbb{R} \setminus \{-m\}$. Tính đạo hàm: $y' = \frac{m^2 - 4}{(x + m)^2}$.
+2. Hàm số đồng biến trên $(-\infty; 1)$ khi và chỉ khi đồng thời thỏa mãn hai điều kiện: $y' > 0$ (hàm phân thức bậc nhất trên bậc nhất **không lấy dấu bằng**, vì khi $m^2 - 4 = 0$ hàm suy biến thành hàm hằng $y = \pm 2$) và điểm gián đoạn không nằm trong khoảng đang xét ($-m \notin (-\infty; 1)$).
+3. Giải hệ điều kiện: $m^2 - 4 > 0 \iff m < -2$ hoặc $m > 2$; và $-m \ge 1 \iff m \le -1$ (giá trị $-m = 1$ vẫn được phép vì $1$ không thuộc khoảng mở $(-\infty; 1)$).
+4. Giao hai miền nghiệm ta được kết quả duy nhất **$m < -2$**. Kiểm chứng nhanh với $m = -3$: hàm số $y = \frac{-3x + 4}{x - 3}$ có $x = 3 \notin (-\infty; 1)$ và $y' = \frac{5}{(x - 3)^2} > 0$, hoàn toàn chính xác.
+
+[BÀI HỌC]
+Nhãn: BÀI 2 · 2.2
+Tiêu đề: Giá trị lớn nhất (GTLN) và giá trị nhỏ nhất (GTNN)
+Cho hàm số $y = f(x)$ xác định trên tập $D$.
+
+- Số $M$ là GTLN ($\max\limits_{D} f(x)$) nếu $f(x) \le M$ với mọi $x \in D$ **và** tồn tại $x_0 \in D$ sao cho $f(x_0) = M$.
+- Số $m$ là GTNN ($\min\limits_{D} f(x)$) nếu $f(x) \ge m$ với mọi $x \in D$ và tồn tại $x_0 \in D$ đạt dấu bằng.
+
+Quy trình tìm GTLN – GTNN phải phân tách rõ theo loại miền $D$.
+
+**Nếu $D$ là đoạn đóng $[a; b]$** và $f$ liên tục trên $[a; b]$, hàm số chắc chắn đạt cả GTLN và GTNN; chỉ cần làm gọn 3 bước:
+
+1. Tìm các điểm $x_i \in (a; b)$ tại đó $f'(x_i) = 0$ hoặc $f'(x_i)$ không tồn tại.
+2. Tính các giá trị $f(a), f(b)$ và $f(x_i)$.
+3. Số lớn nhất là GTLN, số nhỏ nhất là GTNN.
+
+**Nếu $D$ là khoảng mở $(a; b)$ hoặc nửa khoảng**, bạn bắt buộc lập bảng biến thiên và tính giới hạn tại các đầu mút mở. Nếu cận trên/cận dưới chỉ tiến tới ở giới hạn mở mà không có điểm $x_0 \in D$ đạt dấu bằng (ví dụ $f(x) = x$ trên $(0; 1)$), hàm số **không có** GTLN hoặc GTNN trên khoảng đó.
+
+[BÀI HỌC]
+Nhãn: BÀI 3 & 4 · 2.3
+Tiêu đề: Đường tiệm cận và khảo sát đồ thị ba họ hàm trọng tâm
+Đường tiệm cận mô tả đường thẳng mà đồ thị hàm số tiến sát vô hạn khi $x$ tiến tới vô cực hoặc tới điểm gián đoạn. Chương trình GDPT 2018 khôi phục **tiệm cận xiên** cùng họ hàm phân thức bậc hai trên bậc nhất làm trọng tâm khảo sát.
+
+| Loại tiệm cận | Định nghĩa giới hạn chính xác | Số lượng tối đa | Cách tìm nhanh (mẹo thực chiến) |
+|---|---|---|---|
+| **Tiệm cận đứng (TCĐ)** $x = x_0$ | Ít nhất một trong 4 giới hạn: $\lim\limits_{x \to x_0^+} f(x) = \pm\infty$ hoặc $\lim\limits_{x \to x_0^-} f(x) = \pm\infty$ | Không giới hạn | Tìm nghiệm $x_0$ của mẫu số (hoặc biên tập xác định logarit/căn) không bị triệt tiêu hết bởi nghiệm tử số. |
+| **Tiệm cận ngang (TCN)** $y = y_0$ | $\lim\limits_{x \to +\infty} f(x) = y_0$ hoặc $\lim\limits_{x \to -\infty} f(x) = y_0$ | Tối đa 2 đường | So sánh bậc tử và bậc mẫu riêng biệt tại $+\infty$ và $-\infty$ (chú ý $\sqrt{x^2} = |x|$ đổi dấu khi $x \to -\infty$). |
+| **Tiệm cận xiên (TCX)** $y = ax + b$ ($a \ne 0$) | $\lim\limits_{x \to +\infty} [f(x) - (ax + b)] = 0$ (hoặc $x \to -\infty$) | Tối đa 2 đường | Công thức tổng quát: $a = \lim\limits_{x \to \pm\infty} \frac{f(x)}{x}$, $b = \lim\limits_{x \to \pm\infty} [f(x) - ax]$. Riêng phân thức 2/1: **chia đa thức** đưa về $y = ax + b + \frac{r}{px + q}$. |
+
+Ba họ hàm khảo sát chính khóa của lớp 12 sở hữu những đặc trưng hình học đối xứng rất mạnh mà đề Đúng/Sai thường kiểm tra trực tiếp.
+
+**Hàm bậc ba** $y = ax^3 + bx^2 + cx + d$ ($a \ne 0$)
+
+- Đạo hàm $y' = 3ax^2 + 2bx + c$ có biệt thức thu gọn $\Delta' = b^2 - 3ac$; hàm có 2 điểm cực trị khi $b^2 - 3ac > 0$ và đơn điệu trên $\mathbb{R}$ khi $b^2 - 3ac \le 0$.
+- Đồ thị luôn nhận điểm uốn $I\left(-\frac{b}{3a}; f\left(-\frac{b}{3a}\right)\right)$ (nghiệm của $y'' = 0$, cũng là trung điểm đoạn nối hai điểm cực trị nếu có) làm **tâm đối xứng**.
+
+**Hàm phân thức bậc nhất trên bậc nhất** $y = \frac{ax + b}{cx + d}$ ($c \ne 0,\ ad - bc \ne 0$)
+
+- Đạo hàm $y' = \frac{ad - bc}{(cx + d)^2}$ luôn giữ nguyên dấu nên đồ thị không có cực trị.
+- TCĐ $x = -\frac{d}{c}$, TCN $y = \frac{a}{c}$; giao hai tiệm cận $I\left(-\frac{d}{c}; \frac{a}{c}\right)$ là **tâm đối xứng**, hai đường phân giác của góc tạo bởi hai tiệm cận là **trục đối xứng**.
+
+**Hàm phân thức bậc hai trên bậc nhất** $y = \frac{ax^2 + bx + c}{px + q}$ ($a, p \ne 0$, tử không chia hết cho mẫu)
+
+- Chia đa thức viết về dạng chuẩn $y = mx + n + \frac{k}{px + q}$ (hệ số góc $m = \frac{a}{p}$, $n = \frac{bp - aq}{p^2}$), đọc ngay TCĐ $x = -\frac{q}{p}$ và TCX $y = mx + n$.
+- Giao điểm $I$ của TCĐ và TCX vừa là **tâm đối xứng** của đồ thị, vừa là trung điểm đoạn nối hai điểm cực trị (nếu có); hai đường phân giác góc tạo bởi hai tiệm cận tiếp tục là hai trục đối xứng.
+- Họ hàm này minh họa rõ nghịch lý thường đánh lừa học sinh: **giá trị cực đại hoàn toàn có thể nhỏ hơn giá trị cực tiểu** (xem hình ở ví dụ mẫu 2).
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ MẪU 2
+Tiêu đề: Khảo sát đầy đủ hàm phân thức bậc 2 trên bậc 1
+Khảo sát sự biến thiên và xác định các yếu tố hình học của đồ thị $y = \frac{x^2 - 2x + 2}{x - 1}$.
+Lời giải:
+1. Tập xác định: $D = \mathbb{R} \setminus \{1\}$. Chia tử cho mẫu ta thu được $y = x - 1 + \frac{1}{x - 1}$.
+2. Đạo hàm: $y' = 1 - \frac{1}{(x - 1)^2} = \frac{x(x - 2)}{(x - 1)^2}$; giải $y' = 0 \iff x = 0$ hoặc $x = 2$.
+3. Xét dấu $y'$: do mẫu $(x - 1)^2 > 0$ trên $D$, dấu $y'$ trùng dấu $x(x - 2)$, suy ra hàm số đồng biến trên $(-\infty; 0)$ và $(2; +\infty)$, nghịch biến trên $(0; 1)$ và $(1; 2)$; đạt cực đại tại $x = 0$ ($y_{\text{CĐ}} = -2$) và cực tiểu tại $x = 2$ ($y_{\text{CT}} = 2$).
+4. Tiệm cận: $\lim\limits_{x \to 1^+} y = +\infty$ và $\lim\limits_{x \to 1^-} y = -\infty \implies$ TCĐ là $x = 1$; do $\lim\limits_{x \to \pm\infty} [y - (x - 1)] = \lim\limits_{x \to \pm\infty} \frac{1}{x - 1} = 0 \implies$ TCX là $y = x - 1$.
+5. Tâm đối xứng: giao của hai tiệm cận là $I(1; 0)$, trùng chính xác với trung điểm hai điểm cực trị $(0; -2)$ và $(2; 2)$.
+
+Hình: ham-bac-hai-tren-bac-nhat.svg | Đồ thị hàm số với tiệm cận đứng x = 1, tiệm cận xiên y = x − 1, cực đại (0; −2), cực tiểu (2; 2)
+
+[BÀI HỌC]
+Nhãn: BÀI 5 · 2.4
+Tiêu đề: Ứng dụng đạo hàm giải bài toán tối ưu thực tiễn
+Bài toán tối ưu xuất hiện đều đặn trong Phần II và Phần III của đề thi 2025–2026. Quy trình giải chuẩn gồm 4 bước:
+
+1. Chọn ẩn độc lập $x$ sao cho công thức gọn nhất và đặt chặt **điều kiện thực tế** của $x$ (dương, bị chặn bởi nguồn lực, hoặc nguyên nếu là số vật thể).
+2. Biểu diễn đại lượng cần tối ưu thành hàm một biến $F(x)$.
+3. Tìm GTLN/GTNN của $F(x)$ trên miền xác định bằng đạo hàm và bảng biến thiên.
+4. Kiểm tra lại đơn vị và câu hỏi cụ thể (hỏi biến tối ưu $x$ hay giá trị tối ưu $F(x)$).
+
+Trong nhóm bài toán tối ưu kinh tế (Bài 5 KNTT), bạn cần nắm vững bốn hàm cốt lõi:
+
+- **Hàm cầu** $p = p(x)$: đơn giá bán theo sản lượng $x$.
+- **Hàm doanh thu** $R(x) = x \cdot p(x)$, với **doanh thu biên** $R'(x)$.
+- **Hàm chi phí** $C(x)$, với **chi phí biên** $C'(x)$ và **chi phí trung bình** $\bar{C}(x) = \frac{C(x)}{x}$.
+- **Hàm lợi nhuận** $P(x) = R(x) - C(x)$.
+
+Hai nguyên lý kinh tế vi mô suy ra trực tiếp từ điều kiện đạo hàm bằng 0: lợi nhuận $P(x)$ đạt cực đại trong miền mở khi **doanh thu biên bằng chi phí biên** ($R'(x) = C'(x)$), và chi phí trung bình $\bar{C}(x)$ đạt cực tiểu khi **chi phí biên bằng chi phí trung bình** ($C'(x) = \bar{C}(x)$).
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ MẪU 3
+Tiêu đề: Bài toán tối ưu lợi nhuận sản xuất
+Một nhà máy sản xuất $x$ (nghìn sản phẩm) mỗi tháng ($x > 0$) với tổng chi phí $C(x) = x^3 - 15x^2 + 90x + 100$ (triệu đồng) và đơn giá bán phụ thuộc sản lượng theo hàm cầu $p(x) = 150 - 3x$ (triệu đồng/nghìn sản phẩm). Cần sản xuất bao nhiêu nghìn sản phẩm mỗi tháng để lợi nhuận lớn nhất, và lợi nhuận cực đại đó là bao nhiêu?
+Lời giải:
+1. Do đơn giá bán phải dương ($p(x) > 0$), miền xác định thực tế là $0 < x < 50$. Doanh thu: $R(x) = x \cdot p(x) = 150x - 3x^2$ (triệu đồng).
+2. Hàm lợi nhuận trên $(0; 50)$: $P(x) = R(x) - C(x) = -x^3 + 12x^2 + 60x - 100$.
+3. Tính đạo hàm: $P'(x) = -3x^2 + 24x + 60 = -3(x - 10)(x + 2)$.
+4. Trên $(0; 50)$, $P'(x) = 0 \iff x = 10$ (loại $x = -2$). Vì $P'(x) > 0$ trên $(0; 10)$ và $P'(x) < 0$ trên $(10; 50)$, lợi nhuận đạt GTLN tại $x = 10$ nghìn sản phẩm với **$P(10) = 700$ triệu đồng**.
+
+[BÀI HỌC]
+Nhãn: MỤC TIÊU 10 · 2.5
+Tiêu đề: Ghép trục hàm hợp và hàm trị tuyệt đối
+Dù đề thi chính thức 2025–2026 giảm các bài toán hàm hợp mang tính đánh đố thuần túy, kỹ thuật ghép trục và đếm cực trị hàm trị tuyệt đối vẫn là vũ khí không thể thiếu trong đề thi thử cấp Sở, các kỳ thi Đánh giá năng lực/tư duy và các câu phân loại hàm số tham số.
+
+Để dựng bảng biến thiên của hàm hợp $g(x) = f(u(x))$ mà không cần giải nhiều phương trình nhánh từ $g'(x) = u'(x)f'(u(x))$, **phương pháp ghép trục 3 dòng** thực hiện gọn theo 3 bước:
+
+1. **Hàng 1 ($x$):** Ghi hai đầu mút tập xác định và tất cả điểm cực trị của hàm bên trong $u(x)$ (nghiệm $u'(x) = 0$).
+2. **Hàng 2 ($u = u(x)$):** Tính giá trị $u$ tương ứng với Hàng 1; trên mỗi khoảng giữa hai giá trị $u$ liên tiếp, chèn thêm toàn bộ các điểm cực trị của hàm ngoài $f(t)$ nằm lọt giữa khoảng đó theo đúng thứ tự tăng hoặc giảm của $u$.
+3. **Hàng 3 ($f(u)$):** Tra trực tiếp chiều tăng/giảm của $f(t)$ tương ứng từng đoạn biến thiên của $u$.
+
+Số lần đổi chiều ở Hàng 3 chính là số điểm cực trị của $g(x)$, còn số giao điểm của hàng này với đường ngang $y = m$ là số nghiệm của $f(u(x)) = m$.
+
+**Áp dụng** với $f(t) = t^3 - 3t$ (cực đại tại $t = -1, f = 2$; cực tiểu tại $t = 1, f = -2$) và $u(x) = x^2 - 2x$ (đạt cực tiểu $u(1) = -1$): khi $x$ chạy từ $-\infty \to 1 \to +\infty$, biến $u$ đi theo chuỗi $+\infty \searrow -1 \nearrow +\infty$ và cắt ngang mốc cực trị $t = 1$ đúng hai lần (tại $x = 1 \pm \sqrt{2}$). Hàng 3 lập tức cho quỹ đạo $+\infty \searrow -2 \nearrow 2 \searrow -2 \nearrow +\infty$, khẳng định ngay hàm hợp $g(x)$ có chính xác **3 điểm cực trị**, hoàn toàn khớp với đạo hàm giải tích $g'(x) = 6(x - 1)^3(x^2 - 2x - 1)$.
+
+Hình: do-thi-bac-ba.svg | Đồ thị f(t) = t³ − 3t, cực đại tại t = −1 (f = 2), cực tiểu tại t = 1 (f = −2)
+
+**Hàm trị tuyệt đối** (giả sử $f(x)$ là đa thức hoặc hàm liên tục xác định tại 0) có hai quy tắc đếm cực trị giúp rút ngắn thời gian tính xuống vài giây:
+
+- **Đồ thị $y = |f(x)|$** được tạo bằng cách giữ nguyên phần phía trên $Ox$ và lật đối xứng phần dưới $Ox$ lên trên, do đó tổng số điểm cực trị bằng $a + b$, trong đó $a$ là số điểm cực trị của $f(x)$ và $b$ là **số nghiệm bội lẻ** (giao điểm cắt ngang $Ox$, không tính tiếp xúc) của $f(x) = 0$. Ví dụ, để $y = |x^3 - 3x^2 + m|$ có đúng 5 điểm cực trị, vì $f(x) = x^3 - 3x^2 + m$ luôn có sẵn $a = 2$ cực trị tại $x = 0$ ($y = m$) và $x = 2$ ($y = m - 4$), ta cần $b = 3$ giao điểm cắt $Ox$, tức $y_{\text{CĐ}} \cdot y_{\text{CT}} < 0 \iff m(m - 4) < 0 \iff 0 < m < 4$.
+- **Đồ thị $y = f(|x|)$** bỏ nhánh trái $Oy$ và lấy đối xứng nhánh phải sang trái, nên tổng số điểm cực trị bằng $2k + 1$, với $k$ là số điểm cực trị dương ($x > 0$) của $f(x)$.
+
+[CHƯƠNG]
+Nhãn: CHƯƠNG II
+Tiêu đề: Vectơ và hệ trục tọa độ trong không gian
+Chương II chuyển hóa tư duy hình học không gian từ cách nhìn tổng hợp trực quan sang ngôn ngữ đại số tọa độ. Làm chủ chương này là tiền đề để biến các bài toán khoảng cách, góc và chuyển động 3D ở Chương V thành những phép tính tọa độ tường minh và ít sai sót.
+
+[BÀI HỌC]
+Nhãn: BÀI 6 · 3.1
+Tiêu đề: Vectơ và các phép toán trong không gian
+Các phép toán cộng, trừ, nhân với số thực và tích vô hướng trong không gian kế thừa toàn bộ tính chất từ mặt phẳng lớp 10, đồng thời bổ sung hai hệ thức đặc trưng của không gian ba chiều:
+
+- **Quy tắc hình hộp:** với hình hộp $ABCD.A'B'C'D'$, vectơ đường chéo bằng tổng ba vectơ cạnh cùng xuất phát từ một đỉnh: $\overrightarrow{AC'} = \overrightarrow{AB} + \overrightarrow{AD} + \overrightarrow{AA'}$.
+- **Trọng tâm tứ diện:** với tứ diện $ABCD$, điểm $G$ là trọng tâm khi và chỉ khi $\overrightarrow{GA} + \overrightarrow{GB} + \overrightarrow{GC} + \overrightarrow{GD} = \vec{0}$, tương đương $\overrightarrow{OG} = \frac{1}{4}\left(\overrightarrow{OA} + \overrightarrow{OB} + \overrightarrow{OC} + \overrightarrow{OD}\right)$ với mọi điểm $O$.
+
+Đối với hai vectơ $\vec{u}, \vec{v}$ khác $\vec{0}$, **tích vô hướng** được định nghĩa là $\vec{u} \cdot \vec{v} = |\vec{u}| \cdot |\vec{v}| \cdot \cos(\vec{u}, \vec{v})$ với góc $0^\circ \le (\vec{u}, \vec{v}) \le 180^\circ$, và điều kiện vuông góc là $\vec{u} \perp \vec{v} \iff \vec{u} \cdot \vec{v} = 0$.
+
+Trong hình học không gian tổng hợp, phân tích hai vectơ theo bộ ba vectơ cạnh gốc không đồng phẳng rồi tính tích vô hướng là công cụ gọn nhẹ để chứng minh vuông góc mà không cần dựng đường phụ.
+
+[BÀI HỌC]
+Nhãn: BÀI 7 & 8 · 3.2
+Tiêu đề: Hệ trục tọa độ Oxyz và biểu thức tọa độ
+Hệ trục tọa độ Đề-các vuông góc $Oxyz$ gồm ba trục $Ox, Oy, Oz$ đôi một vuông góc tại gốc $O$, gắn với ba vectơ đơn vị $\vec{i} = (1; 0; 0)$, $\vec{j} = (0; 1; 0)$, $\vec{k} = (0; 0; 1)$. Mọi vectơ $\vec{u}$ được biểu diễn duy nhất dạng $\vec{u} = x\vec{i} + y\vec{j} + z\vec{k} \iff \vec{u} = (x; y; z)$, còn tọa độ điểm $M(x; y; z)$ chính là tọa độ của $\overrightarrow{OM}$.
+
+| Đối tượng / phép toán | Công thức tọa độ chuẩn trong $Oxyz$ | Mẹo nhớ nhanh và lỗi cần tránh |
+|---|---|---|
+| **Vectơ từ $A$ đến $B$** | $\overrightarrow{AB} = (x_B - x_A;\ y_B - y_A;\ z_B - z_A)$ | **Lấy ngọn trừ gốc** (nhầm $A - B$ làm ngược dấu toàn bài). |
+| **Độ dài đoạn $AB$** | $AB = \sqrt{(x_B - x_A)^2 + (y_B - y_A)^2 + (z_B - z_A)^2}$ | Chính là độ dài vectơ $|\overrightarrow{AB}|$. |
+| **Trung điểm $M$ của $AB$** | $M\left(\frac{x_A + x_B}{2}; \frac{y_A + y_B}{2}; \frac{z_A + z_B}{2}\right)$ | Chia đều cho 2. |
+| **Trọng tâm tam giác / tứ diện** | $G_{\triangle} = \frac{A + B + C}{3}$; tứ diện: $G = \frac{A + B + C + D}{4}$ | Tổng quát cho điểm tâm tỉ cự $I = \frac{\sum k_i A_i}{\sum k_i}$ dùng ở Chương V. |
+| **Tích vô hướng và góc 2 vectơ** | $\vec{u} \cdot \vec{v} = x_1x_2 + y_1y_2 + z_1z_2$; $\cos(\vec{u}, \vec{v}) = \frac{x_1x_2 + y_1y_2 + z_1z_2}{|\vec{u}| \cdot |\vec{v}|}$ | Góc giữa **2 vectơ** không lấy trị tuyệt đối (có thể là góc tù $> 90^\circ$). |
+| **Hình chiếu vuông góc của $M(x_0; y_0; z_0)$** | Lên $Ox$: $(x_0; 0; 0)$; lên $(Oxy)$: $(x_0; y_0; 0)$ (tương tự với các trục/mặt khác) | **Chiếu lên đâu giữ nguyên tọa độ đó, tọa độ vắng mặt bằng 0.** |
+| **Điểm đối xứng của $M(x_0; y_0; z_0)$** | Qua $Ox$: $(x_0; -y_0; -z_0)$; qua $(Oxy)$: $(x_0; y_0; -z_0)$ | **Đối xứng qua đâu giữ nguyên tọa độ đó, tọa độ vắng mặt đổi dấu.** |
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ MẪU 4
+Tiêu đề: Vận dụng tọa độ vectơ và mô hình chuyển động 3D
+Cho ba điểm $A(1; 0; 2)$, $B(3; 2; 1)$, $C(4; 5; 3)$ trong không gian $Oxyz$. Tìm tọa độ đỉnh $D$ để $ABCD$ là hình bình hành.
+Lời giải:
+Để $ABCD$ là hình bình hành, điều kiện vectơ là $\overrightarrow{AB} = \overrightarrow{DC}$. Vì $\overrightarrow{AB} = (2; 2; -1)$, ta tính nhanh tọa độ đỉnh thứ tư $D = A + C - B = (1 + 4 - 3; 0 + 5 - 2; 2 + 3 - 1) = (2; 3; 4)$.
+
+Kiểm chứng ngược: $\overrightarrow{DC} = (4 - 2;\ 5 - 3;\ 3 - 4) = (2; 2; -1) = \overrightarrow{AB}$.
+
+**Mô hình chuyển động 3D.** Trong các bài toán gắn hệ trục $Oxyz$ lên bản đồ thực tế (thường chọn mặt đất là $(Oxy)$ và độ cao là trục $Oz$, luôn kiểm tra kỹ quy ước hướng Đông/Tây/Nam/Bắc của từng đề), nếu một thiết bị bay thẳng đều từ $M_0(x_0; y_0; z_0)$ với vectơ vận tốc $\vec{v} = (v_x; v_y; v_z)$ thì vị trí sau thời gian $t$ là $M(t) = (x_0 + v_xt; y_0 + v_yt; z_0 + v_zt)$ và tốc độ bay bằng $|\vec{v}| = \sqrt{v_x^2 + v_y^2 + v_z^2}$.
+
+[CHƯƠNG]
+Nhãn: CHƯƠNG III
+Tiêu đề: Các số đặc trưng đo mức độ phân tán của mẫu số liệu ghép nhóm
+Nếu lớp 11 cung cấp các thước đo **xu thế trung tâm** (số trung bình $\bar{x}$, trung vị $M_e$, mốt $M_o$, tứ phân vị $Q_1, Q_2, Q_3$), thì Chương III Toán 12 đo **mức độ phân tán, biến động và rủi ro** của mẫu dữ liệu ghép nhóm. Đây là chương có tỷ suất ghi điểm tuyệt đối cao nhất trong đề thi, miễn là bạn không vướng hai bẫy kinh điển: quên loại nhóm biên có tần số 0 và bấm nhầm phím $s_x$ thay vì $\sigma_x$ trên máy Casio.
+
+[BÀI HỌC]
+Nhãn: NỀN TẢNG · 4.1
+Tiêu đề: Mẫu ghép nhóm và quy tắc hiệu chỉnh cận rời rạc
+Một mẫu số liệu ghép nhóm gồm $k$ nửa khoảng liên tiếp $[a_1; a_2), [a_2; a_3), \dots, [a_k; a_{k+1})$ với tần số $m_1, m_2, \dots, m_k$ và cỡ mẫu $n = m_1 + m_2 + \dots + m_k$.
+
+- **Giá trị đại diện** của nhóm thứ $i$ là trung điểm $x_i = \frac{a_i + a_{i+1}}{2}$.
+- **Số trung bình** là $\bar{x} = \frac{m_1x_1 + m_2x_2 + \dots + m_kx_k}{n}$.
+
+Một chi tiết nền lớp 11 rất dễ bị bỏ sót: nếu bảng số liệu được ghi dưới dạng các đoạn **rời rạc không liền cận** như $[10; 19]$, $[20; 29]$, $[30; 39]$, bạn phải **hiệu chỉnh về các nửa khoảng liên tiếp** bằng cách nới mỗi bên 0,5 đơn vị thành $[9,5; 19,5)$, $[19,5; 29,5)$, $[29,5; 39,5)$ trước khi áp dụng công thức tính khoảng biến thiên hay nội suy tứ phân vị.
+
+[BÀI HỌC]
+Nhãn: BÀI 9 · 4.2
+Tiêu đề: Khoảng biến thiên và khoảng tứ phân vị
+**Khoảng biến thiên ($R$)** của mẫu số liệu ghép nhóm là hiệu số giữa đầu mút phải của nhóm **cuối cùng có chứa dữ liệu** và đầu mút trái của nhóm **đầu tiên có chứa dữ liệu**. Nếu $m_1 > 0$ và $m_k > 0$ thì $R = a_{k+1} - a_1$; ngược lại, nếu bảng có nhóm biên tần số bằng 0, bắt buộc loại bỏ nhóm rỗng đó trước khi lấy hiệu hai đầu mút. Về tính chất, khoảng biến thiên mẫu ghép nhóm luôn lớn hơn hoặc bằng khoảng biến thiên mẫu gốc và rất dễ bị kéo lệch khi xuất hiện giá trị ngoại lệ.
+
+**Khoảng tứ phân vị ($\Delta_Q$)** khắc phục nhược điểm trên bằng cách chỉ đo độ phân tán của **50% dữ liệu nằm chính giữa mẫu**: $\Delta_Q = Q_3 - Q_1$. Trong đó, tứ phân vị thứ $r$ ($r \in \{1, 2, 3\}$) xác định theo công thức nội suy tuyến tính:
+
+$$Q_r = u_m + \frac{\frac{r \cdot n}{4} - C}{n_m} \cdot (u_{m+1} - u_m)$$
+
+với $[u_m; u_{m+1})$ là nhóm đầu tiên có tần số tích lũy lớn hơn hoặc bằng $\frac{rn}{4}$, $n_m$ là tần số của nhóm đó, và $C = m_1 + \dots + m_{m-1}$ là tổng tần số các nhóm đứng trước nó.
+
+Khoảng tứ phân vị hầu như không bị nhiễu bởi giá trị ngoại lệ và đồng thời được dùng làm chuẩn để phát hiện **giá trị ngoại lệ**: một giá trị $x$ bị coi là ngoại lệ nếu $x < Q_1 - 1,5\Delta_Q$ hoặc $x > Q_3 + 1,5\Delta_Q$.
+
+[BÀI HỌC]
+Nhãn: BÀI 10 · 4.3
+Tiêu đề: Phương sai và độ lệch chuẩn
+**Phương sai** ($s^2$ theo SGK KNTT và Cánh diều; $S^2$ theo SGK CTST) đo trung bình cộng các bình phương độ lệch so với số trung bình:
+
+$$s^2 = \frac{m_1(x_1 - \bar{x})^2 + m_2(x_2 - \bar{x})^2 + \dots + m_k(x_k - \bar{x})^2}{n} = \frac{1}{n}\left(m_1x_1^2 + m_2x_2^2 + \dots + m_kx_k^2\right) - (\bar{x})^2$$
+
+**Độ lệch chuẩn** là căn bậc hai số học của phương sai: $s = \sqrt{s^2}$, có **cùng đơn vị đo** với mẫu số liệu gốc. Trong đầu tư tài chính và kiểm soát chất lượng, giữa hai tập dữ liệu có giá trị trung bình gần bằng nhau, tập nào có phương sai và độ lệch chuẩn cao hơn thì mức độ phân tán và **độ rủi ro lớn hơn**.
+
+**Bẫy chia cho $n$ hay $n - 1$:** dù SGK KNTT có giới thiệu bổ sung phương sai mẫu hiệu chỉnh $\hat{s}^2$ chia cho $n - 1$ trong mục chú ý, công thức chuẩn chính khóa của cả ba bộ sách và đề thi tốt nghiệp THPT mặc định **chia cho $n$** (trừ khi đề bài nêu đích danh công thức mẫu số $n - 1$). Sự khác biệt ký hiệu giữa sách giáo khoa ($s$) và máy tính cầm tay ($\sigma_x$ chia $n$, còn $s_x$ chia $n - 1$) tạo ra một cái bẫy rất dễ mất điểm.
+
+| Cần tìm | Ký hiệu trong SGK | Phím đọc trên Casio | Mẫu số |
+|---|---|---|---|
+| Độ lệch chuẩn dùng trong đề thi | $s$ | $\sigma_x$ | $n$ |
+| Phương sai dùng trong đề thi | $s^2$ | $\sigma_x^2$ | $n$ |
+| Độ lệch chuẩn hiệu chỉnh (chỉ khi đề nêu đích danh) | $\hat{s}$ | $s_x$ | $n - 1$ |
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ MẪU 5
+Tiêu đề: Tính trọn bộ thống kê ghép nhóm và kiểm chứng Casio
+Xét mẫu số liệu cỡ mẫu $n = 40$ với 5 nhóm đều rộng 10. Tính khoảng biến thiên, các tứ phân vị, khoảng tứ phân vị, ngưỡng ngoại lệ, số trung bình, phương sai và độ lệch chuẩn.
+
+| Nhóm | $[10; 20)$ | $[20; 30)$ | $[30; 40)$ | $[40; 50)$ | $[50; 60)$ |
+|---|---|---|---|---|---|
+| **Tần số** | 4 | 8 | 14 | 10 | 4 |
+
+Hình: bieu-do-tan-so.svg | Biểu đồ tần số 5 nhóm với vị trí Q₁ = 27,5, Q₂ ≈ 35,71 và Q₃ = 44
+Lời giải:
+1. **Khoảng biến thiên:** do $m_1 = 4 > 0$ và $m_5 = 4 > 0$, $R = 60 - 10 = 50$.
+2. **Tứ phân vị, khoảng tứ phân vị và ngưỡng ngoại lệ:** chuỗi tần số tích lũy là 4 → 12 → 26 → 36 → 40. Vị trí $n/4 = 10$ rơi vào $[20; 30)$ ($C = 4, n_m = 8$) cho $Q_1 = 20 + \frac{10 - 4}{8} \cdot 10 = 27,5$; vị trí $n/2 = 20$ rơi vào $[30; 40)$ cho $Q_2 = 30 + \frac{20 - 12}{14} \cdot 10 \approx 35,71$; vị trí $3n/4 = 30$ rơi vào $[40; 50)$ cho $Q_3 = 40 + \frac{30 - 26}{10} \cdot 10 = 44,0$. Suy ra $\Delta_Q = 44,0 - 27,5 = 16,5$; giá trị ngoại lệ là các quan sát nhỏ hơn $27,5 - 1,5(16,5) = 2,75$ hoặc lớn hơn $44,0 + 1,5(16,5) = 68,75$.
+3. **Số trung bình, phương sai và độ lệch chuẩn:** với 5 giá trị đại diện 15, 25, 35, 45, 55, ta có $\bar{x} = \frac{4 \cdot 15 + 8 \cdot 25 + 14 \cdot 35 + 10 \cdot 45 + 4 \cdot 55}{40} = 35,5$; phương sai $s^2 = \frac{4 \cdot 15^2 + 8 \cdot 25^2 + 14 \cdot 35^2 + 10 \cdot 45^2 + 4 \cdot 55^2}{40} - 35,5^2 = 1385 - 1260,25 = 124,75$; độ lệch chuẩn $s = \sqrt{124,75} \approx 11,17$.
+
+**Kiểm chứng máy:** trên Casio fx-580VNX hoặc fx-880BTG, nhớ **bật cột `Freq` trước khi nhập bảng** (bật sau sẽ làm máy xóa dữ liệu đang gõ) và đọc đúng dòng **$\sigma_x^2 = 124,75$**, **$\sigma_x \approx 11,169$**.
+
+[CHƯƠNG]
+Nhãn: CHƯƠNG IV
+Tiêu đề: Nguyên hàm và tích phân
+Nếu đạo hàm đi từ tổng lượng tích lũy $F(t)$ để tìm tốc độ biến thiên tức thời $f(t)$, thì nguyên hàm và tích phân thực hiện chiều ngược lại mang sức mạnh ứng dụng rộng lớn: **từ tốc độ biến thiên tức thời $f(t)$ (vận tốc, công suất sạc pin mặt trời, chi phí biên) tính tổng lượng tích lũy trên một khoảng thời gian**.
+
+[BÀI HỌC]
+Nhãn: BÀI 11 · 5.1
+Tiêu đề: Nguyên hàm
+Hàm số $F(x)$ gọi là **một nguyên hàm** của $f(x)$ trên khoảng (đoạn, nửa khoảng) $K$ nếu $F'(x) = f(x)$ với mọi $x \in K$. Mọi hàm số liên tục trên $K$ đều có nguyên hàm trên $K$, và họ tất cả các nguyên hàm của $f(x)$ trên $K$ có dạng $\int f(x)\,dx = F(x) + C$ ($C \in \mathbb{R}$).
+
+Nguyên hàm tuân theo 3 tính chất tuyến tính:
+
+- $\int kf(x)\,dx = k\int f(x)\,dx$ ($k \ne 0$).
+- $\int [f(x) \pm g(x)]\,dx = \int f(x)\,dx \pm \int g(x)\,dx$.
+- $\left(\int f(x)\,dx\right)' = f(x)$.
+
+Tuyệt đối tránh lỗi sơ đẳng tách nguyên hàm của tích hoặc thương thành tích/thương các nguyên hàm!
+
+| Hàm số cơ bản $f(x)$ | Họ nguyên hàm $\int f(x)\,dx$ | Mở rộng hàm hợp bậc nhất $\int f(ax + b)\,dx$ ($a \ne 0$) | Điều kiện xác định và bẫy cần tránh |
+|---|---|---|---|
+| $0$ và $1$ | $C$ và $x + C$ | $C$ và $\frac{1}{a}(ax + b) + C$ | Mọi $x \in \mathbb{R}$ |
+| $x^\alpha$ ($\alpha \ne -1$) | $\frac{x^{\alpha + 1}}{\alpha + 1} + C$ | $\frac{1}{a} \cdot \frac{(ax + b)^{\alpha + 1}}{\alpha + 1} + C$ | Với $\alpha$ không nguyên: $x > 0$ (hoặc $ax + b > 0$) |
+| $\frac{1}{x}$ | $\ln|x| + C$ | $\frac{1}{a}\ln|ax + b| + C$ | $x \ne 0$ (**Bắt buộc có trị tuyệt đối!**) |
+| $e^x$ | $e^x + C$ | $\frac{1}{a}e^{ax + b} + C$ | Mọi $x \in \mathbb{R}$ |
+| $a^x$ ($a > 0, a \ne 1$) | $\frac{a^x}{\ln a} + C$ | Với $a^{kx + b}$: $\frac{1}{k} \cdot \frac{a^{kx + b}}{\ln a} + C$ | Hay nhầm nhân $\ln a$ thay vì **chia** $\ln a$ |
+| $\cos x$ | $\sin x + C$ | $\frac{1}{a}\sin(ax + b) + C$ | Kiểm ngược: $(\sin x)' = \cos x$ |
+| $\sin x$ | $-\cos x + C$ | $-\frac{1}{a}\cos(ax + b) + C$ | Hay bỏ quên dấu trừ |
+| $\frac{1}{\cos^2 x}$ | $\tan x + C$ | $\frac{1}{a}\tan(ax + b) + C$ | $x \ne \frac{\pi}{2} + k\pi$ |
+| $\frac{1}{\sin^2 x}$ | $-\cot x + C$ | $-\frac{1}{a}\cot(ax + b) + C$ | $x \ne k\pi$ |
+
+**Bẫy tinh vi hay cài vào Phần II: hằng số $C$ trên tập không liên thông.** Định lý $\int f(x)\,dx = F(x) + C$ chỉ dùng một hằng số $C$ duy nhất trên **mỗi khoảng liên thông**. Khi tìm nguyên hàm $F(x)$ của $f(x) = \frac{1}{x}$ trên $\mathbb{R} \setminus \{0\}$ thỏa mãn đồng thời $F(1) = 2$ và $F(-1) = 5$, ta phải tách hai hằng số độc lập: $F(x) = \ln x + 2$ khi $x > 0$ và $F(x) = \ln(-x) + 5$ khi $x < 0$.
+
+[BÀI HỌC]
+Nhãn: BÀI 12 · 5.2
+Tiêu đề: Tích phân và ứng dụng động học, tích lũy thực tiễn
+Với $f(x)$ liên tục trên $[a; b]$ và $F(x)$ là một nguyên hàm bất kỳ của $f(x)$ trên $[a; b]$, **tích phân xác định** được tính theo công thức Newton–Leibniz:
+
+$$\int_a^b f(x)\,dx = F(b) - F(a)$$
+
+Các tính chất thực chiến cốt lõi:
+
+- **Đổi cận thì đổi dấu:** $\int_a^b f = -\int_b^a f$.
+- **Tách đoạn cộng tích phân:** $\int_a^b f = \int_a^c f + \int_c^b f$, dùng cho hàm trị tuyệt đối và hàm nhiều nhánh.
+- **Không phụ thuộc biến:** $\int_a^b f(x)\,dx = \int_a^b f(t)\,dt$.
+- **Trên đoạn đối xứng $[-a; a]$:** tích phân của mọi **hàm lẻ** đều bằng 0, còn của **hàm chẵn** bằng $2\int_0^a f(x)\,dx$.
+
+**Cầu nối giữa Chương I và Chương IV** khi so sánh giá trị $f(a)$ và $f(b)$ từ đồ thị đạo hàm $y = f'(x)$: do $f(b) - f(a) = \int_a^b f'(x)\,dx$, độ chênh lệch tung độ chính là **diện tích có dấu** giới hạn bởi đồ thị $f'(x)$ và trục hoành trên $[a; b]$. Chẳng hạn, với $f'(x) = (x + 1)(x - 1)^2(x - 3) \le 0$ trên $[-1; 3]$, ta tính được $\int_{-1}^1 f'(x)\,dx = \int_1^3 f'(x)\,dx = -\frac{64}{15}$, suy ra ngay $f(-1) > f(1) > f(3)$ và $f(1)$ chính là trung bình cộng của $f(-1)$ và $f(3)$.
+
+**Bài toán động học.** Với một vật chuyển động thẳng có vận tốc $v(t)$ trên $[a; b]$, bạn tuyệt đối phải phân biệt hai khái niệm:
+
+- **Độ dịch chuyển** là $\Delta s = \int_a^b v(t)\,dt$ (có thể âm hoặc bằng 0).
+- **Tổng quãng đường thực đi được** là $S = \int_a^b |v(t)|\,dt$ (phải tìm mọi nghiệm $v(t) = 0$ trong $(a; b)$ để tách đoạn phá trị tuyệt đối).
+
+Với $v(t) = 3t^2 - 12t + 9$ m/s trên đoạn $[0; 4]$, vận tốc đổi dấu tại $t = 1$ và $t = 3$; vật đi tiến trên $[0; 1]$, lùi trên $[1; 3]$ rồi lại tiến trên $[3; 4]$, nên độ dịch chuyển chỉ bằng $\int_0^4 v(t)\,dt = 4$ m nhưng tổng quãng đường đi được lên tới $\int_0^1 v\,dt - \int_1^3 v\,dt + \int_3^4 v\,dt = 4 + 4 + 4 = 12$ m.
+
+[BÀI HỌC]
+Nhãn: BÀI 13 · 5.3
+Tiêu đề: Ứng dụng hình học của tích phân
+**Diện tích hình phẳng** giới hạn bởi hai đồ thị $y = f(x)$, $y = g(x)$ liên tục trên $[a; b]$ và hai đường thẳng $x = a, x = b$ là
+
+$$S = \int_a^b |f(x) - g(x)|\,dx$$
+
+(trường hợp một đồ thị với trục hoành tương ứng $g(x) = 0$). Khi đề chưa cho sẵn cận $a, b$, giải phương trình giao điểm $f(x) = g(x)$, lấy nghiệm nhỏ nhất và lớn nhất làm cận ngoài, đồng thời tách tích phân tại mọi nghiệm ở giữa để bỏ trị tuyệt đối.
+
+**Thể tích vật thể có diện tích thiết diện $S(x)$** vuông góc với trục $Ox$ trên đoạn $[a; b]$: $V = \int_a^b S(x)\,dx$ (chú ý không nhân thêm $\pi$ nếu bản thân $S(x)$ không chứa $\pi$). Ví dụ, vật thể có đáy giới hạn bởi $y = \sqrt{x}$, trục $Ox$, $x \in [0; 4]$ và mỗi thiết diện vuông góc $Ox$ là tam giác đều cạnh $y = \sqrt{x}$ sẽ có $S(x) = \frac{\sqrt{3}}{4}x$, suy ra thể tích $V = \int_0^4 \frac{\sqrt{3}}{4}x\,dx = 2\sqrt{3}$.
+
+**Thể tích khối tròn xoay** sinh ra khi quay hình phẳng quanh trục $Ox$: nếu hình phẳng giới hạn bởi một đường $y = f(x)$, $Ox$ và $x = a, x = b$ thì $V = \pi\int_a^b [f(x)]^2\,dx$. Trường hợp **hai đường cong** $y = f(x)$ và $y = g(x)$ nằm cùng một phía so với $Ox$ ($f(x) \cdot g(x) \ge 0$ trên $[a; b]$), mỗi lát cắt là một **hình vành khăn** diện tích $\pi\left(|f^2 - g^2|\right)$, nên công thức đúng bắt buộc là:
+
+$$V = \pi\int_a^b \left|[f(x)]^2 - [g(x)]^2\right|dx$$
+
+Hình: vanh-khan.svg | Miền giữa hai đường f và g; khi quay quanh Ox, mỗi lát cắt là một hình vành khăn bán kính ngoài |f|, bán kính trong |g|
+
+Viết nhầm thành $\pi\int_a^b [f(x) - g(x)]^2\,dx$ là sai lầm gây lệch kết quả rất nặng.
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ MẪU 6
+Tiêu đề: Bài toán pin năng lượng mặt trời, bối cảnh đề THPT 2026
+Một hệ thống pin năng lượng mặt trời hoạt động trong 12 giờ chiếu sáng ($0 \le t \le 12$, tính bằng giờ). Gọi $F(t)$ là điện năng lưu trữ (kWh) từ lúc bắt đầu hoạt động ($F(0) = 0$) đến thời điểm $t$, biết tốc độ lưu trữ năng lượng (kW) là $f(t) = F'(t) = -0,3t^2 + 3,6t$. Tìm $F(t)$, tính tổng điện năng sau 12 giờ và điện năng tích lũy trong khung giờ cao điểm từ $t = 2$ đến $t = 10$.
+Lời giải:
+1. Lấy nguyên hàm: $F(t) = -0,1t^3 + 1,8t^2 + C$. Từ điều kiện ban đầu $F(0) = 0 \implies C = 0$, do đó $F(t) = -0,1t^3 + 1,8t^2$.
+2. Tổng điện năng sau cả 12 giờ là $F(12) = -0,1(12^3) + 1,8(12^2) = 86,4$ kWh.
+3. Điện năng nạp thêm từ giờ thứ 2 đến giờ thứ 10 là $\int_2^{10} f(t)\,dt = F(10) - F(2) = 80 - 6,4 = 73,6$ kWh.
+
+Hình: pin-mat-troi.svg | Tốc độ sạc f(t) theo giờ; đỉnh 10,8 kW tại t = 6; diện tích từ t = 2 đến t = 10 bằng 73,6 kWh
+
+**Lưu ý phân biệt khi làm câu Đúng/Sai:** thời điểm tốc độ sạc nhanh nhất là cực đại của $f(t)$ tại $t = 6$ giờ với công suất 10,8 kW, còn tổng điện năng lưu trữ lớn nhất đạt tại cuối chu kỳ $t = 12$ giờ.
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ MẪU 7
+Tiêu đề: Diện tích cổng vòm parabol thực tế
+Một cổng chào hình parabol có chiều rộng chân cổng 4 m và chiều cao đỉnh cổng 4 m. Tính diện tích mặt cổng.
+Lời giải:
+Đặt hệ trục $Oxy$ sao cho chân cổng nằm trên $Ox$ tại $(-2; 0)$, $(2; 0)$ và đỉnh cổng tại $(0; 4)$. Parabol có phương trình $y = ax^2 + 4$; đi qua $(2; 0) \implies a = -1$, nên $y = 4 - x^2$.
+
+Diện tích mặt cổng bằng $S = \int_{-2}^2 (4 - x^2)\,dx = 2\left(4x - \frac{x^3}{3}\right)\Big|_0^2 = \frac{32}{3} \approx 10,67$ m².
+
+Hình: cong-parabol.svg | Cổng parabol y = 4 − x², rộng 4 m, cao 4 m, diện tích 32/3 m²
+
+**Mẹo kiểm nhanh cho mọi vòm parabol chuẩn:** diện tích bằng $\frac{2}{3}$ × rộng × cao, ở đây là $\frac{2}{3} \cdot 4 \cdot 4 = \frac{32}{3}$.
+
+[BÀI HỌC]
+Nhãn: MỤC TIÊU 10 · 5.4
+Tiêu đề: Tích phân hàm ẩn bằng thừa số tích phân
+Dù tích phân từng phần phức tạp đã giảm tải, dạng **tích phân hàm ẩn** dựa trên quy tắc đạo hàm tích $(u \cdot v)' = u'v + uv'$ và đạo hàm thương vẫn là câu phân loại quen thuộc ở mức 9–10 điểm. Bốn cấu trúc nhận diện nhanh nhất cần nằm lòng:
+
+| Khi gặp dạng | Làm gì | Gom thành |
+|---|---|---|
+| $f'(x) + kf(x) = g(x)$ | Nhân hai vế với $e^{kx}$ | $[e^{kx}f(x)]' = e^{kx}g(x)$ |
+| $f'(x) + p(x)f(x) = g(x)$ | Nhân hai vế với thừa số tích phân $e^{P(x)}$ (với $P'(x) = p(x)$) | $[e^{P(x)}f(x)]' = e^{P(x)}g(x)$ |
+| $xf'(x) + f(x) = g(x)$ hoặc $xf'(x) - f(x) = g(x)$ | Dạng thứ hai: chia hai vế cho $x^2$ | $[xf(x)]'$ hoặc $\left[\frac{f(x)}{x}\right]'$ |
+| $f'(x) \cdot [f(x)]^n = g(x)$ | Lấy nguyên hàm trực tiếp | $\left[\frac{(f(x))^{n+1}}{n + 1}\right]'$ |
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ MẪU 8
+Tiêu đề: Tích phân hàm ẩn mức 9–10
+Cho hàm số $f(x)$ có đạo hàm liên tục trên $\mathbb{R}$ thỏa mãn $f'(x) + 2f(x) = (2x + 1)e^{-2x}$ với mọi $x \in \mathbb{R}$ và $f(0) = 1$. Tính $f(1)$ và $I = \int_0^1 e^{2x}f(x)\,dx$.
+Lời giải:
+1. Nhân hai vế với thừa số tích phân $e^{2x}$: $e^{2x}f'(x) + 2e^{2x}f(x) = 2x + 1 \iff \left[e^{2x}f(x)\right]' = 2x + 1$.
+2. Lấy nguyên hàm hai vế: $e^{2x}f(x) = x^2 + x + C$. Thay $x = 0$ và $f(0) = 1$ thu được $C = 1$, suy ra $e^{2x}f(x) = x^2 + x + 1$ hay $f(x) = (x^2 + x + 1)e^{-2x}$.
+3. Từ đó $f(1) = 3e^{-2}$ và $I = \int_0^1 (x^2 + x + 1)\,dx = \left(\frac{x^3}{3} + \frac{x^2}{2} + x\right)\Big|_0^1 = \frac{11}{6}$.
+
+[CHƯƠNG]
+Nhãn: CHƯƠNG V
+Tiêu đề: Phương pháp tọa độ trong không gian Oxyz
+Chương V chiếm tỷ trọng lớn thứ hai trong đề thi và chứa những bài toán hình học không gian thực tế phân hóa mạnh nhất (điển hình như bài toán máy bay không người lái tiếp cận vành đai bảo vệ ở câu 4 Phần II đề 2026 hay các câu khoảng cách cực trị ở Phần III).
+
+[BÀI HỌC]
+Nhãn: BÀI 14 · 6.1
+Tiêu đề: Tích có hướng và phương trình mặt phẳng
+Cho hai vectơ $\vec{u} = (a_1; b_1; c_1)$ và $\vec{v} = (a_2; b_2; c_2)$ trong không gian $Oxyz$. **Tích có hướng** $[\vec{u}, \vec{v}]$ là một **vectơ** tính bởi ba định thức cấp hai:
+
+$$[\vec{u}, \vec{v}] = \left(\begin{vmatrix} b_1 & c_1 \\ b_2 & c_2 \end{vmatrix};\ \begin{vmatrix} c_1 & a_1 \\ c_2 & a_2 \end{vmatrix};\ \begin{vmatrix} a_1 & b_1 \\ a_2 & b_2 \end{vmatrix}\right) = (b_1c_2 - c_1b_2;\ c_1a_2 - a_1c_2;\ a_1b_2 - b_1a_2)$$
+
+Tích có hướng mở khóa bốn ứng dụng hình học nền tảng:
+
+- **Tìm vectơ pháp tuyến chung** vuông góc với cả $\vec{u}$ và $\vec{v}$ (làm vectơ pháp tuyến mặt phẳng khi biết cặp vectơ chỉ phương).
+- **Tính diện tích:** hình bình hành $S = \big|[\vec{u}, \vec{v}]\big|$ và tam giác $S_{\triangle ABC} = \frac{1}{2}\big|[\overrightarrow{AB}, \overrightarrow{AC}]\big|$.
+- **Tính thể tích:** khối hộp $V = \big|[\overrightarrow{AB}, \overrightarrow{AD}] \cdot \overrightarrow{AA'}\big|$ và tứ diện $V_{ABCD} = \frac{1}{6}\big|[\overrightarrow{AB}, \overrightarrow{AC}] \cdot \overrightarrow{AD}\big|$.
+- **Kiểm tra điều kiện đồng phẳng** của ba vectơ: $[\vec{u}, \vec{v}] \cdot \vec{w} = 0$.
+
+**Phương trình mặt phẳng.** Mặt phẳng $(P)$ đi qua $M_0(x_0; y_0; z_0)$ có vectơ pháp tuyến $\vec{n} = (A; B; C) \ne \vec{0}$ có phương trình tổng quát $A(x - x_0) + B(y - y_0) + C(z - z_0) = 0 \iff Ax + By + Cz + D = 0$. Khi mặt phẳng cắt ba trục tọa độ tại $A(a; 0; 0)$, $B(0; b; 0)$, $C(0; 0; c)$ ($abc \ne 0$), viết trực tiếp **phương trình đoạn chắn** $\frac{x}{a} + \frac{y}{b} + \frac{z}{c} = 1$.
+
+**Khoảng cách** từ điểm $M(x_0; y_0; z_0)$ đến $(P)$ là
+
+$$d(M, (P)) = \frac{|Ax_0 + By_0 + Cz_0 + D|}{\sqrt{A^2 + B^2 + C^2}}$$
+
+và khoảng cách giữa hai mặt phẳng song song có cùng bộ hệ số $(A, B, C)$ là $\frac{|D_1 - D_2|}{\sqrt{A^2 + B^2 + C^2}}$.
+
+[BÀI HỌC]
+Nhãn: BÀI 15 & 16 · 6.2
+Tiêu đề: Đường thẳng, vị trí tương đối, góc và khoảng cách
+Đường thẳng $\Delta$ đi qua $M_0(x_0; y_0; z_0)$ có vectơ chỉ phương $\vec{u} = (a; b; c) \ne \vec{0}$ có hai dạng phương trình:
+
+- **Phương trình tham số** $x = x_0 + at,\ y = y_0 + bt,\ z = z_0 + ct$ ($t \in \mathbb{R}$): dạng luôn tồn tại và cực tiện để tham số hóa điểm $M(t) \in \Delta$.
+- **Phương trình chính tắc** $\frac{x - x_0}{a} = \frac{y - y_0}{b} = \frac{z - z_0}{c}$ (khi $abc \ne 0$).
+
+**4 vị trí tương đối** của hai đường thẳng $d_1(M_1, \vec{u}_1)$ và $d_2(M_2, \vec{u}_2)$:
+
+| Xét $[\vec{u}_1, \vec{u}_2]$ | Xét tiếp | Kết luận |
+|---|---|---|
+| $[\vec{u}_1, \vec{u}_2] = \vec{0}$ (hai vectơ chỉ phương cùng phương) | $M_1 \in d_2$ | $d_1 \equiv d_2$ (trùng nhau) |
+| $[\vec{u}_1, \vec{u}_2] = \vec{0}$ (hai vectơ chỉ phương cùng phương) | $M_1 \notin d_2$ | $d_1 \parallel d_2$ (song song) |
+| $[\vec{u}_1, \vec{u}_2] \ne \vec{0}$ | $[\vec{u}_1, \vec{u}_2] \cdot \overrightarrow{M_1M_2} = 0$ | Hai đường **cắt nhau** |
+| $[\vec{u}_1, \vec{u}_2] \ne \vec{0}$ | $[\vec{u}_1, \vec{u}_2] \cdot \overrightarrow{M_1M_2} \ne 0$ | Hai đường **chéo nhau** |
+
+**Bảng công thức góc và khoảng cách** (mọi góc dưới đây thỏa mãn $0^\circ \le \varphi \le 90^\circ$):
+
+| Đại lượng cần tính | Công thức tọa độ chuẩn | Cảnh báo sai lầm hay gặp nhất |
+|---|---|---|
+| **Góc giữa hai đường thẳng** $\Delta_1, \Delta_2$ | $\cos(\Delta_1, \Delta_2) = \frac{|\vec{u}_1 \cdot \vec{u}_2|}{|\vec{u}_1| \cdot |\vec{u}_2|}$ | **Bắt buộc có trị tuyệt đối ở tử** để $\cos \ge 0$ (khác góc 2 vectơ). |
+| **Góc giữa hai mặt phẳng** $(P), (Q)$ | $\cos((P), (Q)) = \frac{|\vec{n}_P \cdot \vec{n}_Q|}{|\vec{n}_P| \cdot |\vec{n}_Q|}$ | Hai vectơ cùng bản chất (pháp – pháp) nên dùng **cos**. |
+| **Góc giữa đường thẳng $\Delta$ và mặt phẳng $(P)$** | $\sin(\Delta, (P)) = \frac{|\vec{u}_\Delta \cdot \vec{n}_P|}{|\vec{u}_\Delta| \cdot |\vec{n}_P|}$ | **Lệch bản chất** (chỉ phương – pháp tuyến) nên bắt buộc dùng **sin**. |
+| **Khoảng cách từ $M$ đến đường thẳng $\Delta$** (qua $M_0$, VTCP $\vec{u}$) | $d(M, \Delta) = \frac{\big|[\overrightarrow{M_0M}, \vec{u}]\big|}{|\vec{u}|}$ | Không dùng nhầm công thức khoảng cách tới mặt phẳng. |
+| **Khoảng cách hai đường thẳng chéo nhau** $d_1, d_2$ | $d(d_1, d_2) = \frac{\big|[\vec{u}_1, \vec{u}_2] \cdot \overrightarrow{M_1M_2}\big|}{\big|[\vec{u}_1, \vec{u}_2]\big|}$ | Nếu $d_1 \parallel d_2$ thì mẫu bằng 0; quy về $d(M_1, d_2)$. |
+
+[BÀI HỌC]
+Nhãn: BÀI 17 · 6.3
+Tiêu đề: Phương trình mặt cầu
+Mặt cầu $(S)$ tâm $I(a; b; c)$, bán kính $R > 0$ có hai dạng phương trình:
+
+- **Dạng chính tắc:** $(x - a)^2 + (y - b)^2 + (z - c)^2 = R^2$.
+- **Dạng khai triển:** $x^2 + y^2 + z^2 - 2ax - 2by - 2cz + d = 0$, điều kiện tồn tại $a^2 + b^2 + c^2 - d > 0$, tâm lấy hệ số $x, y, z$ chia $-2$, bán kính $R = \sqrt{a^2 + b^2 + c^2 - d}$.
+
+Khi xét vị trí tương đối với mặt phẳng $(P)$, tính $d = d(I, (P))$:
+
+- Nếu $d > R$ thì không cắt.
+- Nếu $d = R$ thì tiếp xúc tại hình chiếu vuông góc $H$ của $I$ lên $(P)$.
+- Nếu $d < R$ thì $(P)$ cắt $(S)$ theo giao tuyến là đường tròn tâm $H$, bán kính $r = \sqrt{R^2 - d^2}$.
+
+**Ví dụ:** mặt cầu $(x - 1)^2 + (y + 2)^2 + (z - 2)^2 = 25$ ($I(1; -2; 2), R = 5$) bị mặt phẳng $(P): 2x - y + 2z - 1 = 0$ cắt với $d(I, (P)) = \frac{7}{3} < 5$, cho bán kính đường tròn giao tuyến $r = \sqrt{25 - \frac{49}{9}} = \frac{4\sqrt{11}}{3}$.
+
+[BÀI HỌC]
+Nhãn: MỤC TIÊU 10 · 6.4
+Tiêu đề: Tuyệt kỹ 1: Mô hình hóa chuyển động 3D (UAV – radar – vành đai bảo vệ, kiểu đề 2026)
+Chìa khóa xử lý các câu Oxyz thực tế lời dẫn dài là ánh xạ tức thì mọi chi tiết đời sống sang ba đối tượng hình học sơ cấp:
+
+- Vùng phủ sóng của trạm radar (hoặc vành đai bảo vệ quanh một mục tiêu) là một **mặt cầu tâm $I$, bán kính $R$**.
+- Quỹ đạo bay thẳng đều của máy bay không người lái (UAV) là một **đường thẳng tham số $M(t) = A + t\vec{v}$**.
+- Vị trí UAV tiếp cận gần trạm radar nhất chính là **hình chiếu vuông góc $H$** của tâm $I$ lên đường bay (tương ứng nghiệm cực tiểu của tam thức bậc hai $IM^2(t)$).
+- Tổng thời gian UAV bị phát hiện trong vùng phủ sóng chính bằng **độ dài dây cung cắt xuyên mặt cầu chia cho tốc độ bay $|\vec{v}|$** (tức hiệu hai nghiệm $t_2 - t_1$ của bất phương trình $IM^2(t) \le R^2$).
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ MẪU 9
+Tiêu đề: Bài toán UAV và radar tổng hợp
+Trong không gian $Oxyz$ (1 đơn vị tọa độ ứng với 100 m), trạm radar đặt tại $I(6; 4; 2)$ có vùng phát hiện hình cầu bán kính $R = 5$ (tức 500 m). Lúc $t = 0$, một UAV xuất phát từ $A(2; 0; 6)$ bay thẳng đều với vectơ vận tốc $\vec{v} = (2; 2; -1)$ (đơn vị/phút). Hãy tìm thời điểm, vị trí và khoảng cách ngắn nhất từ UAV đến radar, cùng tổng thời gian UAV nằm trong vùng phát hiện (làm tròn đến hàng phần trăm của phút).
+Lời giải:
+1. Vị trí UAV tại thời điểm $t \ge 0$ là $M(t) = (2 + 2t; 2t; 6 - t)$, suy ra $\overrightarrow{IM}(t) = (2t - 4;\ 2t - 4;\ 4 - t)$ và bình phương khoảng cách $IM^2(t) = (2t - 4)^2 + (2t - 4)^2 + (4 - t)^2 = 9t^2 - 40t + 48$.
+2. Tam thức bậc hai đạt cực tiểu tại $t_{\min} = \frac{40}{18} = \frac{20}{9} \approx 2,22$ phút, ứng với vị trí gần nhất $M_{\min}\left(\frac{58}{9}; \frac{40}{9}; \frac{34}{9}\right)$ và khoảng cách ngắn nhất $d_{\min} = \frac{4\sqrt{2}}{3} \approx 1,8856$ đơn vị tọa độ, quy đổi theo tỷ lệ 1 đơn vị = 100 m thành **≈ 188,6 m**. (Luôn cảnh giác bước nhân tỷ lệ quy đổi đơn vị, giống bài toán UAV đề 2026 quy đổi 5 đơn vị tọa độ thành 50 m với tỷ lệ 1 đơn vị = 10 m.)
+3. UAV nằm trong vùng phát hiện khi $IM^2(t) \le 25 \iff 9t^2 - 40t + 23 \le 0$. Hai nghiệm đều dương là $t_{1,2} = \frac{20 \pm \sqrt{193}}{9}$, nên thời gian nằm trong vùng radar là $\Delta t = t_2 - t_1 = \frac{2\sqrt{193}}{9} \approx 3,09$ phút.
+
+**Mẹo chống sai số:** nếu $t_1, t_2 \ge 0$ là nghiệm của $at^2 + bt + c = 0$, tính thẳng $\Delta t = \frac{\sqrt{\Delta}}{a}$ rồi mới làm tròn ở bước cuối.
+
+[BÀI HỌC]
+Nhãn: MỤC TIÊU 10 · 6.4
+Tiêu đề: Tuyệt kỹ 2: Tọa độ hóa hình học không gian cổ điển
+Khi gặp bài toán lớp 11 tính khoảng cách hai đường chéo nhau hay góc trong hình chóp/lăng trụ khó dựng hình phụ, bạn chọn ngay 3 tia đôi một vuông góc sẵn có để gắn hệ trục $Oxyz$:
+
+- Đáy vuông/chữ nhật/tam giác vuông tại $A$ và $SA \perp$ đáy: đặt $A \equiv O$.
+- Đáy tam giác đều/cân hoặc hình thoi: đặt $O$ tại trung điểm cạnh đáy hoặc giao hai đường chéo.
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ MẪU 10
+Tiêu đề: Khoảng cách hai đường chéo nhau trong hình chóp
+Cho hình chóp $S.ABCD$ có đáy là hình vuông cạnh 2, $SA \perp (ABCD)$ và $SA = 2$. Tính $d(SB, AC)$.
+Lời giải:
+Gắn $A(0; 0; 0)$, $B(2; 0; 0)$, $C(2; 2; 0)$, $S(0; 0; 2)$, ta có $\overrightarrow{SB} = (2; 0; -2)$, $\overrightarrow{AC} = (2; 2; 0)$, $\overrightarrow{SA} = (0; 0; -2)$.
+
+Tích có hướng $[\overrightarrow{SB}, \overrightarrow{AC}] = (4; -4; 4)$ có độ dài $4\sqrt{3}$, suy ra ngay $d(SB, AC) = \frac{|(4; -4; 4) \cdot (0; 0; -2)|}{4\sqrt{3}} = \frac{2\sqrt{3}}{3}$.
+
+[BÀI HỌC]
+Nhãn: MỤC TIÊU 10 · 6.4
+Tiêu đề: Tuyệt kỹ 3: Cực trị tâm tỉ cự và phản xạ quang học
+**Tâm tỉ cự.** Với bài toán tìm $M \in (P)$ (hoặc $M \in \Delta$) sao cho $\big|\alpha\overrightarrow{MA} + \beta\overrightarrow{MB} + \gamma\overrightarrow{MC}\big|$ hay $\alpha MA^2 + \beta MB^2 + \gamma MC^2$ đạt GTNN ($k = \alpha + \beta + \gamma \ne 0$), ta gọi **điểm tâm tỉ cự** $I = \frac{\alpha A + \beta B + \gamma C}{k}$ thỏa mãn $\alpha\overrightarrow{IA} + \beta\overrightarrow{IB} + \gamma\overrightarrow{IC} = \vec{0}$. Khi chèn $I$, độ dài tổng vectơ thu gọn thành $|k| \cdot MI$, còn tổng bình phương thu gọn thành $k \cdot MI^2$ cộng một hằng số, nên cực tiểu (với $k > 0$) đạt ngay khi $M$ là **hình chiếu vuông góc $H$ của $I$** lên $(P)$ hoặc $\Delta$.
+
+Chẳng hạn, cho $A(1; 2; 3)$, $B(3; 0; -1)$, $C(-1; 4; 1)$ và $(P): x + 2y - 2z - 9 = 0$, tìm GTNN của $T = |2\overrightarrow{MA} + \overrightarrow{MB} - \overrightarrow{MC}|$ với $M \in (P)$: ta có $k = 2$, $I = (3; 0; 2)$, suy ra $T_{\min} = 2d(I, (P)) = 2 \cdot \frac{10}{3} = \frac{20}{3}$, đạt tại $H\left(\frac{37}{9}; \frac{20}{9}; -\frac{2}{9}\right)$.
+
+**Quy tắc phản xạ quang học.** Với bài toán tìm $M \in (P)$ để tổng khoảng cách $MA + MB$ nhỏ nhất, trước hết thay tọa độ $A, B$ vào vế trái $(P)$ để xét vị trí:
+
+- Nếu hai điểm **khác phía** (tích âm) thì $MA + MB \ge AB$, dấu bằng tại $M = AB \cap (P)$.
+- Nếu **cùng phía** (tích dương), lấy điểm đối xứng $A'$ của $A$ qua $(P)$ để chuyển về $MA + MB = MA' + MB \ge A'B$, đạt tại $M = A'B \cap (P)$.
+
+Ví dụ, $A(1; 2; 3)$ và $B(5; 0; 1)$ nằm cùng phía trên $(Oxy): z = 0$; lấy $A'(1; 2; -3)$ ta có $\min(MA + MB) = A'B = 6$, đạt tại $M(4; 0,5; 0)$.
+
+[CHƯƠNG]
+Nhãn: CHƯƠNG VI
+Tiêu đề: Xác suất có điều kiện
+Chương VI là mạch nội dung mới hoàn toàn của GDPT 2018 và thực tế đã trở thành **mặt trận phân hóa gắt nhất ở ngưỡng 8,5–10 điểm** trong cả hai kỳ thi THPT 2025 và 2026. Trọng tâm của chương là cập nhật xác suất của một sự kiện khi đã có thông tin điều kiện mới: mô hình nền tảng của chẩn đoán y khoa, sàng lọc bằng trí tuệ nhân tạo (AI) và kiểm định chất lượng sản phẩm.
+
+[BÀI HỌC]
+Nhãn: BÀI 18 · 7.1
+Tiêu đề: Xác suất có điều kiện và công thức nhân
+Với hai biến cố $A, B$ ($P(B) > 0$), xác suất của $A$ trong điều kiện biết $B$ đã xảy ra là $P(A \mid B) = \frac{P(AB)}{P(B)} = \frac{n(AB)}{n(B)}$; trực giác hình học là **không gian mẫu đã bị thu hẹp lại thành $B$**. Từ đó suy ra **công thức nhân xác suất tổng quát**: $P(AB) = P(B) \cdot P(A \mid B) = P(A) \cdot P(B \mid A)$.
+
+**Bẫy lý thuyết kinh điển ở Phần II: đánh đồng độc lập với xung khắc.**
+
+- Hai biến cố **độc lập** khi $P(A \mid B) = P(A) \iff P(AB) = P(A) \cdot P(B)$.
+- Hai biến cố **xung khắc** khi $A \cap B = \emptyset \implies P(AB) = 0$.
+
+Do đó, hai biến cố có xác suất dương mà xung khắc thì **không bao giờ độc lập** với nhau!
+
+[BÀI HỌC]
+Nhãn: BÀI 19 · 7.2
+Tiêu đề: Công thức xác suất toàn phần và công thức Bayes
+Xét một **hệ phân hoạch đầy đủ** các biến cố nguyên nhân $\{A_1, \dots, A_n\}$ đôi một xung khắc có tổng xác suất bằng 1 (trong SGK phổ biến nhất là cặp biến cố đối lập $\{A, \overline{A}\}$).
+
+Với mọi biến cố kết quả $B$, **công thức xác suất toàn phần** cộng toàn bộ các nhánh nguyên nhân dẫn tới $B$:
+
+$$P(B) = P(A) \cdot P(B \mid A) + P(\overline{A}) \cdot P(B \mid \overline{A}) = \sum_{i=1}^n P(A_i) \cdot P(B \mid A_i)$$
+
+Ngược lại, khi đã quan sát thấy kết quả $B$ xảy ra, **công thức Bayes** lật ngược chiều suy luận để tính xác suất hậu nghiệm cho nguyên nhân $A$:
+
+$$P(A \mid B) = \frac{P(A) \cdot P(B \mid A)}{P(B)} = \frac{P(A) \cdot P(B \mid A)}{P(A) \cdot P(B \mid A) + P(\overline{A}) \cdot P(B \mid \overline{A})}$$
+
+Để giải chính xác mọi bài toán Bayes trong bối cảnh thực tiễn, hãy thực hiện chuẩn 4 bước:
+
+1. **Định danh rõ nguyên nhân và kết quả:** đặt ký hiệu gợi nhớ (ví dụ $B$: có bệnh, $+$: báo dương tính) để tuyệt đối không đảo ngược $P(B \mid +)$ thành $P(+ \mid B)$.
+2. **Dựng sơ đồ hình cây 2 tầng (hoặc quy về quần thể giả định 10.000 cá thể):** tầng 1 chia nhánh theo nguyên nhân (tổng xác suất bằng 1), tầng 2 chia nhánh theo xác suất có điều kiện.
+3. **Đọc chuẩn 4 thuật ngữ chẩn đoán y khoa / AI thường gặp trong đề 2026:** xem bảng dưới.
+4. **Tính bằng phân số chính xác suốt các bước trung gian**, chỉ đổi sang số thập phân làm tròn ở đáp số cuối.
+
+| Thuật ngữ | Ký hiệu | Lưu ý |
+|---|---|---|
+| **Tỉ lệ nền** | $P(B)$ | Xác suất có bệnh khi chưa xét nghiệm |
+| **Độ nhạy** (dương tính thật) | $P(+ \mid B)$ | Không nhầm với $P(B \mid +)$ |
+| **Độ đặc hiệu** (âm tính thật) | $P(- \mid \overline{B})$ | Rất nhiều thí sinh thay nhầm độ đặc hiệu vào vị trí dương tính giả! |
+| **Tỉ lệ dương tính giả** | $P(+ \mid \overline{B}) = 1 - P(- \mid \overline{B})$ | Phải lấy phần bù của độ đặc hiệu |
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ MẪU 11
+Tiêu đề: Bài toán chuyển vật hai giai đoạn, kinh điển toàn phần và Bayes
+Hộp I có 3 bi đỏ, 7 bi đen; Hộp II có 6 bi đỏ, 4 bi đen. Lấy ngẫu nhiên 1 bi từ Hộp I bỏ sang Hộp II, rồi lấy ngẫu nhiên 1 bi từ Hộp II. Tính xác suất bi lấy ra từ Hộp II là bi đỏ; và biết bi lấy ra từ Hộp II là bi đỏ, tính xác suất bi đã chuyển từ Hộp I sang cũng là bi đỏ.
+Lời giải:
+1. Gọi $R_1$: "bi chuyển từ Hộp I sang là đỏ" ($P(R_1) = \frac{3}{10}$, $P(\overline{R_1}) = \frac{7}{10}$) và $R_2$: "bi lấy từ Hộp II là đỏ".
+2. Sau khi nhận thêm 1 bi, Hộp II có 11 bi: nếu $R_1$ xảy ra thì $P(R_2 \mid R_1) = \frac{7}{11}$; nếu $\overline{R_1}$ xảy ra thì $P(R_2 \mid \overline{R_1}) = \frac{6}{11}$.
+3. Công thức xác suất toàn phần: $P(R_2) = \frac{3}{10} \cdot \frac{7}{11} + \frac{7}{10} \cdot \frac{6}{11} = \frac{63}{110} \approx 57,27\%$.
+4. Công thức Bayes: $P(R_1 \mid R_2) = \frac{21/110}{63/110} = \frac{1}{3}$.
+
+Hình: so-do-cay.svg | Sơ đồ cây hai tầng: tầng 1 là bi chuyển sang (3/10 đỏ, 7/10 đen), tầng 2 là bi lấy từ Hộp II
+
+[BÀI HỌC]
+Nhãn: MỤC TIÊU 10 · 7.3
+Tiêu đề: Kỹ thuật tổ hợp và đếm nâng cao (chốt chặn điểm 10)
+Thực tế hai kỳ thi 2025 và 2026 cho thấy những câu chặn điểm 10 ở Phần III thường rơi vào **tổ hợp – xác suất có điều kiện ràng buộc chặt**, tiêu biểu như bài toán xếp 7 (hoặc 8) quyển sách khác nhau vào 4 ngăn đánh số 1, 2, 3, 4 trong đề chính thức 2025, sao cho mỗi ngăn có ít nhất 1 quyển và sách trong mỗi ngăn xếp thành hàng ngang (có kể thứ tự).
+
+Hai công cụ dưới đây giải gọn nhóm bài chia $n$ đồ vật **khác nhau** vào $k$ ngăn **đánh số phân biệt** ($n \ge k$) sao cho không ngăn nào rỗng, tránh hoàn toàn rủi ro thiếu trường hợp khi chia thủ công.
+
+**Khi có kể thứ tự trong mỗi ngăn: kỹ thuật vách ngăn Euler kết hợp hoán vị.** Trước hết xếp cả $n$ vật thành một hàng ngang ($n!$ cách), sau đó chèn $k - 1$ vách ngăn vào $n - 1$ khe hở giữa các vật ($C_{n-1}^{k-1}$ cách) để cắt thành $k$ ngăn liên tiếp:
+
+$$N = n! \cdot C_{n-1}^{k-1}$$
+
+Áp dụng ngay cho bài 7 sách – 4 ngăn: $7! \cdot C_6^3 = 5040 \cdot 20 = 100\,800$ cách (với 8 sách – 4 ngăn là $8! \cdot C_7^3 = 1\,411\,200$ cách).
+
+**Khi không kể thứ tự bên trong mỗi ngăn: nguyên lý bù trừ (đếm toàn ánh).**
+
+$$N = \sum_{j=0}^k (-1)^j C_k^j (k - j)^n$$
+
+Với $n = 7, k = 4$: $4^7 - C_4^1 \cdot 3^7 + C_4^2 \cdot 2^7 - C_4^3 \cdot 1^7 = 8400$ cách.
+
+[CHƯƠNG]
+Nhãn: PHẦN 8
+Tiêu đề: Ba chuyên đề học tập Toán 12 và cầu nối kiến thức lớp 10–11
+Không ít học sinh nắm rất vững 6 chương sách giáo khoa chính khóa nhưng vẫn dừng ở mốc 8,5–9,0 điểm vì bỏ qua **3 Chuyên đề học tập Toán 12** và để hổng **30% kiến thức nền lớp 10–11**, vốn đã xuất hiện thẳng vào Phần III đề chính thức (như bài toán hệ bất phương trình bậc nhất hai ẩn lớp 10 năm 2025 và hai câu xác suất tổ hợp năm 2026).
+
+[BÀI HỌC]
+Nhãn: CHUYÊN ĐỀ 1 · 8.1
+Tiêu đề: Biến ngẫu nhiên rời rạc và phân bố nhị thức
+Cho biến ngẫu nhiên rời rạc $X$ nhận các giá trị $x_1, \dots, x_k$ với bảng phân bố xác suất $P(X = x_i) = p_i$ ($p_i \ge 0$, $\sum p_i = 1$). Ba số đặc trưng cốt lõi:
+
+- **Kỳ vọng** $E(X) = \sum\limits_{i=1}^k x_ip_i$ (đo giá trị trung bình dài hạn để so sánh phương án kinh doanh).
+- **Phương sai** $V(X) = \sum\limits_{i=1}^k x_i^2p_i - [E(X)]^2$.
+- **Độ lệch chuẩn** $\sigma(X) = \sqrt{V(X)}$ (đo mức độ rủi ro).
+
+Khi thực hiện độc lập $n$ phép thử Bernoulli có cùng xác suất thành công $p$, số lần thành công $X$ tuân theo **phân bố nhị thức $B(n; p)$** với $P(X = k) = C_n^k p^k (1 - p)^{n-k}$, kỳ vọng $E(X) = np$ và phương sai $V(X) = np(1 - p)$.
+
+**Ví dụ:** kiểm tra độc lập $n = 10$ sản phẩm trên dây chuyền có tỉ lệ lỗi $p = 0,2$ cho $E(X) = 2$, $V(X) = 1,6$ và xác suất gặp đúng 2 sản phẩm lỗi là $C_{10}^2 (0,2)^2 (0,8)^8 \approx 0,3020$.
+
+[BÀI HỌC]
+Nhãn: CHUYÊN ĐỀ 2 · 8.2
+Tiêu đề: Quy hoạch tuyến tính hai biến
+Bài toán quy hoạch tuyến tính hai biến tìm GTLN hoặc GTNN của **hàm mục tiêu tuyến tính** $F(x, y) = ax + by$ trên **miền nghiệm (tập phương án)** $\Omega$ tạo bởi một hệ bất phương trình bậc nhất hai ẩn. Định lý cốt lõi khẳng định rằng nếu $\Omega$ là một **miền đa giác lồi bị chặn**, thì $F(x, y)$ luôn đạt cực biên tại ít nhất một trong các **đỉnh** của đa giác đó. Quy trình giải 4 bước:
+
+1. Lập hệ bất phương trình ràng buộc từ dữ kiện thực tế.
+2. Vẽ các đường thẳng biên để xác định miền đa giác $\Omega$.
+3. Giải giao điểm các cạnh biên tìm tọa độ mọi đỉnh (bắt buộc thử ngược từng đỉnh vào toàn bộ hệ ràng buộc để loại đỉnh giả).
+4. Tính $F(x, y)$ tại tất cả các đỉnh và kết luận.
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ MẪU 12
+Tiêu đề: Tối đa hóa lợi nhuận bằng quy hoạch tuyến tính
+Tối đa hóa $F(x, y) = 40x + 30y$ (triệu đồng) với các ràng buộc $x \ge 0$, $y \ge 0$, $2x + y \le 10$, $x + y \le 7$, $x + 2y \le 12$.
+Lời giải:
+Miền nghiệm là ngũ giác lồi có 5 đỉnh thỏa mãn toàn bộ hệ:
+
+| Đỉnh | $O(0; 0)$ | $A(5; 0)$ | $B(3; 4)$ | $C(2; 5)$ | $D(0; 6)$ |
+|---|---|---|---|---|---|
+| **$F$ (triệu đồng)** | 0 | 200 | **240** | 230 | 180 |
+
+Hình: mien-nghiem.svg | Miền nghiệm là ngũ giác OABCD; lợi nhuận lớn nhất tại đỉnh B(3; 4)
+
+Vậy lợi nhuận đạt lớn nhất **240 triệu đồng** tại phương án $(3; 4)$.
+
+[BÀI HỌC]
+Nhãn: CHUYÊN ĐỀ 3 · 8.3
+Tiêu đề: Toán học tài chính: lãi suất, vay trả góp và lạm phát
+Chuyên đề 3 liên kết trực tiếp cấp số nhân và hàm mũ – logarit lớp 11 vào các tình huống tài chính cá nhân thường gặp trong đề thi thực tiễn.
+
+| Mô hình tài chính | Công thức chuẩn | Ý nghĩa ký hiệu và lưu ý thực chiến |
+|---|---|---|
+| **Lãi đơn** (ngắn hạn) | $A = P(1 + nr)$ | $P$: vốn gốc; $r$: lãi suất kỳ; $n$: số kỳ hạn. Tiền lãi không nhập vào gốc. |
+| **Lãi kép định kỳ** | $A = P(1 + r)^n$ | Lãi suất năm $R$, ghép lãi $m$ lần/năm trong $t$ năm: $A = P\left(1 + \frac{R}{m}\right)^{mt}$. |
+| **Lãi kép liên tục** | $A = Pe^{Rt}$ | Giới hạn khi $m \to +\infty$ (cũng là mô hình tăng trưởng sinh học, phóng xạ). |
+| **Gửi tiết kiệm đều cuối kỳ** | $S_n = M \cdot \frac{(1 + i)^n - 1}{i}$ | Gửi đều $M$ vào cuối mỗi kỳ (nếu gửi vào đầu kỳ, nhân thêm $(1 + i)$). |
+| **Vay trả góp đều cuối kỳ** | $T = V \cdot \frac{i}{1 - (1 + i)^{-n}} = V \cdot \frac{i(1 + i)^n}{(1 + i)^n - 1}$ | $T$: số tiền trả mỗi kỳ; $V$: khoản vay ban đầu; $i$: lãi suất mỗi kỳ trả góp (lãi năm chia 12 nếu trả hàng tháng). |
+| **Lạm phát và lãi suất thực** | Lãi suất thực $= \frac{1 + r}{1 + \pi} - 1$ | $r$: lãi suất danh nghĩa; $\pi$: tỉ lệ lạm phát; sức mua của khoản tiền $P$ sau $n$ năm còn $\frac{P}{(1 + \pi)^n}$. |
+
+Minh họa theo tình huống SGK Chuyên đề 3 KNTT: vay trả góp 500 triệu đồng, lãi suất 7,4%/năm trong 60 tháng ($i = \frac{0,074}{12}$) cần trả đều cuối mỗi tháng khoảng 9.995.231 đồng, tổng trả sau 5 năm khoảng 599.713.884 đồng. Nếu gửi tiết kiệm lãi suất danh nghĩa 7%/năm khi lạm phát ở mức 3,5%/năm, lãi suất thực chính xác theo công thức Fisher là $\frac{1,07}{1,035} - 1 \approx 3,3816\%$/năm (chặt chẽ hơn cách ước lượng thô 7% − 3,5% = 3,5%).
+
+[BÀI HỌC]
+Nhãn: CẦU NỐI · 8.4
+Tiêu đề: 30% kiến thức lớp 10–11 trong đề thi tốt nghiệp THPT
+Theo phân tích ma trận đề chính thức 2025 và 2026, khoảng 6 câu Phần I cùng 1–3 câu phân hóa ở Phần III sử dụng trực tiếp kiến thức lớp 10–11. Năm cụm kiến thức sau cần được duy trì thành thạo song hành cùng chương trình lớp 12.
+
+| Cụm kiến thức lớp 10–11 | Công thức và bản chất cốt lõi cần chốt | Dạng bài từng ra trong đề THPT 2025–2026 |
+|---|---|---|
+| **Cấp số cộng và cấp số nhân (lớp 11)** | CSC: $u_n = u_1 + (n - 1)d$, $S_n = \frac{n(u_1 + u_n)}{2}$. CSN: $u_n = u_1q^{n-1}$, $S_n = u_1\frac{1 - q^n}{1 - q}$ ($q \ne 1$). | Phần I nhận biết công sai/công bội; kết hợp CSC với bài toán xác suất ở Phần III. |
+| **Mũ, logarit và lượng giác (lớp 11)** | Điều kiện $a > 0, a \ne 1, b > 0$; $\log_a(bc) = \log_a b + \log_a c$. Giải bất phương trình $\log_a f(x) > b$ nhớ **đảo chiều** khi $0 < a < 1$ và **không quên điều kiện $f(x) > 0$**. | Phần I phương trình/bất phương trình; mô hình suy giảm cường độ ánh sáng/nồng độ hàm mũ $I = I_0e^{-kd}$. |
+| **Hình không gian cổ điển và thể tích (lớp 11)** | Khối chóp $V = \frac{1}{3}Bh$; khối lăng trụ $V = Bh$; **thể tích khối chóp cụt đều:** $V = \frac{h}{3}\left(B_1 + B_2 + \sqrt{B_1B_2}\right)$; góc nhị diện, khoảng cách 2 đường chéo nhau. | Bài toán chân đế gỗ **chóp cụt tứ giác đều** (đáy 7,4 cm và 10,4 cm, dày 1,5 cm, $V = 119,94$ cm³) ở Phần III đề 2025. |
+| **Hệ bất phương trình bậc nhất 2 ẩn (lớp 10)** | Biểu diễn miền đa giác lồi, tối ưu hóa tại các đỉnh (nối thẳng sang Chuyên đề 2 lớp 12). | Xuất hiện ở Phần III câu 3 đề thi chính thức 2025. |
+| **Quy tắc đếm, tổ hợp và xác suất cổ điển (lớp 10–11)** | $P_n = n!$, $A_n^k = \frac{n!}{(n - k)!}$, $C_n^k = \frac{n!}{k!(n - k)!}$; công thức cộng tổng quát $P(A \cup B) = P(A) + P(B) - P(AB)$. | Chiếm 2 câu khó Phần III đề 2026 và câu xếp sách vào 4 ngăn ở đề 2025. |
+
+[CHƯƠNG]
+Nhãn: PHẦN 9
+Tiêu đề: Kiểm chứng Casio, quy chuẩn phòng thi và lộ trình tự học cả năm
+Ở phân khúc 9,5–10 điểm, khoảng cách đến điểm tuyệt đối thường không nằm ở việc thiếu phương pháp giải mà nằm ở **tốc độ kiểm chứng sai số**, **kỷ luật làm tròn** và **kỹ năng tô phiếu không mắc lỗi kỹ thuật**.
+
+[BÀI HỌC]
+Nhãn: 9.1
+Tiêu đề: Quy chuẩn máy tính cầm tay và bộ phím kiểm chứng nhanh
+Theo Quy chế thi tốt nghiệp THPT (Thông tư 24/2024/TT-BGDĐT) và Công văn 2318/BGDĐT-CNTT hướng dẫn danh mục máy tính bỏ túi được mang vào phòng thi, thí sinh được phép sử dụng các dòng máy không có chức năng soạn thảo văn bản, thẻ nhớ hay kết nối dữ liệu, tiêu biểu gồm **Casio FX-580VN X, FX-880BTG**, **VinaCal 680EX Plus**, **Thiên Long FX680VN Flexio** cùng các mẫu đáp ứng quy định của Quy chế thi. Nguyên tắc nhất quán là **giải tay nắm bản chất trước, bấm máy kiểm chứng chéo sau**.
+
+| Tác vụ kiểm chứng Toán 12 | Thao tác chuẩn trên Casio fx-580VNX | Điểm nhấn tránh sai trên Casio fx-880BTG và lưu ý bẫy |
+|---|---|---|
+| **Bảng giá trị (đơn điệu, GTLN/GTNN)** | <kbd>MENU</kbd> <kbd>8</kbd> (Table) → nhập $f(x)$, Start, End, Step $= \frac{\text{End} - \text{Start}}{29}$ (hoặc 44 nếu tắt $g(x)$). | Trên 880BTG vào ứng dụng Table. Chọn Step đủ nhỏ để không nhảy qua điểm cực trị hẹp. |
+| **Kiểm tra đạo hàm và nguyên hàm** | Tính $\frac{d}{dx}[F(x)]\Big|_{x=x_0} - f(x_0)$ bằng <kbd>SHIFT</kbd> + <kbd>∫</kbd> → kết quả $\approx 0$ là đúng. | Bắt buộc chuyển sang chế độ **Radian (R)** trước khi tính đạo hàm/tích phân hàm lượng giác. |
+| **Kiểm tra tiệm cận (TCN, TCĐ)** | Nhập $f(x)$, bấm <kbd>CALC</kbd>: thử $x = \pm 10^9$ (TCN) và $x = x_0 \pm 10^{-7}$ (TCĐ). | Với hàm mũ $e^x$, chỉ thử $x = \pm 50$ để tránh lỗi tràn số Math ERROR. |
+| **Thống kê mẫu ghép nhóm (Chương III)** | <kbd>SHIFT</kbd> <kbd>MENU</kbd> → <kbd>↓</kbd> → <kbd>3</kbd> (Stat) → <kbd>1</kbd> (On) → <kbd>MENU</kbd> <kbd>6</kbd> → <kbd>1</kbd> → nhập cột X (giá trị đại diện) và Freq → <kbd>OPTN</kbd> <kbd>2</kbd>. | Trên 880BTG vào Statistics → 1-Variable → <kbd>TOOLS</kbd> → Frequency: On **trước khi nhập**. **Luôn đọc $\sigma_x^2$ và $\sigma_x$** cho công thức SGK chia $n$. |
+| **Tích phân xác định và lưu biến nhớ** | Bấm phím <kbd>∫</kbd>, nhập hàm và cận → nhấn <kbd>STO</kbd> lưu vào A, B, C để kiểm chứng chéo. | Phải tách đoạn nếu hàm có điểm đổi dấu hoặc gián đoạn nằm giữa hai cận. |
+| **Vectơ Oxyz (tích có hướng, góc, thể tích)** | <kbd>MENU</kbd> <kbd>5</kbd> (Vector) → định nghĩa VctA, VctB, VctC (3 chiều) → <kbd>OPTN</kbd>: VctA × VctB, DotP, Angle. | Trên 880BTG vào Vector → <kbd>CATALOG</kbd> → Vector. Dùng Abs(VctA × VctB) kiểm nhanh diện tích và khoảng cách chéo nhau. |
+
+[BÀI HỌC]
+Nhãn: 9.2
+Tiêu đề: Năm kỷ luật thép trên phiếu trả lời trắc nghiệm
+Theo Phụ lục VI Công văn 1257/BGDĐT-QLCL năm 2026 hướng dẫn quy cách phiếu trả lời trắc nghiệm, mỗi câu Phần III có tối đa **4 cột ký tự** (tính cả dấu trừ `-` và dấu phẩy `,`). Bạn cần biến năm quy tắc sau thành phản xạ tuyệt đối:
+
+1. **Tô từ trái sang phải, bỏ trống các cột thừa bên phải.** Với đáp án `1,5`, bỏ trống dòng dấu âm `-`, tô cột 1 số `1`, cột 2 dấu `,`, cột 3 số `5`, bỏ trống cột 4; với đáp án `-1,5`, tô lần lượt `-`, `1`, `,`, `5` trên cả 4 cột. Luôn dùng bút chì đen, tô kín ô tròn và tẩy sạch nếu đổi lựa chọn.
+2. **Không làm tròn ở các bước trung gian.** Làm tròn sớm giữa bài dễ làm lệch chữ số cuối và mất trọn 0,5 điểm: ví dụ $14 \cdot \sin 60^\circ = 7\sqrt{3} \approx 12,124$ làm tròn đến hàng phần mười là **12,1**, nhưng nếu làm tròn sớm $\sin 60^\circ \approx 0,87$ sẽ ra $14 \cdot 0,87 = 12,18 \approx 12,2$ (sai đáp số). Hãy lưu toàn bộ số trung gian vào bộ nhớ máy tính và chỉ làm tròn một lần duy nhất ở kết quả cuối.
+3. **Kiểm tra kỹ bậc làm tròn và đơn vị.** Làm tròn đến hàng đơn vị giữ 0 chữ số sau dấu phẩy, hàng phần mười giữ **1 chữ số**, hàng phần trăm giữ **2 chữ số** (xét chữ số ngay bên phải $\ge 5$ thì cộng thêm 1). Đối chiếu đơn vị đề yêu cầu (triệu đồng vs nghìn đồng, m vs km, % vs thập phân) trước khi tô.
+4. **Tận dụng tính kế thừa nhưng tránh "bẫy đảo chữ" ở Phần II.** Các ý a), b) thường gợi ý hướng giải cho c), d); tuy nhiên phải gạch chân kỹ các cặp từ dễ nhầm lẫn: //điểm cực đại// ($x_0$) vs //giá trị cực đại// ($y_0$), //cực đại// vs //cực tiểu//, //độ dịch chuyển// vs //quãng đường//, //độc lập// vs //xung khắc//.
+5. **Tuân thủ khung thời gian 20–30–30–10.** Bám sát 4 mốc **Phút 20** (xong Phần I), **Phút 50** (xong đủ 16 ý Phần II), **Phút 80** (có đáp số đủ 6 câu Phần III) và giữ trọn **10 phút cuối** để rà soát phiếu, mã đề, đơn vị và quy tắc làm tròn. Không để bất kỳ câu Phần III nào kéo dài quá 6 phút ở lượt làm đầu.
+
+[BÀI HỌC]
+Nhãn: 9.3
+Tiêu đề: Lộ trình tự học trọn năm lớp 12, 4 giai đoạn
+Để chuyển hóa toàn bộ giáo trình thành năng lực điểm 10 thực chất trong suốt năm học lớp 12, hãy triển khai theo 4 giai đoạn nối tiếp và duy trì một cuốn **Sổ tay lỗi sai cá nhân** sau mỗi buổi tự kiểm tra.
+
+| Giai đoạn | Thời lượng gợi ý | Trọng tâm học tập theo giáo trình | Chuẩn đầu ra bắt buộc trước khi chuyển giai đoạn |
+|---|---|---|---|
+| **1. Xây móng bản chất và hoàn tất Tập 1** | Tháng 8 – Tháng 10 (3 tháng) | Học kỹ Chương I (nhất là Bài 4, 5 và đọc đồ thị $f'(x)$), Chương II, Chương III và Chuyên đề 2 (Quy hoạch tuyến tính). Vẽ tay đồ thị trước khi kiểm bằng máy. | Đạt ≥ 90% độ chính xác bài tập SGK và SBT Tập 1; tính thống kê ghép nhóm bằng tay khớp hoàn toàn $\sigma_x$ trên Casio; thành thạo tối ưu kinh tế cơ bản. |
+| **2. Chinh phục Tập 2 và trọn 3 chuyên đề** | Tháng 11 – Tháng 1 (3 tháng) | Học sâu Chương IV (nguyên hàm, tích phân, ứng dụng hình học – vật lý), Chương V (Oxyz), Chương VI (xác suất có điều kiện – Bayes), Chuyên đề 1 và Chuyên đề 3. | Dựng chuẩn sơ đồ hình cây cho mọi bài Bayes; thành thạo tích có hướng, góc, khoảng cách Oxyz; không bao giờ nhầm công thức thể tích 2 đường cong hay độ dịch chuyển/quãng đường. |
+| **3. Mở khóa phân loại 9–10 và vá 30% lớp 10–11** | Tháng 2 – Tháng 3 (2 tháng) | Luyện sâu 5 mô-đun nâng cao: ghép trục hàm hợp, tích phân hàm ẩn, mô hình UAV/radar và tâm tỉ cự Oxyz, tổ hợp vách ngăn/bù trừ, và bảng cầu nối lớp 10–11 (mũ – logarit, CSC/CSN, chóp cụt đều). | Đọc hiểu và lập mô hình bài toán thực tế lời dẫn dài dưới 2 phút; tự giải trọn 4–5/6 câu Phần III mức vận dụng cao không cần gợi ý. |
+| **4. Thực chiến đề chuẩn 90 phút và 0 lỗi kỹ thuật** | Tháng 4 – Đầu tháng 6 (2–2,5 tháng) | Luyện 25–35 đề chuẩn cấu trúc 12–4–6 bấm giờ đúng 90 phút theo khung 20–30–30–10, tô phiếu thật bằng chì đen; chữa sâu lỗi sai theo nguyên tắc //"Chất lượng hơn số lượng"//. | Ổn định 12/12 câu Phần I trong ≤ 18 phút; trọn 4/4 câu Phần II (4,0 điểm); ổn định 5–6/6 câu Phần III; triệt tiêu 100% lỗi làm tròn và lỗi tô phiếu. |
+
+Khi bạn học từng chương theo tinh thần hiểu rõ cơ chế phía sau mỗi định lý thay vì ghi nhớ mẹo ngắn hạn, mọi đề bài thực tiễn dù mang bối cảnh pin mặt trời, sàng lọc AI, giám sát UAV hay tối ưu dây chuyền sản xuất đều nhanh chóng quy về đúng 6 công cụ nền tảng của giáo trình này, tạo ra nền tảng vững chắc nhất để chinh phục trọn vẹn điểm 10 môn Toán lớp 12.

@@ -134,7 +134,7 @@
       }
       if (c === '^' && (m = con.match(/^\^([+\-\u2212]?\d+|[+\-\u2212])/))) { out += '<sup>' + m[1] + '</sup>'; i += m[0].length; continue; }
       if (c === '_' && /[\p{L})\]]/u.test(s[i - 1] || '') && (m = con.match(/^_(\d+)(?!_)/))) { out += '<sub>' + m[1] + '</sub>'; i += m[0].length; continue; }
-      if (c === '<' && (m = con.match(/^<(\/?)(sub|sup|b|strong|i|em|u|br)\s*\/?>/i))) { out += '<' + m[1] + m[2].toLowerCase() + '>'; i += m[0].length; continue; }
+      if (c === '<' && (m = con.match(/^<(\/?)(sub|sup|b|strong|i|em|u|br|kbd)\s*\/?>/i))) { out += '<' + m[1] + m[2].toLowerCase() + '>'; i += m[0].length; continue; }
 
       out += thoat(c); i++;
     }
@@ -155,12 +155,14 @@
     return { ten: tenGop.split(/[,;]/).map((x) => x.trim()).filter(Boolean), moTa: moTa.join('|').trim() };
   }
 
-  // Tách một hàng bảng thành các ô. Muốn viết dấu | trong ô thì gõ \\|
+  // Tách một hàng bảng thành các ô. Dấu | nằm trong $công thức$ được giữ nguyên; ngoài ra gõ \\|
   function tachO(line) {
     const o = [''];
     const l = line.trim().replace(/^\|/, '');
     for (let i = 0; i < l.length; i++) {
-      if (l[i] === '\\' && l[i + 1] === '|') { o[o.length - 1] += '\\|'; i++; }
+      const k = l[i] === '$' ? dongDoLa(l, i) : -1;
+      if (k > 0) { o[o.length - 1] += l.slice(i, k + 1); i = k; }
+      else if (l[i] === '\\' && l[i + 1] === '|') { o[o.length - 1] += '\\|'; i++; }
       else if (l[i] === '|') o.push('');
       else o[o.length - 1] += l[i];
     }
@@ -597,9 +599,10 @@
   // -----------------------------------------------------------------------
   const MUC = {
     'CẢNH BÁO': 'canhBao', 'MỞ ĐẦU': 'moDau', 'MA TRẬN': 'maTran', 'THẺ': 'the', 'BÀI HỌC': 'baiHoc',
+    'CHƯƠNG': 'chuong', 'VÍ DỤ': 'viDu',
     'DANH SÁCH MẸO': 'dsMeo', 'MẸO': 'meo', 'DANH SÁCH BẪY': 'dsBay', 'DANH SÁCH BẢNG': 'dsBang', 'BẢNG': 'bang'
   };
-  const KHOA_MUC = { 'nhãn': 'nhan', 'tiêu đề': 'tieuDe', 'công thức': 'congThuc', 'nội dung': 'noiDung' };
+  const KHOA_MUC = { 'nhãn': 'nhan', 'tiêu đề': 'tieuDe', 'công thức': 'congThuc', 'nội dung': 'noiDung', 'lời giải': 'loiGiai' };
 
   function docCamNang(raw) {
     const loi = [], canhBao = [], muc = [];
@@ -611,22 +614,22 @@
       if (x) {
         const loai = MUC[x[1].trim().toUpperCase()];
         if (!loai) { loi.push({ dong, chu: 'Không có mục [' + x[1] + ']. Các mục dùng được: ' + Object.keys(MUC).map((k) => '[' + k + ']').join(' ') + '.' }); m = null; return; }
-        m = { loai, nhan: '', tieuDe: '', congThuc: '', noiDung: '', dong };
+        m = { loai, nhan: '', tieuDe: '', congThuc: '', noiDung: '', loiGiai: '', dong };
         muc.push(m); o = 'noiDung';
         return;
       }
       if (!m) { if (l.trim() && !loi.length) loi.push({ dong, chu: 'Dòng này nằm ngoài mọi mục. Thêm một dòng tên mục phía trên, ví dụ [THẺ].' }); return; }
       x = l.match(/^\s*([^:]{2,12}?)\s*:\s*(.*)$/u);
       const k = x && KHOA_MUC[x[1].toLowerCase()];
-      if (k) { m[k] = x[2].trim(); o = k === 'congThuc' || k === 'noiDung' ? k : 'noiDung'; return; }
+      if (k) { m[k] = x[2].trim(); o = k === 'nhan' || k === 'tieuDe' ? 'noiDung' : k; return; }
       if (l.trim() || m[o]) m[o] += (m[o] ? '\n' : '') + l.trimEnd();
     });
     muc.forEach((x) => {
-      ['noiDung', 'congThuc'].forEach((k) => { x[k] = x[k].trim(); });
+      ['noiDung', 'congThuc', 'loiGiai'].forEach((k) => { x[k] = x[k].trim(); });
       const ten = '[' + Object.keys(MUC).find((k) => MUC[k] === x.loai) + ']';
       const soat = (chu, kieu) => (kieu === 'dong' ? String(chu).split('\n').forEach((d) => trongDong(d, baoLoi)) : khoi(chu, { bao: baoLoi }));
       const baoLoi = (t) => loi.push({ dong: x.dong, chu: ten + ' ' + (x.tieuDe || '').slice(0, 40) + ': ' + t + '.' });
-      soat(x.tieuDe, 'dong'); soat(x.congThuc, 'dong'); soat(x.noiDung, x.loai === 'maTran' ? 'dong' : 'khoi');
+      soat(x.tieuDe, 'dong'); soat(x.congThuc, 'dong'); soat(x.loiGiai, 'khoi'); soat(x.noiDung, x.loai === 'maTran' ? 'dong' : 'khoi');
       if (!x.tieuDe && x.loai !== 'canhBao') canhBao.push({ dong: x.dong, chu: ten + ' chưa có dòng "Tiêu đề:".' });
       if (x.loai === 'bang' && !/^\s*\|/m.test(x.noiDung)) loi.push({ dong: x.dong, chu: ten + ' ' + x.tieuDe + ': chưa có hàng nào. Mỗi hàng bắt đầu bằng dấu |.' });
       if (x.loai === 'maTran') x.noiDung.split('\n').forEach((d) => { if (d.trim() && !d.includes('|')) canhBao.push({ dong: x.dong, chu: ten + ': dòng "' + d.trim().slice(0, 40) + '" nên có dạng "- tên | giá trị".' }); });
@@ -634,6 +637,20 @@
     if (!muc.length && !loi.length) loi.push({ dong: 1, chu: 'Cẩm nang chưa có mục nào.' });
     return { muc, loi, canhBao };
   }
+
+  // Cẩm nang có từ 2 mục [CHƯƠNG] trở lên thì hiện từng chương. Các mục đứng trước chương đầu thuộc chương đầu.
+  function chiaChuong(muc) {
+    if (muc.filter((m) => m.loai === 'chuong').length < 2) return null;
+    const ds = [];
+    let dau = [];
+    muc.forEach((m) => {
+      if (m.loai === 'chuong') { ds.push({ chuong: m, muc: dau.concat(m) }); dau = []; }
+      else if (ds.length) ds[ds.length - 1].muc.push(m);
+      else dau.push(m);
+    });
+    return ds;
+  }
+  const hinhCamNang = (muc) => muc.flatMap((m) => timHinh(m.noiDung).concat(timHinh(m.loiGiai)));
 
   // -----------------------------------------------------------------------
   // CHẤM
@@ -644,7 +661,7 @@
       const so = docSo(nhap);
       return !Number.isNaN(so) && Math.abs(so - c.dapAn) <= (c.saiSo || 0) + 1e-9;
     }
-    return !!String(nhap || '').trim() && c.dapAnChu.split('|').some((x) => chuan(x) === chuan(nhap));
+    return !!String(nhap || '').trim() && c.dapAnChu.split('|').some((x) => chuan(x) === chuan(nhap) || (docSo(x) === docSo(nhap)));
   }
   // Đúng/Sai 4 ý theo barem 0,1 · 0,25 · 0,5 · 1 của điểm tối đa; số ý khác thì chia đều
   function diemDungSai(soDung, soY, toiDa) {
@@ -676,6 +693,6 @@
 
   return {
     CHU, TEN_LOAI, giaiMa, chuanHoa, docSo, thoat, thoatThuocTinh, trongDong, khoi, timHinh, hinhTrongDe,
-    docDe, docMon, docTrangWeb, docCamNang, chamCau, chamDe, dungTraLoiNgan
+    docDe, docMon, docTrangWeb, docCamNang, chiaChuong, hinhCamNang, chamCau, chamDe, dungTraLoiNgan
   };
 });

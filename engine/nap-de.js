@@ -79,7 +79,7 @@
     const mon = (cacMon.find((x) => x.ma === monChon()) || {}).mon || D.docMon('Tên môn: Xem trước').mon;
     const nhap = $('xemTruoc');
     const hinhKho = new Map();
-    const ten = [...new Set(loai === 'de' ? D.hinhTrongDe(kq.de) : loai === 'camnang' ? kq.muc.flatMap((m) => D.timHinh(m.noiDung)) : [])];
+    const ten = [...new Set(loai === 'de' ? D.hinhTrongDe(kq.de) : loai === 'camnang' ? D.hinhCamNang(kq.muc) : [])];
     if (ten.length && monChon()) {
       await K.layHinh(monChon(), ten, hinhKho);
       const thieu = (await Promise.all(ten.map(async (t) => (/\.svg$/i.test(t) ? hinhKho.has(t) : await fetch(K.goc(monChon()) + 'hinh/' + encodeURIComponent(t), { method: 'HEAD' }).then((r) => r.ok, () => false)) ? null : t))).filter(Boolean);

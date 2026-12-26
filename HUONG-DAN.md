@@ -45,6 +45,14 @@ du-lieu/hoa-hoc-12/
   hinh/           các hình
 ```
 
+### Cẩm nang hoặc giáo trình của môn
+
+Viết trong file `cam-nang.txt`, theo mẫu `mau/cam-nang-mau.txt`. Kiểm tra trước ở trang **Nạp thêm đề, thêm môn**, chọn **Cẩm nang**.
+
+- `[BÀI HỌC]`: bài dài có đoạn văn, bảng, hình, công thức `$...$`.
+- `[VÍ DỤ]`: đề bài hiện sẵn, phần sau dòng `Lời giải:` bấm mới mở.
+- `[CHƯƠNG]`: tài liệu dài thì đặt một mục này trước mỗi chương. Từ 2 chương trở lên, web tự chia trang và hiện mục lục. Xem `du-lieu/toan-12/cam-nang.txt`.
+
 ## 5. Cách viết một đề
 
 Xem đủ các kiểu câu trong `mau/de-mau.txt`. Phần chính:

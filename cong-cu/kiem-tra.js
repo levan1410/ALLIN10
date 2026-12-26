@@ -39,7 +39,7 @@ web.web.mon.forEach((mon) => {
   const fCn = path.join(GOC, mon, 'cam-nang.txt');
   if (fs.existsSync(fCn)) {
     const chu = doc(fCn), kq = D.docCamNang(chu);
-    kq.loi.push(...soatTex(chu), ...kiemHinh(mon, kq.muc.flatMap((m) => D.timHinh(m.noiDung))));
+    kq.loi.push(...soatTex(chu), ...kiemHinh(mon, D.hinhCamNang(kq.muc)));
     bao(fCn, kq);
   }
   const tm = path.join(GOC, mon, 'de');

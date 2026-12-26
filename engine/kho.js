@@ -31,7 +31,7 @@
     } catch (e) { return { ma, loi: [{ chu: e.message }] }; }
   }
   async function layCamNang(ma) {
-    const chu = await layChu(goc(ma) + 'cam-nang.txt');
+    const chu = await layChu(goc(ma) + 'cam-nang.txt').catch(async (e) => { if (e.sai || !(await layChu(goc(ma) + 'mon.txt'))) throw e; return null; });
     return chu === null ? null : D.docCamNang(chu);
   }
 
@@ -52,8 +52,8 @@
         }
       }));
       const co = kq.filter(Boolean);
-      // Có nơi chặn hẳn file không tồn tại thay vì báo 404, nên chỉ coi là mất mạng khi chưa tải được đề nào
-      if (hongMang && !co.length && !ds.size) throw hongMang;
+      // Có nơi chặn hẳn file không tồn tại thay vì báo 404. Tải lại được mon.txt thì mạng vẫn tốt, môn chỉ là chưa có đề.
+      if (hongMang && !co.length && !ds.size && !(await layChu(goc(ma) + 'mon.txt'))) throw hongMang;
       co.forEach((x) => ds.set(x.so, x));
       if (co.length && khiCo) khiCo(ds);
       if (!co.length) break;

@@ -42,12 +42,14 @@
     }
     return choTex;
   }
+  // Dấu phẩy thập phân kiểu Việt: 2,5 trong công thức không bị giãn thành "2, 5"
+  const suaTex = (x) => x.replace(/(\d),(?=\d)/g, '$1{,}');
   async function veTex(noi) {
     const ds = [...noi.querySelectorAll('.tex:not([data-xong])')];
     if (!ds.length) return;
     await taiTex('engine/katex/');
     if (!root.katex) return;
-    ds.forEach((n) => { n.dataset.xong = '1'; root.katex.render(n.dataset.tex, n, { throwOnError: false, displayMode: n.classList.contains('tex-khoi') }); });
+    ds.forEach((n) => { n.dataset.xong = '1'; root.katex.render(suaTex(n.dataset.tex), n, { throwOnError: false, displayMode: n.classList.contains('tex-khoi') }); });
   }
 
   // Thử từng công thức, trả về các công thức viết sai: [{ nut, tex, loi }]
@@ -57,7 +59,7 @@
     await taiTex('engine/katex/');
     if (!root.katex) return [];
     return ds.flatMap((n) => {
-      try { root.katex.renderToString(n.dataset.tex, { throwOnError: true, strict: false }); return []; } catch (e) { return [{ nut: n, tex: n.dataset.tex, loi: e.message.replace(/^KaTeX parse error:\s*/, '') }]; }
+      try { root.katex.renderToString(suaTex(n.dataset.tex), { throwOnError: true, strict: false }); return []; } catch (e) { return [{ nut: n, tex: n.dataset.tex, loi: e.message.replace(/^KaTeX parse error:\s*/, '') }]; }
     });
   }
 
@@ -147,18 +149,23 @@
   // -----------------------------------------------------------------------
   // CẨM NANG
   // -----------------------------------------------------------------------
-  // Các dòng "- ..." thành danh sách, phần còn lại là đoạn văn, bảng, hình
+  // Các dòng "- ..." thành danh sách, "1. ..." thành các bước, phần còn lại là đoạn văn, bảng, hình
   function veNoiDung(chu, ctx) {
     const out = [];
-    let ds = [], khac = [];
+    let ds = [], khac = [], so = null;
     const xa = () => {
-      if (ds.length) out.push('<ul class="guide-list">' + ds.map((x) => '<li>' + trongDong(x) + '</li>').join('') + '</ul>');
+      if (ds.length) out.push('<' + (so ? 'ol class="guide-list co-so" start="' + so + '" style="counter-reset:buoc ' + (so - 1) + ';"' : 'ul class="guide-list"') + '>' + ds.map((x) => '<li>' + trongDong(x) + '</li>').join('') + (so ? '</ol>' : '</ul>'));
       if (khac.join('').trim()) out.push('<div class="guide-text">' + D.khoi(khac.join('\n').trim(), ctx) + '</div>');
-      ds = []; khac = [];
+      ds = []; khac = []; so = null;
     };
     chu.split('\n').forEach((l) => {
-      const m = l.match(/^\s*[-•]\s+(.*)$/);
-      if (m) { if (khac.join('').trim()) xa(); khac = []; ds.push(m[1]); }
+      const m = l.match(/^\s*(?:[-•]|(\d{1,2})[.)])\s+(.*)$/);
+      if (m) {
+        if (khac.join('').trim() || (ds.length && !so !== !m[1])) xa();
+        khac = [];
+        if (!ds.length) so = m[1] ? +m[1] : null;
+        ds.push(m[2]);
+      }
       else { if (ds.length && l.trim()) xa(); khac.push(l); }
     });
     xa();
@@ -166,11 +173,14 @@
   }
 
   function veCamNang(muc, ctx) {
-    const out = [];
+    const out = [], ctxBang = { ...ctx, lopBang: 'compare-table' };
     const nhan = (m) => (m.nhan ? '<span class="cluster-tag">' + trongDong(m.nhan) + '</span>' : '');
     const h2 = (m) => (m.tieuDe ? '<h2>' + trongDong(m.tieuDe) + '</h2>' : '');
     const moc = {
-      baiHoc: (m) => '<div class="editorial-card guide-khoi">' + nhan(m) + h2(m) + veNoiDung(m.noiDung, ctx) + '</div>',
+      baiHoc: (m, i) => '<div class="editorial-card guide-khoi" id="muc-' + i + '">' + nhan(m) + h2(m) + veNoiDung(m.noiDung, ctxBang) + '</div>',
+      viDu: (m, i) => '<div class="editorial-card guide-khoi vi-du" id="muc-' + i + '">' + nhan(m) + h2(m) + veNoiDung(m.noiDung, ctxBang) +
+        (m.loiGiai ? '<details class="xem-giai"><summary>Xem lời giải</summary>' + veNoiDung(m.loiGiai, ctxBang) + '</details>' : '') + '</div>',
+      chuong: (m) => '<div class="dau-chuong">' + (m.nhan ? '<div class="eyebrow">' + trongDong(m.nhan) + '</div>' : '') + '<h1>' + trongDong(m.tieuDe) + '</h1>' + (m.noiDung ? '<div class="guide-text">' + D.khoi(m.noiDung, ctx) + '</div>' : '') + '</div>',
       canhBao: (m) => '<div class="pareto-alert">' + (m.nhan ? '<div class="pareto-icon">' + trongDong(m.nhan) + '</div>' : '') + '<div>' +
         (m.tieuDe ? '<div style="font-weight:700; font-size:15px; color:var(--ink); margin-bottom:3px;">' + trongDong(m.tieuDe) + '</div>' : '') +
         '<div style="font-size:13.8px; color:var(--sec);">' + D.khoi(m.noiDung, ctx) + '</div></div></div>'
@@ -201,9 +211,16 @@
         const the = bay ? '<div class="editorial-card">' + nhan(bay) + h2(bay) + '<div style="display:flex; flex-direction:column; gap:8px; margin-top:12px;">' +
           bay.noiDung.split('\n').filter((l) => l.trim()).map((l) => '<div class="trap-item">' + trongDong(l.replace(/^\s*[-•]\s+/, '')) + '</div>').join('') + '</div></div>' : '';
         out.push(the && bang ? '<div class="split-panel">' + the + bang + '</div>' : '<div class="guide-khoi">' + the + bang + '</div>');
-      } else out.push(moc[m.loai](m));
+      } else out.push(moc[m.loai](m, i));
     }
     return out.join('');
+  }
+  // Mục lục bên trái: mọi chương, và các bài của chương đang mở
+  function veMucLuc(ds, k, goc) {
+    return '<nav aria-label="Mục lục">' + ds.map((x, i) => {
+      const bai = i !== k ? '' : '<ul>' + x.muc.map((m, j) => (m.loai === 'baiHoc' || m.loai === 'viDu' ? '<li><button type="button" data-v="toimuc" data-i="' + j + '">' + (m.nhan ? '<span>' + trongDong(m.nhan) + '</span> ' : '') + trongDong(m.tieuDe) + '</button></li>' : '')).join('') + '</ul>';
+      return '<a class="ml-chuong' + (i === k ? ' active' : '') + '" href="#' + goc + '-' + (i + 1) + '"' + (i === k ? ' aria-current="page"' : '') + '>' + (x.chuong.nhan ? '<span>' + trongDong(x.chuong.nhan) + '</span>' : '') + trongDong(x.chuong.tieuDe) + '</a>' + bai;
+    }).join('') + '</nav>';
   }
   function veMaTran(m) {
     return '<div class="scope-card"><div class="scope-card-title">' + trongDong(m.tieuDe) + '</div>' + m.noiDung.split('\n').filter((l) => l.trim()).map((l) => {
@@ -241,5 +258,5 @@
     apNen(toi);
   }
 
-  root.HienThi = { soVn, gon, hai, locSvg, taoHinh, taiTex, veTex, soatTex, veCau, veDe, veCamNang, veNoiDung, veLoi, doiBang, docNen, apNen, doiNen };
+  root.HienThi = { soVn, gon, hai, locSvg, taoHinh, taiTex, veTex, soatTex, veCau, veDe, veCamNang, veMucLuc, veNoiDung, veLoi, doiBang, docNen, apNen, doiNen };
 })(typeof window !== 'undefined' ? window : globalThis);

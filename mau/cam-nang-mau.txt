@@ -35,6 +35,20 @@ Viết từng đoạn như bình thường. Dòng trống tách hai đoạn.
 - Dòng bắt đầu bằng dấu gạch ngang thành danh sách.
 - Hình: viết một dòng "Hình: ten-hinh.png" rồi tải hình lên thư mục hinh.
 
+[VÍ DỤ]
+Nhãn: VÍ DỤ 1
+Tiêu đề: Đề bài hiện sẵn, lời giải bấm mới mở
+Tìm giá trị cực đại của hàm số $y = x^3 - 3x$.
+Lời giải:
+1. $y' = 3x^2 - 3 = 0 \iff x = \pm 1$.
+2. $y'$ đổi dấu từ dương sang âm tại $x = -1$, giá trị cực đại là $2$.
+
+# Tài liệu dài: đặt một mục [CHƯƠNG] trước mỗi chương. Có từ 2 chương trở lên thì
+# web tự chia trang theo chương và hiện mục lục bên trái. Ví dụ:
+# [CHƯƠNG]
+# Nhãn: CHƯƠNG I
+# Tiêu đề: Ứng dụng đạo hàm
+
 [DANH SÁCH MẸO]
 Nhãn: Mẹo làm bài
 Tiêu đề: Các mẹo giải nhanh
