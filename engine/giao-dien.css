@@ -1724,3 +1724,13 @@ mark[data-ghi] { background:var(--amber-soft); color:var(--ink); font-weight:700
 .bang-dung th,.bang-dung td { text-align:right; border-top:1px solid var(--line); padding:10px 4px; }
 .bang-dung th:first-child { text-align:left; font-weight:500; overflow-wrap:anywhere; }
 .bang-dung thead th { white-space:nowrap; }
+
+.so-diem form { margin-bottom:14px; align-items:end; }
+.so-diem .truong { flex:1 1 120px; }
+.so-diem input { width:100%; min-width:0; }
+.so-diem .tien-bo { margin:18px 0; }
+.so-diem li { border-top:1px solid var(--line); padding:10px 0; }
+.so-diem strong { margin-right:auto; }
+.so-diem ul { padding:0; }
+.do-thi { width:100%; max-width:600px; display:block; margin:12px auto; }
+.do-thi text { fill:currentColor; font-size:12px; }

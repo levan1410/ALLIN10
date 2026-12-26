@@ -89,3 +89,7 @@ Lấy trực tiếp lý thuyết từ từng bài, giữ liên kết ngược, l
 ### A4.1 · Thống kê và ba bài cần ôn
 
 Đã fetch và merge main `4409c30` trước A4. Mỗi câu tính một lần, ưu tiên lần luyện lại trong `ontap.luyen-lai`. Xếp bài theo tỉ lệ sai, sau đó số sai. `test_15_thong_ke` kiểm 20 câu Toán theo nhãn bài, các bộ lọc, mở bài và sao lưu. Kiểm thêm 280 câu Vật lí có gợi ý theo nhãn chương và từ khóa. Đã chờ trang tải trọn để tránh ngắt yêu cầu khi kiểm thử. Đạt bộ cũ và ca mới ở 390/1440 px (62,7 giây cho Chrome). Không còn vướng ở ô này.
+
+### A4.2 · Sổ điểm thi thử theo ngày
+
+Mỗi môn một điểm mỗi ngày theo thang 10, xác nhận trước khi thay. Mốc tự chọn, không có mốc mặc định. `test_16_diem` kiểm từ chối số ngoài thang, ngày đảo thứ tự, nét đứt SVG, so sánh, đổi môn, sửa, xóa và sao lưu `ontap.diem`. Đạt bộ cũ và ca mới ở 390/1440 px (65,9 giây cho Chrome). Không còn vướng ở ô này.

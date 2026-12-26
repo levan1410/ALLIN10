@@ -155,6 +155,10 @@
     return { bai:x.bai, ten:x.ten, url:x.url, tu, den, ghi };
   }
   const boa = {
+    'ontap.diem': x => so(x.diem) !== null && x.diem >= 0 && x.diem <= 10 &&
+      typeof x.ma === 'string' && RE_MA.test(x.ma) && typeof x.ngay === 'string' &&
+      (x.ngay === 'moc' || (/^\d{4}-\d\d-\d\d$/.test(x.ngay) && Number.isFinite(Date.parse(x.ngay)) &&
+        new Date(x.ngay).toISOString().slice(0,10) === x.ngay)) ? {ma:x.ma,ngay:x.ngay,diem:x.diem} : null,
     'ontap.luyen-lai': x => typeof x.dung === 'boolean' ? {dung:x.dung} : null,
     'ontap.ghi-chu': x => typeof x.bai === 'string' && typeof x.chu === 'string' && x.chu.length <= 4000 &&
       typeof x.trich === 'string' && x.trich.length <= 2000 && (x.chu || x.trich) && Number.isInteger(x.tu) &&
