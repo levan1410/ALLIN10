@@ -1,0 +1,1215 @@
+# NGỮ VĂN 12, PHẦN 1. Mỗi [CHƯƠNG] là một bài, mỗi [BÀI HỌC] là một bước nhỏ.
+
+[CHƯƠNG]
+Nhãn: PHẦN 1 · ĐỌC HIỂU
+Tiêu đề: Bài 0. Nền tảng đọc hiểu từ gốc cho Kỳ thi Tốt nghiệp THPT và Đánh giá năng lực Quân đội QDA
+
+
+[BÀI HỌC]
+Nhãn: ĐỌC HIỂU 0.1
+Tiêu đề: Kiến thức gốc
+Đọc hiểu theo Chương trình GDPT 2018 không phải là trả lời câu hỏi về một văn bản đã học thuộc, mà là năng lực giải mã độc lập bất kì văn bản mới nào thuộc ba loại hình lớn: văn bản văn học, văn bản nghị luận và văn bản thông tin.
+
+Ở cấp THPT, yêu cầu cần đạt cốt lõi là biết vận dụng kiến thức tiếng Việt, tri thức thể loại cùng hiểu biết về bối cảnh lịch sử, xã hội, tư tưởng và quan niệm thẩm mĩ để hiểu cả nội dung tường minh lẫn hàm ẩn của văn bản, rồi liên hệ, so sánh và đánh giá phê bình trên cơ sở suy luận chặt chẽ.
+
+Vì đề thi Tốt nghiệp THPT và bài thi Đánh giá năng lực Quân đội (QDA) kiểm tra cùng một năng lực đọc hiểu cốt lõi nhưng khác biệt hoàn toàn về hình thức và áp lực thời gian, học sinh cần nắm vững cấu trúc song song của hai kỳ thi ngay từ đầu.
+
+| Tiêu chí so sánh | Phần Đọc hiểu – Thi Tốt nghiệp THPT | Phần 2 (Văn học – Ngôn ngữ) – ĐGNL Quân đội QDA |
+|---|---|---|
+| Đơn vị tổ chức và hình thức | Bộ GD&ĐT; tự luận trên giấy (tổng bài 120 phút) | Ban Tuyển sinh quân sự Bộ Quốc phòng (theo Quyết định 402/QĐ-TSQS); trắc nghiệm 4 lựa chọn trên máy tính |
+| Dung lượng và thang điểm | 1 ngữ liệu ngoài SGK kèm 5 câu hỏi; 4,0/10 điểm | 50 câu trong 55 phút (chưa gồm câu thử nghiệm không tính điểm); 50/150 điểm; theo tổng hợp hướng dẫn thi QDA, sai hoặc bỏ trống không bị trừ điểm |
+| Cấu trúc câu hỏi | 5 câu theo mức độ tăng dần: Nhận biết – Thông hiểu – Vận dụng (ví dụ kỳ thi 2025 phân bổ 0,5 – 0,5 – 1,0 – 1,0 – 1,0 điểm; năm khác xem hướng dẫn chấm của Bộ) | 25 câu đơn (từ câu 51–75, theo phân tích đề tham khảo tập trung vào từ không cùng nhóm nghĩa, điền cặp từ, tìm từ dùng sai, logic câu và câu đọc ngắn) + 5 chùm câu hỏi (từ câu 76–100, mỗi chùm 1 ngữ liệu kèm 5 câu) |
+| Phân bổ độ khó và khối lớp | Bám yêu cầu cần đạt THPT, ngữ liệu mở ngoài SGK (2025: truyện ngắn; 2026: văn bản công nghệ – tri thức) | Độ khó: 20% Cấp độ 1, 60% Cấp độ 2, 20% Cấp độ 3; phân bổ chương trình THPT khoảng 60% lớp 12, 30% lớp 11, 10% lớp 10 |
+| Áp lực thời gian | Giáo viên khuyến nghị gói gọn khoảng 20–25 phút để bảo toàn quỹ thời gian cho phần Viết 6,0 điểm | Cực gắt: 55 phút × 60 giây ÷ 50 câu = 66 giây/câu (đã gồm thời gian đọc 5 đoạn ngữ liệu dài) |
+| Nguyên tắc chấm và yêu cầu cốt lõi | Đáp án mở, chấm theo rubric (từ 2026); đòi hỏi diễn đạt tròn câu, trúng ý, không suy diễn thoát li văn bản | Chấm tự động, duy nhất 1 đáp án đúng; đòi hỏi tốc độ quét thông tin nhanh, đối chiếu sát ngữ liệu để loại trừ phương án nhiễu |
+
+Để giải mã tầng sâu của mọi văn bản văn học lớp 12 và ngữ liệu ngoài SGK, học sinh cần làm chủ hai hệ trục khái niệm xuyên thể loại của sách //Kết nối tri thức với cuộc sống//. Hệ trục thứ nhất là **ba phong cách sáng tác văn học lớn** (học ở Bài 1 và Bài 2), bởi cả câu hỏi thông hiểu THPT lẫn trắc nghiệm QDA đều thường kiểm tra khả năng nhận diện khuynh hướng thẩm mĩ của tác phẩm.
+
+| Tiêu chí đối chiếu | Phong cách cổ điển | Phong cách lãng mạn | Phong cách hiện thực |
+|---|---|---|---|
+| Quan niệm về thế giới và hiện thực | Hình dung vũ trụ và đời sống như một mô hình ổn định, có tôn ti trật tự chặt chẽ, vận động tuần hoàn | Phủ định thực tại tầm thường, tù túng; khẳng định cái cao cả, phi thường và cảm nhận chủ quan | Chú trọng mối quan hệ giữa hoàn cảnh xã hội với sự hình thành tính cách; miêu tả chi tiết "như thật", loại trừ tô vẽ, lí tưởng hóa |
+| Cảm hứng và đề tài nổi bật | Đề tài cao nhã; hướng về cái vĩnh hằng, bất biến và mẫu hình lí tưởng | Đề cao cá tính sáng tạo, trí tưởng tượng phóng khoáng, thế giới nội tâm với cảm xúc mạnh mẽ, tinh tế (gồm khuynh hướng lạc quan và bi quan) | Khai thác đời sống thường nhật, góc khuất xã hội, số phận cá nhân trong tương quan lịch sử – xã hội |
+| Hình thức nghệ thuật đặc trưng | Tôn trọng tính quy phạm, cấu trúc cân đối hoàn mĩ, ngôn ngữ ước lệ, giàu điển cố | Ưa dùng thủ pháp tương phản, liên tưởng phóng túng, ngôn từ giàu cảm xúc và nhạc điệu | Bút pháp chi tiết hóa, đa dạng điểm nhìn, ngôn ngữ đời thường gần khẩu ngữ, thường kết hợp giọng điệu trào phúng hoặc khách quan sắc lạnh |
+| Tác phẩm tiêu biểu minh họa | //Cảm hoài// (Đặng Dung), //Hải khẩu linh từ// (Đoàn Thị Điểm) | //Tây Tiến// (Quang Dũng), //Vội vàng// (Xuân Diệu), //Tràng giang// (Huy Cận) | //Số đỏ// (Vũ Trọng Phụng), //Việc làng// (Ngô Tất Tố), //Chí Phèo// (Nam Cao) |
+
+Hệ trục thứ hai là **các phạm trù nội dung và giá trị của tác phẩm văn học** (tổng hợp ở Bài 9 KNTT 12 và nền tảng lớp 10–11). Học sinh cần phân biệt rạch ròi bốn khái niệm nội dung rất hay bị dùng lẫn nhau. **Đề tài** là phạm vi hiện thực đời sống được tác phẩm phản ánh (như người lính trong chiến tranh hay số phận người phụ nữ).
+
+**Chủ đề** là vấn đề trọng tâm mà tác giả muốn biểu đạt, quán xuyến toàn bộ tác phẩm, thể hiện chiều sâu phát hiện và cá tính sáng tạo. **Tư tưởng** là sự nhận thức và lí giải của nhà văn về đời sống, bộc lộ qua hai bình diện: //sự lí giải chủ đề// (lập trường, quan điểm cắt nghĩa tình huống, nhân vật) và //cảm hứng// (cảm xúc mãnh liệt được dồn nén thúc đẩy sáng tạo).
+
+**Cảm hứng chủ đạo** là tình cảm, thái độ xuyên suốt toàn tác phẩm đối với vấn đề đời sống nêu ra, chi phối hình thức thể hiện và tác động mạnh mẽ đến người tiếp nhận.
+
+Gắn liền với tầng nội dung ấy là **bốn giá trị nền tảng của văn học**. Trước hết, **giá trị nhận thức** mang lại tri thức tổng hợp về lịch sử, văn hóa, phong tục, giúp độc giả thấu hiểu thế giới phức tạp của con người cá nhân, thấu hiểu chính mình và nhận diện cả những phương diện phi lí, "bất khả tri" của đời sống.
+
+Thứ hai, **giá trị giáo dục** tác động sâu sắc tới nhân sinh quan: thông qua sự đồng cảm với hình tượng nghệ thuật, văn học khơi dậy sự ngưỡng mộ cái đẹp, căm phẫn cái xấu và đánh thức sự tự suy ngẫm để con người tự chuyển hóa, hoàn thiện mình. Thứ ba, **giá trị thẩm mĩ** định hướng lí tưởng và mài sắc giác quan thẩm mĩ, giúp người đọc rung động, thẩm định cái đẹp nghệ thuật và phát hiện cái đẹp trong đời sống.
+
+Thứ tư, **giá trị văn hóa** giúp người đọc hiểu lời ăn tiếng nói, lối sống, phong tục, quan niệm giá trị của cộng đồng, đồng thời góp phần bảo tồn truyền thống và sáng tạo những giá trị văn hóa mới.
+
+[BÀI HỌC]
+Nhãn: ĐỌC HIỂU 0.2
+Tiêu đề: Cách làm từng bước
+Khi tiếp cận một ngữ liệu đọc hiểu hoàn toàn mới trong phòng thi (dù là bài tự luận Tốt nghiệp THPT hay một chùm 5 câu trong đề QDA), người học cần tránh đọc thụ động từ đầu đến cuối rồi mới xem đề, mà thực hiện quy trình chủ động 4 bước:
+
+1. **Định vị nhanh thể loại và khung văn bản (15–20 giây):** Nhìn ngay vào nhan đề, tên tác giả, phần xuất xứ cuối bài và dấu hiệu hình thức (chia khổ thơ, lời thoại kịch kèm chỉ dẫn sân khấu, sa-pô/số liệu hay đoạn văn tự sự). Gọi đúng thể loại giúp não bộ kích hoạt lập tức bộ công cụ giải mã tương ứng.
+2. **Đọc lướt bộ câu hỏi để gạch chân từ khóa lệnh hỏi (20–30 giây):** Trong bài thi QDA, việc đọc lướt 5 câu hỏi trước khi đọc ngữ liệu giúp bạn biết chính xác cần săn chi tiết nào ở đoạn nào, giảm đáng kể thời gian dò lại. Trong đề THPT, gạch chân động từ lệnh (//xác định, chỉ ra, phân tích tác dụng, nêu vai trò, anh/chị có đồng tình không…//) và phạm vi giới hạn (//trong đoạn 2, trong câu văn sau…//) để tránh trả lời thừa hoặc lạc phạm vi.
+3. **Đọc sâu ngữ liệu có đánh dấu (1–2 phút):** Đọc kĩ văn bản theo đúng mạch cảm xúc hoặc mạch lập luận; gạch dưới các từ khóa trả lời trực tiếp cho câu hỏi nhận biết, khoanh tròn hình ảnh ẩn dụ, biện pháp tu từ, dấu hiệu thái độ tác giả và câu chủ đề của từng đoạn.
+4. **Trả lời theo đúng tầng nhận thức và rà soát đối chứng:** Với câu nhận biết, trả lời ngắn gọn, trúng thuật ngữ và đủ định lượng. Với câu thông hiểu, bám sát chữ nghĩa trong văn bản để giải mã lớp nghĩa tường minh lẫn hàm ẩn trước khi khái quát. Với câu vận dụng (THPT), bước ra đời sống thực tiễn để nêu chính kiến sắc nét kèm lí lẽ thuyết phục. Với câu trắc nghiệm (QDA), đối chiếu từng phương án A–B–C–D ngược lại văn bản để loại bỏ nhiễu rồi mới chọn đáp án duy nhất.
+
+[BÀI HỌC]
+Nhãn: ĐỌC HIỂU 0.3
+Tiêu đề: Ví dụ mẫu có phân tích vì sao đúng, vì sao sai
+Tự viết câu trả lời của mình ra giấy trước, rồi mở ra để so với bài sai và bài đúng.
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ MẪU
+Tiêu đề: So một bài làm sai với một bài làm đúng
+Xét tình huống thực tế từ Câu 5 (mức độ Vận dụng) trong Đề thi Tốt nghiệp THPT môn Ngữ văn năm 2026 (ngữ liệu trích từ //CODE VÀ CÁT – Những quyền lực công nghệ xoay chuyển thế giới// của Phan Tuấn, bàn về máy in Gutenberg năm 1440 đã giải phóng, nhân bản và lan truyền tri thức): //"Trong bối cảnh cần có những đột phá về khoa học công nghệ hiện nay, từ góc nhìn người trẻ, theo anh/chị, cần sử dụng trí tuệ nhân tạo (AI) như thế nào để tạo nên sự cộng hưởng trí tuệ?"//.
+Lời giải:
+**Cách làm sai điển hình:** //"Trong văn bản trên, máy in Gutenberg đã giúp giải phóng tri thức bị giam cầm và tạo ra cuộc cách mạng khoa học, thúc đẩy thời kì Phục Hưng. Ngày nay AI cũng rất phát triển. Vì vậy người trẻ cần dùng AI đúng cách, không nên lạm dụng AI để học tốt hơn."//
+
+**Phân tích vì sao sai:** Câu trả lời mắc lỗi "làm ngược quy trình mức độ vận dụng" mà nhiều giáo viên chấm thi cảnh báo: dành gần nửa dung lượng để tóm tắt lại văn bản thay vì giải quyết vấn đề thực tiễn đề bài đặt ra. Phần trả lời câu hỏi chính lại quá chung chung ("dùng đúng cách, không lạm dụng"), không chạm tới từ khóa trọng tâm **"sự cộng hưởng trí tuệ"** (kết hợp sức mạnh trí tuệ con người với công cụ AI để tạo giá trị vượt trội), nên khó đạt mức điểm khá – giỏi theo tiêu chí đánh giá năng lực.
+
+**Cách làm đúng chuẩn điểm:** //"Từ góc nhìn người trẻ, để việc sử dụng trí tuệ nhân tạo (AI) thực sự tạo nên sự cộng hưởng trí tuệ, chúng ta cần thực hiện bốn nguyên tắc cụ thể. Thứ nhất, chủ động khai thác AI như một công cụ hỗ trợ học tập, nghiên cứu, xử lí thông tin nhanh và gợi mở ý tưởng sáng tạo thay vì để AI làm hộ bài. Thứ hai, kết hợp vốn tri thức nền, năng lực tư duy độc lập và trải nghiệm của bản thân với tốc độ xử lí dữ liệu của AI nhằm nâng cao chất lượng công việc và kiến tạo tri thức mới. Thứ ba, rèn luyện tư duy phản biện, luôn kiểm chứng thông tin từ nhiều nguồn để tránh lệ thuộc thụ động hay tin mù quáng vào sai sót của thuật toán. Thứ tư, tuân thủ đạo đức số: sử dụng AI có trách nhiệm, minh bạch, tôn trọng bản quyền và quyền riêng tư."//
+
+**Phân tích vì sao đúng:** Câu trả lời đứng đúng góc nhìn người trẻ, giải quyết trực diện khái niệm "cộng hưởng trí tuệ", tổ chức thành đoạn văn mạch lạc gồm bốn giải pháp cụ thể và bổ trợ nhau (khai thác chủ động – kết hợp người và máy – phản biện kiểm chứng – đạo đức số), không sa đà kể lại văn bản và đáp ứng tốt tinh thần chấm mở, đánh giá chính kiến cá nhân.
+
+[BÀI HỌC]
+Nhãn: ĐỌC HIỂU 0.4
+Tiêu đề: Các bẫy thường gặp và câu hỏi luyện tập
+**Các bẫy thường gặp**
+
+- **Bẫy "lệch tầng nhận thức" trong tự luận THPT:** Ở câu Thông hiểu, nhiều thí sinh lại thoát li văn bản để triết lí cảm tính theo trải nghiệm cá nhân; ngược lại ở câu Vận dụng, lại quay về phân tích văn bản thay vì giải quyết vấn đề thực tiễn. //Cách gỡ:// Câu 1–2 tìm chữ trong văn bản; Câu 3–4 giải mã ý nghĩa từ chữ trong văn bản; Câu 5 đứng trên nền thông điệp văn bản để bàn về đời sống hoặc đối chiếu liên văn bản.
+- **Bẫy viết cộc lốc hoặc thừa định lượng:** Mở đầu câu trả lời bằng //"Là do…"//, //"Giúp…"//, //"Trong…"// làm câu cụt chủ ngữ và mất điểm diễn đạt; hoặc đề chỉ yêu cầu //"Tìm những từ ngữ/hình ảnh…"// nhưng thí sinh chép cả đoạn dài, vừa tốn thời gian vừa không được cộng thêm điểm. //Cách gỡ:// Luôn viết tròn câu có chủ ngữ – vị ngữ và đáp ứng đúng định lượng đề hỏi.
+- **Bẫy "suy diễn ngoài văn bản" trong trắc nghiệm QDA:** Phương án nhiễu thường đưa ra nhận định nghe rất đúng về đạo lí đời sống hoặc đúng với phần khác của tác phẩm gốc, nhưng không hề xuất hiện trong đoạn ngữ liệu được cho. //Cách gỡ:// Coi đoạn trích trên màn hình là căn cứ duy nhất; mọi lựa chọn đều phải có điểm tựa trực tiếp từ câu chữ trong đoạn trích.
+- **Bẫy "đánh tráo từ tuyệt đối" trong phương án nhiễu QDA:** Các đáp án sai hay cài từ cực đoan (//chỉ có, hoàn toàn, duy nhất, tất cả, luôn luôn, không bao giờ//), trong khi văn bản gốc dùng cách diễn đạt chừng mực (//phần lớn, thường, góp phần, có thể//). //Cách gỡ:// Gặp từ tuyệt đối phải kiểm tra chéo ngay lập tức với văn bản gốc.
+- **Bẫy mất cân đối thời gian:** Ở bài thi THPT, sa đà quá lâu vào phần Đọc hiểu làm bài Nghị luận bị "đầu voi đuôi chuột" hoặc không kịp kết bài. Ở bài thi QDA, dừng quá 2 phút cho một câu đơn sẽ khiến thí sinh thiếu giờ ở các chùm đọc hiểu cuối. //Chiến thuật phân bổ khuyến nghị cho QDA:// Hoàn thành 25 câu đơn trong khoảng 15–17 phút (khoảng 35–40 giây/câu), dành khoảng 35–37 phút cho 5 chùm đọc hiểu (trung bình khoảng 7 phút/chùm) và 2–3 phút cuối rà soát câu phân vân.
+
+Làm 5 câu dưới đây trước, xong mới mở đáp án từng câu để so.
+
+[VÍ DỤ]
+Nhãn: CÂU 1
+Tiêu đề: Chọn đáp án đúng
+Theo cấu trúc định dạng đề thi môn Ngữ văn Kỳ thi Tốt nghiệp THPT từ năm 2025 (ban hành theo Quyết định 764/QĐ-BGDĐT), hình thức thi, thời gian và tỉ lệ điểm được quy định như thế nào?
+
+A. Trắc nghiệm kết hợp tự luận trong 90 phút; Đọc hiểu 4,0 điểm, Viết 6,0 điểm.
+B. Tự luận hoàn toàn trong 120 phút; Đọc hiểu 4,0 điểm, Viết 6,0 điểm.
+C. Tự luận hoàn toàn trong 120 phút; Đọc hiểu 3,0 điểm, Viết 7,0 điểm.
+D. Tự luận hoàn toàn trong 150 phút; Đọc hiểu 4,0 điểm, Viết 6,0 điểm.
+Lời giải:
+**Đáp án: B.** Theo Quyết định 764/QĐ-BGDĐT, môn Ngữ văn thi theo hình thức tự luận trong 120 phút, gồm Phần I – Đọc hiểu (4,0 điểm) và Phần II – Viết (6,0 điểm). Các phương án A, C, D sai về hình thức, thời gian hoặc phân bổ điểm.
+
+[VÍ DỤ]
+Nhãn: CÂU 2
+Tiêu đề: Chọn đáp án đúng
+Trong bài thi Đánh giá năng lực Quân đội (QDA), Phần 2 (Văn học – Ngôn ngữ) gồm 50 câu làm trong 55 phút. Nhận định nào sau đây mô tả ĐÚNG về cấu trúc phần thi này?
+
+A. Gồm 25 câu đơn và 5 chùm câu hỏi (mỗi chùm 5 câu chung một ngữ liệu); kiến thức phân bổ theo chương trình THPT khoảng 60% lớp 12, 30% lớp 11, 10% lớp 10.
+B. Gồm 30 câu đơn và 4 chùm câu hỏi; thí sinh trả lời sai sẽ bị trừ 0,25 điểm mỗi câu.
+C. Gồm 50 câu hỏi độc lập bám sát 100% các tác phẩm trong sách giáo khoa Ngữ văn 12.
+D. Gồm 25 câu trắc nghiệm 4 lựa chọn và 25 câu điền đáp án ngắn; tỉ lệ độ khó chia đều cho 3 cấp độ.
+Lời giải:
+**Đáp án: A.** Phần 2 bài thi QDA gồm 25 câu đơn và 5 chùm 5 câu, phân bổ chương trình khoảng 60% lớp 12, 30% lớp 11, 10% lớp 10. Phương án B sai vì sai không bị trừ điểm; C sai vì ngữ liệu mở rộng ngoài SGK; D sai vì toàn bộ 50 câu đều là trắc nghiệm 4 lựa chọn và tỉ lệ độ khó là 20% – 60% – 20%.
+
+[VÍ DỤ]
+Nhãn: CÂU 3
+Tiêu đề: Chọn đáp án đúng
+Một tác phẩm văn học miêu tả đời sống theo lối chi tiết "như thật", chú trọng lí giải mối quan hệ giữa hoàn cảnh xã hội với sự hình thành tính cách con người và loại trừ sự "tô vẽ", lí tưởng hóa. Đặc điểm này thuộc phong cách sáng tác nào?
+
+A. Phong cách cổ điển.
+B. Phong cách lãng mạn.
+C. Phong cách hiện thực.
+D. Phong cách siêu thực.
+Lời giải:
+**Đáp án: C.** Đây là định nghĩa cốt lõi của phong cách hiện thực trong //Tri thức ngữ văn// Bài 1, phân biệt với phong cách cổ điển (tính quy phạm, mẫu hình lí tưởng) và phong cách lãng mạn (cảm nhận chủ quan, lí tưởng hóa, tương phản).
+
+[VÍ DỤ]
+Nhãn: CÂU 4
+Tiêu đề: Chọn đáp án đúng
+Theo hệ thống tri thức Ngữ văn 12 (bộ //Kết nối tri thức với cuộc sống//), **tư tưởng** của tác phẩm văn học được biểu hiện qua hai bình diện nào?
+
+A. Đề tài và hệ thống nhân vật.
+B. Cốt truyện và kết cấu nghệ thuật.
+C. Sự lí giải chủ đề và cảm hứng.
+D. Giá trị nhận thức và giá trị văn hóa.
+Lời giải:
+**Đáp án: C.** Theo //Tri thức ngữ văn// Bài 9 (KNTT), tư tưởng của tác phẩm văn học biểu hiện qua hai bình diện là sự lí giải chủ đề (lập trường, quan điểm cắt nghĩa) và cảm hứng (cảm xúc mãnh liệt thúc đẩy sáng tạo).
+
+[VÍ DỤ]
+Nhãn: CÂU 5
+Tiêu đề: Chọn đáp án đúng
+Đọc nhận định sau: //"Văn học không chỉ giúp người đọc hiểu phong tục, lối sống, lời ăn tiếng nói của một cộng đồng mà còn góp phần bảo tồn truyền thống và sáng tạo nên những nếp sống, quan niệm mới."// Nhận định trên đề cập trực tiếp đến giá trị nào của tác phẩm văn học?
+
+A. Giá trị văn hóa.
+B. Giá trị thẩm mĩ.
+C. Giá trị giải trí.
+D. Giá trị dự báo.
+Lời giải:
+**Đáp án: A.** Việc phản ánh lời ăn tiếng nói, lối sống, phong tục, bảo tồn và sáng tạo bản sắc cộng đồng là biểu hiện đặc trưng của giá trị văn hóa của văn học.
+
+[CHƯƠNG]
+Nhãn: PHẦN 1 · ĐỌC HIỂU
+Tiêu đề: Bài 1. Đọc hiểu truyện ngắn hiện đại và tiểu thuyết hiện đại
+
+
+[BÀI HỌC]
+Nhãn: ĐỌC HIỂU 1.1
+Tiêu đề: Kiến thức gốc và đặc trưng thể loại
+Trong chương trình Ngữ văn 12 (KNTT), tự sự hiện đại mở đầu năm học với Bài 1 (//Khả năng lớn lao của tiểu thuyết//) và trở lại sâu sắc ở Bài 9 (//Trở về// trích //Ông già và biển cả//), đồng thời kế thừa trực tiếp nền tảng truyện ngắn hiện đại lớp 11. Về bản chất, **tiểu thuyết** là loại tác phẩm tự sự quy mô lớn, có khả năng thể hiện nội dung đa dạng và bao quát phạm vi hiện thực rất rộng trên nhiều không gian, thời gian khác nhau, nhưng dành sự chú ý đặc biệt cho đời tư và số phận con người cá nhân.
+
+Bước sang thời đại mới, **tiểu thuyết hiện đại** xác lập một lối tư duy nghệ thuật mới mẻ so với tiểu thuyết cổ điển trước đó. Nó nhìn cuộc sống từ góc độ đời tư, quan tâm đến cái thường ngày đang diễn biến với cách tiếp cận gần gũi và không lí tưởng hóa hiện thực.
+
+Nhân vật trong tiểu thuyết hiện đại là **"con người nếm trải"**, không bất biến hay đóng khung thiện – ác đơn giản, mà có quá trình vận động tâm lí và tính cách quanh co, phức tạp — chẳng hạn nhân vật Kiên chìm trong vòng xoáy kí ức đau thương hậu chiến ở //Nỗi buồn chiến tranh// (Bảo Ninh), hay ông Bằng ưu tư trước sự rạn nứt của nếp nhà truyền thống trong //Mùa lá rụng trong vườn// (Ma Văn Kháng).
+
+Về tổ chức nghệ thuật, tiểu thuyết hiện đại có kết cấu nhiều tầng, tuyến tính hoặc **phi tuyến tính** (đứt gãy mạch thời gian theo dòng hồi ức như //Nỗi buồn chiến tranh//), đan xen nhiều **"bè" ngôn ngữ** phản ánh sự xung đột giữa các ý thức xã hội (như sự pha tạp giữa ngôn ngữ vỉa hè và diễn ngôn chính trị rởm trong màn diễn thuyết của Xuân Tóc Đỏ ở //Số đỏ// của Vũ Trọng Phụng), đồng thời có khả năng tổng hợp cao kinh nghiệm nghệ thuật của các thể loại khác (kịch, thơ, báo chí, triết luận) khiến hình thức luôn biến đổi không ngừng.
+
+Vì đề thi Tốt nghiệp THPT (như kỳ thi năm 2025 trích truyện ngắn //Những vùng trời khác nhau// của Nguyễn Minh Châu) và QDA ra ngữ liệu linh hoạt ở cả truyện ngắn lẫn đoạn trích tiểu thuyết, học sinh cần phân biệt rõ hai thể loại này để không áp nhầm tiêu chí phân tích.
+
+| Tiêu chí so sánh | Truyện ngắn hiện đại | Tiểu thuyết hiện đại |
+|---|---|---|
+| Dung lượng và phạm vi hiện thực | Cỡ nhỏ, xoay quanh một lát cắt đời sống, 1–2 tình huống trong không gian – thời gian hạn chế | Quy mô lớn, bao quát phạm vi hiện thực rộng, trải dài qua nhiều tuyến sự kiện, không gian, thời gian |
+| Cách xây dựng nhân vật | Chắt lọc nét tính cách và biến chuyển tâm lí qua một khoảnh khắc bừng tỉnh hoặc một tình huống thử thách | Khắc họa nhân vật là "con người nếm trải" trong quá trình phát triển quanh co, nhiều tầng tâm lí và số phận |
+| Nghệ thuật chi tiết và kết cấu | Đòi hỏi độ dồn nén cao của chi tiết tiêu biểu và bút pháp chấm phá | Kết cấu nhiều tầng, tuyến tính hoặc phi tuyến tính; đa dạng "bè" ngôn ngữ và dung hợp nhiều thể loại |
+| Ví dụ tiêu biểu | //Những vùng trời khác nhau// (Nguyễn Minh Châu), //Chí Phèo// (Nam Cao), //Vợ nhặt// (Kim Lân) | //Số đỏ// (Vũ Trọng Phụng), //Nỗi buồn chiến tranh// (Bảo Ninh), //Mùa lá rụng trong vườn// (Ma Văn Kháng), //Ông già và biển cả// (Hemingway) |
+
+Để đọc hiểu từ gốc mọi văn bản truyện và tiểu thuyết ngoài SGK, học sinh cần nắm chắc **năm công cụ tự sự học** sau. Thứ nhất là phân biệt **câu chuyện và truyện kể**: //câu chuyện// (truyện gốc) là chuỗi sự kiện, nhân vật, bối cảnh sắp xếp theo trật tự thời gian thực tế, còn //truyện kể// là cách nhà văn tổ chức lại các sự kiện đó trong văn bản thông qua vai trò người kể chuyện, hệ thống điểm nhìn và lớp lời văn nghệ thuật.
+
+Thứ hai là **người kể chuyện và ngôi kể**: //người kể chuyện ngôi thứ nhất// (xưng "tôi" hoặc tương đương) trực tiếp tham gia hay chứng kiến nên thường là **người kể chuyện hạn tri** (không biết hết mọi việc và nội tâm người khác, trừ vai trò tác giả "lộ diện"); ngược lại, //người kể chuyện ngôi thứ ba// ẩn danh, đứng ngoài cốt truyện, có khả năng trở thành **người kể chuyện toàn tri** (biết hết mọi sự việc lẫn suy nghĩ sâu kín của nhân vật), song việc dùng hết quyền năng toàn tri hay không còn tùy lựa chọn nghệ thuật của tác giả.
+
+Tiểu thuyết hiện đại thậm chí có thể chuyển ngôi kể ngay trong một đoạn trích, như //Nỗi buồn chiến tranh// chuyển từ ngôi thứ ba sang ngôi thứ nhất.
+
+Thứ ba là **điểm nhìn trần thuật** — vị trí quan sát, trần thuật và đánh giá câu chuyện, gồm điểm nhìn của người kể chuyện và của nhân vật, điểm nhìn bên ngoài (tả biểu hiện ngoại hiện) và điểm nhìn bên trong (kể xuyên qua cảm nhận, ý thức nhân vật). Sự dịch chuyển điểm nhìn liên tục (như từ người kể sang Phượng, chị Hoài, ông Bằng trong //Mùa lá rụng trong vườn//) mở rộng góc nhìn đa chiều và tạo tính đối thoại cho tác phẩm.
+
+Thứ tư là **lời người kể chuyện và lời nhân vật**: trong tự sự hiện đại, hai lớp lời này thường giao thoa tạo thành **lời nửa trực tiếp** (vẫn mang hình thức ngữ pháp của lời người kể ngôi thứ ba nhưng vang lên ý thức, giọng điệu của nhân vật), **lời độc thoại nội tâm** (tiếng nói thầm bên trong nhân vật) và **lời nhại** (mô phỏng ý thức, giọng nói nhân vật với chủ ý mỉa mai, bông đùa).
+
+Thứ năm là hai biện pháp tu từ trọng tâm của Bài 1 (KNTT 12): **nói mỉa và nghịch ngữ**. //Nói mỉa// tạo ra sự mâu thuẫn cố ý giữa phần hiển ngôn (bề ngoài khen ngợi, tán thành hoặc khách quan) và phần hàm ngôn (bên trong phủ nhận, dè bỉu, châm biếm). //Nghịch ngữ// dùng một cụm từ có nghĩa đối lập nhau hoặc đối lập với ngữ cảnh gần kề để nhấn mạnh tính chất hai mặt của tình thế, tâm trạng hay phơi bày sự thật.
+
+Khi nghịch ngữ xuất hiện trong nói mỉa, mỉa mai là mục đích còn nghịch ngữ là phương tiện thực hiện.
+
+Chẳng hạn, trong //Xuân Tóc Đỏ cứu quốc// (trích //Số đỏ// – Vũ Trọng Phụng), tiếng hô //"Xuân Tóc Đỏ vạn tuế! Sự đại bại vạn tuế!"// và câu //"Như một bậc vĩ nhân nhũn nhặn, nó giơ quả đấm chào loài người"// ghép ngược đời giữa "đại bại" với "vạn tuế", giữa "bậc vĩ nhân" với đại từ khinh miệt "nó" và cử chỉ thô lậu "giơ quả đấm", qua đó lật tẩy tấn trò hề đảo lộn giá trị của xã hội thực dân nửa phong kiến.
+
+Ngược lại, cụm từ //"niềm vui buồn thảm"// trong //Nỗi buồn chiến tranh// (Bảo Ninh) lại là nghịch ngữ trữ tình – tâm lí, không nhằm mỉa mai mà để diễn tả trạng thái tinh thần giằng xé, hai mặt của người lính sống sót sau chiến tranh.
+
+[BÀI HỌC]
+Nhãn: ĐỌC HIỂU 1.2
+Tiêu đề: Cách đọc từng bước, các dạng câu hỏi và cách trả lời
+1. **Xác định khung tự sự:** Ghi nhanh ngôi kể (thứ nhất hay thứ ba), người kể chuyện (toàn tri hay hạn tri), không gian – thời gian bối cảnh và kiểm tra xem có sự dịch chuyển ngôi kể hay điểm nhìn hay không.
+2. **Tóm lược tình huống truyện và mạch sự kiện:** Tìm sự kiện trung tâm hoặc phép thử đặt nhân vật vào nghịch cảnh (như Xuân Tóc Đỏ buộc phải thua trận quần vợt ngoại giao rồi biện xảo để thành người "cứu quốc", hay ông lão Santiago trong //Trở về// kéo bộ xương cá kiếm vào bờ sau cuộc chiến sinh tử ngoài khơi).
+3. **Phân tích nhân vật qua hai bình diện:** Tách bạch biểu hiện bên ngoài (ngoại hình, hành động, đối thoại) và diễn biến bên trong (cảm giác, dòng kí ức, độc thoại nội tâm, lời nửa trực tiếp), đặc biệt chú ý bước ngoặt tâm lí.
+4. **Giải mã chi tiết tiêu biểu, ngôn ngữ và giọng điệu:** Khoanh tròn các chi tiết lặp lại hoặc giàu tính biểu tượng (như giấc mơ những con sư tử của Santiago, //"tấm giát nằm, vài tấm áo sặc mùi thuốc đạn"// trong //Những vùng trời khác nhau//), gọi tên giọng điệu trần thuật (khách quan, trầm lắng, xót xa hay trào phúng, nói mỉa).
+5. **Khái quát chủ đề, tư tưởng và thông điệp:** Kết nối tình huống, nhân vật và thái độ của người kể chuyện để trả lời câu hỏi: //Nhà văn muốn khám phá sự thật gì về con người và cuộc đời, từ đó gửi gắm thông điệp nhân sinh nào?//
+
+| Dạng câu hỏi thường gặp | Mức độ và Kỳ thi | Công thức / Cách trả lời chuẩn điểm |
+|---|---|---|
+| Xác định ngôi kể, người kể chuyện, điểm nhìn trần thuật | Nhận biết (THPT Câu 1–2; QDA) | Gọi chính xác tên ngôi kể (ngôi thứ nhất / ngôi thứ ba) kèm dấu hiệu (xưng "tôi" hay ẩn danh); nếu đề hỏi điểm nhìn thì nêu rõ điểm nhìn bên ngoài/bên trong, gắn với nhân vật nào và chỉ ra sự dịch chuyển (nếu có). |
+| Tìm chi tiết, sự kiện cụ thể trong văn bản | Nhận biết (THPT Câu 1–2; QDA) | Quét từ khóa từ câu hỏi, chép chính xác và đủ các chi tiết/cụm từ trong văn bản, không chép thừa cả đoạn dài. |
+| Phân tích tác dụng của sự thay đổi điểm nhìn / ngôi kể / lời nửa trực tiếp | Thông hiểu (THPT Câu 3–4; QDA) | Trình bày 2 tầng ý: (1) Về nghệ thuật trần thuật: giúp câu chuyện linh hoạt, đa chiều, khách quan hoặc chạm sâu nội tâm; (2) Về nội dung: làm nổi bật tâm lí nhân vật cụ thể nào và thể hiện chủ đề gì của đoạn trích. |
+| Nêu vai trò của một chi tiết tiêu biểu | Thông hiểu (THPT Câu 3–4; QDA) | Triển khai 3 mũi nhọn: (1) Vai trò với mạch kể (tạo bước ngoặt hoặc điểm nhấn cảm xúc); (2) Khắc họa phẩm chất/tâm trạng nhân vật; (3) Làm sáng tỏ chủ đề, tư tưởng và thái độ tác giả. |
+| Phân tích biện pháp tu từ (so sánh, ẩn dụ, nói mỉa, nghịch ngữ…) | Thông hiểu (THPT Câu 3; QDA) | Gọi đúng tên biện pháp + chỉ rõ từ ngữ biểu hiện → Tác dụng nghệ thuật (tạo hình, gợi cảm, tạo giọng điệu trào phúng/trữ tình) → Tác dụng nội dung (làm nổi bật đặc điểm đối tượng/tâm trạng) → Thái độ, tình cảm của tác giả. |
+| Nhận xét thái độ tác giả / So sánh liên văn bản / Liên hệ thông điệp đời sống | Vận dụng (THPT Câu 5; QDA Cấp độ 3) | Nếu so sánh 2 ngữ liệu: chốt điểm tương đồng cốt lõi về ý nghĩa rồi nêu nét riêng (nếu đề yêu cầu). Nếu nêu bài học/quan điểm: khẳng định lập trường rõ ràng kèm 2–3 lí lẽ thiết thực gắn với đời sống hôm nay. |
+
+[BÀI HỌC]
+Nhãn: ĐỌC HIỂU 1.3
+Tiêu đề: Ví dụ mẫu có phân tích vì sao đúng, vì sao sai
+Tự viết câu trả lời của mình ra giấy trước, rồi mở ra để so với bài sai và bài đúng.
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ MẪU
+Tiêu đề: So một bài làm sai với một bài làm đúng
+Xét ngữ liệu và câu hỏi từ Đề thi Tốt nghiệp THPT môn Ngữ văn năm 2025, trích truyện ngắn //Những vùng trời khác nhau// của Nguyễn Minh Châu — **Câu 4 (1,0 điểm):** //Nêu vai trò của chi tiết "Họ chia nhau tấm giát nằm, vài tấm áo sặc mùi thuốc đạn và chia nhau bầu trời Tổ quốc trên đầu" trong việc thể hiện nội dung văn bản//.
+Lời giải:
+**Bài làm sai / chưa đạt điểm tối đa:** //"Chi tiết này rất hay và xúc động, cho thấy Lê và Sơn sống trong chiến tranh rất gian khổ, thiếu thốn áo mặc và chỗ nằm. Qua đó ta thấy cuộc chiến tranh chống Mỹ thật ác liệt và tình bạn của họ rất thân thiết."//
+
+**Phân tích vì sao sai / mất điểm:** Bài làm chỉ dừng ở lớp nghĩa tả thực bề mặt (gian khổ, thiếu thốn) với những từ khen chung chung ("rất hay", "rất thân thiết"), bỏ sót hoàn toàn **tầng nghĩa biểu tượng** của vế sau (//"chia nhau bầu trời Tổ quốc trên đầu"//), đồng thời chưa kết nối chi tiết với mạch chủ đề trung tâm của văn bản là mối quan hệ giữa tình đồng đội, vùng trời quê hương và trách nhiệm chung với Tổ quốc.
+
+**Bài làm đúng chuẩn điểm:** //"Chi tiết hai người lính chia nhau tấm giát nằm, vài tấm áo và ‘bầu trời Tổ quốc trên đầu’ giữ vai trò điểm nhấn giàu sức gợi trong việc thể hiện nội dung văn bản. Trước hết, những vật dụng giản dị, đậm dấu ấn chiến trường (‘tấm giát nằm’, ‘tấm áo sặc mùi thuốc đạn’) khắc họa chân thực đời sống gian khổ nhưng gắn bó keo sơn, sẻ chia như ruột thịt giữa Lê và Sơn. Quan trọng hơn, hình ảnh mang tính biểu tượng ‘chia nhau bầu trời Tổ quốc trên đầu’ nâng tình cảm riêng tư thành sự đồng điệu về lí tưởng và trách nhiệm: dù mỗi người chiến đấu ở một vùng trời khác nhau, họ vẫn cùng gánh vác sứ mệnh thiêng liêng bảo vệ non sông. Nhờ đó, chi tiết khơi dậy niềm xúc động sâu sắc về vẻ đẹp của tình đồng chí và tình yêu đất nước trong chiến tranh."//
+
+**Phân tích vì sao đúng:** Câu trả lời bóc tách trọn vẹn cả hai bình diện của chi tiết (vật chất đời thường – lí tưởng biểu tượng), đặt đúng vào quỹ đạo nội dung toàn văn bản, diễn đạt tròn câu và giàu sức thuyết phục.
+
+[BÀI HỌC]
+Nhãn: ĐỌC HIỂU 1.4
+Tiêu đề: Các bẫy thường gặp và câu hỏi luyện tập
+**Các bẫy thường gặp**
+
+- **Bẫy nhầm lẫn ngôi kể với điểm nhìn:** Thấy truyện kể ngôi thứ ba liền kết luận ngay là "chỉ có điểm nhìn bên ngoài của người kể chuyện". Thực tế, người kể ngôi thứ ba hoàn toàn có thể đặt **điểm nhìn bên trong** xuyên qua tâm trạng, cảm giác nhân vật (như Nguyễn Minh Châu đặt điểm nhìn qua cảm nhận của Lê, hay Ma Văn Kháng dịch chuyển điểm nhìn sang ông Bằng và Phượng).
+- **Bẫy đồng nhất người kể chuyện xưng "tôi" với tác giả ngoài đời:** Trong truyện hư cấu, "tôi" là một hình tượng nghệ thuật (nhân vật chính, nhân vật phụ hoặc người chứng kiến), không tự động là tác giả. //Cách gỡ:// Gọi chuẩn xác là "người kể chuyện ngôi thứ nhất (nhân vật xưng ‘tôi’)".
+- **Bẫy đọc mặt chữ bỏ quên nói mỉa:** Gặp các mĩ từ trang trọng như //"bậc anh hùng cứu quốc"//, //"lòng hy sinh cao thượng vô cùng"//, //"sự đại bại vạn tuế"// trong //Số đỏ// (Vũ Trọng Phụng), học sinh đọc vội trong đề QDA dễ nhầm rằng tác giả đang ca ngợi nhân vật. //Cách gỡ:// Luôn đối chiếu hiển ngôn với bản chất hành vi thực tế của nhân vật để nhận ra sự vênh lệch trào phúng.
+- **Bẫy kể lại cốt truyện khi đề hỏi diễn biến tâm lí:** Thay vì gọi tên các trạng thái cảm xúc bên trong và lí do chuyển biến, thí sinh lại tóm tắt nhân vật đi đâu, làm gì.
+- **Bẫy bỏ sót nguyên lí "tảng băng trôi" ở tự sự hiện đại:** Với những đoạn trích lời văn giản dị, ít bình luận trực tiếp như //Trở về// (trích //Ông già và biển cả// – Ernest Hemingway) — chỉ kể ông lão Santiago vác cột buồm ngã trên đỉnh dốc rồi phải ngồi xuống nghỉ năm lần mới về tới lán, nằm sấp dang hai cánh tay trên đống báo mà ngủ, và mơ về những con sư tử — nếu đọc bề mặt sẽ tưởng chỉ là chuyện đi câu thất bại. Phải giải mã phần chìm của "tảng băng trôi": tư thế dang tay gợi liên tưởng Chúa Giê-su trên cây thập giá biểu tượng cho sự hi sinh và nghị lực cao cả, còn giấc mơ sư tử biểu tượng cho sức mạnh tinh thần, khát vọng và niềm tin bền bỉ của con người.
+
+Làm 5 câu dưới đây trước, xong mới mở đáp án từng câu để so.
+
+[VÍ DỤ]
+Nhãn: CÂU 1
+Tiêu đề: Chọn đáp án đúng
+**Đọc đoạn trích**
+
+//(Đoạn trích này có trong SGK Ngữ văn 12 tập một, Bài 1, ở những sách in đợt đầu. Dưới đây là phần tóm ý.)// Người kể chuyện xưng "tôi" kể rằng "nhà văn của phường chúng tôi" đã lặng lẽ bỏ khu phố đi, để lại chồng bản thảo. "Tôi" cố sắp xếp các trang theo một trình tự quen thuộc để đọc nhưng "hoài công": những cận cảnh chiến trận, những chi tiết đời lính và gương mặt đồng đội cứ hiện lên ngắn ngủi, thoáng lướt. Cuối cùng "tôi" nhận ra mình và người viết có chung một nỗi buồn chiến tranh mênh mang. (Bảo Ninh, //Nỗi buồn chiến tranh//)
+
+Đoạn trích trên sử dụng ngôi kể nào và vai trò của người kể chuyện ở đây là gì?
+
+A. Ngôi thứ ba; người kể chuyện toàn tri đứng hoàn toàn ngoài câu chuyện.
+B. Ngôi thứ nhất; người kể chuyện xưng "tôi" đóng vai người đọc bản thảo, đồng cảm và bình luận về tác phẩm của Kiên.
+C. Ngôi thứ nhất; người kể chuyện chính là nhân vật Kiên tự kể về mình.
+D. Ngôi thứ hai; người kể chuyện trực tiếp đối thoại với độc giả.
+Lời giải:
+**Đáp án: B.** Người kể chuyện xưng "tôi" (ngôi thứ nhất), gọi Kiên là "anh ta" / "nhà văn của phường chúng tôi" và kể lại quá trình đọc chồng bản thảo Kiên để lại. Phương án A sai vì có đại từ xưng "tôi"; C sai vì "tôi" không phải Kiên; D sai ngôi kể.
+
+[VÍ DỤ]
+Nhãn: CÂU 2
+Tiêu đề: Chọn đáp án đúng
+**Đọc đoạn trích**
+
+//(Đoạn trích này có trong SGK Ngữ văn 12 tập một, Bài 1, ở những sách in đợt đầu. Dưới đây là phần tóm ý.)// Người kể chuyện xưng "tôi" kể rằng "nhà văn của phường chúng tôi" đã lặng lẽ bỏ khu phố đi, để lại chồng bản thảo. "Tôi" cố sắp xếp các trang theo một trình tự quen thuộc để đọc nhưng "hoài công": những cận cảnh chiến trận, những chi tiết đời lính và gương mặt đồng đội cứ hiện lên ngắn ngủi, thoáng lướt. Cuối cùng "tôi" nhận ra mình và người viết có chung một nỗi buồn chiến tranh mênh mang. (Bảo Ninh, //Nỗi buồn chiến tranh//)
+
+Chi tiết người kể chuyện cố sắp xếp bản thảo theo một trình tự quen thuộc nhưng //"hoài công"// phản ánh đặc trưng nổi bật nào của tiểu thuyết hiện đại?
+
+A. Kết cấu tuyến tính chặt chẽ theo trình tự thời gian lịch sử.
+B. Lối viết đề cao tính quy phạm và mẫu hình lí tưởng của phong cách cổ điển.
+C. Kết cấu phi tuyến tính, phá vỡ trật tự thời gian thông thường để tái hiện dòng kí ức rối bời, đứt gãy.
+D. Bút pháp trào phúng phóng đại nhằm chế giễu sự bất lực của người đọc.
+Lời giải:
+**Đáp án: C.** Việc không thể sắp xếp bản thảo theo trình tự quen thuộc thể hiện trực tiếp đặc trưng kết cấu phi tuyến tính, mạch truyện đứt gãy theo dòng tâm tưởng của tiểu thuyết hiện đại.
+
+[VÍ DỤ]
+Nhãn: CÂU 3
+Tiêu đề: Chọn đáp án đúng
+**Đọc đoạn trích**
+
+//(Đoạn trích này có trong SGK Ngữ văn 12 tập một, Bài 1, ở những sách in đợt đầu. Dưới đây là phần tóm ý.)// Người kể chuyện xưng "tôi" kể rằng "nhà văn của phường chúng tôi" đã lặng lẽ bỏ khu phố đi, để lại chồng bản thảo. "Tôi" cố sắp xếp các trang theo một trình tự quen thuộc để đọc nhưng "hoài công": những cận cảnh chiến trận, những chi tiết đời lính và gương mặt đồng đội cứ hiện lên ngắn ngủi, thoáng lướt. Cuối cùng "tôi" nhận ra mình và người viết có chung một nỗi buồn chiến tranh mênh mang. (Bảo Ninh, //Nỗi buồn chiến tranh//)
+
+Cụm từ //"nỗi buồn cao cả, cao hơn hạnh phúc và vượt trên đau khổ"// trong đoạn trích giúp người đọc nhận ra tầng ý nghĩa sâu sắc nhất nào về tư tưởng của tác phẩm?
+
+A. Chiến tranh chỉ mang lại cảm giác bi quan, tuyệt vọng không lối thoát.
+B. Nỗi buồn chiến tranh không phải sự yếu đuối cá nhân mà là một chiều sâu nhân bản, sự thức tỉnh lương tri và lòng trân trọng những đồng đội đã khuất.
+C. Người kể chuyện muốn phủ nhận hoàn toàn ý nghĩa của hạnh phúc trong đời sống hòa bình.
+D. Nỗi buồn chiến tranh là cảm xúc hoàn toàn giống hệt nhau ở mọi cá nhân không có sự khác biệt.
+Lời giải:
+**Đáp án: B.** Cụm từ nâng "nỗi buồn chiến tranh" lên tầm cao nhân văn ("cao cả", "vượt trên đau khổ"), gắn với sự xúc động trước các địa danh mặt trận và gương mặt đồng đội. A và C suy diễn cực đoan; D sai vì phần kế tiếp trong tác phẩm còn phân biệt mức độ nặng nề giữa nỗi buồn của Kiên và của "tôi".
+
+[VÍ DỤ]
+Nhãn: CÂU 4
+Tiêu đề: Chọn đáp án đúng
+Trong đoạn trích //Xuân Tóc Đỏ cứu quốc// (trích //Số đỏ// – Vũ Trọng Phụng), tiếng hô của đám đông //"Xuân Tóc Đỏ vạn tuế! Sự đại bại vạn tuế!"// thể hiện rõ nhất sự kết hợp giữa hai biện pháp tu từ nào?
+
+A. Nhân hóa và ẩn dụ chuyển đổi cảm giác.
+B. Hoán dụ và nói giảm nói tránh.
+C. Nghịch ngữ và nói mỉa.
+D. Điệp vòng và câu hỏi tu từ.
+Lời giải:
+**Đáp án: C.** "Sự đại bại" (thua thảm hại) ghép với "vạn tuế" (tung hô vinh quang) là nghịch ngữ tiêu biểu, làm phương tiện trực tiếp tạo nên hiệu quả nói mỉa châm biếm sự đảo lộn giá trị và tâm lí mù quáng của đám đông.
+
+[VÍ DỤ]
+Nhãn: CÂU 5
+Tiêu đề: Chọn đáp án đúng
+Nhận định nào sau đây nêu KHÔNG ĐÚNG về khái niệm **lời nửa trực tiếp** trong văn bản tự sự hiện đại?
+
+A. Có hình thức ngữ pháp thuộc lời của người kể chuyện (thường ở ngôi thứ ba).
+B. Tái hiện trực tiếp ý thức, cảm xúc và giọng điệu riêng của nhân vật.
+C. Luôn phải đặt trong dấu ngoặc kép hoặc tách dòng sau dấu gạch ngang.
+D. Thể hiện sự giao thoa, cộng hưởng giữa lời người kể chuyện và lời nhân vật.
+Lời giải:
+**Đáp án: C.** Lời đặt trong dấu ngoặc kép hoặc sau gạch đầu dòng là lời trực tiếp của nhân vật, không phải dấu hiệu bắt buộc của lời nửa trực tiếp. Lời nửa trực tiếp hòa vào mạch văn trần thuật của người kể chuyện nhưng mang giọng điệu và ý thức nhân vật.
+
+[CHƯƠNG]
+Nhãn: PHẦN 1 · ĐỌC HIỂU
+Tiêu đề: Bài 2. Đọc hiểu truyện truyền kì và yếu tố kì ảo trong truyện kể
+
+
+[BÀI HỌC]
+Nhãn: ĐỌC HIỂU 2.1
+Tiêu đề: Kiến thức gốc và đặc trưng thể loại
+Bài 4 sách //Ngữ văn 12 – Kết nối tri thức với cuộc sống// (//Yếu tố kì ảo trong truyện kể//) đặt người học trước hai hiện tượng văn học vừa kế thừa vừa biến đổi qua nhiều thế kỉ: **truyện truyền kì trung đại** (tiêu biểu là //Hải khẩu linh từ – Đền thiêng cửa bể// của Đoàn Thị Điểm, nối tiếp mạch //Truyền kì mạn lục// của Nguyễn Dữ) và **truyện ngắn hiện đại có yếu tố kì ảo** (tiêu biểu là //Muối của rừng// của Nguyễn Huy Thiệp).
+
+Về bản chất, **truyện truyền kì** là thể văn xuôi tự sự trung đại có nguồn gốc từ văn học Trung Quốc, phát triển trên nền tảng thần thoại, truyền thuyết và tín ngưỡng văn hóa dân gian của từng dân tộc.
+
+Nguyên tắc cốt lõi nhất để học từ gốc thể loại này là **"lấy kì nói thực"**: yếu tố kì ảo không nhằm giải trí thuần túy, mà là phương thức nghệ thuật đặc thù để phản ánh, lí giải và bày tỏ thái độ trước những vấn đề hệ trọng của thực tại lịch sử – xã hội. Trong truyện truyền kì, yếu tố kì ảo thấm vào mọi thành phần cấu tạo.
+
+Hệ thống **nhân vật** thường kết nối giữa con người trần thế (kẻ sĩ chính trực, cung phi trung liệt, quân vương) với các thực thể siêu nhiên (thần linh, thủy thần, hồn ma, tiên nữ), trong đó nhân vật chính hay được giới thiệu trực tiếp ngay đầu truyện về quê quán, lai lịch, phẩm hạnh — như mở đầu //Hải khẩu linh từ// giới thiệu ngay Nguyễn Cơ, tên tự Bích Châu: cung phi triều Trần, con gái nhà quan, tính tình đứng đắn, lại thông hiểu âm luật.
+
+**Cốt truyện** gắn chặt với văn hóa, tín ngưỡng và truyền thống lịch sử (như tín ngưỡng thờ Chế Thắng phu nhân ở đền cửa biển Kỳ Hoa), vận dụng thủ pháp quan trọng bậc nhất là kết hợp linh hoạt cái **kì ảo** (cả kì lạ, siêu phàm lẫn quái dị, ma quỷ) với cái **thực**, hòa trộn không gian các cõi (thần tiên, trần tục, âm phủ, thủy cung), thống nhất thời gian thực – mộng và thường dùng **mô típ giấc mộng** làm cầu nối.
+
+Về **ngôn ngữ và kết cấu**, truyện truyền kì đan xen **tản văn** (văn xuôi tự do) với **biền văn** (văn đối ngẫu) và **vận văn** (thơ ca dẫn trực tiếp hoặc gián tiếp), chuộng lối nói so sánh – ẩn dụ, hoa mĩ, cầu kì, khoa trương, dùng nhiều **điển cố**; cuối nhiều thiên truyện còn có **"lời bình"** của tác giả trực tiếp đúc kết triết lí đạo đức, nhân sinh (như lời bình nổi tiếng cuối //Chuyện chức phán sự đền Tản Viên// của Nguyễn Dữ: //"Than ôi! Người ta thường nói: ‘Cứng quá thì gãy’. Kẻ sĩ chỉ lo không cứng cỏi được, còn gãy hay không là việc của trời."//).
+
+Bước sang văn học hiện đại, yếu tố kì ảo vẫn hiện diện nhưng chuyển hóa sâu sắc về diện mạo lẫn chức năng. Phân biệt hai giai đoạn này giúp học sinh tránh áp đặt tư duy đọc truyện trung đại lên truyện ngắn hiện đại.
+
+| Tiêu chí so sánh | Yếu tố kì ảo trong truyện truyền kì trung đại | Yếu tố kì ảo trong truyện ngắn hiện đại |
+|---|---|---|
+| Nền tảng tư tưởng | Thần thoại, truyền thuyết, tín ngưỡng dân gian, đạo lí Nho – Phật – Đạo | Cảm quan hiện đại, triết lí nhân sinh, sinh thái, tâm lí sâu kín của con người cá nhân |
+| Diện mạo yếu tố kì ảo | Tường minh, đậm màu sắc thần linh – ma quái (Giao thần đòi người, hiển linh báo mộng, xử án cõi âm, thủy cung) | Kín đáo, mờ nhòe giữa thực và ảo; kết hợp hiện tượng tự nhiên bất thường (sương mù tử khí, núi lở) đặt cạnh chi tiết huyền thoại (hoa tử huyền ba chục năm nở một lần) |
+| Ngôn ngữ và hình thức | Đan xen tản văn – biền văn – vận văn, chuộng hoa mĩ, nhiều điển cố, thường có lời bình trực tiếp | Ngôn ngữ đời thường, cô đọng, khách quan, giàu hàm ý và đa nghĩa; không có lời bình giáo huấn trực tiếp |
+| Chức năng nghệ thuật | Ca ngợi mẫu hình lí tưởng (trung nghĩa, tiết liệt), thực thi công lí tâm linh, phê phán thực tại phong kiến | Đặt con người trước cái nhìn phán xét của tự nhiên – vũ trụ, thúc đẩy sự tự thức tỉnh lương tri |
+| Ví dụ tiêu biểu | //Hải khẩu linh từ// (Đoàn Thị Điểm), //Chuyện chức phán sự đền Tản Viên// (Nguyễn Dữ) | //Muối của rừng// (Nguyễn Huy Thiệp) |
+
+[BÀI HỌC]
+Nhãn: ĐỌC HIỂU 2.2
+Tiêu đề: Cách đọc từng bước, các dạng câu hỏi và cách trả lời
+1. **Tách hai trục "Thực" và "Kì":** Gạch một gạch dưới các yếu tố **thực** (triều đại, địa danh lịch sử, bối cảnh đời thường, quy luật tâm lí) và gạch hai gạch dưới các yếu tố **kì ảo** (giấc mộng, thần linh, sự kiện siêu nhiên, loài vật/loài hoa huyền thoại).
+2. **Xác định điểm giao cắt giữa hai thế giới:** Chú ý các "cầu nối" như giấc mộng, ngôi đền thiêng, cửa biển, rừng sâu hay màn sương mù. Tự hỏi: //Vì sao yếu tố kì ảo lại xuất hiện đúng khoảnh khắc này của mạch truyện?//
+3. **Giải mã lớp ngôn ngữ cổ và điển cố (với truyện truyền kì):** Đọc kĩ cước chú kèm ngữ liệu để hiểu đúng các điển cố, vế đối, bài thơ xen giữa truyện; đừng lướt qua vận văn và biền văn vì đó thường là nơi kết tinh tài năng, chí khí nhân vật.
+4. **Đọc sâu tâm lí – hành động nhân vật trong phép thử kì ảo:** Trong //Hải khẩu linh từ// (Đoàn Thị Điểm), trước đòi hỏi của Giao thần, Bích Châu chọn gieo mình cứu vua và ba quân, để lại lời can gián thiết tha, xin vua //"sửa văn nghỉ võ"//, dùng người hiền, làm điều nhân nghĩa. Trong //Muối của rừng// (Nguyễn Huy Thiệp), trước sương mù, núi lở và tình cảm gia đình khỉ, ông Diểu thức tỉnh và nhận ra mỗi sinh vật ở đời đều mang trên lưng một trách nhiệm nặng nề.
+5. **Khái quát tầng nghĩa hiện thực – triết lí và đánh giá lời bình (nếu có):** Dịch ngược cái "kì" về cái "thực": tác phẩm khẳng định đạo lí nào, phê phán hay cảnh tỉnh con người điều gì trong đời sống thực?
+
+| Dạng câu hỏi thường gặp | Mức độ và Kỳ thi | Công thức / Cách trả lời chuẩn điểm |
+|---|---|---|
+| Nhận diện dấu hiệu thể loại truyện truyền kì / yếu tố kì ảo | Nhận biết (THPT Câu 1–2; QDA) | Chỉ rõ các dấu hiệu cụ thể trong ngữ liệu: nhân vật siêu nhiên, mô típ giấc mộng/hiển linh, không gian hòa trộn các cõi, ngôn ngữ đan xen tản văn – thơ ca – điển cố, lời bình cuối truyện. |
+| Giải thích nghĩa của điển cố hoặc hình ảnh biểu trưng | Thông hiểu (THPT Câu 3; QDA) | Dựa vào cước chú và ngữ cảnh để nêu (1) nghĩa gốc/xuất xứ điển cố (nếu có dữ liệu chắc chắn) và (2) ý nghĩa hàm súc, thái độ tác giả gửi gắm trong ngữ cảnh cụ thể. |
+| Phân tích tác dụng của yếu tố kì ảo trong văn bản | Thông hiểu (THPT Câu 3–4; QDA) | Trả lời đủ 3 lớp ý: (1) Tạo sức hấp dẫn, li kì, mở rộng không gian – thời gian nghệ thuật; (2) Tô đậm phẩm chất nhân vật hoặc tạo bước ngoặt thức tỉnh; (3) Làm phương tiện "lấy kì nói thực" để thể hiện chủ đề, tư tưởng. |
+| Nhận xét quan điểm tác giả qua "lời bình" hoặc đoạn kết | Vận dụng (THPT Câu 4–5; QDA Cấp độ 3) | Khái quát nội dung lời bình/đoạn kết → Chỉ ra tầm tư tưởng của tác giả đặt trong bối cảnh thời đại → Bày tỏ thái độ đồng tình/phản biện và liên hệ giá trị bền vững với con người hôm nay. |
+
+[BÀI HỌC]
+Nhãn: ĐỌC HIỂU 2.3
+Tiêu đề: Ví dụ mẫu có phân tích vì sao đúng, vì sao sai
+Tự viết câu trả lời của mình ra giấy trước, rồi mở ra để so với bài sai và bài đúng.
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ MẪU
+Tiêu đề: So một bài làm sai với một bài làm đúng
+Xét đoạn kết truyện ngắn //Muối của rừng// (Nguyễn Huy Thiệp), SGK Ngữ văn 12 tập một, Bài 4. Tóm ý: ông Diểu rẽ sang lối khác đầy bụi gai thì gặp vô số hoa tử huyền. Loài hoa này ba chục năm mới nở một lần, màu trắng, vị mặn, bé li ti, được gọi là "muối của rừng". Ai gặp hoa sẽ gặp may, và khi rừng kết muối thì đó là điềm báo đất nước thanh bình, mùa màng tốt tươi.
+
+**Câu hỏi (Thông hiểu):** //Phân tích ý nghĩa của chi tiết kì ảo "hoa tử huyền" trong đoạn kết trên.//
+Lời giải:
+**Bài làm sai / hời hợt:** //"Chi tiết hoa tử huyền có màu trắng, vị mặn, ba chục năm mới nở một lần là một chi tiết kì ảo rất đẹp, làm cho câu chuyện trở nên li kì, hấp dẫn hơn và cho thấy ông Diểu là một người rất may mắn khi đi săn trong rừng."//
+
+**Phân tích vì sao sai:** Câu trả lời chỉ lặp lại nguyên văn lời miêu tả trong đề, gắn nhãn tác dụng khuôn mẫu ("li kì, hấp dẫn") và hiểu sai bản chất sự kiện khi coi việc ông Diểu gặp hoa chỉ là may mắn ngẫu nhiên. Nó bỏ qua hoàn toàn quan hệ nhân – quả đạo đức của truyện: ông Diểu chỉ gặp hoa tử huyền **sau khi** băng bó và phóng sinh cho con khỉ đực, trút bỏ vũ khí và áo quần để trần truồng trở về với sự lương thiện nguyên sơ.
+
+**Bài làm đúng chuẩn điểm:** //"Chi tiết kì ảo ‘hoa tử huyền’ (muối của rừng) – loài hoa huyền thoại ba mươi năm mới nở một lần báo điềm thanh bình, may mắn – giữ vai trò kết tinh tư tưởng của truyện ngắn. Trước hết, loài hoa ấy chỉ hiện ra sau khi ông Diểu quyết định phóng sinh cho con khỉ đực bị thương và rẽ sang lối khác, trở thành phần thưởng tinh thần mà thiên nhiên ban tặng cho con người biết thức tỉnh lương tri, biết từ bỏ bạo lực và sự ích kỉ. Thứ hai, hình ảnh ‘muối của rừng’ mang tính biểu tượng sâu sắc: ‘muối’ là tinh chất kết tinh của tự nhiên và cũng là biểu trưng cho phần thiện lương, ân nghĩa trong tâm hồn con người. Qua chi tiết kì ảo này, Nguyễn Huy Thiệp gửi gắm thông điệp sinh thái – nhân bản: thiên nhiên có linh hồn, biết phán xét và đền đáp; chỉ khi con người biết tôn trọng sự sống của muôn loài và sống hòa hợp với tự nhiên thì cuộc đời mới tìm thấy sự thanh bình, cứu rỗi."//
+
+**Phân tích vì sao đúng:** Kết nối chặt chẽ chi tiết kì ảo với bước ngoặt nhân vật, giải mã tầng nghĩa biểu tượng của cụm từ "muối của rừng" và chốt đúng thông điệp hiện thực – triết lí phía sau cái kì.
+
+[BÀI HỌC]
+Nhãn: ĐỌC HIỂU 2.4
+Tiêu đề: Các bẫy thường gặp và câu hỏi luyện tập
+**Các bẫy thường gặp**
+
+- **Bẫy đánh đồng truyện truyền kì với truyện cổ tích hay truyền thuyết dân gian:** Truyện cổ tích và truyền thuyết thuộc văn học dân gian (tác giả tập thể, truyền miệng); còn truyện truyền kì là **văn học viết trung đại** có tác giả cá nhân rõ ràng (Nguyễn Dữ, Đoàn Thị Điểm…), giàu tính văn chương bác học (chữ Hán, điển cố, thơ ca, biền văn) và có ý thức bình luận hiện thực xã hội rõ nét.
+- **Bẫy bỏ sót "yếu tố kì" ẩn trong hiện tượng tự nhiên ở truyện hiện đại:** Trong //Muối của rừng// (Nguyễn Huy Thiệp), sương mù dâng cuồn cuộn đầy tử khí hay đất đá bất ngờ sụt lở nhìn tách rời có thể giống hiện tượng tự nhiên thực tế; nhưng đặt trong hệ thống liên kết cùng chi tiết hoa tử huyền huyền thoại, chúng cùng thuộc trường nghĩa kì ảo biểu hiện sự cảnh báo, phán xét của thiên nhiên.
+- **Bẫy cắt nghĩa một chiều yếu tố thần linh:** Khi đọc //Hải khẩu linh từ// (Đoàn Thị Điểm), học sinh dễ quy kết đơn giản rằng truyện "tuyên truyền mê tín". Thực chất, việc Bích Châu hiển linh giúp vua Lê Thánh Tông rồi được lập đền thờ là cách nghệ thuật hóa đạo lí "uống nước nhớ nguồn" và niềm tin rằng người xả thân vì nghĩa lớn sẽ hóa thân bất tử vào lịch sử dân tộc.
+- **Bẫy bỏ qua lời bình cuối truyện truyền kì:** Trong nhiều đề trắc nghiệm QDA, đáp án về thái độ, tư tưởng tác giả nằm trực tiếp ở lời bình cuối truyện; đọc lướt bỏ qua phần này rất dễ chọn nhầm phương án suy đoán.
+
+Làm 5 câu dưới đây trước, xong mới mở đáp án từng câu để so.
+
+[VÍ DỤ]
+Nhãn: CÂU 1
+Tiêu đề: Chọn đáp án đúng
+Đặc điểm ngôn ngữ nào sau đây là dấu hiệu nhận diện tiêu biểu của thể loại truyện truyền kì trung đại?
+
+A. Thuần túy sử dụng khẩu ngữ đời thường, tránh mọi hình thức khoa trương, ước lệ.
+B. Đan xen tản văn với biền văn và vận văn; chuộng ngôn từ hoa mĩ, dùng nhiều điển cố và hình ảnh biểu trưng.
+C. Chỉ sử dụng lời đối thoại kịch tính giữa các nhân vật, hoàn toàn lược bỏ lời kể.
+D. Sử dụng chủ yếu thuật ngữ khoa học và số liệu thống kê để đảm bảo tính khách quan.
+Lời giải:
+**Đáp án: B.** Theo //Tri thức ngữ văn// Bài 4 (KNTT), truyện truyền kì đan xen tản văn – biền văn – vận văn, ưa hoa mĩ, khoa trương, dùng nhiều điển cố và hình ảnh biểu trưng.
+
+[VÍ DỤ]
+Nhãn: CÂU 2
+Tiêu đề: Chọn đáp án đúng
+Yếu tố nào dưới đây được xem là thủ pháp nghệ thuật quan trọng bậc nhất để tạo nên thế giới phức hợp của truyện truyền kì?
+
+A. Loại bỏ hoàn toàn yếu tố lịch sử có thực để xây dựng thế giới hoàn toàn hư cấu.
+B. Kết hợp linh hoạt giữa yếu tố kì ảo với yếu tố thực, hòa trộn không gian các cõi và thời gian thực – mộng.
+C. Kể chuyện hoàn toàn theo dòng ý thức phi tuyến tính từ ngôi kể thứ nhất.
+D. Dùng thủ pháp nói mỉa và nghịch ngữ làm phương tiện trào phúng chủ đạo.
+Lời giải:
+**Đáp án: B.** Thủ pháp cốt lõi của truyện truyền kì là sự kết hợp linh hoạt giữa cái kì ảo và cái thực, hòa trộn không gian (tiên – trần – âm phủ) và thời gian (thực – mộng).
+
+[VÍ DỤ]
+Nhãn: CÂU 3
+Tiêu đề: Chọn đáp án đúng
+**Đọc đoạn trích lời bình cuối //Chuyện chức phán sự đền Tản Viên// (Nguyễn Dữ)**
+
+//"Than ôi! Người ta thường nói: ‘Cứng quá thì gãy’. Kẻ sĩ chỉ lo không cứng cỏi được, còn gãy hay không là việc của trời. Sao lại đoán trước là sẽ gãy mà đổi cứng ra mềm? […] Vậy kẻ sĩ, không nên kiêng sợ sự cứng cỏi."//
+
+Tác giả Nguyễn Dữ đưa ra câu tục ngữ //"Cứng quá thì gãy"// trong đoạn lời bình nhằm mục đích lập luận nào?
+
+A. Đồng tình hoàn toàn với lời khuyên sống mềm dẻo để bảo toàn tính mạng.
+B. Làm cơ sở để bác bỏ tâm lí cầu an, thỏa hiệp với cái ác, từ đó khẳng định bản lĩnh cương trực của kẻ sĩ.
+C. Chứng minh rằng mọi kẻ sĩ cứng cỏi trong lịch sử đều chắc chắn thất bại.
+D. Giải thích nguyên nhân dẫn đến cái chết của nhân vật Ngô Tử Văn.
+Lời giải:
+**Đáp án: B.** Nguyễn Dữ dẫn quan niệm phổ biến //"Cứng quá thì gãy"// để đối thoại và phản bác tâm lí sợ hãi, đổi cứng ra mềm trước cái ác, qua đó đề cao khí phách kẻ sĩ.
+
+[VÍ DỤ]
+Nhãn: CÂU 4
+Tiêu đề: Chọn đáp án đúng
+**Đọc đoạn trích lời bình cuối //Chuyện chức phán sự đền Tản Viên// (Nguyễn Dữ)**
+
+//"Than ôi! Người ta thường nói: ‘Cứng quá thì gãy’. Kẻ sĩ chỉ lo không cứng cỏi được, còn gãy hay không là việc của trời. Sao lại đoán trước là sẽ gãy mà đổi cứng ra mềm? […] Vậy kẻ sĩ, không nên kiêng sợ sự cứng cỏi."//
+
+Câu hỏi //"Sao lại đoán trước là sẽ gãy mà đổi cứng ra mềm?"// thuộc biện pháp tu từ nào và có tác dụng gì?
+
+A. Câu hỏi tu từ; nhấn mạnh thái độ phê phán sự hèn nhát, vị kỉ và khẳng định dứt khoát lẽ sống kiên trung của người trí thức.
+B. Câu nghi vấn thông thường; thể hiện sự hoang mang, phân vân của tác giả trước lẽ sống ở đời.
+C. Nói mỉa; chế giễu sự ngây thơ của những người quá cứng nhắc.
+D. Phép điệp cấu trúc; miêu tả sự biến đổi tuần hoàn của vạn vật.
+Lời giải:
+**Đáp án: A.** Câu hỏi không nhằm tìm câu trả lời mà là câu hỏi tu từ mang sắc thái khẳng định mạnh mẽ và chất vấn những kẻ dễ thỏa hiệp vì sợ tổn hại bản thân.
+
+[VÍ DỤ]
+Nhãn: CÂU 5
+Tiêu đề: Chọn đáp án đúng
+Điểm khác biệt cơ bản nhất về chức năng của yếu tố kì ảo trong //Muối của rừng// (Nguyễn Huy Thiệp) so với //Hải khẩu linh từ// (Đoàn Thị Điểm) là gì?
+
+A. //Muối của rừng// hoàn toàn không có chi tiết siêu nhiên, còn //Hải khẩu linh từ// hoàn toàn không có chi tiết hiện thực.
+B. //Muối của rừng// dùng yếu tố kì ảo (như hoa tử huyền) gắn với tâm lí tự thức tỉnh và quan hệ con người – tự nhiên; //Hải khẩu linh từ// dùng yếu tố kì ảo (thần linh, hiển linh) gắn với tín ngưỡng lịch sử để tôn vinh mẫu hình trung liệt vì nước.
+C. //Muối của rừng// dùng yếu tố kì ảo để gây cười trào phúng, còn //Hải khẩu linh từ// dùng để hù dọa người đọc.
+D. Cả hai tác phẩm đều kết thúc bằng lời bình đạo đức trực tiếp của tác giả trung đại.
+Lời giải:
+**Đáp án: B.** Đối chiếu chuẩn xác bản chất yếu tố kì ảo hiện đại ở //Muối của rừng// (triết lí sinh thái, tự phán xét và cứu rỗi lương tri cá nhân) với truyện truyền kì trung đại ở //Hải khẩu linh từ// (tín ngưỡng đền thờ, hiển linh lịch sử ca ngợi gương trung trinh vì quốc gia).
+
+[CHƯƠNG]
+Nhãn: PHẦN 1 · ĐỌC HIỂU
+Tiêu đề: Bài 3. Đọc hiểu thơ trữ tình (cổ điển, lãng mạn, tượng trưng và siêu thực)
+
+
+[BÀI HỌC]
+Nhãn: ĐỌC HIỂU 3.1
+Tiêu đề: Kiến thức gốc và đặc trưng thể loại
+Thơ trữ tình là hình thức nghệ thuật ngôn từ giàu cảm xúc và tưởng tượng, được tổ chức bằng vần, nhịp và nhạc điệu để biểu hiện trực tiếp thế giới nội tâm của con người.
+
+Trong tiểu luận //Mấy ý nghĩ về thơ// (Bài 3 KNTT 12), nhà thơ Nguyễn Đình Thi xem thơ là //"tiếng nói đầu tiên"// của tâm hồn khi chạm vào cuộc sống, và mỗi chữ trong thơ không đóng khung trong nghĩa từ điển mà tự mở rộng, tỏa ra xung quanh //"một vùng ánh sáng động đậy"//. Vì thế, học đọc hiểu thơ từ gốc là học cách lắng nghe nhạc điệu của chữ, lần theo sự vận động của tâm hồn và giải mã tầng nghĩa biểu tượng của hình ảnh.
+
+Bộ khung tri thức đọc hiểu thơ trong chương trình THPT (trọng tâm Bài 2 lớp 11 và Bài 2, Bài 6, Bài 9 lớp 12 KNTT) dựa trên năm trụ cột liên kết chặt chẽ.
+
+Trước hết là **chủ thể trữ tình và nhân vật trữ tình**: //chủ thể trữ tình// là người trực tiếp bộc lộ cảm xúc, suy tư trong bài thơ (có thể lộ diện qua đại từ //"tôi"//, //"ta"//, //"anh"//, //"em"// như trong //Vội vàng//, //Đây thôn Vĩ Dạ//, hoặc ẩn mình sau cảnh vật như trong //Mộ//, //Tràng giang//), còn //nhân vật trữ tình// là hình tượng hiện thân cho cảm xúc, tư tưởng ấy (như hình tượng người tráng sĩ đầu bạc mài gươm trong //Cảm hoài//, hay hình tượng tập thể người lính trong //Tây Tiến//).
+
+Tiếp theo là **cấu tứ và tứ thơ**: //cấu tứ// là khâu khởi đầu then chốt giúp nhà thơ hình dung hướng phát triển của hình tượng và cách triển khai bài thơ; sản phẩm của nó là **tứ thơ** — sợi chỉ đỏ biến bài thơ thành một cơ thể sống chặt chẽ hướng về ý tưởng – hình ảnh trung tâm.
+
+Chẳng hạn, tứ thơ //Vội vàng// (Xuân Diệu) vận động từ ước muốn phi lí níu giữ thời gian (muốn //"tắt nắng"//, //"buộc gió"//) đến sự ngất ngây trước thiên đường trần thế, sang nỗi thảng thốt trước quy luật thời gian tuyến tính một đi không trở lại, rồi bùng nổ thành khát khao sống mãnh liệt, tận hiến từng giây phút.
+
+Trụ cột thứ ba — và cũng là "mỏ câu hỏi" quan trọng bậc nhất của Ngữ văn 11–12 KNTT lẫn bài thi QDA — là phân biệt ba cấp độ hình ảnh nâng cao: **yếu tố tượng trưng**, **biểu tượng** và **yếu tố siêu thực**.
+
+| Khái niệm | Bản chất cốt lõi | Cơ chế liên kết và cách nhận diện | Ví dụ minh họa (có tác giả, tác phẩm) |
+|---|---|---|---|
+| Yếu tố tượng trưng (lớp 11) | Dùng hình ảnh, sự vật cụ thể tri giác được để gợi cảm nhận sâu xa về những vấn đề bản chất, vô hình, đa tầng nghĩa | Dựa trên tương ứng cảm giác (nghe thấy màu sắc, nhìn thấy âm thanh) và sức gợi mơ hồ, giàu nhạc tính | Hình ảnh cành củi khô trôi lạc giữa dòng nước (//Tràng giang// – Huy Cận) gợi kiếp người nhỏ bé, trôi dạt |
+| Biểu tượng (lớp 12) | Hình ảnh mang tính ngụ ý, vượt lên tạo hình đơn giản, tích lũy nghĩa qua thời gian văn hóa – dân tộc hoặc do nhà thơ sáng tạo mới, có thể "sống" ngoài văn bản | Mang tính khái quát phổ quát và kết tinh quan niệm, triết lí sâu sắc (gồm cả biểu tượng truyền thống và biểu tượng cá nhân) | Hình ảnh //"xoay trục đất"//, //"kéo sông Ngân"//, //"gươm Long Tuyền dưới trăng"// (//Cảm hoài// – Đặng Dung); //"cây đàn ghi-ta"// (//Đàn ghi ta của Lor-ca// – Thanh Thảo) |
+| Yếu tố siêu thực (lớp 12) | Hình ảnh kì lạ, gắn kết theo **logic khác thường** của tiềm thức, vô thức, xóa nhòa ranh giới tỉnh thức – chiêm bao, thực tế – ảo giác | Đứt gãy liên kết thông thường, kết hợp đột ngột giữa các sự vật phi lí (gắn với "lối viết tự động" của chủ nghĩa siêu thực) | //"những tiếng đàn bọt nước"//, //"tiếng ghi-ta ròng ròng máu chảy"//, //"tiếng đàn như cỏ mọc hoang"// (//Đàn ghi ta của Lor-ca// – Thanh Thảo) |
+
+Hai trụ cột còn lại là **hệ thống thể thơ – thi luật** và **phong cách thơ kèm kĩ năng đọc thơ chữ Hán**. Với thơ hiện đại, học sinh cần gọi đúng tên **thơ tự do** (số tiếng không đều, không gò bó vần luật), **thơ 5 chữ / 6 chữ / 7 chữ / 8 chữ** và **thơ lục bát**.
+
+Với thơ trung đại (hoặc thơ chữ Hán hiện đại viết theo thể cổ như //Mộ// của Hồ Chí Minh), phải nhận diện đúng **thất ngôn bát cú Đường luật** (8 câu × 7 chữ: Đề – Thực – Luận – Kết, đối ở Thực – Luận, niêm, luật bằng trắc, độc vận như //Cảm hoài//) hoặc **thất ngôn tứ tuyệt Đường luật** (4 câu × 7 chữ: Khai – Thừa – Chuyển – Hợp như //Mộ//).
+
+Đặc biệt, khi đọc thơ chữ Hán, luôn phải đối chiếu **phiên âm – dịch nghĩa – dịch thơ** để phát hiện những sắc thái bị hao hụt khi chuyển ngữ: trong //Cảm hoài// (Đặng Dung), chữ //"Long Tuyền"// chỉ thanh gươm báu nhưng bản dịch thơ thường chỉ dịch chung là "mài gươm", làm mờ sắc thái tráng lệ, còn chữ //"du du"// nghĩa gốc là kéo dài dằng dặc, không cùng, trong khi //"ngổn ngang"// ở bản dịch lại nghiêng về cảm giác bề bộn, khó tháo gỡ.
+
+Trong khi đó, với thơ phong cách lãng mạn (//Tây Tiến//, //Vội vàng//), tâm điểm là bút pháp tương phản, cảm xúc khoáng đạt, cái tôi khẳng định cái cao cả và vẻ đẹp bi tráng.
+
+[BÀI HỌC]
+Nhãn: ĐỌC HIỂU 3.2
+Tiêu đề: Cách đọc từng bước, các dạng câu hỏi và cách trả lời
+1. **Đọc thầm có nhịp để bắt thanh điệu, nhạc tính và thể thơ:** Đếm số tiếng mỗi dòng để gọi đúng tên thể thơ. Lắng nghe cách ngắt nhịp và sự phối thanh bằng – trắc — ví dụ trong //Tây Tiến// (Quang Dũng), ba câu tả dốc núi (bắt đầu từ //"Dốc lên khúc khuỷu"//) giàu thanh trắc và nhịp gấp gáp tạo cảm giác hiểm trở, rồi đột ngột chuyển sang câu thứ tư toàn thanh bằng, tả mưa xa ở Pha Luông, mở ra khoảng không thư thái, bình yên.
+2. **Xác định chủ thể trữ tình, đối tượng trữ tình và hoàn cảnh khơi nguồn cảm xúc:** Ai đang cất lời? Hướng tới ai hay cảnh vật nào? Trong khung không gian – thời gian ra sao?
+3. **Vẽ mạch cảm xúc và nắm bắt tứ thơ:** Chia đoạn/khổ theo các bước chuyển của tâm trạng — như trong //Đây thôn Vĩ Dạ// (Hàn Mặc Tử), Khổ 1 là vườn thôn Vĩ ban mai tươi sáng trong hồi ức, Khổ 2 là sông trăng đêm chia lìa khắc khoải, Khổ 3 là sương khói mờ ảo, cô đơn và hoài nghi.
+4. **Giải mã hình ảnh đắt giá, biện pháp tu từ và từ khóa:** Phân tích động từ mạnh, từ láy, ẩn dụ chuyển đổi cảm giác, điệp cấu trúc, câu hỏi tu từ, biểu tượng hoặc yếu tố siêu thực, luôn gắn hình thức nghệ thuật với cảm xúc bên trong.
+5. **Khái quát cảm hứng chủ đạo, tư tưởng và phong cách:** Xác định bài thơ mang dấu ấn phong cách nào (cổ điển, lãng mạn, tượng trưng/siêu thực…), thể hiện tình cảm xuyên suốt nào và đánh thức giá trị nhân sinh gì ở người đọc.
+
+| Dạng câu hỏi thường gặp | Mức độ và Kỳ thi | Công thức / Cách trả lời chuẩn điểm |
+|---|---|---|
+| Xác định thể thơ / phương thức biểu đạt chính / nhân vật trữ tình | Nhận biết (THPT Câu 1–2; QDA) | Đếm kĩ số tiếng toàn bài trước khi kết luận; gọi tên chuẩn xác (thơ 5 chữ khác ngũ ngôn Đường luật; phương thức biểu đạt chính của thơ trữ tình là biểu cảm). |
+| Tìm hình ảnh, từ ngữ miêu tả một đối tượng/trạng thái cụ thể | Nhận biết (THPT Câu 1–2; QDA) | Liệt kê chính xác các từ/cụm từ đặt trong ngoặc kép, không diễn xuôi làm mất từ gốc và không chép thừa cả khổ thơ. |
+| Nêu mạch cảm xúc / cấu tứ của bài thơ | Thông hiểu (THPT Câu 3–4; QDA) | Không tóm tắt cảnh vật thuần túy; phải gọi tên sự vận động của **cảm xúc** qua từng chặng (từ trạng thái A chuyển sang B, khép lại ở C). |
+| Phân tích tác dụng biện pháp tu từ / hình ảnh biểu tượng / yếu tố siêu thực | Thông hiểu (THPT Câu 3–4; QDA) | Gọi đúng tên biện pháp/hình ảnh → Nêu lớp nghĩa tạo hình/âm thanh → Giải mã lớp nghĩa hàm ẩn/biểu tượng → Chốt cảm xúc, thái độ tác giả và giá trị thẩm mĩ (tăng sức gợi hình, gợi cảm, nhạc tính). |
+| So sánh hai đoạn thơ hoặc rút ra thông điệp/quan niệm sống | Vận dụng (THPT Câu 5; QDA Cấp độ 3) | Đối sánh trên cả nội dung (tình cảm, tư tưởng) và nghệ thuật (giọng điệu, hình ảnh); với câu thông điệp, viết thành đoạn ngắn 5–7 dòng có lí giải gắn thực tiễn thế hệ trẻ. |
+
+[BÀI HỌC]
+Nhãn: ĐỌC HIỂU 3.3
+Tiêu đề: Ví dụ mẫu có phân tích vì sao đúng, vì sao sai
+Tự viết câu trả lời của mình ra giấy trước, rồi mở ra để so với bài sai và bài đúng.
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ MẪU
+Tiêu đề: So một bài làm sai với một bài làm đúng
+Xét sáu dòng thơ trong //Đàn ghi ta của Lor-ca// (Thanh Thảo), SGK Ngữ văn 12 tập một, Bài 2, từ dòng //"tiếng ghi-ta nâu"// đến dòng //"máu chảy"//. Ở đó tiếng đàn lần lượt là //"nâu"//, //"lá xanh"//, //"tròn bọt nước vỡ tan"// rồi //"ròng ròng / máu chảy"//
+
+**Câu hỏi (Thông hiểu):** //Phân tích tác dụng của nghệ thuật ẩn dụ chuyển đổi cảm giác (kết hợp yếu tố siêu thực) và điệp ngữ trong đoạn thơ trên.//
+Lời giải:
+**Bài làm sai / chưa đủ độ sâu:** //"Đoạn thơ sử dụng điệp ngữ ‘tiếng ghi-ta’ lặp lại 4 lần và ẩn dụ chuyển đổi cảm giác. Tác dụng là giúp đoạn thơ hay hơn, sinh động hơn, có nhịp điệu và cho thấy tiếng đàn ghi-ta rất đẹp, nhiều màu sắc từ nâu, xanh đến màu đỏ của máu."//
+
+**Phân tích vì sao sai:** Thí sinh gọi đúng tên biện pháp nhưng hoàn toàn thất bại ở bước giải mã tầng nghĩa biểu tượng – siêu thực, biến những hình ảnh ám ảnh về bi kịch cái chết của người nghệ sĩ Lorca thành sự mô tả "nhiều màu sắc đẹp đẽ", làm lệch hẳn cảm xúc đau đớn, phẫn uất của nhà thơ Thanh Thảo.
+
+**Bài làm đúng chuẩn điểm:** //"Đoạn thơ kết hợp nhuần nhuyễn điệp ngữ ‘tiếng ghi-ta’ (lặp 4 lần đầu dòng) với nghệ thuật ẩn dụ chuyển đổi cảm giác mang đậm màu sắc siêu thực, chuyển hóa âm thanh vô hình của tiếng đàn thành màu sắc, hình khối và dòng máu hữu hình (‘nâu’, ‘lá xanh’, ‘tròn bọt nước vỡ tan’, ‘ròng ròng máu chảy’). Về nghệ thuật, điệp ngữ tạo nhịp điệu dồn dập như những tiếng nấc nghẹn ngào, còn sự kết hợp hình ảnh phi logic đời thường tạo sức ám ảnh thị giác – thính giác cực mạnh. Về nội dung, mỗi biến thể của ‘tiếng ghi-ta’ kết tinh một tầng số phận của Lorca: ‘nâu’ là sắc trầm của đất mẹ Tây Ban Nha và tình yêu; ‘lá xanh’ là khát vọng sống tươi trẻ; ‘tròn bọt nước vỡ tan’ gợi cái đẹp nghệ thuật trong trẻo nhưng bị bạo tàn đập vỡ dang dở; còn ‘ròng ròng máu chảy’ khắc họa nỗi đau thảm khốc khi người nghệ sĩ bị sát hại. Qua đó, Thanh Thảo bày tỏ niềm xót thương sâu thẳm và sự phẫn nộ trước tội ác hủy diệt cái đẹp."//
+
+**Phân tích vì sao đúng:** Gọi đúng biện pháp, tách bạch hiệu quả nghệ thuật (nhịp điệu, ám ảnh cảm giác) và giải mã sát từng hình ảnh tượng trưng – siêu thực gắn với cảm hứng chủ đạo của bài thơ.
+
+[BÀI HỌC]
+Nhãn: ĐỌC HIỂU 3.4
+Tiêu đề: Các bẫy thường gặp và câu hỏi luyện tập
+**Các bẫy thường gặp**
+
+- **Bẫy gọi sai tên thể thơ hiện đại và trung đại:** Nhiều thí sinh gặp bài thơ hiện đại 5 chữ lại ghi "thơ 5 tiếng" hoặc "ngũ ngôn" thay vì **"thơ 5 chữ"**, dẫn đến mất điểm câu nhận biết. Tương tự, một bài thơ hiện đại nhiều khổ 4 dòng 7 chữ (như //Tràng giang// của Huy Cận hay //Đây thôn Vĩ Dạ// của Hàn Mặc Tử) là **thơ bảy chữ**, không phải //thất ngôn bát cú// hay //thất ngôn tứ tuyệt//.
+- **Bẫy đánh đồng "bi tráng" với "bi lụy":** Gặp các chi tiết đau thương như //"mồ viễn xứ"//, //"áo bào thay chiếu"// (//Tây Tiến// – Quang Dũng) hay //"Quốc thù vị báo đầu tiên bạch"// (//Cảm hoài// – Đặng Dung), học sinh dễ chọn nhầm phương án "giọng điệu bi lụy, tuyệt vọng" trong đề QDA. //Cách gỡ:// //Bi tráng// là nhìn thẳng vào cái bi (mất mát, lỡ vận, hi sinh) nhưng nâng nó lên bằng tầm vóc hào hùng và lí tưởng cao cả (//"chẳng tiếc đời xanh"//, //"khúc độc hành"//).
+- **Bẫy nhầm lẫn nhân hóa hay cảnh mờ ảo với yếu tố siêu thực:** Không phải cứ thấy thiên nhiên có tâm trạng hay sương khói bảng lảng là kết luận "thơ siêu thực". Yếu tố siêu thực phải phá vỡ logic thực tại thông thường, tạo ra những lắp ghép kì lạ xuất phát từ vô thức, chiêm bao — như //"tiếng ghi-ta ròng ròng máu chảy"// (//Đàn ghi ta của Lor-ca// – Thanh Thảo) hay //"Anh cắn vỡ lời thơ"// (//Anh điên// – Hàn Mặc Tử).
+- **Bẫy bỏ qua bản phiên âm và dịch nghĩa khi đọc thơ chữ Hán:** Chỉ đọc bản dịch thơ dễ làm rơi các nhãn tự đắt giá của nguyên tác — ví dụ trong //Mộ// (Hồ Chí Minh), bản dịch thơ Nam Trân thêm chữ "tối" (//"Cô em xóm núi xay ngô tối"//), trong khi nguyên tác //"Sơn thôn thiếu nữ ma bao túc / Bao túc ma hoàn, lô dĩ hồng"// hoàn toàn không dùng chữ "tối", mà để nhãn tự //"hồng"// của lò than tự làm bừng sáng bức tranh chuyển dịch từ chiều sang đêm.
+
+Làm 5 câu dưới đây trước, xong mới mở đáp án từng câu để so.
+
+[VÍ DỤ]
+Nhãn: CÂU 1
+Tiêu đề: Chọn đáp án đúng
+**Mở bài //Tây Tiến// (Quang Dũng), SGK Ngữ văn 12 tập một, Bài 2, đọc bốn câu từ //"Dốc lên khúc khuỷu"// đến //"mưa xa khơi"//**
+
+Hiệu quả nghệ thuật nổi bật nhất của sự đối lập thanh điệu giữa ba câu thơ đầu và câu thơ thứ tư là gì?
+
+A. Tạo âm điệu êm ái, đều đặn xuyên suốt cả bốn dòng thơ.
+B. Chuyển đột ngột từ cảm giác gập ghềnh, căng thẳng, hiểm trở (nhiều thanh trắc, nhịp gấp) sang cảm giác nhẹ nhàng, thanh bình, mở rộng tầm mắt (toàn thanh bằng).
+C. Thể hiện nỗi sợ hãi, chùn bước của người lính trước thiên nhiên miền Tây.
+D. Nhấn mạnh vẻ đẹp cổ điển tuân thủ nghiêm ngặt luật bằng trắc Đường luật.
+Lời giải:
+**Đáp án: B.** Ba câu đầu phối nhiều thanh trắc (đặc biệt câu 1: //dốc, khúc, khuỷu, dốc, thẳm//), nhịp gãy khúc dựng lên vách núi hiểm trở; câu 4 cả bảy tiếng đều là thanh bằng, mở ra khoảng không thung lũng mờ mưa đầy thư thái.
+
+[VÍ DỤ]
+Nhãn: CÂU 2
+Tiêu đề: Chọn đáp án đúng
+**Mở bài //Tây Tiến// (Quang Dũng), SGK Ngữ văn 12 tập một, Bài 2, đọc bốn câu từ //"Dốc lên khúc khuỷu"// đến //"mưa xa khơi"//**
+
+Cụm từ //"súng ngửi trời"// sử dụng biện pháp tu từ nào và thể hiện vẻ đẹp gì của người lính Tây Tiến?
+
+A. Hoán dụ kết hợp nói giảm; thể hiện sự mệt mỏi kiệt sức trên đường hành quân.
+B. Nhân hóa kết hợp phóng đại; vừa khắc họa độ cao ngất trời của đỉnh đèo, vừa thể hiện tâm hồn tinh nghịch, lạc quan, ngang tàng của người lính.
+C. So sánh ngang bằng; miêu tả hình dáng vũ khí thô sơ của đoàn quân.
+D. Nói mỉa; châm biếm sự gian khổ phi lí của cuộc hành quân.
+Lời giải:
+**Đáp án: B.** Nhân hóa cây súng biết "ngửi" trời kết hợp phóng đại độ cao đỉnh núi chạm mây, thể hiện nét tài hoa, hóm hỉnh và khí thế làm chủ gian khổ của người lính Tây Tiến.
+
+[VÍ DỤ]
+Nhãn: CÂU 3
+Tiêu đề: Chọn đáp án đúng
+Trong bài thơ //Cảm hoài// (Đặng Dung), cặp câu luận //"Trí chúa hữu hoài phù địa trục, / Tẩy binh vô lộ vãn thiên hà"// (Dịch nghĩa: //Giúp chúa, những muốn xoay trục đất, / Rửa binh khí, tiếc không có lối kéo sông Ngân xuống//) thể hiện rõ nhất đặc điểm nào của phong cách cổ điển?
+
+A. Ngôn ngữ đời thường gần gũi với khẩu ngữ sinh hoạt hằng ngày.
+B. Hệ thống biểu tượng kì vĩ mang tầm vóc vũ trụ và điển cố sâu sắc để biểu đạt chí lớn phi thường của bậc tráng sĩ.
+C. Phá vỡ cấu trúc đối ngẫu và vần luật để thể hiện dòng vô thức hỗn độn.
+D. Miêu tả chi tiết hiện thực chiến trận theo bút pháp phóng sự khách quan.
+Lời giải:
+**Đáp án: B.** Hình tượng "phù địa trục" (nâng trục đất) và điển tích Đỗ Phủ "vãn thiên hà tẩy giáp binh" (kéo sông Ngân rửa binh khí) mang đậm tính quy phạm, cảm hứng cao cả, tầm vóc vũ trụ của phong cách cổ điển.
+
+[VÍ DỤ]
+Nhãn: CÂU 4
+Tiêu đề: Chọn đáp án đúng
+Dòng thơ nào sau đây thể hiện rõ nhất dấu ấn của **yếu tố siêu thực** trong thơ hiện đại?
+
+A. //"Vườn ai mướt quá xanh như ngọc / Lá trúc che ngang mặt chữ điền."// (Hàn Mặc Tử, //Đây thôn Vĩ Dạ//)
+B. //"Chim mỏi về rừng tìm chốn ngủ / Chòm mây trôi nhẹ giữa tầng không"// (Hồ Chí Minh, //Mộ// – bản dịch Nam Trân)
+C. //"tiếng ghi-ta ròng ròng / máu chảy"// (Thanh Thảo, //Đàn ghi ta của Lor-ca//)
+D. Hình ảnh ong bướm trong //"tuần tháng mật"// (Xuân Diệu, //Vội vàng//)
+Lời giải:
+**Đáp án: C.** Sự kết hợp kì lạ, vượt logic thực tế giữa âm thanh "tiếng ghi-ta" với "bọt nước vỡ tan" và "ròng ròng máu chảy" là biểu hiện điển hình của yếu tố tượng trưng – siêu thực. Các câu A, B, D chủ yếu là hình ảnh lãng mạn hoặc cổ điển có logic cảm giác gần gũi đời thực.
+
+[VÍ DỤ]
+Nhãn: CÂU 5
+Tiêu đề: Chọn đáp án đúng
+Nhận định nào sau đây phân biệt ĐÚNG giữa **biểu tượng** và **hình ảnh tả thực thông thường** trong thơ?
+
+A. Biểu tượng chỉ xuất hiện trong thơ trung đại, còn hình ảnh tả thực chỉ xuất hiện trong thơ hiện đại.
+B. Biểu tượng luôn mang tính ngụ ý, đa tầng nghĩa, có khả năng khái quát bản chất hiện tượng và quan niệm triết lí phổ quát, thậm chí "sống" ngoài phạm vi một văn bản.
+C. Biểu tượng nhất thiết phải là những hình ảnh phi lí, không có thật ngoài tự nhiên.
+D. Biểu tượng không chịu ảnh hưởng của yếu tố tâm lí hay văn hóa dân tộc.
+Lời giải:
+**Đáp án: B.** Trích đúng định nghĩa cốt lõi về biểu tượng trong //Tri thức ngữ văn// Bài 2 (KNTT). A sai vì biểu tượng có ở mọi thời kì; C sai vì nhiều biểu tượng bắt nguồn từ vật có thật (trăng, lửa, cây đàn); D sai vì biểu tượng chịu sự chi phối mạnh mẽ của tâm lí và văn hóa dân tộc.
+
+[CHƯƠNG]
+Nhãn: PHẦN 1 · ĐỌC HIỂU
+Tiêu đề: Bài 4. Đọc hiểu kịch (hài kịch, bi kịch và kịch triết lí hiện đại)
+
+
+[BÀI HỌC]
+Nhãn: ĐỌC HIỂU 4.1
+Tiêu đề: Kiến thức gốc và đặc trưng thể loại
+Kịch là loại hình văn học viết ra để trình diễn trên sân khấu, không có người kể chuyện đứng ra thuyết minh trực tiếp mà toàn bộ thế giới nghệ thuật hiện lên qua **xung đột**, **hành động kịch**, **lời thoại nhân vật** (đối thoại, độc thoại, bàng thoại) và **chỉ dẫn sân khấu** (những dòng in nghiêng trong ngoặc đơn mô tả bối cảnh, ánh sáng, âm thanh, cử chỉ, nét mặt).
+
+Trong chương trình Ngữ văn 12 KNTT, kịch hiện diện ở hai điểm sáng lớn: Bài 5 (//Tiếng cười của hài kịch// với //Nhân vật quan trọng// trích //Quan thanh tra// của Nikolai Gogol và //Giấu của// trích //Quẫn// của Lộng Chương) và Bài 9 (//Hồn Trương Ba, da hàng thịt// của Lưu Quang Vũ).
+
+Để đáp ứng cả ngữ liệu mở THPT lẫn phần kiến thức lớp 11 trong đề QDA (lớp 11 KNTT học **bi kịch** với //Vĩnh biệt Cửu Trùng Đài// trích //Vũ Như Tô// của Nguyễn Huy Tưởng), học sinh cần nắm vững đặc trưng **hài kịch** từ gốc rồi đối sánh với **bi kịch** và **kịch triết lí hiện đại**.
+
+Theo //Tri thức ngữ văn// Bài 5 (KNTT 12), **hài kịch** là thể loại kịch dùng tiếng cười để chế giễu những thói tật, hiện tượng đáng phê phán (vụ lợi, kệch cỡm, cực đoan, lạc hậu, ảo tưởng…) đi chệch chuẩn mực tốt đẹp của con người và cộng đồng.
+
+Tiếng cười hài kịch luôn bật lên từ **sự vênh lệch, không tương thích** giữa bản chất và biểu hiện (tay thư kí quèn rỗng tuếch nhưng đóng vai "quan lớn" thủ đô trong //Quan thanh tra//), giữa mục đích và phương tiện, giữa tham vọng cá nhân và năng lực thực tế.
+
+Sắc thái tiếng cười trải rộng từ bông đùa, hài hước đến châm biếm, mỉa mai, lật tẩy, đả kích, nhưng mục đích tối hậu luôn là phủ nhận "những thiếu sót không nên có" để khẳng định lối sống lành mạnh, lẽ phải và tiến bộ xã hội.
+
+Năm yếu tố kiến tạo hài kịch vận hành như một cỗ máy thống nhất. **Nhân vật hài kịch** tiêu biểu cho một thói tật đáng cười hoặc thường xuyên nhầm lẫn, ứng xử lệch lạc với hoàn cảnh; hiếm khi là kẻ cùng hung cực ác mà phổ biến là người mang khiếm khuyết cần phê phán, với tính cách nhất quán được tô đậm theo lối cường điệu (như thói khoác lác ảo tưởng của Khơ-lét-xta-cốp hay sự tham của, quẫn trí của vợ chồng ông Đại Cát).
+
+**Tình huống hài kịch** diễn ra trong sinh hoạt, thế sự đời thường với những toan tính hoặc hiểu lầm trớ trêu, dở khóc dở cười nhưng không bi đát và luôn có thể giải quyết. **Xung đột hài kịch** nảy sinh từ mâu thuẫn giữa tham vọng, mưu kế tầm thường, ảo tưởng bất chấp đạo đức với chuẩn mực và tiến bộ xã hội, luôn hướng tới kết cục cái xấu bị phủ nhận và cái tiến bộ được khẳng định.
+
+**Hành động và kết cấu hài kịch** có nét rất đặc thù: hành động chủ yếu là **hành động bên ngoài**, mọi toan tính, mưu mô bộc lộ hết ra lời và cử chỉ (không nhấn mạnh trăn trở nội tâm như bi kịch); kết cấu tổ chức nhất quán theo 5 chặng gồm //Mở đầu// (giới thiệu nhân vật và thói tật) → //Thắt nút// (đẩy vào tình huống khó xử/hiểu lầm) → //Triển khai// (mở rộng các bình diện đáng cười) → //Đỉnh điểm// (toan tính, ảo tưởng tưởng chừng thắng thế) → //Kết thúc// (sự sụp đổ bất ngờ của ảo tưởng, mang lại kết cục sáng tỏ, vui vẻ với người xem).
+
+Cuối cùng, **thủ pháp trào phúng và ngôn từ hài kịch** sử dụng dày đặc việc tạo tình huống hiểu lầm, phóng đại cử chỉ/thói tật, tạo tương phản gây cười cùng các biện pháp ngôn ngữ (cường điệu, lặp, nhại, chơi chữ, nói lỡ, nói không ra tiếng); đối thoại khi thì đối chọi "ăn miếng trả miếng" tố cáo lẫn nhau, khi thì **"ông nói gà, bà nói vịt"** (lệch kênh ý thức), khi thì bỏ lửng đột ngột gây bật cười.
+
+| Tiêu chí so sánh | Hài kịch (lớp 12) | Bi kịch (lớp 11) | Kịch chính luận – triết lí hiện đại (//Hồn Trương Ba, da hàng thịt//) |
+|---|---|---|---|
+| Bản chất xung đột | Tham vọng, mưu kế tầm thường, ảo tưởng >< chuẩn mực và tiến bộ xã hội | Khát vọng cao đẹp, lựa chọn tự do của nhân cách mạnh mẽ >< tình thế bi đát không thể đảo ngược hoặc trở ngại trong bản tính | Xung đột đa tầng bên trong và bên ngoài: Hồn thanh cao >< Xác dung tục; Khát vọng sống toàn vẹn là chính mình >< áp lực thỏa hiệp để tồn tại |
+| Nhân vật trung tâm | Tiêu biểu cho một thói tật đáng cười, tính cách nhất quán, cường điệu; bộc lộ hết ra hành động bên ngoài | Phẩm chất vượt trội, khát vọng lớn lao, trải qua giằng xé nội tâm dữ dội (như Vũ Như Tô) | Con người bình dị rơi vào nghịch cảnh phi lí, trải qua quá trình tự ý thức, đấu tranh nội tâm quyết liệt để bảo vệ phẩm giá |
+| Ngôn ngữ kịch | Gắn đời sống sinh hoạt, dùng chơi chữ, nói lỡ, phóng đại, lệch kênh để bật cười | Trang trọng, căng thẳng, chất chứa biện luận, thể hiện ý chí bất khuất | Giàu tính triết lí, đối thoại sắc bén đan xen độc thoại nội tâm dằn vặt và chất trào phúng nhẹ khi đả kích thói giả dối |
+| Kết cục và tác động thẩm mĩ | Sự sụp đổ của cái xấu, cái ảo tưởng; mang lại tiếng cười phủ nhận, cải tạo xã hội | Thường kết thúc bằng thảm cảnh hoặc cái chết nhưng tạo **hiệu ứng thanh lọc**, khẳng định sự bất tử của ý chí, khát vọng | Sự giải thoát nhân văn (Trương Ba chọn cái chết để được là mình toàn vẹn và để cu Tị được sống), đánh thức nhận thức về ý nghĩa sự sống |
+
+[BÀI HỌC]
+Nhãn: ĐỌC HIỂU 4.2
+Tiêu đề: Cách đọc từng bước, các dạng câu hỏi và cách trả lời
+1. **Đọc "bản đồ sân khấu" trước khi đọc lời thoại:** Không bỏ qua đoạn tóm tắt bối cảnh (nếu có), danh sách nhân vật và các **chỉ dẫn sân khấu** trong ngoặc đơn. Chỉ dẫn sân khấu trong //Giấu của// (trích //Quẫn// – Lộng Chương) (đêm tối đen, chỉ nghe tiếng đồng hồ, hai vợ chồng mặc quần áo ngủ, dáng //"lếch thếch"//, //"thiểu não"//) hay trong //Nhân vật quan trọng// (trích //Quan thanh tra// – Nikolai Gogol) (thị trưởng //"toàn thân run cầm cập"//, nói lắp bắp) đã tự phơi bày bản chất nhân vật trước cả khi họ cất lời.
+2. **Xác định tình huống kịch và xung đột trung tâm:** Tự hỏi: //Điều gì đang đẩy các nhân vật vào thế đối đầu hoặc thế kẹt? Hai lực lượng hay hai hệ giá trị nào đang va chạm với nhau?//
+3. **Đọc sâu từng cặp đối thoại và "lời ngầm" (hàm ngôn):** Quan sát cách nhân vật đáp trả nhau (ăn khớp hay lệch kênh? nịnh hót hay tố cáo? tự tin hay lắp bắp?) để lần ra hành động kịch và sự lộ tẩy bản chất.
+4. **Nhận diện thủ pháp kịch đặc thù:** Với hài kịch, chỉ ra điểm vênh lệch gây cười (hiểu lầm, phóng đại, nói lỡ, khoác lác tự bóc mẽ). Với bi kịch hoặc kịch triết lí, phân tích bước ngoặt nhận thức và quyết định lựa chọn tự do của nhân vật.
+5. **Đánh giá tư tưởng và khả năng tác động xã hội:** Chốt lại câu hỏi: //Vở kịch dùng tiếng cười hoặc nỗi đau bi kịch để cảnh tỉnh căn bệnh xã hội nào và khẳng định chuẩn mực sống nào cho người đọc hôm nay?//
+
+| Dạng câu hỏi thường gặp | Mức độ và Kỳ thi | Công thức / Cách trả lời chuẩn điểm |
+|---|---|---|
+| Xác định thể loại kịch, bối cảnh, nhân vật, chỉ dẫn sân khấu | Nhận biết (THPT Câu 1–2; QDA) | Gọi đúng tiểu loại (hài kịch / bi kịch / chính kịch); trích nguyên xác chỉ dẫn sân khấu hoặc câu thoại chứa thông tin bối cảnh. |
+| Xác định tình huống kịch và xung đột kịch | Thông hiểu (THPT Câu 3; QDA) | Nêu ngắn gọn sự kiện tạo tình huống + gọi tên chính xác hai mặt đối lập tạo nên xung đột (tránh chỉ kể lại hai nhân vật cãi nhau chuyện gì). |
+| Phân tích tác dụng của chỉ dẫn sân khấu / một lượt đối thoại / thủ pháp trào phúng | Thông hiểu (THPT Câu 3–4; QDA) | Nêu rõ chi tiết/thủ pháp → Chỉ ra nó phơi bày thói tật, tâm trạng hoặc sự vênh lệch gì của nhân vật → Nêu hiệu quả sân khấu (tạo tiếng cười, tăng kịch tính, hỗ trợ diễn xuất) và thái độ tác giả. |
+| Đánh giá thông điệp và khả năng tác động của vở kịch với đời sống hiện đại | Vận dụng (THPT Câu 5; QDA Cấp độ 3) | Khẳng định thói tật hoặc bi kịch trong vở kịch vẫn có sức cảnh tỉnh hôm nay → Phân tích biểu hiện trong đời sống hiện đại → Đề xuất thái độ sống đúng đắn. |
+
+[BÀI HỌC]
+Nhãn: ĐỌC HIỂU 4.3
+Tiêu đề: Ví dụ mẫu có phân tích vì sao đúng, vì sao sai
+Tự viết câu trả lời của mình ra giấy trước, rồi mở ra để so với bài sai và bài đúng.
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ MẪU
+Tiêu đề: So một bài làm sai với một bài làm đúng
+Xét một đoạn đối thoại trong //Nhân vật quan trọng// (trích //Quan thanh tra// – Nikolai Gogol), SGK Ngữ văn 12 tập một, Bài 5. Tóm ý: bà An-na An-đrê-ép-na hỏi có đúng Khơ-lét-xta-cốp viết cuốn //Iu-ri Mi-lốt-xláp-xki// không, hắn nhận ngay đó là sáng tác của mình. Cô con gái Ma-ri-a An-tô-nốp-na nói sách ghi rõ tên tác giả là Da-gốt-xkin, bà mẹ liền mắng con đến đây mà cũng cãi.
+
+**Câu hỏi (Thông hiểu):** //Phân tích thủ pháp gây cười và ý nghĩa châm biếm được thể hiện trong đoạn đối thoại trên.//
+Lời giải:
+**Bài làm sai / hời hợt:** //"Đoạn thoại gây cười vì Khơ-lét-xta-cốp nói dối nhận sách của người khác là của mình, làm cho mọi người thấy ông ta rất buồn cười và không trung thực."//
+
+**Phân tích vì sao sai:** Học sinh chỉ thấy một nửa đối tượng của tiếng cười (thói khoác lác của Khơ-lét-xta-cốp), hoàn toàn bỏ lỡ **tầng cười sâu cay thứ hai** đến từ phản ứng của bà vợ thị trưởng An-na An-đrê-ép-na: dù con gái đã chỉ rõ sự thật (tác giả là Da-gốt-xkin), bà vẫn mù quáng gạt đi để bênh vực lời nói dối của "quan lớn" hòng cầu thân làm sang.
+
+**Bài làm đúng chuẩn điểm:** //"Đoạn đối thoại vận dụng hiệu quả hai thủ pháp trào phúng cốt lõi là tạo sự vênh lệch giữa thực chất với vẻ ngoài và tổ chức đối thoại tự bóc trần lẫn nhau. Trước hết, Khơ-lét-xta-cốp hồn nhiên nhận vơ tác phẩm nổi tiếng của Da-gốt-xkin làm của mình, tự phơi bày bản chất dốt nát, háo danh nhưng thích khoác lác. Sắc sảo hơn, khi Ma-ri-a vô tình chỉ ra lỗ hổng rành rành ấy, bà An-na lại gắt gỏng gạt phắt sự thật để tiếp tục tâng bốc Khơ-lét-xta-cốp. Tiếng cười châm biếm vì thế không chỉ đánh vào một cá nhân bốc phét mà còn lật tẩy căn bệnh chung của cả giới trưởng giả, quan chức Nga hoàng: vì hám danh, hám lợi và muốn dựa hơi quyền lực, họ sẵn sàng mù quáng tin vào những điều phi lí nhất, thậm chí tiếp tay nuôi dưỡng cho sự giả dối lên ngôi."//
+
+**Phân tích vì sao đúng:** Nắm trúng cơ chế tương tác cộng hưởng của đối thoại hài kịch, mở rộng từ cá nhân sang bản chất xã hội đúng với mục đích đả kích của Gogol.
+
+[BÀI HỌC]
+Nhãn: ĐỌC HIỂU 4.4
+Tiêu đề: Các bẫy thường gặp và câu hỏi luyện tập
+**Các bẫy thường gặp**
+
+- **Bẫy bỏ qua chỉ dẫn sân khấu:** Trong đề trắc nghiệm QDA, câu hỏi về tâm trạng nhân vật hoặc không khí kịch thường đặt đáp án ngay trong dòng chữ in nghiêng (chỉ dẫn sân khấu). Bỏ qua phần trong ngoặc đơn là tự đánh mất bằng chứng trực tiếp.
+- **Bẫy thu hẹp xung đột kịch về mâu thuẫn vụn vặt:** Khi đọc //Hồn Trương Ba, da hàng thịt// (Lưu Quang Vũ), nếu chỉ nói xung đột là "Trương Ba cãi nhau với Xác hàng thịt và vợ con" thì quá nông; bản chất xung đột là bi kịch con người bị chia cắt giữa **tâm hồn thanh cao** và **thể xác thô lỗ**, giữa khát vọng **"được là tôi toàn vẹn"** với sự tồn tại vay mượn, tha hóa.
+- **Bẫy hiểu sai bản chất nhân vật hài kịch:** Nhiều thí sinh chọn nhầm phương án "nhân vật hài kịch luôn là kẻ độc ác tàn bạo bị trừng trị bằng cái chết". Thực tế, nhân vật hài kịch hiếm khi cùng hung cực ác mà phổ biến là người mang khiếm khuyết, thói tật đáng cười, và kết cục của hài kịch là sự sụp đổ của ảo tưởng chứ không phải thảm cảnh bi đát.
+- **Bẫy nhìn phiến diện kết thúc bi kịch và kịch triết lí:** Khi Vũ Như Tô chết theo Cửu Trùng Đài tan tành (//Vũ Như Tô// – Nguyễn Huy Tưởng) hay Trương Ba chọn cái chết để trả xác cho anh hàng thịt và nhường sự sống cho cu Tị (//Hồn Trương Ba, da hàng thịt// – Lưu Quang Vũ), học sinh dễ hiểu sai là "sự thất bại bi quan, buông xuôi". Trong bi kịch và kịch triết lí, cái chết thể xác ấy lại là **chiến thắng của tinh thần và phẩm giá**, tạo hiệu ứng thanh lọc nâng đỡ nhân cách người xem.
+
+Làm 5 câu dưới đây trước, xong mới mở đáp án từng câu để so.
+
+[VÍ DỤ]
+Nhãn: CÂU 1
+Tiêu đề: Chọn đáp án đúng
+Điểm khác biệt cơ bản giữa **hành động trong hài kịch** và **hành động trong bi kịch** là gì?
+
+A. Hài kịch chỉ có hành động bên trong (độc thoại nội tâm), còn bi kịch chỉ có hành động bên ngoài.
+B. Hài kịch chủ yếu tập trung vào hành động bên ngoài (mọi toan tính, mưu mô bộc lộ hết ra lời và cử chỉ để tô đậm nét đáng cười), ít nhấn mạnh trăn trở nội tâm sâu kín như bi kịch.
+C. Hài kịch không cần hành động kịch mà chỉ cần lời kể chuyện của tác giả.
+D. Cả hài kịch và bi kịch đều không sử dụng chỉ dẫn sân khấu.
+Lời giải:
+**Đáp án: B.** Theo //Tri thức ngữ văn// Bài 5 (KNTT), hành động hài kịch chủ yếu là hành động bên ngoài, mọi toan tính, mưu mô bộc lộ hết ra lời chứ không nhấn mạnh trăn trở nội tâm như bi kịch.
+
+[VÍ DỤ]
+Nhãn: CÂU 2
+Tiêu đề: Chọn đáp án đúng
+Đọc phần mở đầu đoạn trích //Giấu của// (trích //Quẫn// – Lộng Chương), SGK Ngữ văn 12 tập một, Bài 5: sân khấu tối đen, chỉ nghe tiếng đồng hồ tích tắc, tiếng bước chân thận trọng, tiếng cánh cửa "két" nhẹ. Rồi ông Đại Cát lo rằng để của trong két thì con gái biết hết, đến lúc khai vốn sẽ khai ra.
+
+Các dòng chữ miêu tả bóng tối, tiếng đồng hồ và tiếng cửa mở ở đầu đoạn trích thuộc thành phần nào của văn bản kịch và có tác dụng gì?
+
+A. Lời người kể chuyện toàn tri; giải thích nguyên nhân cuộc cải tạo công thương nghiệp.
+B. Lời bàng thoại; cho thấy ông Đại Cát đang nói chuyện trực tiếp với khán giả.
+C. Chỉ dẫn sân khấu; gợi không khí lén lút, căng thẳng, lố bịch cho hành động giấu giếm tài sản của hai vợ chồng ông Đại Cát.
+D. Lời độc thoại nội tâm; ca ngợi sự cẩn trọng, tiết kiệm của tầng lớp tư sản.
+Lời giải:
+**Đáp án: C.** Phần miêu tả bóng tối, tiếng đồng hồ, tiếng bước chân là chỉ dẫn sân khấu, tạo không gian ám ảnh, lén lút như kẻ trộm ngay trong nhà mình, làm nổi bật trạng thái "quẫn" đầy mỉa mai của hai nhân vật.
+
+[VÍ DỤ]
+Nhãn: CÂU 3
+Tiêu đề: Chọn đáp án đúng
+Trong đoạn trích //Hồn Trương Ba, da hàng thịt// (Lưu Quang Vũ), lời khẳng định của Hồn Trương Ba với Đế Thích rằng mình muốn //"được là tôi toàn vẹn"//, không chấp nhận bên trong một đằng, bên ngoài một nẻo, trực tiếp bác bỏ quan niệm sống nào của Đế Thích?
+
+A. Quan niệm sống phải biết hi sinh lợi ích cá nhân vì người khác.
+B. Quan niệm đơn giản, thực dụng cho rằng chỉ cần duy trì sự tồn tại sinh học là đủ, bất chấp phải sống vay mượn, thỏa hiệp và đánh mất bản thân.
+C. Quan niệm đề cao sự hài hòa giữa thể xác và tâm hồn con người.
+D. Quan niệm cho rằng cái chết có thể chấm dứt mọi bi kịch nhân sinh.
+Lời giải:
+**Đáp án: B.** Đế Thích cho rằng miễn được sống là tốt và ai trên đời cũng chẳng toàn vẹn, còn Trương Ba kiên quyết khẳng định sự sống chỉ có ý nghĩa khi được sống đúng là mình, không vay mượn, thỏa hiệp.
+
+[VÍ DỤ]
+Nhãn: CÂU 4
+Tiêu đề: Chọn đáp án đúng
+Đối thoại hài kịch được triển khai theo kiểu //"ông nói gà, bà nói vịt"// phản ánh hiện tượng nghệ thuật nào?
+
+A. Sự đồng điệu tuyệt đối về tư tưởng giữa các nhân vật.
+B. Sự lệch kênh về ý thức, hiểu lầm hoặc cố tình đánh trống lảng nhằm bật lên tiếng cười trào phúng.
+C. Hình thức tranh luận khoa học chặt chẽ để tìm ra chân lí.
+D. Biện pháp nói giảm nói tránh nhằm xoa dịu nỗi đau bi kịch.
+Lời giải:
+**Đáp án: B.** Theo //Tri thức ngữ văn// Bài 5 (KNTT), đối thoại "ông nói gà, bà nói vịt" thể hiện sự lệch kênh về ý thức, tạo ra tiếng cười trào phúng.
+
+[VÍ DỤ]
+Nhãn: CÂU 5
+Tiêu đề: Chọn đáp án đúng
+Nhận định nào sau đây nói ĐÚNG về kết thúc của thể loại **hài kịch** theo tri thức Ngữ văn 12 (KNTT)?
+
+A. Hài kịch thường kết thúc bằng cái chết bi thảm của nhân vật chính để khơi gợi nỗi thương cảm.
+B. Hài kịch phải kết thúc mở không giải quyết xung đột để người xem tự suy đoán.
+C. Hài kịch hướng tới sự sụp đổ của những toan tính, ảo tưởng đáng cười, khẳng định cái tốt đẹp, lẽ phải và mang lại kết cục sáng tỏ, vui vẻ đối với người đọc, người xem.
+D. Hài kịch luôn kết thúc bằng chiến thắng cuối cùng của nhân vật tham lam, giả dối để tố cáo xã hội.
+Lời giải:
+**Đáp án: C.** Hài kịch phủ nhận "những thiếu sót không nên có" để khẳng định lẽ phải và tiến bộ xã hội, nên kết thúc bằng sự sụp đổ của những toan tính, ảo tưởng đáng cười và tạo kết cục vui vẻ, có hậu với người đọc, người xem.
+
+[CHƯƠNG]
+Nhãn: PHẦN 1 · ĐỌC HIỂU
+Tiêu đề: Bài 5. Đọc hiểu tác phẩm kí (phóng sự, hồi kí, nhật kí và liên hệ tùy bút, tản văn)
+
+
+[BÀI HỌC]
+Nhãn: ĐỌC HIỂU 5.1
+Tiêu đề: Kiến thức gốc và đặc trưng thể loại
+**Kí** là tên gọi một nhóm các thể/tiểu loại tác phẩm văn xuôi **phi hư cấu**, có khả năng dung hợp linh hoạt các phương thức tự sự, miêu tả, biểu cảm, nghị luận, thông tin… nhằm tái hiện những trạng thái đời sống đang được xã hội quan tâm và bộc lộ trực tiếp cảm nghĩ của tác giả.
+
+Nếu tiểu thuyết và truyện ngắn sống bằng hư cấu nghệ thuật thì "xương sống" của kí là **tính phi hư cấu (tính xác thực)**: nguyên tắc gọi thẳng tên và miêu tả chính xác những con người, sự kiện, thời gian, địa điểm có thực, có thể kiểm chứng được trong đời sống khách quan (thường gọi là các "thành phần xác định").
+
+Tuy nhiên, học từ gốc cần hiểu rằng kí văn học **không phải là biên bản hành chính khô khan**. Trên nền tảng tư liệu xác thực, người viết kí vẫn vận dụng các thủ pháp nghệ thuật (trần thuật, miêu tả sinh động, đối thoại, biện pháp tu từ, chọn lọc – sắp xếp chi tiết, thậm chí hư cấu ở một mức độ nhất định trong phóng sự) và in đậm dấu ấn chủ quan, phong cách cá nhân để tác phẩm vừa giàu giá trị thông tin vừa mang giá trị thẩm mĩ và tư tưởng.
+
+Trong Bài 7 SGK //Ngữ văn 12 – Kết nối tri thức với cuộc sống// (//Sự thật trong tác phẩm kí//), hai thể loại trọng tâm là **phóng sự** và **hồi kí**. Bên cạnh đó, Chương trình GDPT 2018 lớp 12 còn quy định đọc hiểu **nhật kí**, và lớp 11 KNTT đã trang bị **tùy bút, tản văn**. Để không bao giờ nhầm lẫn khi gặp ngữ liệu ngoài SGK hay câu hỏi phân loại trong đề QDA, học sinh cần nắm chắc bảng đối sánh 5 tiểu loại kí sau.
+
+| Tiểu loại kí | Đối tượng và thời điểm ghi chép | Đặc trưng cốt lõi và điểm nhìn | Giá trị nổi bật và Ví dụ tiêu biểu |
+|---|---|---|---|
+| Phóng sự (lớp 12) | Sự việc, hiện tượng đặc biệt, có **tính thời sự** đang diễn ra trong đời sống đương thời | Gắn với báo chí hiện đại; dùng nghiệp vụ điều tra, phỏng vấn, ghi chép tại chỗ; **tính chiến đấu cao** (dùng sự thật phản bác sai lệch); có thể dùng thủ pháp hư cấu ở mức độ nhất định để tăng sức hấp dẫn | Cung cấp cái nhìn chân thực, phê phán hủ tục/bất công, định hướng nhận thức xã hội (//Nghệ thuật băm thịt gà// trích //Việc làng// – Ngô Tất Tố) |
+| Hồi kí (lớp 12) | Sự kiện, biến cố đã xảy ra trong **quá khứ** mà tác giả là nhân vật trung tâm hoặc người trực tiếp tham dự, chứng kiến | Kể từ **ngôi thứ nhất**, có **độ lùi thời gian** nên mang đậm tính chủ quan theo quy luật vận động của trí nhớ; tác giả viết với tư cách "chứng nhân" | Giá trị tư liệu lịch sử – văn hóa cao, đồng thời soi tỏ trải nghiệm và thế giới tinh thần người viết (//Bước vào đời// – Đào Duy Anh; //Vĩ tuyến 17// – Xuân Phượng) |
+| Nhật kí (CT 2018 lớp 12) | Sự việc, cảm nghĩ cá nhân **"vừa mới xảy ra"** hằng ngày, gắn mốc ngày tháng cụ thể | Tự thuật ngôi thứ nhất mang tính tức thời, riêng tư, giữ gần như nguyên vẹn cảm xúc tại thời điểm viết (không có độ lùi dài như hồi kí) | Lưu giữ trung thực nhịp sống, tâm trạng và lí tưởng con người trong hoàn cảnh thực (//Nhật kí Đặng Thùy Trâm//) |
+| Tùy bút (lớp 11) | Con người, cảnh vật, trải nghiệm đời sống gợi cảm hứng trực tiếp | Tính tự do cao, bố cục phóng khoáng, nghiêng hẳn về **tính trữ tình** với điểm tựa là cái tôi tác giả; kể/tả chủ yếu làm cái cớ để suy tưởng, bộc lộ cảm xúc | Phô diễn cá tính sáng tạo, vẻ đẹp ngôn từ và rung cảm thẩm mĩ độc đáo (//Người lái đò Sông Đà// – Nguyễn Tuân) |
+| Tản văn (lớp 11) | Những lát cắt, đối tượng đa dạng, tinh tế của đời sống thường ngày | Kết hợp đồng thời tự sự và trữ tình (có thể xen nghị luận, miêu tả); cái tôi hiện diện rõ nhưng suy tưởng được **tiết chế** hơn tùy bút | Ghi lại quan sát tinh tế, dung dị mà thấm thía triết lí đời thường |
+
+Đi liền với bài kí lớp 12 (KNTT) là kiến thức tiếng Việt về **ngôn ngữ trang trọng** (chuẩn mực, khách quan, lịch sự, tránh tiếng lóng) và **ngôn ngữ thân mật** (gần gũi, đời thường, có thể dùng từ địa phương, biệt ngữ, khẩu ngữ, câu rút gọn). Trong phóng sự hay hồi kí, tác giả thường đan cài khéo léo hai lớp ngôn ngữ này để vừa bảo đảm tính xác thực vừa giữ trọn hơi thở đời sống — như lời thoại dân dã của thằng Mới, ông đàn anh trong //Nghệ thuật băm thịt gà// đặt cạnh lời trần thuật sắc sảo của Ngô Tất Tố.
+
+[BÀI HỌC]
+Nhãn: ĐỌC HIỂU 5.2
+Tiêu đề: Cách đọc từng bước, các dạng câu hỏi và cách trả lời
+1. **Định vị tiểu loại kí qua dấu hiệu hình thức và thời điểm viết:** Ghi ngày tháng cụ thể từng mục, kể chuyện "vừa xảy ra" → Nhật kí. Có độ lùi thời gian (//"Đến buổi xế chiều của cuộc đời…"//, hồi tưởng năm 1925 hoặc năm 1967) → Hồi kí. Có không khí điều tra, ghi chép tại chỗ, tố cáo hiện tượng thời sự xã hội → Phóng sự. Bố cục tự do, cái tôi liên tưởng phóng túng, đậm chất trữ tình → Tùy bút.
+2. **Kiểm kê các "thành phần xác định" tạo nên tính phi hư cấu:** Gạch chân mọi mốc thời gian cụ thể (//"Một ngày tháng Năm năm 1967"// trong //Vĩ tuyến 17//; //"năm 1925"//, tỉnh lị Quảng Bình trong //Bước vào đời//), địa danh thật (Hà Tĩnh, đèo Đá Đẽo, Vĩnh Linh), con người có thật (Phan Bội Châu, Phan Châu Trinh; ông bà đạo diễn Ivens, quay phim Đào Lê Bình), số liệu cụ thể (23 cỗ, 92 miếng thịt gà trong //Nghệ thuật băm thịt gà//).
+3. **Quan sát vị trí và thái độ của người viết (cái tôi nhân chứng):** Xác định tác giả đứng ở vai trò người trực tiếp tham dự hay người quan sát tại chỗ; nhận diện giọng điệu chủ đạo (hài hước châm biếm như Ngô Tất Tố; trang trọng, xúc động, hồi tưởng như Đào Duy Anh; gấp gáp, giàu cảm xúc tuyến lửa như Xuân Phượng).
+4. **Phân tích các thủ pháp nghệ thuật (yếu tố văn học) nâng tầm tư liệu:** Chú ý cách phối hợp tự sự – miêu tả – đối thoại và các phép tu từ (như Ngô Tất Tố so sánh tiếng dao băm thịt gà //"nhịp nhàng như tiếng mõ của phường chèo"//, miếng thịt //"giống như tập cánh con bươm bướm. Nếu để trước môi mà thổi, có thể bay được mười thước"//).
+5. **Khái quát bức tranh hiện thực lịch sử – xã hội và thông điệp nhân sinh:** Từ sự việc thật cụ thể, rút ra vấn đề xã hội mang ý nghĩa khái quát và bài học đối với người đọc hôm nay.
+
+| Dạng câu hỏi thường gặp | Mức độ và Kỳ thi | Công thức / Cách trả lời chuẩn điểm |
+|---|---|---|
+| Xác định tiểu loại kí và dấu hiệu nhận biết | Nhận biết (THPT Câu 1–2; QDA) | Gọi chính xác tên tiểu loại (phóng sự / hồi kí / nhật kí / tùy bút / tản văn) + dẫn tối thiểu 2 dấu hiệu trực tiếp từ văn bản (tính phi hư cấu, mốc thời gian, ngôi kể, mục đích ghi chép). |
+| Chỉ ra các yếu tố biểu hiện tính phi hư cấu trong đoạn trích | Nhận biết – Thông hiểu (THPT Câu 2–3; QDA) | Phân nhóm và trích dẫn ngắn gọn 3–4 loại chi tiết xác thực: (1) Thời gian cụ thể; (2) Địa điểm có thực; (3) Con người/nhân vật có thật; (4) Sự kiện, số liệu kiểm chứng được. |
+| Phân tích tác dụng của sự kết hợp giữa yếu tố phi hư cấu và thủ pháp nghệ thuật (miêu tả, trần thuật, tu từ…) | Thông hiểu (THPT Câu 3–4; QDA) | Nêu rõ 2 vế song hành: (1) Yếu tố phi hư cấu tạo độ xác thực, tin cậy, giá trị tư liệu lịch sử – xã hội; (2) Thủ pháp nghệ thuật giúp sự việc sống động, gợi cảm, in đậm phong cách và thái độ đánh giá của tác giả. |
+| Phân tích thái độ, quan điểm của cái tôi tác giả / Liên hệ ý nghĩa thực tiễn | Vận dụng (THPT Câu 4–5; QDA Cấp độ 3) | Chỉ ra tình cảm, lập trường của tác giả qua giọng điệu và cách chọn chi tiết → Mở rộng giá trị thức tỉnh của bài học quá khứ/hiện thực đối với xã hội và thế hệ trẻ hiện nay. |
+
+[BÀI HỌC]
+Nhãn: ĐỌC HIỂU 5.3
+Tiêu đề: Ví dụ mẫu có phân tích vì sao đúng, vì sao sai
+Tự viết câu trả lời của mình ra giấy trước, rồi mở ra để so với bài sai và bài đúng.
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ MẪU
+Tiêu đề: So một bài làm sai với một bài làm đúng
+Xét đoạn trích //Nghệ thuật băm thịt gà// (trích phóng sự //Việc làng// – Ngô Tất Tố): //"Tiếng dao công cốc đụng vào mặt thớt, nhịp nhàng như tiếng mõ của phường chèo, không lúc nào mau, cũng không có lúc nào thưa. Mỗi tiếng cốc là một miếng thịt gà băng ra. […] Không giập, không nát, không bong da, nó giống như tập cánh con bươm bướm. Nếu để trước môi mà thổi, có thể bay được mười thước."//
+
+**Câu hỏi (Thông hiểu):** //Nhận xét về thái độ và giọng điệu của tác giả Ngô Tất Tố qua nhan đề "Nghệ thuật băm thịt gà" và cách miêu tả tài nghệ của anh mõ làng trong đoạn trích trên.//
+Lời giải:
+**Bài làm sai / hiểu lệch bản chất:** //"Qua nhan đề và cách miêu tả cực kì tỉ mỉ, sống động, Ngô Tất Tố bày tỏ niềm ngưỡng mộ, thán phục chân thành trước tài năng khéo léo như một nghệ sĩ thực thụ của anh Mới, qua đó ca ngợi vẻ đẹp văn hóa ẩm thực và sự khéo tay của người nông dân Việt Nam xưa."//
+
+**Phân tích vì sao sai:** Học sinh rơi đúng vào bẫy đọc mặt chữ, bị đánh lừa bởi vẻ ngoài "thán phục" của người viết. Đặt trong toàn bộ ngữ cảnh phóng sự //Việc làng// (một con gà chia cho hơn hai chục cỗ, băm thành chín mươi hai miếng mỏng như cánh bướm để phục vụ lệ "chứa hàng xóm"), tài nghệ ấy không phải tinh hoa ẩm thực mà là sản phẩm quái dị của một **hủ tục làng xã nhiêu khê, tham lam, đày đọa dân nghèo**.
+
+**Bài làm đúng chuẩn điểm:** //"Nhan đề ‘Nghệ thuật băm thịt gà’ và cách miêu tả trầm trồ tài nghệ của thằng Mới thể hiện giọng điệu **hài hước, mỉa mai, châm biếm sâu cay** (kết hợp lối nói mỉa khen bề ngoài để chê bên trong) đặc trưng của bút pháp phóng sự Ngô Tất Tố. Tác giả cố ý nâng công việc chia cỗ bần tiện thành một thứ ‘nghệ thuật’ và ví miếng thịt gà mỏng dính như ‘tập cánh con bươm bướm’, thổi bay được mười thước. Đằng sau vẻ khách quan, thán phục ấy là thái độ phê phán quyết liệt hủ tục ‘chứa hàng xóm’ lạc hậu, phiền nhiễu ở nông thôn Việt Nam trước Cách mạng: phải lặp đi lặp lại lệ chia phần khắc nghiệt biết bao lần thì người mõ làng mới luyện được đôi tay điêu luyện đến phi lí như thế. Đồng thời, đằng sau tiếng cười châm biếm còn phảng phất nỗi xót xa cho những người dân quê bị trói chặt trong gánh nặng việc làng."//
+
+**Phân tích vì sao đúng:** Đọc thấu hai lớp nghĩa (hiển ngôn tả tài nghệ – hàm ngôn tố cáo hủ tục), gắn chặt thủ pháp miêu tả với đặc trưng tính chiến đấu của thể loại phóng sự.
+
+[BÀI HỌC]
+Nhãn: ĐỌC HIỂU 5.4
+Tiêu đề: Các bẫy thường gặp và câu hỏi luyện tập
+**Các bẫy thường gặp**
+
+- **Bẫy đồng nhất "phi hư cấu" với "khô khan, tuyệt đối không có yếu tố hư cấu":** Trong đề trắc nghiệm QDA, phương án nhiễu thường khẳng định //"Phóng sự tuyệt đối không được dùng biện pháp tu từ hay thủ pháp hư cấu ở bất kì mức độ nào"//. Điều này sai vì theo //Tri thức ngữ văn// Bài 7 (KNTT 12), ngoài tư liệu xác thực, phóng sự vẫn có thể sử dụng thủ pháp nghệ thuật, biện pháp tu từ và hư cấu ở một mức độ nhất định nhằm tăng sức hấp dẫn thẩm mĩ.
+- **Bẫy nhầm lẫn giữa Hồi kí và Nhật kí:** Cả hai đều phi hư cấu và kể ở ngôi thứ nhất, nhưng **nhật kí** viết ngay khi sự việc vừa xảy ra, còn **hồi kí** viết sau một độ lùi thời gian dài (như Đào Duy Anh viết //Nhớ nghĩ chiều hôm// ở tuổi xế chiều nhớ lại năm 1925), chịu sự chi phối của quy luật chọn lọc trí nhớ và cái nhìn chiêm nghiệm của người từng trải.
+- **Bẫy nhầm lẫn giữa Kí với Truyện ngắn kể ngôi thứ nhất:** Truyện ngắn ngôi thứ nhất kể về nhân vật "tôi" hư cấu; còn trong kí, "tôi" chính là tác giả ngoài đời thực, gắn với các "thành phần xác định" kiểm chứng được trong lịch sử – xã hội.
+- **Bẫy đánh giá sai ngôn ngữ thân mật trong tác phẩm kí:** Lời thoại dân dã, khẩu ngữ hoặc từ địa phương trong phóng sự, hồi kí không phải "lỗi dùng từ thiếu chuẩn mực", mà là phương tiện tái hiện chân thực môi trường sống và bản sắc nhân vật.
+
+Làm 5 câu dưới đây trước, xong mới mở đáp án từng câu để so.
+
+[VÍ DỤ]
+Nhãn: CÂU 1
+Tiêu đề: Chọn đáp án đúng
+Yêu cầu cốt lõi hàng đầu giúp phân biệt nhóm thể loại kí với tiểu thuyết và truyện ngắn là gì?
+
+A. Luôn viết bằng văn vần để dễ truyền miệng.
+B. Đề cao tính phi hư cấu, tôn trọng tính xác thực của con người, sự kiện, thời gian, địa điểm có thực trong đời sống.
+C. Chỉ sử dụng ngôn ngữ khoa học khách quan, không bộc lộ cảm xúc tác giả.
+D. Nhất thiết phải có cốt truyện li kì với nhiều yếu tố kì ảo, siêu nhiên.
+Lời giải:
+**Đáp án: B.** Đặc trưng nền tảng của loại hình kí là tính phi hư cấu, bảo đảm tính xác thực về người thật, việc thật.
+
+[VÍ DỤ]
+Nhãn: CÂU 2
+Tiêu đề: Chọn đáp án đúng
+**Đọc đoạn trích sau trong //Vĩ tuyến 17// (trích hồi kí //Gánh gánh… gồng gồng…// – Xuân Phượng)**
+
+//(SGK Ngữ văn 12 tập hai, Bài 7. Dưới đây là phần tóm ý.)// Một ngày tháng Năm năm 1967, "tôi" (tác giả Xuân Phượng) đang ngủ mê mệt thì tiếng nổ làm bừng tỉnh. Quay phim Đào Lê Bình hét lên báo có bom bi. Ông I-ven gọi "tôi" hãy bình tĩnh, săn sóc gấp cho Bình đang bị thương. Rồi viên bi tròn còn nóng máu người rơi xuống lòng bàn tay "tôi".
+
+Những chi tiết nào trong đoạn trích thể hiện trực tiếp **tính phi hư cấu** của thể loại hồi kí?
+
+A. Cảm giác mệt nhoài và tiếng hét hoảng hốt chung chung không rõ thời điểm.
+B. Mốc thời gian cụ thể ("tháng Năm năm 1967"), nhân vật có thật (quay phim Đào Lê Bình, ông Ivens, tác giả Xuân Phượng) và trải nghiệm cấp cứu trực tiếp giữa trận bom bi.
+C. Những hình ảnh so sánh phóng đại mang tính huyền thoại, siêu thực.
+D. Lời bình luận triết học về lịch sử chiến tranh thế giới.
+Lời giải:
+**Đáp án: B.** Các "thành phần xác định" kiểm chứng được (mốc thời gian tháng 5/1967, tên nhân vật có thật, sự kiện chiến trường có thật) là biểu hiện cốt lõi của tính phi hư cấu.
+
+[VÍ DỤ]
+Nhãn: CÂU 3
+Tiêu đề: Chọn đáp án đúng
+**Đọc đoạn trích sau trong //Vĩ tuyến 17// (trích hồi kí //Gánh gánh… gồng gồng…// – Xuân Phượng)**
+
+//(SGK Ngữ văn 12 tập hai, Bài 7. Dưới đây là phần tóm ý.)// Một ngày tháng Năm năm 1967, "tôi" (tác giả Xuân Phượng) đang ngủ mê mệt thì tiếng nổ làm bừng tỉnh. Quay phim Đào Lê Bình hét lên báo có bom bi. Ông I-ven gọi "tôi" hãy bình tĩnh, săn sóc gấp cho Bình đang bị thương. Rồi viên bi tròn còn nóng máu người rơi xuống lòng bàn tay "tôi".
+
+Việc sử dụng người kể chuyện ngôi thứ nhất (xưng "tôi") trong đoạn trích trên mang lại hiệu quả nghệ thuật chủ yếu nào?
+
+A. Tạo cảm giác xa cách, lạnh lùng như một báo cáo kỹ thuật.
+B. Tăng độ tin cậy của nhân chứng trực tiếp, đồng thời truyền tải sinh động sự căng thẳng sinh tử và bản lĩnh bình tĩnh, dũng cảm của con người nơi tuyến lửa.
+C. Giúp tác giả dễ dàng bịa đặt thêm nhiều tình tiết không có thật.
+D. Che giấu hoàn toàn cảm xúc và trải nghiệm cá nhân của người viết.
+Lời giải:
+**Đáp án: B.** Trong hồi kí, tác giả là người kể ngôi thứ nhất với tư cách nhân chứng trực tiếp trải nghiệm, giúp câu chuyện vừa có giá trị tư liệu chân thực vừa lay động cảm xúc.
+
+[VÍ DỤ]
+Nhãn: CÂU 4
+Tiêu đề: Chọn đáp án đúng
+Đặc điểm nào sau đây giúp phân biệt rõ nhất **phóng sự** với **hồi kí**?
+
+A. Phóng sự luôn kể ở ngôi thứ ba, còn hồi kí luôn kể ở ngôi thứ nhất.
+B. Phóng sự tập trung ghi chép sự việc có tính thời sự đương thời bằng nghiệp vụ báo chí (điều tra, phỏng vấn, ghi chép tại chỗ) với tính chiến đấu cao; hồi kí kể lại sự kiện quá khứ qua lăng kính trí nhớ của người chứng kiến.
+C. Phóng sự hoàn toàn hư cấu, còn hồi kí hoàn toàn phi hư cấu.
+D. Phóng sự chỉ xuất hiện trong văn học trung đại, còn hồi kí chỉ xuất hiện trong văn học hiện đại.
+Lời giải:
+**Đáp án: B.** Phân biệt chuẩn xác theo //Tri thức ngữ văn// Bài 7 (KNTT 12): phóng sự gắn với báo chí, tính thời sự, nghiệp vụ điều tra/ghi chép tại chỗ; hồi kí gắn với sự kiện quá khứ và quy luật trí nhớ chủ quan.
+
+[VÍ DỤ]
+Nhãn: CÂU 5
+Tiêu đề: Chọn đáp án đúng
+Nhận định nào sau đây mô tả ĐÚNG về **tùy bút** (liên hệ kiến thức lớp 11 KNTT)?
+
+A. Tiểu loại kí có tính tự do cao, bố cục linh hoạt, nghiêng hẳn về tính trữ tình với điểm tựa là cái tôi tác giả; kể và tả chủ yếu làm cái cớ để giãi bày cảm xúc, suy tưởng.
+B. Tiểu loại kí bắt buộc ghi theo ngày tháng năm, phản ánh sự việc vừa mới diễn ra hằng ngày.
+C. Tiểu loại kí thuần túy cung cấp số liệu thống kê khoa học và sơ đồ kỹ thuật.
+D. Tiểu loại kí có cốt truyện chặt chẽ như tiểu thuyết cổ điển và không để lộ cái tôi người viết.
+Lời giải:
+**Đáp án: A.** Đúng theo //Tri thức ngữ văn// lớp 11 KNTT về tùy bút. Phương án B là đặc điểm của nhật kí; C là văn bản thông tin; D trái ngược hoàn toàn bản chất tùy bút.
+
+[CHƯƠNG]
+Nhãn: PHẦN 1 · ĐỌC HIỂU
+Tiêu đề: Bài 6. Đọc hiểu văn bản nghị luận
+
+
+[BÀI HỌC]
+Nhãn: ĐỌC HIỂU 6.1
+Tiêu đề: Kiến thức gốc và đặc trưng thể loại
+Văn bản nghị luận (gồm nghị luận xã hội, nghị luận văn học và văn chính luận) là loại văn bản sử dụng lí lẽ và bằng chứng để bàn luận, đánh giá và thuyết phục người đọc về một quan điểm, lập trường nhất định. Theo //Tri thức ngữ văn// Bài 3 và Bài 6 (KNTT 12) cùng Bài 3 (KNTT 11), giá trị của một văn bản nghị luận được quyết định bởi **ý nghĩa của vấn đề đặt ra (luận đề)** và **nghệ thuật lập luận** (cách tổ chức luận điểm, lí lẽ, bằng chứng và sử dụng ngôn từ thuyết phục).
+
+Học từ gốc văn bản nghị luận nghĩa là nhìn xuyên qua lớp câu chữ để thấy ngay **bộ khung kiến trúc bốn tầng** liên hoàn.
+
+Tầng bao trùm nhất là **luận đề** — vấn đề trung tâm định hướng việc triển khai toàn văn bản (thường hé lộ ngay ở nhan đề hoặc đoạn mở đầu, như //Nhìn về vốn văn hóa dân tộc// bàn về ưu điểm, hạn chế và con đường hình thành bản sắc văn hóa Việt Nam; //CODE VÀ CÁT// trong đề TN THPT 2026 bàn về sức mạnh của công nghệ trong việc giải phóng, nhân bản, lan truyền tri thức và định hình vận mệnh các quốc gia).
+
+Tầng thứ hai là **luận điểm** — những ý kiến lớn triển khai từng khía cạnh của luận đề, thường kết tinh ở câu chủ đề mỗi đoạn hoặc mục (như luận điểm //"Nên thơ không nói bằng ý niệm thuần túy"// trong //Mấy ý nghĩ về thơ// của Nguyễn Đình Thi).
+
+Nâng đỡ trực tiếp cho mỗi luận điểm là **lí lẽ** (lập luận, phân tích, diễn giải có cơ sở logic của người viết) và **bằng chứng** (sự kiện, số liệu, câu chuyện thực tế, trích dẫn khoa học, lịch sử hoặc văn học đáng tin cậy — như Phan Đình Diệu dẫn lời nhà khoa học H. Poincaré trong //Năng lực sáng tạo//: //"trong sáng tạo khoa học, ý tưởng chỉ là những ánh chớp, nhưng ánh chớp đó là tất cả"//).
+
+Để vận hành bộ khung lập luận ấy, người viết phối hợp linh hoạt **sáu thao tác lập luận chuẩn** (Bài 3 KNTT 12). Hiểu rõ ranh giới từng thao tác giúp học sinh không bị sập bẫy trắc nghiệm QDA.
+
+| Thao tác lập luận | Mục đích cốt lõi | Dấu hiệu nhận diện trong văn bản |
+|---|---|---|
+| Giải thích | Cắt nghĩa chi tiết, tỉ mỉ khái niệm, đối tượng để người đọc hiểu rõ vấn đề | Các cấu trúc định nghĩa: //là, có nghĩa là, được hiểu là, thực chất là…// |
+| Phân tích | Chia tách đối tượng thành nhiều bộ phận, phương diện để thấy rõ các yếu tố và mối quan hệ giữa chúng | Chia mặt/khía cạnh (//về chính trị…, về kinh tế…//; //xét về tôn giáo, nghệ thuật, ứng xử…//) |
+| Chứng minh | Dùng lí lẽ và bằng chứng cụ thể, đáng tin cậy để khẳng định ý kiến nêu ra là có cơ sở | Dẫn chứng thực tế, lịch sử, số liệu, trích dẫn tác phẩm/danh ngôn (//ví dụ, bằng chứng là, thực tế cho thấy…//) |
+| Bình luận | Đánh giá đúng – sai, hay – dở, tốt – xấu, tích cực – tiêu cực nhằm bộc lộ rõ chủ kiến người viết | Từ ngữ đánh giá, nhận định giá trị, tầm quan trọng, ý nghĩa mở rộng |
+| Bác bỏ | Chỉ ra sự sai lầm, phiến diện, thiếu chính xác của một quan điểm để củng cố chân lí | Cấu trúc đối thoại phủ định (//Có người nghĩ rằng… Nhưng đâu phải như vậy…//; //Thế mà…//) |
+| So sánh | Đặt hai hay nhiều đối tượng cạnh nhau để làm rõ điểm giống và khác, tôn bật nét đặc thù của đối tượng bàn luận | Từ ngữ đối chiếu (//khác với, trong khi đó, còn… thì…, hơn, giống như…//) |
+
+Bên cạnh 6 thao tác trên, văn bản nghị luận còn dùng **bốn yếu tố bổ trợ** (Bài 3 KNTT 11): //thuyết minh// (giải thích, cung cấp thông tin nền xác thực), //miêu tả// (tái hiện sinh động đối tượng liên quan), //tự sự// (kể câu chuyện làm bằng chứng cho luận điểm) và //biểu cảm// (bộc lộ tình cảm để tăng sức lôi cuốn, lay động).
+
+Đặc biệt, theo //Tri thức ngữ văn// Bài 6 (KNTT 12), **tính khẳng định và tính phủ định** luôn song hành trong văn bản nghị luận: tính khẳng định thuyết phục người đọc tin vào điều đúng đắn, tính phủ định phản bác điều sai trái, và cả hai được tăng cường trên bốn cấp độ gồm từ ngữ, cú pháp, phép tu từ và tổ chức lập luận.
+
+Đỉnh cao mẫu mực của nghệ thuật này là //Tuyên ngôn Độc lập// (Hồ Chí Minh): phủ định hoàn toàn luận điệu "khai hóa", "bảo hộ" của thực dân Pháp bằng chuỗi điệp //"Chúng…"// tố cáo tội ác đanh thép, rồi khẳng định chủ quyền dân tộc bằng lời tuyên bố bất hủ: //"Nước Việt Nam có quyền hưởng tự do và độc lập, và sự thật đã thành một nước tự do, độc lập."//
+
+[BÀI HỌC]
+Nhãn: ĐỌC HIỂU 6.2
+Tiêu đề: Cách đọc từng bước, các dạng câu hỏi và cách trả lời
+1. **Chốt luận đề từ nhan đề và đoạn mở – kết:** Đọc nhan đề, câu mở đầu và đoạn kết để gọi thành tên ngắn gọn vấn đề trung tâm mà tác giả đang bàn luận.
+2. **Vẽ "xương sống" luận điểm theo từng đoạn:** Đọc câu đầu và câu cuối mỗi đoạn để tìm câu chủ đề. Đánh số (1), (2), (3)… bên lề để nhìn rõ trình tự triển khai (từ thực trạng đến giải pháp, từ bác bỏ quan niệm cũ đến xác lập quan niệm mới, hay đối chiếu hai mặt tích cực – hạn chế).
+3. **Tách đôi lí lẽ và bằng chứng trong từng luận điểm:** Phân biệt rõ đâu là câu lập luận của tác giả (lí lẽ) và đâu là sự kiện, tên riêng, số liệu, câu trích cụ thể (bằng chứng); kiểm tra mức độ phù hợp và độ tin cậy của bằng chứng.
+4. **Nhận diện thao tác lập luận, yếu tố bổ trợ và thái độ tác giả:** Quan sát từ ngữ chỉ thái độ và biện pháp tăng tính khẳng định/phủ định để gọi tên giọng điệu (khoa học khách quan, khiêm tốn chừng mực như Trần Đình Hượu; đanh thép, hùng hồn như Hồ Chí Minh; tài hoa, giàu cảm xúc như Nguyễn Đình Thi).
+5. **Tư duy phản biện và đánh giá sức thuyết phục:** Kiểm tra xem lập luận có chặt chẽ, đa chiều hay còn điểm nào cần bổ sung, đồng thời rút ra ý nghĩa của quan điểm đó trong bối cảnh hiện nay.
+
+| Dạng câu hỏi thường gặp | Mức độ và Kỳ thi | Công thức / Cách trả lời chuẩn điểm |
+|---|---|---|
+| Xác định luận đề / luận điểm chính / câu chứa bằng chứng | Nhận biết (THPT Câu 1–2; QDA) | Luận đề diễn đạt bằng một cụm danh từ khái quát trọn văn bản; câu chứa bằng chứng trích nguyên xác câu văn có dẫn chứng cụ thể trong đoạn được hỏi. |
+| Xác định thao tác lập luận chính hoặc yếu tố bổ trợ | Nhận biết – Thông hiểu (THPT; QDA) | Gọi đúng tên trong 6 thao tác / 4 yếu tố bổ trợ và chỉ rõ câu văn thể hiện làm căn cứ. |
+| Phân tích mối liên hệ giữa luận đề và các luận điểm (hoặc vai trò của lí lẽ, bằng chứng) | Thông hiểu (THPT Câu 3–4; QDA) | Gồm 3 bước: (1) Nêu rõ luận đề; (2) Liệt kê mạch lạc hệ thống luận điểm theo đúng trình tự văn bản; (3) Đánh giá: các luận điểm sắp xếp hợp lí, bổ sung cho nhau nhằm làm sáng tỏ và tăng sức thuyết phục cho luận đề. |
+| Phân tích tác dụng của biện pháp tăng tính khẳng định/phủ định hoặc yếu tố biểu cảm, tự sự | Thông hiểu (THPT Câu 3–4; QDA) | Chỉ rõ biện pháp (điệp cấu trúc, tương phản, tự sự, biểu cảm…) → Nêu tác dụng về lập luận (nhấn mạnh lập trường, tăng tính xác thực/đanh thép) → Nêu tác động đến người đọc (tăng sức thuyết phục, khơi gợi đồng cảm). |
+| Bày tỏ quan điểm (đồng tình / không đồng tình / đồng tình một phần) hoặc đề xuất giải pháp thực tiễn | Vận dụng (THPT Câu 5; QDA Cấp độ 3) | Khẳng định rõ lập trường → Đưa 2–3 lí lẽ sắc bén có chiều sâu (chấp nhận cả góc nhìn phản biện nếu hợp lí, chuẩn mực) → Liên hệ giải pháp hành động cụ thể. |
+
+[BÀI HỌC]
+Nhãn: ĐỌC HIỂU 6.3
+Tiêu đề: Ví dụ mẫu có phân tích vì sao đúng, vì sao sai
+Tự viết câu trả lời của mình ra giấy trước, rồi mở ra để so với bài sai và bài đúng.
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ MẪU
+Tiêu đề: So một bài làm sai với một bài làm đúng
+Xét Câu 4 trong Đề thi Tốt nghiệp THPT môn Ngữ văn năm 2026 (ngữ liệu //CODE VÀ CÁT – Những quyền lực công nghệ xoay chuyển thế giới// của Phan Tuấn) yêu cầu phân tích **mối liên hệ giữa luận đề và các luận điểm trong văn bản**.
+Lời giải:
+**Bài làm sai / mất nửa số điểm:** //"Luận đề và các luận điểm trong văn bản có mối liên hệ chặt chẽ với nhau. Các luận điểm giúp làm sáng tỏ luận đề, làm cho bài viết mạch lạc, logic và tăng sức thuyết phục đối với người đọc."//
+
+**Phân tích vì sao sai / mất điểm:** Thí sinh chỉ viết một nhận xét lí thuyết chung áp dụng được cho **mọi** văn bản nghị luận mà không hề gọi tên luận đề cụ thể của văn bản là gì và hệ thống luận điểm gồm những ý nào, khiến giám khảo không có căn cứ đánh giá thí sinh đã thực sự đọc hiểu văn bản.
+
+**Bài làm đúng chuẩn điểm:** //"Trong văn bản, luận đề và hệ thống luận điểm gắn kết chặt chẽ theo trình tự logic nhân quả và đối chiếu. Luận đề bao trùm toàn bài là sức mạnh của công nghệ (tiêu biểu là máy in) trong việc giải phóng, nhân bản và lan truyền tri thức, từ đó xoay chuyển, định hình vận mệnh các quốc gia và nền văn minh thế giới. Để làm sáng tỏ luận đề ấy, tác giả triển khai năm luận điểm kế tiếp nhau: (1) Trước năm 1440, tri thức bị độc quyền và khó tiếp cận; (2) Máy in Gutenberg phá vỡ sự độc quyền đó bằng khả năng nhân bản hàng loạt; (3) Máy in góp phần bảo tồn và lan truyền các giá trị văn hóa; (4) Những quốc gia phát triển in ấn đạt bước tiến vượt bậc về khoa học, kinh tế, văn minh; (5) Ngược lại, những quốc gia hạn chế in ấn bị trì trệ, tụt hậu. Hệ thống luận điểm được sắp xếp hợp lí từ bối cảnh đến tác động và đối chứng hai chiều, qua đó soi tỏ trọn vẹn và nâng cao sức thuyết phục cho luận đề."//
+
+**Phân tích vì sao đúng:** Đủ ba thành phần cốt lõi của hướng dẫn giải: gọi trúng luận đề cụ thể, liệt kê mạch lạc đúng trình tự các luận điểm cụ thể và đánh giá được mối liên hệ logic giữa chúng.
+
+[BÀI HỌC]
+Nhãn: ĐỌC HIỂU 6.4
+Tiêu đề: Các bẫy thường gặp và câu hỏi luyện tập
+**Các bẫy thường gặp**
+
+- **Bẫy đánh tráo "luận đề" với "luận điểm":** Trong đề QDA, câu hỏi //"Ý chính / luận đề của toàn đoạn trích là gì?"// luôn gài 2–3 phương án nhiễu thực chất chỉ là **một luận điểm nhỏ** hoặc **một bằng chứng cụ thể** nằm ở một đoạn lẻ. //Cách gỡ:// Đáp án đúng cho luận đề phải bao trùm được tất cả các đoạn trong ngữ liệu, không bỏ sót đoạn nào.
+- **Bẫy nhầm lẫn giữa "lí lẽ" và "bằng chứng":** Lí lẽ là lời giải thích, suy luận trừu tượng của tác giả; bằng chứng phải là cứ liệu cụ thể (sự kiện lịch sử, số liệu, tên tác phẩm, trích dẫn nhân vật cụ thể). Ví dụ câu //"Máy in góp phần bảo tồn văn hóa"// là luận điểm/lí lẽ, còn câu dẫn các bản in //First Folio// giúp bảo tồn vở kịch //Macbeth//, //Hamlet// của William Shakespeare mới là bằng chứng.
+- **Bẫy hiểu phiến diện thái độ khách quan nhiều chiều:** Khi đọc //Nhìn về vốn văn hóa dân tộc// (Trần Đình Hượu), thấy tác giả viết //"chúng ta không thể tự hào là nền văn hóa của ta đồ sộ…"//, nhiều học sinh chọn nhầm phương án "tác giả chê bai, phủ nhận văn hóa dân tộc". Thực tế, Trần Đình Hượu nhìn nhận **khách quan, nghiêm túc, hai chiều** (chỉ rõ cả hạn chế lịch sử lẫn thế mạnh thiết thực, linh hoạt, dung hòa, giàu tính nhân bản) nhằm phát huy điểm mạnh và khắc phục điểm yếu khi hiện đại hóa đất nước.
+- **Bẫy nhầm thao tác "Bác bỏ" với "Phân tích":** Hễ thấy tác giả nêu quan niệm của người khác rồi dùng từ chuyển ý đối lập (//"Nhưng đâu phải như vậy"//, //"Thế mà…"//) để chỉ ra sự phiến diện, đó chính là dấu hiệu đặc trưng của thao tác **bác bỏ**.
+
+Làm 5 câu dưới đây trước, xong mới mở đáp án từng câu để so.
+
+[VÍ DỤ]
+Nhãn: CÂU 1
+Tiêu đề: Chọn đáp án đúng
+**Đọc đoạn trích sau trong //Mấy ý nghĩ về thơ// (Nguyễn Đình Thi)**
+
+//(SGK Ngữ văn 12 tập một, Bài 3. Dưới đây là phần tóm ý.)// Tác giả nhắc ý của những người cho rằng thơ là những lời đẹp, rồi đáp ngay: //"Nhưng đâu phải như vậy"//. Tiếp đó tác giả dẫn Hồ Xuân Hương: dưới ngòi bút của bà, những chữ nôm na của lời nói hằng ngày vẫn thành lời thơ được truyền tụng mãi.
+
+Thao tác lập luận nổi bật nhất được tác giả sử dụng trong đoạn trích trên là gì?
+
+A. Giải thích kết hợp miêu tả.
+B. Bác bỏ kết hợp chứng minh.
+C. So sánh kết hợp tự sự.
+D. Bình luận thuần túy không dùng bằng chứng.
+Lời giải:
+**Đáp án: B.** Tác giả nêu quan niệm cũ (//"Có người nghĩ rằng…"//) rồi phủ nhận trực tiếp (//"Nhưng đâu phải như vậy"//) — đó là **bác bỏ**; sau đó đưa dẫn chứng từ sáng tác Hồ Xuân Hương — đó là **chứng minh**.
+
+[VÍ DỤ]
+Nhãn: CÂU 2
+Tiêu đề: Chọn đáp án đúng
+**Đọc đoạn trích sau trong //Mấy ý nghĩ về thơ// (Nguyễn Đình Thi)**
+
+//(SGK Ngữ văn 12 tập một, Bài 3. Dưới đây là phần tóm ý.)// Tác giả nhắc ý của những người cho rằng thơ là những lời đẹp, rồi đáp ngay: //"Nhưng đâu phải như vậy"//. Tiếp đó tác giả dẫn Hồ Xuân Hương: dưới ngòi bút của bà, những chữ nôm na của lời nói hằng ngày vẫn thành lời thơ được truyền tụng mãi.
+
+Việc tác giả dẫn tên tuổi và nghệ thuật dùng chữ của Hồ Xuân Hương giữ vai trò gì trong cấu trúc lập luận của đoạn văn?
+
+A. Luận đề bao trùm toàn bộ bài tiểu luận.
+B. Yếu tố biểu cảm nhằm bộc lộ nỗi buồn cá nhân.
+C. Bằng chứng văn học xác thực, thuyết phục để phủ định quan niệm phiến diện "thơ chỉ là những lời đẹp".
+D. Lời thuyết minh về tiểu sử các nhà thơ trung đại Việt Nam.
+Lời giải:
+**Đáp án: C.** Tên tác giả và đặc điểm ngôn ngữ thơ Hồ Xuân Hương là **bằng chứng** văn học xác đáng nhằm chứng minh cho lí lẽ phản bác quan niệm phiến diện về ngôn ngữ thơ.
+
+[VÍ DỤ]
+Nhãn: CÂU 3
+Tiêu đề: Chọn đáp án đúng
+Trong //Tuyên ngôn Độc lập// (Hồ Chí Minh), đoạn văn mở đầu dẫn lời bất hủ trong Tuyên ngôn Độc lập năm 1776 của nước Mỹ (//"Tất cả mọi người đều sinh ra có quyền bình đẳng…"//) rồi khẳng định //"Đó là những lẽ phải không ai chối cãi được"// có tác dụng lập luận sâu sắc nhất là gì?
+
+A. Chứng tỏ nước Việt Nam muốn sao chép nguyên vẹn thể chế chính trị của phương Tây.
+B. Tạo cơ sở pháp lí vững chắc, bất khả bác bỏ bằng chính chân lí nhân quyền mà phương Tây công nhận, qua đó đặt nền tảng khẳng định quyền độc lập tự do của dân tộc Việt Nam.
+C. Kể lại lịch sử hình thành nước Mỹ thế kỉ XVIII để bổ sung thông tin địa lí – lịch sử.
+D. Tạo yếu tố hài hước, mỉa mai ngay từ phần mở đầu bản tuyên ngôn.
+Lời giải:
+**Đáp án: B.** Hồ Chí Minh sử dụng chiến thuật lập luận sắc sảo: lấy chính chân lí bất hủ của Tuyên ngôn Mỹ (và Tuyên ngôn Nhân quyền và Dân quyền Pháp) làm cơ sở pháp lí không ai chối cãi được để khẳng định quyền độc lập dân tộc.
+
+[VÍ DỤ]
+Nhãn: CÂU 4
+Tiêu đề: Chọn đáp án đúng
+Yếu tố **tự sự** khi được đưa vào làm yếu tố bổ trợ trong văn bản nghị luận có chức năng chủ yếu là gì?
+
+A. Thay thế hoàn toàn vai trò của luận điểm và lí lẽ trong bài văn.
+B. Kể lại một câu chuyện có thật hoặc tiêu biểu để làm bằng chứng sinh động, thuyết phục cho luận điểm mà người viết nêu lên.
+C. Định nghĩa tường minh các thuật ngữ chuyên ngành khoa học.
+D. Đưa văn bản nghị luận trở thành một truyện ngắn hư cấu.
+Lời giải:
+**Đáp án: B.** Theo //Tri thức ngữ văn// lớp 11 KNTT, tự sự trong văn bản nghị luận đảm nhiệm việc kể câu chuyện làm bằng chứng cho luận điểm.
+
+[VÍ DỤ]
+Nhãn: CÂU 5
+Tiêu đề: Chọn đáp án đúng
+Nhận định nào sau đây nêu ĐÚNG thái độ của tác giả Trần Đình Hượu trong văn bản //Nhìn về vốn văn hóa dân tộc//?
+
+A. Ca ngợi tuyệt đối văn hóa truyền thống Việt Nam là nền văn hóa đồ sộ, tráng lệ nhất thế giới.
+B. Phủ nhận hoàn toàn mọi giá trị của văn hóa dân tộc để đòi hỏi phương Tây hóa triệt để.
+C. Nhìn nhận khách quan, khoa học, thẳng thắn chỉ ra cả những hạn chế lịch sử lẫn nét đẹp thiết thực, linh hoạt, dung hòa và bản lĩnh đồng hóa tinh hoa bên ngoài của văn hóa Việt Nam.
+D. Thờ ơ, bàng quan, không đưa ra bất kì nhận xét hay đánh giá nào về văn hóa dân tộc.
+Lời giải:
+**Đáp án: C.** Trần Đình Hượu giữ thái độ nghiên cứu nghiêm túc, khách quan, đa chiều, không khen hay chê cực đoan mà phân tích cả hạn chế lẫn thế mạnh và bản lĩnh tiếp biến văn hóa của dân tộc.
+
+[CHƯƠNG]
+Nhãn: PHẦN 1 · ĐỌC HIỂU
+Tiêu đề: Bài 7. Đọc hiểu văn bản thông tin
+
+
+[BÀI HỌC]
+Nhãn: ĐỌC HIỂU 7.1
+Tiêu đề: Kiến thức gốc và đặc trưng thể loại
+Văn bản thông tin là loại văn bản chủ yếu dùng để cung cấp thông tin khách quan, chính xác về các sự vật, hiện tượng tự nhiên, lịch sử, văn hóa, khoa học, công nghệ hoặc xã hội. Đây là mảng ngữ liệu có tần suất xuất hiện ngày càng dày trong cả đề thi Tốt nghiệp THPT lẫn các chùm câu hỏi đọc hiểu học thuật của bài thi ĐGNL Quân đội QDA.
+
+Theo //Tri thức ngữ văn// Bài 8 SGK //Ngữ văn 12 – Kết nối tri thức với cuộc sống// (//Dữ liệu trong văn bản thông tin//), nền tảng cốt lõi nhất của loại văn bản này là **vai trò của dữ liệu**.
+
+//Dữ liệu// là các thông tin dưới dạng chữ viết, kí hiệu, số liệu, hình ảnh, âm thanh… nhằm mô tả hoặc đo lường sự vật, giữ vị trí quan trọng bậc nhất vì văn bản thông tin chỉ có giá trị khi đem lại tri thức mới, đáng tin cậy dựa trên dữ liệu phong phú, chính xác, khách quan.
+
+Tuy nhiên, dù đề cao tính khách quan, **lập trường, thái độ và quan điểm của tác giả vẫn bộc lộ gián tiếp** thông qua cách chọn lọc, sắp xếp, trình bày, phân tích và đánh giá dữ liệu.
+
+Trọng tâm thứ hai của Bài 8 (KNTT 12) là phân biệt **dữ liệu sơ cấp và dữ liệu thứ cấp** — cặp khái niệm thường xuyên xuất hiện trong câu hỏi nhận biết và thông hiểu.
+
+| Tiêu chí so sánh | Dữ liệu sơ cấp | Dữ liệu thứ cấp |
+|---|---|---|
+| Cách thức thu thập | Người viết thu thập **trực tiếp** qua quan sát, khảo sát thực địa, phỏng vấn, điều tra, thí nghiệm | Người viết khai thác **gián tiếp**, tổng hợp, sử dụng lại thông tin, công trình, tài liệu đã có trước |
+| Dạng tồn tại phổ biến | Bản ghi chép thực địa, nhật kí khảo sát, số liệu tự điều tra, kết quả thí nghiệm, bản vẽ, ảnh chụp trực tiếp tại hiện trường | Sách nghiên cứu, bài báo khoa học, sử liệu, bách khoa thư, báo cáo thống kê của cơ quan/tác giả khác |
+| Ưu điểm và hạn chế | Giá trị thực tiễn cao, sống động, phản ánh trực tiếp hiện trạng; nhưng có thể hàm chứa **thiên kiến cá nhân** của người thu thập | Mang lại cái nhìn rộng lớn, đa dạng, nhiều chiều qua nhiều thời kì/không gian; nhưng độ tin cậy phụ thuộc hoàn toàn vào **nguồn thông tin gốc** |
+| Ví dụ tiêu biểu (SGK KNTT 12) | Những ghi chép trực tiếp của nhà nhân học Claude Lévi-Strauss sau quá trình khảo sát thực địa ở làng Sao Feronymo, Brazil trong //Pa-ra-na// | Các tư liệu lịch sử về Trung Quốc, La Mã, Pháp, Venezia đánh thuế muối trong //Đời muối// (Mark Kurlansky) hoặc lịch sử thư tịch qua các thế kỉ trong //Sách thay đổi lịch sử loài người// (Vũ Đức Liêm) |
+
+Trọng tâm thứ ba là **năm thao tác thẩm định tính cập nhật và độ tin cậy của dữ liệu** giúp người đọc rèn tư duy phản biện, tránh bị tin giả hay ngụy biện dẫn dắt.
+
+Cụ thể, người đọc cần thẩm định nguồn (ai cung cấp, đủ thẩm quyền và uy tín không, công bố ở đâu và khi nào), đánh giá tính logic trong cách sắp xếp và độ tương hợp giữa các dữ liệu, **phân biệt sự thật và ý kiến** (//sự thật// là số liệu, sự kiện, trích dẫn khách quan có thể đo lường, kiểm chứng; //ý kiến// là nhận định, đánh giá dựa trên quan điểm chủ quan, khó xác minh), suy luận nhận ra **thiên kiến** (qua từ ngữ cảm xúc thái quá, chi tiết giản lược hóa hoặc cường điệu một chiều), và so sánh chéo với dữ liệu tương tự ở văn bản khác.
+
+Kế thừa lớp 10–11 KNTT, học sinh còn phải nắm chắc **các cách triển khai thông tin** và **phương tiện giao tiếp phi ngôn ngữ**.
+
+Một văn bản thông tin thường tổ chức theo một hoặc kết hợp nhiều trình tự: //trật tự thời gian// (tiến trình trước – sau), //trật tự không gian// (vị trí địa lí, cấu tạo), //quan hệ nhân quả// (nguyên nhân dẫn đến hệ quả), //phân loại đối tượng// (chia nhóm, phương diện), //mức độ quan trọng// (ưu tiên thông tin chính lên trước hoặc in đậm) và //so sánh – đối chiếu// (chỉ ra điểm tương đồng, khác biệt).
+
+Song hành với chữ viết là **phương tiện giao tiếp phi ngôn ngữ** (hình ảnh, số liệu, biểu đồ, sơ đồ, bảng biểu) cùng các yếu tố hình thức hỗ trợ (nhan đề, sa-pô, đề mục in đậm, chữ in nghiêng, chú thích ảnh, cước chú, tài liệu tham khảo) nhằm trực quan hóa, hệ thống hóa thông tin và nâng cao độ tin cậy.
+
+Đi kèm với hoạt động khai thác dữ liệu là nguyên tắc **tôn trọng và bảo vệ quyền sở hữu trí tuệ**: ghi rõ nguồn, kế thừa đúng quy định và trung thực trong học tập, nghiên cứu.
+
+Vì đề thi QDA rất hay kiểm tra khả năng nhận diện đúng loại văn bản giữa ba dạng dễ nhầm lẫn là **Văn bản thông tin**, **Văn bản nghị luận** và **Phóng sự (Kí)**, bảng đối chiếu sau giúp học sinh phân định rành mạch từ bản chất.
+
+| Tiêu chí phân biệt | Văn bản thông tin | Văn bản nghị luận | Phóng sự (thuộc loại hình Kí) |
+|---|---|---|---|
+| Mục đích giao tiếp chủ yếu | Cung cấp tri thức, dữ liệu mới, khách quan giúp người đọc hiểu rõ sự vật/hiện tượng | Thuyết phục người đọc tin vào một quan điểm, lập trường hay giải pháp | Tái hiện sinh động sự việc thời sự có thực, có tính chiến đấu phản bác sai lệch |
+| Phương tiện cốt lõi | Hệ thống dữ liệu (sơ cấp/thứ cấp), đề mục rõ ràng, phương tiện phi ngôn ngữ | Luận đề, luận điểm, lí lẽ sắc bén, bằng chứng và các thao tác lập luận | Ghi chép tại chỗ, chi tiết miêu tả giàu hình ảnh, đối thoại nhân vật, cái tôi nhân chứng |
+| Cách bộc lộ thái độ tác giả | Thường gián tiếp qua việc chọn lọc, sắp xếp và nhấn mạnh dữ liệu | Trực tiếp, rõ ràng bằng tính khẳng định/phủ định và bình luận đánh giá | Bộc lộ qua giọng điệu trần thuật (châm biếm, phẫn nộ, xúc động) và bình luận tại chỗ |
+
+[BÀI HỌC]
+Nhãn: ĐỌC HIỂU 7.2
+Tiêu đề: Cách đọc từng bước, các dạng câu hỏi và cách trả lời
+1. **Quét khung hình thức văn bản (20 giây):** Đọc ngay nhan đề, phần sa-pô (đoạn tóm lược đầu bài nếu có), các đề mục lớn, từ ngữ in đậm/in nghiêng, chú thích hình ảnh/bảng biểu và xuất xứ cuối bài. Bước này giúp nắm ngay đề tài và cấu trúc khung của toàn bài.
+2. **Xác định thông tin cơ bản và trình tự triển khai:** Nối các đề mục hoặc câu chủ đề từng đoạn để thấy mạch logic (thời gian, nhân quả, phân loại hay so sánh – đối chiếu). Chẳng hạn, //Giáo dục khai phóng ở Việt Nam nhìn từ Đông Kinh Nghĩa Thục// (Nguyễn Nam) triển khai mạch lạc từ bối cảnh lịch sử cuối thế kỉ XIX – đầu thế kỉ XX đến mục đích, nội dung, phương pháp, hoạt động của nhà trường, rồi tổng kết giá trị và ảnh hưởng lâu dài.
+3. **Phân loại dữ liệu và tách "Sự thật" khỏi "Ý kiến":** Xác định văn bản sử dụng dữ liệu sơ cấp hay thứ cấp (hoặc kết hợp cả hai); khoanh tròn đâu là con số/sự kiện kiểm chứng được (sự thật) và đâu là nhận xét, đánh giá của tác giả (ý kiến).
+4. **Đọc "giữa các dòng dữ liệu" để nhận diện quan điểm tác giả:** Hỏi: //Vì sao tác giả chọn đưa dữ liệu này mà không đưa dữ liệu khác? Tác giả đang đề cao, cảnh báo hay phê phán xu hướng nào?// Ví dụ, khi Vũ Đức Liêm cho rằng có thể //"chẩn đoán"// một xã hội qua hoạt động đọc sách của xã hội ấy (//Sách thay đổi lịch sử loài người//), ta nhận ra rõ quan điểm xem văn hóa đọc là thước đo trình độ phát triển và bản sắc tri thức của mỗi thời đại.
+5. **Đánh giá độ tin cậy, đề xuất nhan đề/giải pháp và liên hệ thực tiễn:** Thẩm định nguồn công bố, tính cập nhật, mức độ khách quan của văn bản và vận dụng thông tin vào đời sống.
+
+| Dạng câu hỏi thường gặp | Mức độ và Kỳ thi | Công thức / Cách trả lời chuẩn điểm |
+|---|---|---|
+| Xác định đề tài, thông tin cơ bản, cách triển khai thông tin, loại dữ liệu (sơ cấp/thứ cấp) | Nhận biết (THPT Câu 1–2; QDA) | Gọi chính xác tên cách triển khai (trật tự thời gian / nhân quả / phân loại / so sánh – đối chiếu…) và loại dữ liệu; bám sát nhan đề, đề mục để nêu gọn đề tài, thông tin cơ bản. |
+| Chỉ ra câu chứa dữ liệu/sự thật hoặc phân biệt sự thật với ý kiến | Nhận biết – Thông hiểu (THPT Câu 2–3; QDA) | Trích đúng câu có mốc thời gian, con số, sự kiện thực tế (sự thật) tách bạch với câu chứa từ ngữ đánh giá chủ quan (ý kiến). |
+| Nêu tác dụng của đề mục, sa-pô, chữ in đậm hoặc phương tiện phi ngôn ngữ (sơ đồ, bảng biểu, hình ảnh, số liệu) | Thông hiểu (THPT Câu 3–4; QDA) | Trả lời đủ 2 vế: (1) Về hình thức tiếp nhận: trực quan hóa, hệ thống hóa thông tin, giúp người đọc nắm bắt nhanh, dễ so sánh và tăng độ tin cậy; (2) Về nội dung cụ thể: làm nổi bật khía cạnh thông tin gì trong văn bản đã cho. |
+| Phân tích mối liên hệ giữa các chi tiết/dữ liệu với thông tin chính, hoặc nhận xét thái độ, quan điểm người viết | Thông hiểu (THPT Câu 3–4; QDA) | Chỉ ra vai trò từng nhóm dữ liệu trong việc cụ thể hóa thông tin cơ bản → Rút ra thái độ gián tiếp của tác giả (trân trọng, cảnh báo, phê phán sự áp đặt…) dựa trên cách chọn từ ngữ và sắp xếp dữ liệu. |
+| Đánh giá sự phù hợp của nhan đề / Đề xuất nhan đề khác / Vận dụng giải quyết vấn đề thực tiễn | Vận dụng (THPT Câu 5; QDA Cấp độ 3) | Nếu đánh giá nhan đề: chỉ ra độ bao quát nội dung và sức thu hút. Nếu đề xuất nhan đề mới: ngắn gọn, chứa từ khóa trung tâm kèm lí giải vì sao phù hợp. Nếu vận dụng thực tiễn: đưa quan điểm sắc nét kèm giải pháp cụ thể. |
+
+[BÀI HỌC]
+Nhãn: ĐỌC HIỂU 7.3
+Tiêu đề: Ví dụ mẫu có phân tích vì sao đúng, vì sao sai
+Tự viết câu trả lời của mình ra giấy trước, rồi mở ra để so với bài sai và bài đúng.
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ MẪU
+Tiêu đề: So một bài làm sai với một bài làm đúng
+Xét đoạn trích trong văn bản //Pa-ra-na// (trích //Nhiệt đới buồn// – Claude Lévi-Strauss), SGK Ngữ văn 12 tập hai, Bài 8. Tóm ý: tác giả kể về làng Xao Phe-rô-ni-mô (Sao Feronymo), //"là nơi đặt cơ sở của tôi"//. Người ta từng mở xưởng làm khóa, xưởng cưa, trường học, hiệu thuốc để đưa người thổ dân vào đời sống hiện đại, nhưng rồi thất bại.
+
+Xây nhà cho họ thì họ vẫn sống ngoài trời, cố định cư họ thì họ vẫn du cư, còn giường nằm thì họ phá ra làm củi rồi ngủ dưới đất.
+
+**Câu hỏi (Thông hiểu):** //Xác định loại dữ liệu tác giả sử dụng trong đoạn trích trên và phân tích thái độ, quan điểm của tác giả được bộc lộ qua cách chọn lọc, trình bày dữ liệu ấy.//
+Lời giải:
+**Bài làm sai / chưa chính xác:** //"Tác giả sử dụng dữ liệu thứ cấp vì kể về lịch sử người thổ dân ở Brazil. Qua đoạn trích, tác giả cho thấy người thổ dân quá lạc hậu, bảo thủ, không biết tận dụng các tiện nghi hiện đại mà chính phủ phương Tây tốt bụng xây dựng cho họ."//
+
+**Phân tích vì sao sai:** Mắc liền **hai lỗi gốc**. Thứ nhất, xác định sai loại dữ liệu: cụm từ //"là nơi đặt cơ sở của tôi"// chứng tỏ nhà nhân học Claude Lévi-Strauss ghi chép trực tiếp từ quá trình khảo sát thực địa tại hiện trường — đây là **dữ liệu sơ cấp**, không phải dữ liệu thứ cấp.
+
+Thứ hai, hiểu ngược hoàn toàn quan điểm tác giả: đoạn văn không nhằm chê bai người bản địa "lạc hậu", mà tổ chức hàng loạt cặp câu tương phản (//xây nhà – vẫn sống ngoài trời; cố sức định cư – vẫn sống du cư; phá giường làm củi – ngủ dưới đất//) để bóc trần **sự thất bại của lối áp đặt cưỡng bức "văn minh phương Tây"** lên một nền văn hóa khác biệt.
+
+**Bài làm đúng chuẩn điểm:** //"Trong đoạn trích, tác giả sử dụng **dữ liệu sơ cấp** thu thập trực tiếp qua quá trình quan sát và khảo sát thực địa tại làng Sao Feronymo (‘nơi đặt cơ sở của tôi’). Qua cách tổ chức liên tiếp các cặp dữ liệu tương phản giữa nỗ lực áp đặt của chính quyền với sự chối từ quyết liệt của người bản địa (xây nhà nhưng vẫn ở ngoài trời, ép định cư vẫn du cư, phá giường làm củi ngủ dưới đất), tác giả bộc lộ một cái nhìn khách quan nhưng thấm đẫm tinh thần nhân văn và phản biện: ông khẳng định sự thất bại của mô hình ‘khai hóa’ đồng hóa cưỡng bức, phản đối tư tưởng độc tôn văn minh phương Tây và nhấn mạnh thái độ cần tôn trọng sự đa dạng văn hóa, tôn trọng quyền lựa chọn lối sống bản địa."//
+
+**Phân tích vì sao đúng:** Xác định chính xác dữ liệu sơ cấp kèm bằng chứng câu chữ trong ngữ liệu; giải mã đúng thái độ gián tiếp của tác giả từ cấu trúc tương phản của chính dữ liệu.
+
+[BÀI HỌC]
+Nhãn: ĐỌC HIỂU 7.4
+Tiêu đề: Các bẫy thường gặp và câu hỏi luyện tập
+**Các bẫy thường gặp**
+
+- **Bẫy nhầm dữ liệu sơ cấp với dữ liệu thứ cấp:** Học sinh dễ bị đánh lừa rằng cứ có số liệu là thứ cấp hoặc cứ có chữ "tôi" là sơ cấp. //Cách gỡ:// Luôn hỏi //"Ai là người trực tiếp thu thập thông tin này?"// Chính người viết tự quan sát, đo đạc, phỏng vấn, chụp ảnh tại hiện trường → **sơ cấp**; người viết dẫn lại sử liệu, nghiên cứu, thống kê của người khác/cơ quan khác → **thứ cấp**. Một văn bản có thể kết hợp cả hai loại.
+- **Bẫy tưởng văn bản thông tin hoàn toàn "vô cảm", không có quan điểm tác giả:** Trong đề QDA, phương án nhiễu thường viết //"Tác giả không bộc lộ bất kì thái độ hay lập trường nào"//. Thực tế, thái độ tác giả trong văn bản thông tin ẩn trong chính việc chọn dữ liệu nào để đưa vào, đặt nhan đề ra sao và nhấn mạnh khía cạnh nào.
+- **Bẫy lẫn lộn giữa "Sự thật" và "Ý kiến":** Ví dụ, khi đọc về phong trào Đông Kinh Nghĩa Thục trong văn bản của Nguyễn Nam, phát biểu nêu mốc thời gian – địa điểm (//Đông Kinh Nghĩa Thục được thành lập năm 1907 tại Hà Nội//) là **sự thật** có thể kiểm chứng, còn nhận định giá trị (//Đông Kinh Nghĩa Thục là một trong những cải cách giáo dục quan trọng nhất đầu thế kỉ XX//) là **ý kiến** đánh giá. Đề QDA rất thường kiểm tra khả năng tách bạch hai lớp thông tin này.
+- **Bẫy nêu tác dụng chung chung của phương tiện phi ngôn ngữ:** Nếu chỉ viết //"hình ảnh/số liệu giúp văn bản sinh động, hấp dẫn hơn"// mà không nói rõ nó minh họa hay chứng minh trực tiếp cho **thông tin cụ thể nào**, học sinh sẽ không đạt trọn điểm câu thông hiểu.
+- **Bẫy bỏ qua cước chú và xuất xứ:** Trong văn bản thông tin, xuất xứ (tên tạp chí, nhà xuất bản, năm công bố) và cước chú là cơ sở bắt buộc để trả lời các câu hỏi về độ tin cậy, tính cập nhật và giải nghĩa thuật ngữ.
+
+Làm 5 câu dưới đây trước, xong mới mở đáp án từng câu để so.
+
+[VÍ DỤ]
+Nhãn: CÂU 1
+Tiêu đề: Chọn đáp án đúng
+**Đọc đoạn trích sau trong //Đời muối// (trích //Đời muối: Lịch sử thế giới// – Mark Kurlansky)**
+
+//(SGK Ngữ văn 12 tập hai, Bài 8. Dưới đây là phần tóm ý.)// Khoảng năm 11 000 trước Công nguyên, sau khi Kỉ Băng Hà kết thúc, những tảng băng khổng lồ thu hẹp và tan dần. Khi sông băng tan chảy, những cánh đồng ngũ cốc hoang dã xuất hiện. Về sau, nhiều chính quyền như Trung Quốc, La Mã, Pháp, Vê-nê-xi-a (Venezia), Háp-xbớt (Habsburg) đánh thuế muối để lấy tiền cho chiến tranh. Có khi binh lính và người lao động được trả lương bằng muối, và muối còn được dùng như tiền tệ.
+
+Loại dữ liệu chủ yếu được tác giả Mark Kurlansky huy động trong đoạn trích trên là gì?
+
+A. Dữ liệu sơ cấp thu thập từ phỏng vấn trực tiếp người dân thời Kỉ Băng Hà.
+B. Dữ liệu thứ cấp khai thác từ các tư liệu địa chất, khảo cổ và lịch sử thế giới đã có trước.
+C. Dữ liệu hư cấu do nhà văn tưởng tượng hoàn toàn theo lối truyện truyền kì.
+D. Dữ liệu thực nghiệm thu được từ phòng thí nghiệm hóa học đương đại.
+Lời giải:
+**Đáp án: B.** Mọi thông tin về Kỉ Băng Hà (11 000 năm TCN) cũng như chính sách thuế muối của Trung Quốc, La Mã, Pháp, Venezia… đều là tư liệu lịch sử – khảo cổ được tác giả khai thác gián tiếp từ các nguồn nghiên cứu có trước, nên là **dữ liệu thứ cấp**.
+
+[VÍ DỤ]
+Nhãn: CÂU 2
+Tiêu đề: Chọn đáp án đúng
+**Đọc đoạn trích sau trong //Đời muối// (trích //Đời muối: Lịch sử thế giới// – Mark Kurlansky)**
+
+//(SGK Ngữ văn 12 tập hai, Bài 8. Dưới đây là phần tóm ý.)// Khoảng năm 11 000 trước Công nguyên, sau khi Kỉ Băng Hà kết thúc, những tảng băng khổng lồ thu hẹp và tan dần. Khi sông băng tan chảy, những cánh đồng ngũ cốc hoang dã xuất hiện. Về sau, nhiều chính quyền như Trung Quốc, La Mã, Pháp, Vê-nê-xi-a (Venezia), Háp-xbớt (Habsburg) đánh thuế muối để lấy tiền cho chiến tranh. Có khi binh lính và người lao động được trả lương bằng muối, và muối còn được dùng như tiền tệ.
+
+Cách triển khai thông tin chủ yếu ở phần đầu đoạn trích (từ mốc khoảng năm 11 000 trước Công nguyên, sông băng tan chảy dẫn đến sự xuất hiện của các cánh đồng ngũ cốc hoang dã) là sự kết hợp giữa những trình tự nào?
+
+A. Trật tự không gian và phân loại đối tượng.
+B. Trật tự thời gian và quan hệ nhân quả.
+C. Mức độ quan trọng và đối thoại kịch tính.
+D. So sánh – đối chiếu và bác bỏ quan niệm cũ.
+Lời giải:
+**Đáp án: B.** Đoạn văn đặt mốc thời gian (khoảng năm 11 000 TCN, sau khi Kỉ Băng Hà kết thúc → trật tự thời gian) đồng thời nêu quan hệ nguyên nhân – hệ quả (sông băng tan chảy → xuất hiện các cánh đồng ngũ cốc hoang dã → quan hệ nhân quả).
+
+[VÍ DỤ]
+Nhãn: CÂU 3
+Tiêu đề: Chọn đáp án đúng
+Đọc hai phát biểu sau, tóm lại từ văn bản //Sách thay đổi lịch sử loài người// (Vũ Đức Liêm):
+
+(1) Ở thế kỉ XIX, các thư viện công theo chuẩn chung đã được lập trên khắp nước Anh và nước Đức.
+
+(2) Sách đã thay đổi lịch sử loài người nhiều hơn chúng ta vẫn tưởng.
+
+Nhận xét nào sau đây phân loại ĐÚNG bản chất hai phát biểu trên?
+
+A. Cả (1) và (2) đều là dữ liệu sơ cấp do tác giả tự khảo sát thực địa.
+B. (1) là ý kiến chủ quan, còn (2) là sự thật lịch sử đo lường được.
+C. (1) là sự thật lịch sử khách quan có thể kiểm chứng, còn (2) là ý kiến, nhận định đánh giá của tác giả.
+D. Cả (1) và (2) đều thể hiện thiên kiến cảm xúc cực đoan thiếu căn cứ.
+Lời giải:
+**Đáp án: C.** Câu (1) nêu một sự kiện lịch sử cụ thể về thời gian, địa điểm có thể kiểm chứng (sự thật); câu (2) là lời tổng kết, đánh giá giàu tính khái quát thể hiện nhận định chủ quan của tác giả (ý kiến).
+
+[VÍ DỤ]
+Nhãn: CÂU 4
+Tiêu đề: Chọn đáp án đúng
+Trong các thao tác sau đây, thao tác nào KHÔNG thuộc nhóm tiêu chí thẩm định tính cập nhật và độ tin cậy của dữ liệu trong văn bản thông tin?
+
+A. Thẩm định uy tín, thẩm quyền của nguồn cung cấp và thời điểm công bố.
+B. Đối chiếu, so sánh chéo với các dữ liệu tương tự ở những văn bản đáng tin cậy khác.
+C. Kiểm tra xem văn bản có sử dụng nhiều biện pháp tu từ hoa mĩ và điển cố trung đại hay không.
+D. Phát hiện dấu hiệu thiên kiến (cảm xúc thái quá, giản lược hóa hoặc cường điệu một chiều).
+Lời giải:
+**Đáp án: C.** Văn bản thông tin không lấy độ "hoa mĩ, nhiều điển cố" làm tiêu chuẩn đánh giá độ tin cậy; ba phương án A, B, D đều là các thao tác thẩm định chuẩn trong //Tri thức ngữ văn// Bài 8 (KNTT 12).
+
+[VÍ DỤ]
+Nhãn: CÂU 5
+Tiêu đề: Chọn đáp án đúng
+Việc trích dẫn nguyên văn một số liệu nghiên cứu hoặc hình ảnh từ công trình của người khác mà không ghi rõ tên tác giả và nguồn xuất xứ vi phạm trực tiếp nguyên tắc nào trong học tập và nghiên cứu?
+
+A. Nguyên tắc kết hợp đa phương thức biểu đạt.
+B. Nguyên tắc tôn trọng và bảo vệ quyền sở hữu trí tuệ.
+C. Nguyên tắc triển khai thông tin theo trình tự thời gian.
+D. Nguyên tắc phân biệt ngôn ngữ trang trọng và ngôn ngữ thân mật.
+Lời giải:
+**Đáp án: B.** Sử dụng kết quả lao động sáng tạo của người khác mà không ghi nguồn là xâm phạm quyền sở hữu trí tuệ và thiếu trung thực trong học thuật.
