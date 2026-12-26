@@ -113,6 +113,9 @@
   // Phiên bản 3: mỗi kho mới là một bảng mã -> bản ghi có thời điểm sửa.
   // Chỉ đọc các trường đã đăng ký, kể cả khi dữ liệu đến từ tệp bên ngoài.
   const boa = {
+    'ontap.ke-hoach': x => typeof x.mon === 'string' && RE_MA.test(x.mon) &&
+      [30,60,90].includes(x.phut) && Array.isArray(x.nghi) && x.nghi.every(n => Number.isInteger(n) && n >= 0 && n <= 6)
+      ? { mon: x.mon, phut: x.phut, nghi: [...new Set(x.nghi)], thi: typeof x.thi === 'string' ? x.thi : '' } : null,
     'ontap.on-lai': x => Number.isInteger(x.bac) && x.bac >= 0 && x.bac <= 3 && so(x.goc) && so(x.hoc)
       ? { bac: x.bac, goc: x.goc, hoc: x.hoc } : null
   };

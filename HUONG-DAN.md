@@ -150,3 +150,5 @@ Có đề Word hay PDF nhiều công thức thì bấm **Chép câu lệnh nhờ
 **Hôm nay học gì?** Ở đầu trang chủ, chọn thẳng bài mới, bài đến hạn hoặc nhóm câu sai. Lần đầu, em có thể bắt đầu với Toán nền. Lần sau, trang ưu tiên lộ trình em đang học dở. Mỗi lượt ôn lấy tối đa 5 câu sai gần nhất của các môn. Trả lời đúng thì câu rời khỏi sổ tay của môn đó. Muốn giữ câu đúng, em hãy luyện trong Sổ Tay Câu Sai và bỏ chọn tự gỡ.
 
 **Nhắc ôn lại.** Bấm **Đánh dấu đã học** ở cuối bài. Trở lại sau 2 ngày và chọn bài ở dòng **Đến lúc ôn**. Bấm **Còn nhớ** để chuyển sang mốc ngày thứ 7, rồi 21 tính từ ngày học. Nếu ôn muộn, các mốc sau cũng dời theo. **Quên rồi** bắt đầu lại từ 2 ngày nữa. Trang dùng ngày trên máy. Bỏ dấu đã học sẽ bỏ lịch ôn của bài đó.
+
+**Kế hoạch của em.** Chọn môn, 30, 60 hoặc 90 phút mỗi ngày và một ngày thi trong lịch. Tích các ngày nghỉ, xem trước rồi bấm **Lưu kế hoạch**. Bấm vào ngày để mở từng bài. Toán nền được xếp trước Toán 12. Trang tính lại theo số bài chưa học và số ngày không nghỉ trước kì thi. Khi chưa có ngày thi sắp tới, em xem kế hoạch 7 ngày. Nếu hết tuần đều là ngày nghỉ, hãy bỏ bớt một dấu tích để có buổi học.

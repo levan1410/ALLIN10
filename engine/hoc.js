@@ -104,7 +104,9 @@
   async function trangChu(o) {
     const [ds, sai] = await Promise.all([danhMuc(), namCau()]);
     if (!o.isConnected) return;
-    const moi = chonMoi(ds), on = chonOn(ds);
+    const kh = keHoach();
+    const uuTien = ds.filter(x => x.ma === kh?.mon);
+    const moi = chonMoi(uuTien) || chonMoi(ds), on = chonOn(ds);
     const nut = [
       moi && viec(moi.href, 'Bài mới · ' + moi.ten, moi.b.tieuDe, moi.b.nhan),
       on && viec(on.href, 'Đến lúc ôn · ' + on.ten, on.b.tieuDe, on.b.nhan),
@@ -113,8 +115,79 @@
     o.innerHTML = '<div class="hom-dau"><h1>Hôm nay học gì?</h1><span class="eyebrow">' +
       ngay().toLocaleDateString('vi-VN', {weekday:'long',day:'numeric',month:'long'}) + '</span></div>' +
       '<div class="viec-hoc">' + (nut.join('') || 'Hôm nay đã xong. Em có thể chọn bài bên dưới để đọc lại.') + '</div>';
+    o.insertAdjacentHTML('beforeend','<div class="hang cong-cu-hoc"><a class="btn" href="#hoc/ke-hoach">Kế hoạch của em</a></div>');
+    if (kh && uuTien.length) {
+      const lich = await ngayThi();
+      const chia = chiaBai(uuTien, kh, lich);
+      o.querySelector('.cong-cu-hoc').insertAdjacentHTML('beforeend','<span class="che-chu">' + thoat(chia.tom) + '</span>');
+    }
     H.veTex(o);
   }
+
+  const KH = 'ontap.ke-hoach';
+  const keHoach = () => S.docBang(KH).em;
+  async function ngayThi() {
+    const lich = await K.layLich().catch(() => null);
+    if (!lich) return [];
+    return LichThi.moiMoc(lich).filter(m => m.tu > ngay() && /^(?:ngày )?thi\s/i.test(m.chu))
+      .map(m => ({ id: m.k.ma + '/' + m.chu, chu: m.chu, ngay: m.tu, tt: m.ttChu }));
+  }
+  function chiaBai(ds, kh, lich) {
+    const thi = lich.find(x => x.id === kh.thi) || lich.find(x => x.id.startsWith('tot-nghiep/')) || lich[0];
+    const con = ds.filter(x => x.ma === kh.mon).flatMap(x => x.ds).filter(x => !x.luc);
+    const buoi = [];
+    const nay = ngay();
+    const den = thi?.ngay || congNgay(nay, 7);
+    for (let d = nay; d < den; d = new Date(congNgay(d,1))) {
+      if (!kh.nghi.includes(d.getDay())) buoi.push(d);
+    }
+    const nghi = kh.nghi.includes(nay.getDay());
+    const moiBuoi = buoi.length ? Math.ceil(con.length / buoi.length) : 0;
+    const tom = !con.length ? 'Đã học hết môn ưu tiên.' : !buoi.length ? 'Em có thể chọn thêm ngày học.' :
+      (nghi ? 'Hôm nay nghỉ. Buổi tới' : 'Hôm nay') + ' dành ' + kh.phut + ' phút cho ' + moiBuoi + ' bài.';
+    // Chia đều theo số ngày học thực tế, không để bài nào rơi sau kì thi.
+    const dsBuoi = buoi.map((d, i) => {
+      const a = Math.ceil(i * con.length / buoi.length), b = Math.ceil((i+1) * con.length / buoi.length);
+      return { d, bai: con.slice(a,b) };
+    });
+    return { thi, tom, dsBuoi, so: con.length };
+  }
+  trang.set('ke-hoach', async o => {
+    const [ds, lich] = await Promise.all([danhMuc(), ngayThi()]);
+    const kh = keHoach() || { mon: 'toan-12', phut: 30, nghi: [] };
+    const mac = chiaBai(ds,kh,lich);
+    const lua = (v,t,ch) => '<option value="' + D.thoatThuocTinh(v) + '"' + (ch ? ' selected' : '') + '>' + thoat(t) + '</option>';
+    o.innerHTML = '<div class="hom-dau"><h1>Kế hoạch của em</h1><a href="#lich-thi">Xem lịch thi</a></div>' +
+      '<form class="editorial-card ke-hoach"><div class="hang"><label class="truong">Môn ưu tiên<select name="mon">' +
+      cacMon.map(x => lua(x.ma,x.mon.tenNgan,kh.mon === x.ma)).join('') +
+      '</select></label><label class="truong">Thời gian mỗi ngày<select name="phut">' +
+      [30,60,90].map(n => lua(n,n+' phút',n === kh.phut)).join('') +
+      '</select></label><label class="truong">Học tới trước ngày<select name="thi">' +
+      (lich.map(x => lua(x.id,x.chu+' · '+x.ngay.toLocaleDateString('vi-VN')+' ('+x.tt+')',x===mac.thi)).join('') || lua('','Chưa có ngày thi · chia tuần tới',true)) +
+      '</select></label></div><fieldset><legend>Ngày nghỉ mỗi tuần</legend><div class="hang">' +
+      [1,2,3,4,5,6,0].map(n => '<label class="lt-viec"><input type="checkbox" name="nghi" value="' + n +
+        '"' + (kh.nghi.includes(n) ? ' checked' : '') + '><span>' + (n ? 'Thứ '+(n+1) : 'Chủ nhật') + '</span></label>').join('') +
+      '</div></fieldset><div class="hang"><button class="btn btn-primary">Lưu kế hoạch</button><span role="status"></span></div></form>' +
+      '<section id="lichHoc"></section>';
+    const f = o.querySelector('form');
+    function xem(luu) {
+      const d = new FormData(f);
+      const x = { mon: d.get('mon'), phut: +d.get('phut'), thi: d.get('thi'), nghi: d.getAll('nghi').map(Number) };
+      f.querySelector('[role=status]').textContent = luu ? (S.ghiBang(KH,'em',x) ? 'Đã lưu trên máy.' : 'Chưa lưu được.') : 'Xem trước';
+      const { tom, so, dsBuoi } = chiaBai(ds, x, lich);
+      o.querySelector('#lichHoc').innerHTML = '<h2>' + tom + '</h2><p class="che-chu">Còn ' + so + ' bài · ' +
+        dsBuoi.length + ' ngày học. Lịch tự chia lại theo những bài còn lại mỗi lần em mở. Buổi trống dành để ôn.</p>' +
+        dsBuoi.map(({ d, bai }) => '<details class="buoi"' + (+d === +dsBuoi[0].d ? ' open' : '') + '><summary>' +
+          d.toLocaleDateString('vi-VN',{weekday:'long',day:'numeric',month:'numeric'}) +
+          (bai.length ? ' · ' + bai.length + ' bài · khoảng ' + Math.max(1,Math.floor(x.phut/bai.length)) + ' phút/bài' : ' · Ôn lại') +
+          '</summary>' + (bai.map(b => '<a href="' + b.href + '">' + thoat(b.ten) + ' · ' + H.tenBai(b.b) + '</a>').join('') ||
+          '<a href="#">Về trang chủ chọn bài ôn</a>') + '</details>').join('');
+      H.veTex(o);
+    }
+    f.onchange = () => xem(false);
+    f.onsubmit = e => { e.preventDefault(); xem(true); };
+    xem(false);
+  });
 
   async function mo(duoi, app, con) {
     const [ten, ma] = duoi.split('/');
