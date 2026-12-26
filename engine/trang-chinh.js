@@ -174,7 +174,7 @@
       if (!lt || !lt.bai.length) { o.innerHTML = '<div class="mon-so"><span>Phần kiến thức sẽ có ở đây</span></div>'; return; }
       const xong = H.demHoc(lt.bai, tt.hoc), tiep = baiTiep(lt, tt), dem = lt.chang.filter((c) => c.chuong).length;
       o.innerHTML = '<div class="mon-so"><span>' + (dem ? '<strong>' + dem + '</strong> chặng · ' : '') + '<strong>' + lt.bai.length + '</strong> bài</span><span>Đã học <strong>' + xong + '/' + lt.bai.length + '</strong></span></div>' + H.veThanh(xong, lt.bai.length) +
-        '<div class="mon-tiep">' + (xong === lt.bai.length ? 'Đã học hết lộ trình' : (xong ? 'Học tiếp: ' : 'Bắt đầu: ') + H.tenBai(tiep)) + '</div>';
+        '<div class="mon-tiep">' + (xong === lt.bai.length ? 'Đã học hết lộ trình' : (xong || tt.bai ? 'Học tiếp: ' : 'Bắt đầu: ') + H.tenBai(tiep)) + '</div>';
     }));
   }
 
@@ -193,7 +193,7 @@
     const tich = L.docTich(), nay = L.homNay(), k = t.ki.find((x) => x.ma === ma);
     const loi = t.loi.length ? '<div class="bao-loi" style="margin-bottom:22px;"><strong>File lich-thi.txt có chỗ cần sửa:</strong>' + H.veLoi(t.loi) + '</div>' : '';
     if (k) { lichMo = { k, tich }; document.title = k.ten.replace(/\/\//g, '') + ' · ' + web.ten; }
-    app.innerHTML = loi + (k ? '<a class="ve-lo-trinh" href="#lich-thi">← Tất cả các mốc</a>' + L.veKi(t, k, tich, nay, (m) => { const x = cacMon.find((y) => y.ma === m); return x && x.mon ? x.mon.tenNgan : null; }) : L.veTong(t, tich, nay));
+    app.innerHTML = loi + (k ? '<a class="ve-lo-trinh" href="#lich-thi">← Tất cả các mốc</a>' + L.veKi(t, k, tich, nay, (m) => { const x = cacMon.find((y) => y.ma === m); return x && x.mon ? x.mon.tenNgan : null; }, (chu) => H.veNoiDung(chu, { lopBang: 'compare-table' })) : L.veTong(t, tich, nay));
     lenDau();
   }
 

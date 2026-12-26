@@ -73,8 +73,8 @@ Người cận thuộc diện được tuyển phải có thị lực sau chỉn
 [KÌ THI]
 Mã: qda
 Kí hiệu: Q
-Tên: Đánh giá năng lực Bộ Quốc phòng (QDA)
-Tóm tắt: Kì thi riêng của khối trường quân đội, làm trên máy tính. Phải qua sơ tuyển trước. Lịch 2027 chưa có, dưới đây là khung của năm 2026 để tham khảo.
+Tên: QDA 2027 · Bộ Quốc phòng
+Tóm tắt: Kì thi đánh giá năng lực riêng của khối trường quân đội, làm trên máy tính, phải qua sơ tuyển trước. Lịch 2027 chưa có, web ghi năm 2026 để tham khảo.
 Mốc: chưa có | Mở đăng ký QDA 2027 (năm 2026: 11/5 đến 20/5) | chưa công bố
 Mốc: chưa có | Ngày thi QDA 2027 (năm 2026: 19/6 đến 21/6, sau kì thi tốt nghiệp) | chưa công bố
 Việc: Hoàn thành sơ tuyển quân sự trước 31/3/2027
@@ -112,8 +112,8 @@ Tiêu đề: Năm 2026 đã diễn ra thế nào
 [KÌ THI]
 Mã: v-act
 Kí hiệu: V
-Tên: Đánh giá năng lực ĐHQG-HCM (V-ACT) 2027
-Tóm tắt: Hai đợt thi trên giấy, dùng xét tuyển vào ĐHQG-HCM, nhiều trường phía Nam và cả khối trường quân đội.
+Tên: V-ACT 2027 · ĐHQG-HCM
+Tóm tắt: Kì thi đánh giá năng lực trên giấy, hai đợt mỗi năm, dùng xét tuyển vào ĐHQG-HCM, nhiều trường phía Nam và cả khối trường quân đội.
 Mốc: 22/01/2027 - 12/02/2027 | Đăng ký V-ACT đợt 1 | dự kiến
 Mốc: 28/03/2027 | Thi V-ACT đợt 1 | dự kiến
 Mốc: 10/04/2027 | Kết quả V-ACT đợt 1 | dự kiến

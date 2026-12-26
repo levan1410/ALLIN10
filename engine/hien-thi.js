@@ -238,7 +238,7 @@
     const md = lay('moDau')[0];
     return '<div class="editorial-hero"><div>' + '<div class="eyebrow">' + (md && md.nhan ? trongDong(md.nhan) : 'Lộ trình ôn kiến thức') + '</div><h1>' + (md ? trongDong(md.tieuDe) : 'Lộ trình ' + trongDong(tenMon)) + '</h1>' + (md ? '<p>' + D.khoi(md.noiDung, ctx) + '</p>' : '') + '</div>' +
       '<div class="editorial-card the-tien-do"><div class="scope-card-title">Tiến độ của bạn</div><div class="so-lon">' + xong + '<span>/' + lt.bai.length + ' bài đã học</span></div>' + veThanh(xong, lt.bai.length) +
-      '<a class="btn btn-primary nut-tiep" href="#' + goc + '--bai-' + (tiep.vt + 1) + '">' + (het ? 'Ôn lại từ đầu' : xong ? 'Học tiếp' : 'Bắt đầu học') + '</a><div class="tiep-ten">' + tenBai(tiep) + '</div></div></div>' +
+      '<a class="btn btn-primary nut-tiep" href="#' + goc + '--bai-' + (tiep.vt + 1) + '">' + (het ? 'Ôn lại từ đầu' : xong || tiep.vt ? 'Học tiếp' : 'Bắt đầu học') + '</a><div class="tiep-ten">' + tenBai(tiep) + '</div></div></div>' +
       veCamNang(lay('canhBao'), ctx) +
       '<div class="lo-trinh">' + lt.chang.map((c, i) => {
         const a = demHoc(c.bai, hoc);

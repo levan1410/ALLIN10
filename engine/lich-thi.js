@@ -8,7 +8,7 @@
   else root.LichThi = factory(root.DocDe);
 })(typeof self !== 'undefined' ? self : this, function (D) {
   'use strict';
-  const { trongDong, thoat, khoi } = D;
+  const { trongDong, thoat } = D;
   const KHOA_LUU = 'ontap.lich-thi';
   const TT = { 'chính thức': 'ct', 'dự kiến': 'dk', 'chưa công bố': 'cc' };
   const TRANG = { 'nhãn': 'nhan', 'tiêu đề': 'tieuDe', 'giới thiệu': 'gioiThieu', 'cập nhật': 'capNhat' };
@@ -114,8 +114,8 @@
       '<div class="editorial-card lt-dong"><div class="scope-card-title">Tất cả các mốc, theo thứ tự ngày</div><ul class="lt-ds">' + ds.map((m) => veMoc(m, nay, true)).join('') + '</ul></div>';
   }
 
-  // tenMon(ma) trả về tên môn nếu môn đó có trên web, không thì null
-  function veKi(t, k, tich, nay, tenMon) {
+  // tenMon(ma) trả về tên môn nếu môn đó có trên web, không thì null; veNoiDung(chữ) vẽ đoạn văn, danh sách, bảng như trong bài học
+  function veKi(t, k, tich, nay, tenMon, veNoiDung) {
     const viec = k.viec.map((v, i) => '<li><label class="lt-viec"><input type="checkbox" data-viec="' + i + '"' + (tich[khoaViec(k, v)] ? ' checked' : '') + '><span>' + trongDong(v) + '</span></label></li>').join('');
     const mon = k.mon.map((m) => { const ten = tenMon(m.ma); return '<li>' + (ten ? '<a href="#' + m.ma + '">' + thoat(ten) + '</a>' : '<strong>' + thoat(m.ma) + '</strong>') + '<span>' + trongDong(m.chu) + '</span></li>'; }).join('');
     const thieu = k.thieu.map((m) => '<li><strong>' + trongDong(m.ten) + '</strong><span>' + trongDong(m.chu) + '</span></li>').join('');
@@ -123,7 +123,7 @@
       '<div class="editorial-card"><h2>' + trongDong(k.ten) + '</h2><p class="lt-tom">' + trongDong(k.tomTat) + '</p><ul class="lt-ds">' + k.moc.map((m) => veMoc(m, nay, false)).join('') + '</ul></div>' +
       (viec ? '<div class="editorial-card"><div class="chang-dau"><h2>Việc cần làm</h2><span class="chang-dem" id="ltDem">' + demTich(k, tich) + '/' + k.viec.length + '</span></div><ul class="lt-viecs">' + viec + '</ul><p class="lt-nho">Dấu tích chỉ lưu trên trình duyệt này.</p></div>' : '') +
       (mon || thieu ? '<div class="editorial-card"><h2>Ôn gì cho kì thi này</h2><div class="lt-mon">' + (mon ? '<div><div class="scope-card-title">Đã có trên web</div><ul>' + mon + '</ul></div>' : '') + (thieu ? '<div><div class="scope-card-title">Chưa có trên web</div><ul>' + thieu + '</ul></div>' : '') + '</div></div>' : '') +
-      k.phan.map((p) => '<div class="editorial-card guide-text">' + (p.tieuDe ? '<h2>' + trongDong(p.tieuDe) + '</h2>' : '') + khoi(p.chu.join('\n').trim(), {}) + '</div>').join('') +
+      k.phan.map((p) => '<div class="editorial-card guide-khoi">' + (p.tieuDe ? '<h2>' + trongDong(p.tieuDe) + '</h2>' : '') + veNoiDung(p.chu.join('\n').trim()) + '</div>').join('') +
       '<div class="editorial-card lt-nguon"><h2>Nguồn</h2><ul>' + k.nguon.map((n) => '<li><a href="' + thoat(n.url) + '" target="_blank" rel="noopener noreferrer">' + trongDong(n.ten) + '</a><span>kiểm tra ngày ' + thoat(n.ngay) + '</span></li>').join('') + '</ul></div></div>';
   }
 
