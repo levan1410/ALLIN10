@@ -4,13 +4,14 @@
    ========================================================================= */
 (function () {
   'use strict';
-  const D = window.DocDe, H = window.HienThi, K = window.Kho;
+  const D = window.DocDe, H = window.HienThi, K = window.Kho, N = window.HocNen;
   const $ = (id) => document.getElementById(id);
   const o = $('oNhap');
-  let web = null, cacMon = [], loai = 'de', luot = 0, tenFile = 'de-01.txt';
+  let web = null, cacMon = [], loai = 'de', luot = 0, tenFile = 'de-01.txt', xemNen = null, soChuong = 1;
   const LOAI = {
     de: { ten: 'Đề thi', mau: 'mau/de-mau.txt', goiY: 'Dán đề vào đây, hoặc kéo file .txt thả vào khung này.' },
     camnang: { ten: 'Kiến thức', mau: 'mau/cam-nang-mau.txt', goiY: 'Dán nội dung cam-nang.txt vào đây.' },
+    nen: { ten: 'Học từ gốc', mau: 'mau/nen-mau.txt', goiY: 'Dán các bài học từ gốc vào đây, mỗi lần một chương hoặc vài bài.' },
     mon: { ten: 'Thông tin môn', mau: 'mau/mon-mau.txt', goiY: 'Dán nội dung mon.txt vào đây.' }
   };
 
@@ -64,22 +65,24 @@
   function layTen() {
     if (loai === 'camnang') return 'cam-nang.txt';
     if (loai === 'mon') return 'mon.txt';
+    if (loai === 'nen') return 'nen-' + soChuong + '.txt';
     return K.tenDe(Math.max(1, parseInt($('soDe').value, 10) || 1));
   }
 
   async function kiemTra() {
-    const l = ++luot, chu = o.value;
+    const l = ++luot, chu = o.value, nen = loai === 'nen' && chu.trim() ? N.doc(chu) : null;
+    if (nen) soChuong = (nen.lt.chang[0] || {}).so || 1;
     tenFile = layTen();
     $('tenFile').textContent = tenFile;
     try { sessionStorage.setItem('ontap.nap', JSON.stringify({ loai, chu })); } catch (e) { /* bỏ qua */ }
     if (!chu.trim()) { $('ketQua').innerHTML = '<div class="bao-nhac"><strong>Chưa có gì để kiểm tra.</strong><p style="font-size:13.6px; margin-top:6px;">Dán đề vào khung bên cạnh, hoặc bấm "Xem file mẫu" để thấy cách viết.</p></div>'; $('xemTruoc').innerHTML = ''; return; }
 
-    const kq = loai === 'de' ? D.docDe(chu) : loai === 'camnang' ? D.docCamNang(chu) : D.docMon(chu);
+    const kq = loai === 'de' ? D.docDe(chu) : loai === 'camnang' ? D.docCamNang(chu) : nen || D.docMon(chu);
     const loi = kq.loi.slice(), nhac = kq.canhBao.slice();
     const mon = (cacMon.find((x) => x.ma === monChon()) || {}).mon || D.docMon('Tên môn: Xem trước').mon;
     const nhap = $('xemTruoc');
     const hinhKho = new Map();
-    const ten = [...new Set(loai === 'de' ? D.hinhTrongDe(kq.de) : loai === 'camnang' ? D.hinhCamNang(kq.muc) : [])];
+    const ten = [...new Set(loai === 'de' ? D.hinhTrongDe(kq.de) : loai === 'camnang' ? D.hinhCamNang(kq.muc) : nen ? nen.lt.bai.flatMap(N.hinh) : [])];
     if (ten.length && monChon()) {
       await K.layHinh(monChon(), ten, hinhKho);
       const thieu = (await Promise.all(ten.map(async (t) => (/\.svg$/i.test(t) ? hinhKho.has(t) : await fetch(K.goc(monChon()) + 'hinh/' + encodeURIComponent(t), { method: 'HEAD' }).then((r) => r.ok, () => false)) ? null : t))).filter(Boolean);
@@ -93,7 +96,11 @@
       kq.de.phan.forEach((p, pi) => { tl[pi] = {}; p.cau.forEach((c, ci) => { tl[pi][ci] = !hien ? undefined : p.loai === 'tn' ? c.dung : p.loai === 'ds' ? Object.fromEntries(c.y.map((y, i) => [i, y.dung])) : p.loai === 'tln' ? c.dapAnChu.split('|')[0].trim() : {}; }); });
       nhap.innerHTML = H.veDe(kq.de, Math.max(1, parseInt($('soDe').value, 10) || 1), mon, { tl, mo: () => hien, khoa: true, cheDo: 'xem', hinh });
     } else if (loai === 'camnang' && kq.muc.length) nhap.innerHTML = H.veCamNang(kq.muc, { hinh });
-    else if (loai === 'mon' && kq.mon.ten) nhap.innerHTML = '<div class="mon-grid"><div class="mon-card"><div class="mon-dau"><div class="brand-mark">' + D.thoat(kq.mon.kiHieu) + '</div><h2>' + D.trongDong(kq.mon.tenNgan) + '</h2></div><p>' + D.trongDong(kq.mon.gioiThieu || kq.mon.dongPhu) + '</p></div></div>';
+    else if (nen && nen.lt.bai.length) {
+      const k = Math.min(xemNen ? xemNen.vt : 0, nen.lt.bai.length - 1);
+      xemNen = { lt: nen.lt, vt: k, bai: nen.lt.bai[k], lam: {}, nd: (x) => H.veNoiDung(x, { lopBang: 'compare-table', hinh }), xong: (n) => { if (n) H.veTex(n); } };
+      veXemNen();
+    } else if (loai === 'mon' && kq.mon.ten) nhap.innerHTML = '<div class="mon-grid"><div class="mon-card"><div class="mon-dau"><div class="brand-mark">' + D.thoat(kq.mon.kiHieu) + '</div><h2>' + D.trongDong(kq.mon.tenNgan) + '</h2></div><p>' + D.trongDong(kq.mon.gioiThieu || kq.mon.dongPhu) + '</p></div></div>';
     else nhap.innerHTML = '';
 
     (await H.soatTex(nhap)).forEach((x) => {
@@ -107,10 +114,15 @@
     veKetQua(kq, loi, nhac);
   }
 
+  // Xem trước từng bài học từ gốc, bấm và gõ thử được như trên web
+  function veXemNen() {
+    $('xemTruoc').innerHTML = '<div class="lt-chon" style="margin-bottom:16px;">' + xemNen.lt.bai.map((b, i) => '<button type="button" class="btn btn-sm' + (i === xemNen.vt ? ' active' : '') + '" data-v="xem-bai" data-i="' + i + '">' + D.thoat(b.nhan) + '</button>').join('') + '</div><div class="giao-trinh">' + N.veBai(xemNen.bai, xemNen) + '</div>';
+  }
   function veKetQua(kq, loi, nhac) {
     let tom = '';
     if (loai === 'de') tom = kq.de.phan.map((p) => 'Phần ' + p.so + ': ' + p.cau.length + ' câu ' + D.TEN_LOAI[p.loai]).join(' · ') + (kq.de.tongDiem ? ' · tổng ' + H.gon(kq.de.tongDiem) + ' điểm' : '');
     if (loai === 'camnang') tom = kq.muc.length + ' mục';
+    if (loai === 'nen') tom = kq.lt.bai.length + ' bài, ' + kq.lt.bai.reduce((s, b) => s + b.cau.length, 0) + ' câu luyện';
     const nh = nhac.length ? '<div class="bao-nhac" style="margin-top:12px;"><strong>Nên xem lại (không bắt buộc)</strong>' + H.veLoi(nhac, true) + '</div>' : '';
     if (loi.length) {
       $('ketQua').innerHTML = '<div class="bao-loi"><strong>Cần sửa ' + loi.length + ' chỗ trước khi tải lên</strong>' + (tom ? '<p style="font-size:13px; margin-top:4px;">' + tom + '</p>' : '') + H.veLoi(loi, true) + '</div>' + nh;
@@ -120,7 +132,7 @@
     $('ketQua').innerHTML = '<div class="bao-tot"><strong>File đúng mẫu, tải lên được.</strong>' + (tom ? '<p style="font-size:13px; margin-top:4px;">' + tom + '</p>' : '') + '</div>' + nh +
       '<ol class="buoc"><li>Bấm <strong>Tải file về máy</strong>. File đã có đúng tên ' + duongDan(tenFile) + '<div class="hang" style="margin-top:7px;"><button type="button" class="btn btn-primary" data-v="tai">Tải file về máy</button><button type="button" class="btn" data-v="chep">Chép nội dung</button></div></li>' +
       '<li>Mở thư mục ' + duongDan(thuMuc) + ' trên GitHub<div class="hang" style="margin-top:7px;">' + (lienKet('/upload/main/' + thuMuc, 'Mở chỗ tải lên') || 'rồi bấm Add file, Upload files.') + '</div></li>' +
-      '<li>Kéo file vừa tải vào trang đó, bấm <strong>Commit changes</strong>.</li><li>GitHub cần vài phút, có lúc tới 10 phút, để cập nhật. Sau đó tải lại trang web là thấy.</li></ol>';
+      '<li>Kéo file vừa tải vào trang đó, bấm <strong>Commit changes</strong>.</li>' + (loai === 'nen' ? '<li>Lần đầu nạp chương này: ghi tên file vào dòng ' + duongDan('File phần nền:') + ' trong ' + duongDan('mon.txt') + ' của môn.</li>' : '') + '<li>GitHub cần vài phút, có lúc tới 10 phút, để cập nhật. Sau đó tải lại trang web là thấy.</li></ol>';
   }
 
   function toiDong(so) {
@@ -145,7 +157,7 @@
       if (/\.(docx?|pdf)$/i.test(f.name)) { $('ketQua').innerHTML = '<div class="bao-nhac"><strong>Khung này nhận file .txt.</strong><p style="font-size:13.6px; margin-top:6px;">Với Word hoặc PDF: mở file, chọn hết nội dung, chép rồi dán vào khung. Đề nhiều công thức thì dùng nút "Chép câu lệnh nhờ Claude chuyển đề".</p></div>'; return; }
       o.value = D.chuanHoa(D.giaiMa(await f.arrayBuffer()));
       if (m && loai === 'de') $('soDe').value = +m[1];
-      if (/^cam-nang/i.test(f.name)) doiLoai('camnang'); else if (/^mon\.txt$/i.test(f.name)) doiLoai('mon'); else kiemTra();
+      if (/^cam-nang/i.test(f.name)) doiLoai('camnang'); else if (/^nen\b/i.test(f.name)) doiLoai('nen'); else if (/^mon\.txt$/i.test(f.name)) doiLoai('mon'); else kiemTra();
     } catch (e) { $('ketQua').innerHTML = '<div class="bao-loi">' + H.veLoi([{ chu: e.message }]) + '</div>'; }
   }
   function doiLoai(x) {
@@ -207,6 +219,7 @@
     if (!n) return;
     const v = n.dataset.v;
     if (v === 'loai') doiLoai(n.dataset.loai);
+    else if (v === 'xem-bai') { xemNen.vt = +n.dataset.i; xemNen.bai = xemNen.lt.bai[xemNen.vt]; xemNen.lam = {}; veXemNen(); H.veTex($('xemTruoc')); }
     else if (v === 'toi-dong') toiDong(+n.dataset.dong);
     else if (v === 'tai') taiVe(tenFile, o.value);
     else if (v === 'chep') chep(o.value, n);
@@ -217,6 +230,7 @@
     else if (v === 'caulenh') chep((await K.layChu('mau/cau-lenh-chuyen-de.txt')) || '', n);
   });
   $('themeToggleBtn').addEventListener('click', H.doiNen);
+  N.nghe($('xemTruoc'), () => (loai === 'nen' ? xemNen : null));
 
   (async () => {
     H.apNen(H.docNen());

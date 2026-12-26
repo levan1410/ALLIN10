@@ -27,8 +27,18 @@
   async function layMon(ma) {
     try {
       const chu = await layChu(goc(ma) + 'mon.txt');
-      return chu === null ? { ma, loi: [{ chu: 'Không thấy file ' + goc(ma) + 'mon.txt.' }] } : { ma, ...D.docMon(chu) };
+      if (chu === null) return { ma, loi: [{ chu: 'Không thấy file ' + goc(ma) + 'mon.txt.' }] };
+      const x = { ma, ...D.docMon(chu) };
+      x.nen = root.HocNen ? await layNen(ma, x.mon.fileNen).catch(() => null) : null;
+      return x;
     } catch (e) { return { ma, loi: [{ chu: e.message }] }; }
+  }
+  // Lộ trình học từ gốc: các file ghi ở dòng "File phần nền" trong mon.txt. Trả về lộ trình, hoặc null nếu chưa có bài nào.
+  async function layNen(ma, ten) {
+    if (!ten.length) return null;
+    const chu = (await Promise.all(ten.map((t) => layChu(goc(ma) + t)))).filter((x) => x !== null);
+    const lt = chu.length ? root.HocNen.doc(chu).lt : null;
+    return lt && lt.bai.length ? lt : null;
   }
   // cam-nang.txt là phần kiến thức; meo-lam-de.txt (có thể không có) là cẩm nang ngắn nằm trong phần làm đề.
   // Tải một lần rồi nhớ trong lúc trang còn mở.

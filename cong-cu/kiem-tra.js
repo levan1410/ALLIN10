@@ -2,6 +2,7 @@
 // Dùng cùng bộ đọc với trang web, nên ở đây đạt thì trên web đạt.
 const fs = require('fs'), path = require('path');
 const D = require('../engine/doc-de.js');
+const N = require('../engine/hoc-nen.js');
 const katex = require('../engine/katex/katex.min.js');
 global.katex = katex;
 try { require('../engine/katex/mhchem.min.js'); } catch (e) { /* mhchem tự nạp vào katex */ }
@@ -44,7 +45,20 @@ if (fs.existsSync(fLich)) {
 web.web.mon.forEach((mon) => {
   const fMon = path.join(GOC, mon, 'mon.txt');
   if (!fs.existsSync(fMon)) { soLoi++; console.log('LỖI   Không thấy ' + path.join('du-lieu', mon, 'mon.txt')); return; }
-  bao(fMon, D.docMon(doc(fMon)));
+  const thongTin = D.docMon(doc(fMon));
+  bao(fMon, thongTin);
+  // Lộ trình học từ gốc: soát từng file, rồi soát cả bộ để bắt bài bị lặp
+  const nen = thongTin.mon.fileNen.map((t) => path.join(GOC, mon, t));
+  nen.filter((f) => !fs.existsSync(f)).forEach((f) => { soLoi++; console.log('LỖI   Không thấy ' + path.relative(path.join(GOC, '..'), f)); });
+  const coNen = nen.filter((f) => fs.existsSync(f));
+  coNen.forEach((f) => {
+    const kq = N.doc(doc(f));
+    kq.loi.push(...soatTex(N.chuanMd(doc(f)).join('\n')), ...kiemHinh(mon, kq.lt.bai.flatMap(N.hinh)));
+    bao(f, kq);
+    console.log(path.basename(f) + ': ' + kq.lt.bai.length + ' bài, ' + kq.lt.bai.reduce((s, b) => s + b.cau.length, 0) + ' câu luyện.');
+  });
+  if (coNen.length > 1) N.doc(coNen.map(doc)).loi.filter((x) => /hai lần/.test(x.chu)).forEach((x) => { soLoi++; console.log('LỖI   ' + mon + ', phần nền: ' + x.chu); });
+  fs.readdirSync(path.join(GOC, mon)).filter((f) => /^nen\b.*\.(txt|md)$/.test(f) && !thongTin.mon.fileNen.includes(f)).forEach((f) => console.log('Nhắc  du-lieu/' + mon + '/' + f + ': chưa ghi ở dòng "File phần nền" trong mon.txt nên chưa hiện lên web.'));
   ['cam-nang.txt', 'meo-lam-de.txt'].forEach((ten) => {
     const fCn = path.join(GOC, mon, ten);
     if (!fs.existsSync(fCn)) return;

@@ -1,0 +1,44 @@
+## Chương I. Tên chương
+
+Vài dòng giới thiệu chương, có thể không cần.
+
+### Bài 1.1. Tên bài học nhỏ
+
+**Cần nhớ**
+
+Kiến thức cũ dùng tới và kiến thức mới. Công thức viết giữa hai dấu $, ví dụ $a \ne 0$.
+
+**Vì sao**
+
+Giải thích bản chất.
+
+**Ví dụ mẫu**
+
+**Ví dụ 1.** Đề của ví dụ.
+
+- **Bước 1:** làm gì, vì sao.
+- **Bước 2:** làm gì, vì sao.
+
+**Tự làm lại**
+
+Đề tương tự, ghi sẵn khung các bước.
+
+Lời giải:
+
+**Bước 1:** mỗi bước trên web mở riêng.
+
+**Bước 2:** bước kế tiếp.
+
+**Luyện tập**
+
+Câu 1. [Rất dễ] Tính $2 + 2$.
+Gợi ý 1: nên bắt đầu từ đâu.
+Gợi ý 2: bước tiếp theo.
+Đáp án: $4$
+Lời giải: giải từng bước.
+Nếu sai: thường nhầm chỗ nào, xem lại bài nào.
+
+**Từ khóa tìm video**
+
+- cụm từ thứ nhất
+- cụm từ thứ hai

@@ -41,6 +41,7 @@ Thư mục của một môn:
 du-lieu/hoa-hoc-12/
   mon.txt         tên môn, kí hiệu, số phút
   cam-nang.txt    phần ôn kiến thức, mỗi [BÀI HỌC] là một bài trong lộ trình
+  nen-1.txt       bài học từ gốc của Chương I, nen-2.txt của Chương II... có thể không cần
   meo-lam-de.txt  cẩm nang ngắn trong phần làm đề, có thể không cần
   de/de-01.txt    các đề
   hinh/           các hình
@@ -53,6 +54,14 @@ Viết trong file `cam-nang.txt`, theo mẫu `mau/cam-nang-mau.txt`. Kiểm tra 
 - `[BÀI HỌC]`: bài dài có đoạn văn, bảng, hình, công thức `$...$`.
 - `[VÍ DỤ]`: đề bài hiện sẵn, phần sau dòng `Lời giải:` bấm mới mở.
 - `[CHƯƠNG]`: tài liệu dài thì đặt một mục này trước mỗi chương, web gom các bài phía sau thành một chặng trong lộ trình. Xem `du-lieu/toan-12/cam-nang.txt`.
+
+### Học lại từ gốc
+
+Lộ trình riêng nằm cạnh phần kiến thức, mỗi chương một file, theo mẫu `mau/nen-mau.txt`. Dán thử ở trang **Nạp thêm nội dung**, chọn **Học từ gốc**.
+
+- Trong `mon.txt`, dòng `Phần nền:` là tên hiện trên web, dòng `File phần nền:` ghi các file được hiện, ví dụ `File phần nền: nen-1.txt, nen-4.txt`. Chưa có dòng này thì phần học từ gốc không hiện.
+- Các chương gửi lẫn thứ tự cũng được, web tự xếp theo số chương, số bài.
+- Đáp án là số, biểu thức, khoảng, tọa độ, Đúng/Sai hoặc một chữ cái A, B, C, D thì web tự chấm. Đáp án dạng khác thì người học tự so với lời giải.
 
 ### Lịch thi
 

@@ -226,8 +226,11 @@
   const phanTram = (a, b) => (b ? Math.round((a / b) * 100) : 0);
   const veThanh = (a, b) => '<div class="tien-do" role="progressbar" aria-valuemin="0" aria-valuemax="' + b + '" aria-valuenow="' + a + '" aria-label="Số bài đã học"><span style="width:' + phanTram(a, b) + '%;"></span></div>';
   const tenBai = (b) => (b.nhan ? '<span class="bai-nhan">' + trongDong(b.nhan) + '</span> ' : '') + '<span class="bai-ten">' + trongDong(b.tieuDe) + '</span>';
-  function veDongBai(b, da, dang, goc) {
-    return '<li><a class="bai-dong' + (da ? ' da-hoc' : '') + (dang ? ' dang' : '') + '" href="#' + goc + '--bai-' + (b.vt + 1) + '"' + (dang ? ' aria-current="page"' : '') + '><span class="bai-moc" aria-hidden="true">' + (da ? '✓' : b.vt + 1) + '</span><span class="bai-chu">' + tenBai(b) + '</span>' + (da ? '<span class="sr">đã học</span>' : '') + '</a></li>';
+  // Đường dẫn tới một bài, và tới trang lộ trình. Lộ trình học từ gốc có đuôi riêng (--nen, --nen-3).
+  const linkBai = (lt, goc, b) => '#' + goc + (lt.duoiBai || '--bai-') + (b.vt + 1);
+  const linkLt = (lt, goc) => '#' + goc + (lt.duoi || '');
+  function veDongBai(lt, b, da, dang, goc) {
+    return '<li><a class="bai-dong' + (da ? ' da-hoc' : '') + (dang ? ' dang' : '') + '" href="' + linkBai(lt, goc, b) + '"' + (dang ? ' aria-current="page"' : '') + '><span class="bai-moc" aria-hidden="true">' + (da ? '✓' : b.vt + 1) + '</span><span class="bai-chu">' + tenBai(b) + '</span>' + (da ? '<span class="sr">đã học</span>' : '') + '</a></li>';
   }
   const demHoc = (bai, hoc) => bai.filter((b) => hoc[b.khoa]).length;
 
@@ -238,29 +241,29 @@
     const md = lay('moDau')[0];
     return '<div class="editorial-hero"><div>' + '<div class="eyebrow">' + (md && md.nhan ? trongDong(md.nhan) : 'Lộ trình ôn kiến thức') + '</div><h1>' + (md ? trongDong(md.tieuDe) : 'Lộ trình ' + trongDong(tenMon)) + '</h1>' + (md ? '<p>' + D.khoi(md.noiDung, ctx) + '</p>' : '') + '</div>' +
       '<div class="editorial-card the-tien-do"><div class="scope-card-title">Tiến độ của bạn</div><div class="so-lon">' + xong + '<span>/' + lt.bai.length + ' bài đã học</span></div>' + veThanh(xong, lt.bai.length) +
-      '<a class="btn btn-primary nut-tiep" href="#' + goc + '--bai-' + (tiep.vt + 1) + '">' + (het ? 'Ôn lại từ đầu' : xong || tiep.vt ? 'Học tiếp' : 'Bắt đầu học') + '</a><div class="tiep-ten">' + tenBai(tiep) + '</div></div></div>' +
+      '<a class="btn btn-primary nut-tiep" href="' + linkBai(lt, goc, tiep) + '">' + (het ? 'Ôn lại từ đầu' : xong || tiep.vt ? 'Học tiếp' : 'Bắt đầu học') + '</a><div class="tiep-ten">' + tenBai(tiep) + '</div></div></div>' +
       veCamNang(lay('canhBao'), ctx) +
       '<div class="lo-trinh">' + lt.chang.map((c, i) => {
         const a = demHoc(c.bai, hoc);
         return '<section class="editorial-card chang" id="chang-' + (i + 1) + '"><div class="chang-dau"><div>' + (c.chuong && c.chuong.nhan ? '<div class="eyebrow">' + trongDong(c.chuong.nhan) + '</div>' : '') + '<h2>' + (c.chuong ? trongDong(c.chuong.tieuDe) : 'Các bài học') + '</h2></div><span class="chang-dem">' + a + '/' + c.bai.length + '</span></div>' +
-          '<ol class="bai-list">' + c.bai.map((b) => veDongBai(b, !!hoc[b.khoa], b === tiep, goc)).join('') + '</ol></section>';
+          '<ol class="bai-list">' + c.bai.map((b) => veDongBai(lt, b, !!hoc[b.khoa], b === tiep, goc)).join('') + '</ol></section>';
       }).join('') + '</div>' + (lay('maTran').length ? '<div class="ma-tran-cuoi">' + lay('maTran').map((m) => veMaTran(m)).join('') + '</div>' : '');
   }
   // Cột bên khi đang học: mọi chặng, chỉ mở chặng đang học
   function veDanBai(lt, bai, hoc, goc) {
     return '<nav aria-label="Lộ trình">' + lt.chang.map((c, i) => '<details class="dan-chang"' + (i === bai.chang ? ' open' : '') + '><summary><span>' + (c.chuong && c.chuong.nhan ? '<small>' + trongDong(c.chuong.nhan) + '</small>' : '') + (c.chuong ? trongDong(c.chuong.tieuDe) : 'Các bài học') + '</span><span class="chang-dem">' + demHoc(c.bai, hoc) + '/' + c.bai.length + '</span></summary>' +
-      '<ol class="bai-list">' + c.bai.map((b) => veDongBai(b, !!hoc[b.khoa], b === bai, goc)).join('') + '</ol></details>').join('') + '</nav>';
+      '<ol class="bai-list">' + c.bai.map((b) => veDongBai(lt, b, !!hoc[b.khoa], b === bai, goc)).join('') + '</ol></details>').join('') + '</nav>';
   }
   function veBaiHoc(lt, bai, hoc, goc, ctx) {
     const c = lt.chang[bai.chang], da = !!hoc[bai.khoa], truoc = lt.bai[bai.vt - 1], sau = lt.bai[bai.vt + 1];
-    const link = (b) => '#' + goc + '--bai-' + (b.vt + 1);
+    const link = (b) => linkBai(lt, goc, b);
     const dau = !c.chuong ? '' : c.bai[0] === bai
       ? '<div class="dau-chuong">' + (c.chuong.nhan ? '<div class="eyebrow">' + trongDong(c.chuong.nhan) + '</div>' : '') + '<h1>' + trongDong(c.chuong.tieuDe) + '</h1>' + (c.chuong.noiDung ? '<div class="guide-text">' + D.khoi(c.chuong.noiDung, ctx) + '</div>' : '') + '</div>'
       : '<div class="eyebrow bai-tren">' + [c.chuong.nhan, c.chuong.tieuDe].filter(Boolean).map((x) => trongDong(x)).join(' · ') + '</div>';
-    return dau + veCamNang(bai.muc, { ...ctx, tungBai: true }) +
-      '<div class="cuoi-bai no-print">' + (truoc ? '<a class="btn" href="' + link(truoc) + '">← Bài trước</a>' : '<a class="btn" href="#' + goc + '">← Lộ trình</a>') +
+    return dau + (ctx.than || veCamNang(bai.muc, { ...ctx, tungBai: true })) +
+      '<div class="cuoi-bai no-print">' + (truoc ? '<a class="btn" href="' + link(truoc) + '">← Bài trước</a>' : '<a class="btn" href="' + linkLt(lt, goc) + '">← Lộ trình</a>') +
       '<button type="button" class="btn nut-da-hoc' + (da ? ' da' : '') + '" data-v="dahoc" aria-pressed="' + da + '">' + (da ? '✓ Đã học' : 'Đánh dấu đã học') + '</button>' +
-      (sau ? '<button type="button" class="btn btn-primary" data-v="sangbai">' + (da ? 'Bài sau →' : 'Đã học, sang bài sau →') + '</button>' : '<a class="btn btn-primary" href="#' + goc + '">Xem lại lộ trình</a>') + '</div>' +
+      (sau ? '<button type="button" class="btn btn-primary" data-v="sangbai">' + (da ? 'Bài sau →' : 'Đã học, sang bài sau →') + '</button>' : '<a class="btn btn-primary" href="' + linkLt(lt, goc) + '">Xem lại lộ trình</a>') + '</div>' +
       (sau ? '<div class="bai-ke no-print">Bài sau: ' + tenBai(sau) + '</div>' : '');
   }
   function veMaTran(m) {
@@ -299,5 +302,5 @@
     apNen(toi);
   }
 
-  root.HienThi = { soVn, gon, hai, locSvg, taoHinh, taiTex, veTex, soatTex, veCau, veDe, veCamNang, veLoTrinh, veDanBai, veBaiHoc, veThanh, tenBai, demHoc, veNoiDung, veLoi, doiBang, docNen, apNen, doiNen };
+  root.HienThi = { soVn, gon, hai, locSvg, taoHinh, taiTex, veTex, soatTex, veCau, veDe, veCamNang, veLoTrinh, veDanBai, veBaiHoc, veThanh, tenBai, linkBai, linkLt, demHoc, veNoiDung, veLoi, doiBang, docNen, apNen, doiNen };
 })(typeof window !== 'undefined' ? window : globalThis);

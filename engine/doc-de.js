@@ -569,7 +569,8 @@
   const KHOA_MON = {
     'tên môn': 'ten', 'tên ngắn': 'tenNgan', 'kí hiệu': 'kiHieu', 'ký hiệu': 'kiHieu', 'dòng phụ': 'dongPhu', 'dòng phụ đề': 'dongPhuDe',
     'giới thiệu': 'gioiThieu', 'đơn vị ra đề': 'donVi', 'tên đề': 'tenDe', 'thời gian': 'phut',
-    'dòng cuối đề': 'dongCuoi', 'lưu ý đề': 'luuY', 'tên cẩm nang': 'tenCamNang'
+    'dòng cuối đề': 'dongCuoi', 'lưu ý đề': 'luuY', 'tên cẩm nang': 'tenCamNang',
+    'phần nền': 'tenNen', 'giới thiệu phần nền': 'gioiThieuNen', 'file phần nền': 'fileNen'
   };
   function docKhoa(raw, bang, dich) {
     const loi = [], canhBao = [], con = [];
@@ -583,13 +584,14 @@
     return { loi, canhBao, con };
   }
   function docMon(raw) {
-    const mon = { ten: '', tenNgan: '', kiHieu: '', dongPhu: '', dongPhuDe: '', gioiThieu: '', donVi: '', tenDe: 'Đề ôn tập', phut: 45, dongCuoi: 'HẾT', luuY: '', tenCamNang: 'Cẩm nang' };
+    const mon = { ten: '', tenNgan: '', kiHieu: '', dongPhu: '', dongPhuDe: '', gioiThieu: '', donVi: '', tenDe: 'Đề ôn tập', phut: 45, dongCuoi: 'HẾT', luuY: '', tenCamNang: 'Cẩm nang', tenNen: 'Học từ gốc', gioiThieuNen: '', fileNen: '' };
     const r = docKhoa(raw, KHOA_MON, mon);
     r.con.forEach((x) => r.canhBao.push({ dong: x.dong, chu: 'Không hiểu dòng "' + x.chu.slice(0, 50) + '" nên bỏ qua.' }));
     if (!mon.ten) r.loi.push({ dong: 1, chu: 'Thiếu dòng "Tên môn: ..."' });
     const p = parseInt(mon.phut, 10);
     if (!(p > 0)) r.loi.push({ dong: 1, chu: 'Dòng "Thời gian" phải là số phút, ví dụ "Thời gian: 50".' });
     mon.phut = p > 0 ? p : 45;
+    mon.fileNen = mon.fileNen.split(/[,;]/).map((x) => x.trim()).filter((x) => /^[\w-]+\.(?:txt|md)$/.test(x));
     if (!mon.tenNgan) mon.tenNgan = mon.ten;
     if (!mon.kiHieu) mon.kiHieu = (mon.ten.trim()[0] || '?').toUpperCase();
     return { mon, loi: r.loi, canhBao: r.canhBao };
