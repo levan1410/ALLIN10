@@ -1297,6 +1297,9 @@ details.editorial-card[open] > summary { margin-bottom: 8px; }
 .guide-list.co-so li::before { content: counter(buoc) "."; font-family: var(--mono); font-size: 12.5px; }
 .guide-khoi .guide-text .bang-cuon { border: 1px solid var(--line); border-radius: 10px; margin: 8px 0 12px; }
 .guide-khoi .guide-text .compare-table { min-width: 600px; line-height: 1.55; }
+/* bảng ít cột vừa màn hình điện thoại, khỏi kéo ngang */
+.guide-khoi .guide-text .compare-table:not(:has(th:nth-child(3))),
+.lt-trang .guide-khoi .guide-text .compare-table:not(:has(th:nth-child(4))) { min-width: 0; }
 .guide-khoi .guide-text .compare-table .tex { white-space: nowrap; }
 .guide-text .tex-khoi { padding: 4px 0; text-align: center; }
 .vi-du { border-left: 3px solid var(--amber); }
