@@ -1276,7 +1276,7 @@ details.editorial-card[open] > summary { margin-bottom: 8px; }
 /* Giáo trình nhiều chương: mục lục bên trái, từng chương bên phải */
 .giao-trinh { grid-template-columns: 300px minmax(0, 1fr); }
 .giao-trinh > * { min-width: 0; }
-.giao-trinh .sidebar-panel { max-height: calc(100vh - 92px); overflow-y: auto; }
+.giao-trinh .sidebar-panel { max-height: calc(100vh - 92px); overflow-y: auto; scrollbar-width: thin; scrollbar-color: var(--line-strong) transparent; }
 .muc-luc { padding: 18px; }
 .ml-dang { font-family: var(--mono); font-size: 11px; color: var(--mute); }
 .ml-chuong { display: block; padding: 8px 10px; border-radius: 8px; font-size: 13.6px; line-height: 1.4; text-decoration: none; }
