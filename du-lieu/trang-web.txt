@@ -1,0 +1,15 @@
+# Thông tin chung của trang web.
+# Dòng bắt đầu bằng dấu # là ghi chú, không hiện lên web.
+
+Tên web: Hệ Thống Ôn Tập 20/80
+Nhãn: Nhiều môn · Một trang
+Tiêu đề: Chọn môn, //luyện đề//, xem lại //câu sai//.
+Giới thiệu: Mỗi môn có phòng luyện đề, cẩm nang và sổ tay câu sai riêng. Bài làm và điểm được lưu ngay trên trình duyệt đang dùng.
+
+# Kho chứa web, để trang Nạp đề mở đúng chỗ tải lên.
+Kho GitHub: levan1410/ALLIN10
+
+# Mỗi dòng dưới đây là tên một thư mục môn trong du-lieu.
+# Thêm môn mới thì thêm một dòng. Thứ tự ở đây là thứ tự trên trang chủ.
+Các môn:
+vat-li-12

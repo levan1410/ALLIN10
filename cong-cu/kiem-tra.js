@@ -1,0 +1,58 @@
+// Kiểm tra mọi file trong du-lieu. Chạy: node cong-cu/kiem-tra.js
+// Dùng cùng bộ đọc với trang web, nên ở đây đạt thì trên web đạt.
+const fs = require('fs'), path = require('path');
+const D = require('../engine/doc-de.js');
+const katex = require('../engine/katex/katex.min.js');
+global.katex = katex;
+try { require('../engine/katex/mhchem.min.js'); } catch (e) { /* mhchem tự nạp vào katex */ }
+const GOC = path.join(__dirname, '..', 'du-lieu');
+let soLoi = 0, soDe = 0;
+
+const doc = (f) => D.giaiMa(fs.readFileSync(f));
+function bao(f, kq) {
+  const ten = path.relative(path.join(GOC, '..'), f);
+  kq.loi.forEach((x) => { soLoi++; console.log('LỖI   ' + ten + (x.dong ? ', dòng ' + x.dong : '') + ': ' + x.chu); });
+  kq.canhBao.forEach((x) => console.log('Nhắc  ' + ten + (x.dong ? ', dòng ' + x.dong : '') + ': ' + x.chu));
+}
+// Thử mọi công thức $...$ trong file
+function soatTex(chu) {
+  const loi = [];
+  D.chuanHoa(chu).split('\n').forEach((l, i) => {
+    if (/^\s*#(\s|$)/.test(l)) return;
+    for (const m of D.trongDong(l).matchAll(/data-tex="([^"]*)"/g)) {
+      const tex = m[1].replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
+      try { katex.renderToString(tex, { throwOnError: true, strict: false }); } catch (e) { loi.push({ dong: i + 1, chu: 'công thức $' + tex + '$ viết sai: ' + e.message }); }
+    }
+  });
+  return loi;
+}
+function kiemHinh(mon, ten) {
+  return ten.filter((t) => !fs.existsSync(path.join(GOC, mon, 'hinh', t))).map((t) => ({ chu: 'thiếu hình hinh/' + t }));
+}
+
+const web = D.docTrangWeb(doc(path.join(GOC, 'trang-web.txt')));
+bao(path.join(GOC, 'trang-web.txt'), web);
+web.web.mon.forEach((mon) => {
+  const fMon = path.join(GOC, mon, 'mon.txt');
+  if (!fs.existsSync(fMon)) { soLoi++; console.log('LỖI   Không thấy ' + path.join('du-lieu', mon, 'mon.txt')); return; }
+  bao(fMon, D.docMon(doc(fMon)));
+  const fCn = path.join(GOC, mon, 'cam-nang.txt');
+  if (fs.existsSync(fCn)) {
+    const chu = doc(fCn), kq = D.docCamNang(chu);
+    kq.loi.push(...soatTex(chu), ...kiemHinh(mon, kq.muc.flatMap((m) => D.timHinh(m.noiDung))));
+    bao(fCn, kq);
+  }
+  const tm = path.join(GOC, mon, 'de');
+  const cac = fs.existsSync(tm) ? fs.readdirSync(tm).sort() : [];
+  let cau = 0;
+  cac.forEach((f) => {
+    if (!/^de-\d{2,}\.txt$/.test(f)) { console.log('Nhắc  du-lieu/' + mon + '/de/' + f + ': trang web chỉ nhận tên dạng de-01.txt.'); return; }
+    const chu = doc(path.join(tm, f)), kq = D.docDe(chu);
+    kq.loi.push(...soatTex(chu), ...kiemHinh(mon, D.hinhTrongDe(kq.de)));
+    bao(path.join(tm, f), kq);
+    soDe++; cau += kq.de.phan.reduce((s, p) => s + p.cau.length, 0);
+  });
+  console.log(mon + ': ' + cac.length + ' đề, ' + cau + ' câu.');
+});
+console.log(soLoi ? soLoi + ' lỗi cần sửa.' : soDe + ' đề đều đúng mẫu.');
+process.exitCode = soLoi ? 1 : 0;

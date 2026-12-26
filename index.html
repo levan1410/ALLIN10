@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hệ Thống Ôn Tập 20/80</title>
+  <meta name="description" content="Trang luyện đề nhiều môn: đề chấm điểm tự động, cẩm nang kiến thức và sổ tay câu sai.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='9' fill='%23c46849'/%3E%3Ctext x='18' y='26' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-size='23' fill='%23fffaf3'%3E%CE%A6%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="engine/giao-dien.css">
+</head>
+<body>
+  <script>try { if (localStorage.getItem('ontap.nen') === 'dark') document.body.classList.add('dark'); } catch (e) {}</script>
+  <header class="topbar no-print">
+    <div class="topbar-inner">
+      <div id="dauTrai"></div>
+      <nav class="nav-tabs" id="dauGiua" aria-label="Các phần của môn" hidden></nav>
+      <div class="top-actions">
+        <a class="btn btn-sm" href="#" id="nutMon" hidden>Đổi môn</a>
+        <button type="button" class="btn btn-sm" id="themeToggleBtn" title="Đổi giao diện Sáng / Tối ấm áp">
+          <span id="themeIcon">☾</span> <span id="themeLabel" class="nhan-nut">Dark Umber</span>
+        </button>
+        <button type="button" class="btn btn-sm" id="nutIn" title="In đề đang mở ra PDF" hidden>In PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" id="app"></main>
+
+  <footer class="chan-trang no-print">
+    <span>Bài làm chỉ lưu trên trình duyệt này, không gửi đi đâu.</span>
+    <a href="nap-de.html">Nạp thêm đề, thêm môn</a>
+  </footer>
+
+  <script src="engine/doc-de.js"></script>
+  <script src="engine/hien-thi.js"></script>
+  <script src="engine/kho.js"></script>
+  <script src="engine/trang-chinh.js"></script>
+</body>
+</html>

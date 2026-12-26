@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="230" height="170" viewBox="0 0 230 170" aria-label="Đồ thị đẳng nhiệt p-V">
+  <line x1="32" y1="145" x2="210" y2="145" stroke="var(--ink)" stroke-width="1.6"/>
+  <polygon points="210,141 218,145 210,149" fill="var(--ink)"/>
+  <line x1="32" y1="145" x2="32" y2="16" stroke="var(--ink)" stroke-width="1.6"/>
+  <polygon points="28,16 32,8 36,16" fill="var(--ink)"/>
+  <text x="208" y="162" fill="var(--ink)" font-size="12" font-family="var(--mono)">V</text>
+  <text x="16" y="20" fill="var(--ink)" font-size="12" font-family="var(--mono)">p</text>
+  <text x="18" y="159" fill="var(--mute)" font-size="11" font-family="var(--mono)">O</text>
+  <path d="M 52 40 Q 75 115 170 130" fill="none" stroke="var(--ok)" stroke-width="2.2"/>
+  <path d="M 75 30 Q 100 100 190 116" fill="none" stroke="var(--amber)" stroke-width="2.2"/>
+  <path d="M 102 22 Q 130 85 205 100" fill="none" stroke="var(--terracotta)" stroke-width="2.2"/>
+  <text x="172" y="135" fill="var(--ok)" font-size="11" font-family="var(--mono)" font-weight="700">T₁</text>
+  <text x="192" y="118" fill="var(--amber)" font-size="11" font-family="var(--mono)" font-weight="700">T₂</text>
+  <text x="202" y="96" fill="var(--terracotta)" font-size="11" font-family="var(--mono)" font-weight="700">T₃</text>
+</svg>

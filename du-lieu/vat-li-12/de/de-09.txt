@@ -1,0 +1,250 @@
+Tên đề: Đề kiểm tra Cuối Kì I — Số 09
+Mã đề: 1209
+Trọng tâm: Đề 09 · Tổng hợp Bẫy Đúng/Sai kinh điển & Tốc độ (Quét sạch 10 bẫy mất điểm ngu)
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn (4,50 điểm)
+Thí sinh trả lời từ Câu 1 đến Câu 18 (9 câu Chương I + 9 câu Chương II). Mỗi câu đúng được **0,25 điểm**.
+
+Câu 1. [Chương I | Biết] Quy ước về dấu nào sau đây phù hợp với hệ thức `ΔU = A + Q` của Nguyên lí I nhiệt động lực học?
+A. Vật thực hiện công A < 0, vật truyền nhiệt Q > 0.
+B. Vật thực hiện công A > 0, vật truyền nhiệt Q < 0.
+*C. Vật nhận công A > 0, vật nhận nhiệt Q > 0.
+D. Vật nhận công A < 0, vật nhận nhiệt Q < 0.
+Lời giải: Theo quy ước: Hệ nhận năng lượng (nhận công, nhận nhiệt) thì A > 0, Q > 0; hệ mất năng lượng (sinh công, tỏa nhiệt) thì A < 0, Q < 0.
+Mẹo: Nhớ 4 chữ: "NHẬN DƯƠNG — TRUYỀN ÂM" (nhận thêm vào túi thì +, chi ra ngoài thì −).
+
+Câu 2. [Chương II | Biết] Trong hệ tọa độ (p, T), đường biểu diễn quá trình **đẳng áp** của một lượng khí xác định là
+A. đường thẳng vuông góc với trục OT.
+B. đường hypebol.
+*C. đường thẳng song song với trục OT (vuông góc trục Op).
+D. đường thẳng kéo dài đi qua gốc tọa độ O.
+Lời giải: Đẳng áp có p = const nên đường biểu diễn vuông góc với trục Op, tức song song với trục OT.
+Mẹo: Đẳng cái gì thì VUÔNG GÓC với trục của đại lượng đó!
+
+Câu 3. [Chương I | Biết] Nhiệt nóng chảy riêng của một chất là nhiệt lượng cần cung cấp cho
+A. 1 kg chất đó nóng chảy hoàn toàn từ nhiệt độ bất kì.
+B. một vật bất kì làm bằng chất đó nóng chảy hoàn toàn.
+*C. 1 kg chất đó nóng chảy hoàn toàn ở nhiệt độ nóng chảy.
+D. 1 kg chất đó để nhiệt độ của nó tăng thêm 1 K.
+Lời giải: Nhiệt nóng chảy riêng λ là nhiệt lượng cần truyền cho 1 kg chất rắn để nóng chảy hoàn toàn ở nhiệt độ nóng chảy.
+Mẹo: Luôn kiểm tra đủ 2 điều kiện: "1 kg" VÀ "ở nhiệt độ nóng chảy" (hoặc nhiệt độ sôi với L).
+
+Câu 4. [Chương II | Hiểu] Khi nhiệt độ của một lượng khí lí tưởng trong bình kín (thể tích không đổi) tăng từ 20,0°C lên 40,0°C thì áp suất chất khí tăng thêm bao nhiêu phần trăm so với lúc đầu?
+A. 200%.
+B. 46,6%.
+*C. 6,83%.
+D. 100%.
+Lời giải: Đẳng tích: Δp/p₁ = ΔT/T₁ = (40 − 20)/(20 + 273) = 20/293 ≈ 0,06826 = 6,83%.
+Mẹo: ⚡ Bẫy kinh điển: Đừng thấy 40/20 = 2 mà chọn 100%! Luôn chia cho T₁(K) = 293 K: 20/293 ≈ 6,83%.
+
+Câu 5. [Chương I | Biết] Câu nào sau đây nói về **nhiệt lượng** là **không đúng**?
+A. Đơn vị của nhiệt lượng cũng là đơn vị của nội năng (J).
+B. Nhiệt lượng không phải là nội năng của vật.
+C. Nhiệt lượng là số đo độ biến thiên nội năng của vật trong quá trình truyền nhiệt.
+*D. Một vật lúc nào cũng có nội năng, do đó lúc nào cũng có nhiệt lượng.
+Lời giải: Nhiệt lượng chỉ là phần năng lượng trao đổi khi có quá trình truyền nhiệt; nếu không có truyền nhiệt thì không có nhiệt lượng.
+Mẹo: Nội năng = "tiền trong ví" (lúc nào cũng có). Nhiệt lượng = "tiền chuyển khoản" (chỉ có khi giao dịch).
+
+Câu 6. [Chương II | Hiểu] Ba đường đẳng nhiệt của cùng một lượng khí lí tưởng trên đồ thị (p, V) như hình vẽ. So sánh nhiệt độ nào đúng?
+Hình: ba-duong-dang-nhiet.svg
+A. T₁ = T₂ = T₃.
+*B. T₁ < T₂ < T₃.
+C. T₁ < T₃ < T₂.
+D. T₁ > T₂ > T₃.
+Lời giải: Trên đồ thị (p, V), đường đẳng nhiệt càng xa gốc tọa độ O thì tích pV càng lớn nên nhiệt độ T càng cao ⇒ T₁ < T₂ < T₃.
+Mẹo: ⚡ Chiêu 10: Trên (p, V) càng xa gốc O càng NÓNG (T lớn)!
+
+Câu 7. [Chương I | Hiểu] Biết nhiệt nóng chảy riêng của nước đá ở 0°C là λ = 3,3×10^{5} J/kg. Nhiệt lượng cần cung cấp để 30 g nước đá nóng chảy hoàn toàn ở 0°C bằng
+*A. 9,9×10^{3} J.
+B. 1,1×10^{7} J.
+C. 9,9×10^{6} J.
+D. 1,1×10^{4} J.
+Lời giải: Đổi m = 30 g = 0,03 kg. Q = m·λ = 0,03 × 3,3×10^{5} = 9,9×10^{3} J.
+Mẹo: Nhẩm nhanh: 30 g = 3×10⁻² kg ⇒ 3×3,3 = 9,9 và mũ 10⁻² × 10⁵ = 10³!
+
+Câu 8. [Chương II | Vận dụng] Một bóng thám không hình cầu được bơm khí ở p₁ = 1,02×10^{5} Pa, T₁ = 300 K. Khi bay lên tầng khí quyển có p₂ = 0,3×10^{5} Pa, T₂ = 200 K thì bán kính bóng đạt R₂ = 10 m. Bán kính R₁ khi vừa bơm xong bằng
+A. 6,6 m.
+B. 5,2 m.
+*C. 7,6 m.
+D. 3,8 m.
+Lời giải: Từ p₁V₁/T₁ = p₂V₂/T₂ với V ∝ R³ ⇒ R₁ = R₂·∛(p₂T₁ / (p₁T₂)) = 10·∛(0,3×300 / (1,02×200)) = 10·∛(0,4412) ≈ 7,61 m.
+Mẹo: ⚡ Chiêu 07: R₁ = R₂·∛(p₂T₁ / p₁T₂) — bấm 1 dòng máy tính ra ngay 7,6 m!
+
+Câu 9. [Chương I | Hiểu] Để pha nước ấm, một người mẹ dùng nước lạnh ở 20°C và nước nóng ở 100°C để thu được 120 g nước ở 50°C (bỏ qua trao đổi nhiệt với bình). Khối lượng nước nóng đã dùng bằng
+A. 50 g.
+*B. 45 g.
+C. 60 g.
+D. 75 g.
+Lời giải: Phương trình cân bằng nhiệt: m_{n}(100 − 50) = (120 − m_{n})(50 − 20) ⇒ 50m_{n} = 3600 − 30m_{n} ⇒ m_{n} = 45 g.
+Mẹo: ⚡ Chiêu Đường chéo: m_{nóng}/m_{lạnh} = (50−20)/(100−50) = 3/5 ⇒ m_{nóng} = 120 × 3/8 = 45 g!
+
+Câu 10. [Chương II | Hiểu] Nhiệt độ của một khối khí lí tưởng là 3865 K. Động năng tịnh tiến trung bình của mỗi phân tử khí đó bằng bao nhiêu eV? (k = 1,38×10^{-23} J/K; 1 eV = 1,6×10^{-19} J)
+A. 1,00 eV.
+B. 0,75 eV.
+C. 0,25 eV.
+*D. 0,50 eV.
+Lời giải: E_{đ} = 1,5·k·T = 1,5 × 1,38×10^{-23} × 3865 ≈ 8,0×10^{-20} J = 0,50 eV.
+Mẹo: Nhớ mốc chuẩn: 1 eV ứng với T ≈ 7730 K (vì 1,5k/e ≈ 1/7730) ⇒ 3865 K đúng bằng 0,5 eV!
+
+Câu 11. [Chương I | Hiểu] Nhiệt độ của nước trong phòng là 27°C. Ứng với nhiệt giai Fahrenheit (°F), nhiệt độ này là
+A. 15,0°F.
+B. 59,0°F.
+C. 48,6°F.
+*D. 80,6°F.
+Lời giải: Áp dụng t(°F) = 1,8·t(°C) + 32 = 1,8×27 + 32 = 48,6 + 32 = 80,6°F.
+Mẹo: Nhớ công thức t(°F) = 1,8·t(°C) + 32; bẫy hay quên cộng 32 (48,6 là đáp án bẫy!).
+
+Câu 12. [Chương II | Hiểu] Một khối khí lí tưởng có thể tích 3 lít, áp suất 8 bar, nhiệt độ 300 K. Kéo dãn pit-tông cho thể tích tăng thêm 2 lít và nhiệt độ tăng thêm 10%. Áp suất lúc sau là
+A. 4,80 bar.
+*B. 5,28 bar.
+C. 5,76 bar.
+D. 6,10 bar.
+Lời giải: V₂ = 3 + 2 = 5 lít; T₂ = 1,1·T₁ = 330 K. Suy ra p₂ = p₁·(V₁/V₂)·(T₂/T₁) = 8 × (3/5) × 1,1 = 5,28 bar.
+Mẹo: Chú ý chữ "tăng THÊM 2 lít" ⇒ V₂ = 5 lít (không phải 2 lít!). Tính ngay 8×0,6×1,1 = 5,28.
+
+Câu 13. [Chương I | Hiểu] Ở nhiệt độ sôi của chất lỏng X, cung cấp nhiệt lượng Q₁ = 40 kJ thì có 60 g chất lỏng hóa hơi. Nếu cung cấp Q₂ = 60 kJ (bỏ qua hao phí) thì khối lượng hóa hơi là
+*A. 90 g.
+B. 40 g.
+C. 80 g.
+D. 100 g.
+Lời giải: Vì Q = m·L nên m tỉ lệ thuận với Q: m₂ = m₁·(Q₂/Q₁) = 60 × (60/40) = 90 g.
+Mẹo: Q tăng 1,5 lần ⇒ m tăng 1,5 lần: 60 × 1,5 = 90 g, khỏi cần tính L!
+
+Câu 14. [Chương II | Biết] Để hút thuốc từ lọ vào ống tiêm, khi đặt đầu kim ngập trong thuốc và kéo pit-tông ra (khi thuốc chưa kịp tràn vào), phần không khí còn lại trong xilanh có
+A. thể tích giảm, áp suất giảm.
+*B. thể tích tăng, áp suất giảm.
+C. thể tích và áp suất không đổi.
+D. thể tích tăng, áp suất tăng.
+Lời giải: Kéo pit-tông làm thể tích khoang khí tăng (đẳng nhiệt) ⇒ áp suất giảm nhỏ hơn áp suất khí quyển nên đẩy thuốc vào.
+Mẹo: Đẳng nhiệt: V tăng ⇒ p giảm (tạo áp suất thấp để hút chất lỏng).
+
+Câu 15. [Chương I | Vận dụng] Một máy làm mát ngưng tụ được 12 kg hơi nước ở 100°C thành nước ở 100°C trong 2 giờ (L = 2,26×10^{6} J/kg). Với cùng máy đó trong 2 giờ, khối lượng nước ở 0°C có thể đóng băng ở 0°C (λ = 3,34×10^{5} J/kg) là
+A. 17,7 kg.
+B. 31,2 kg.
+*C. 81,2 kg.
+D. 12,0 kg.
+Lời giải: Cùng công suất và thời gian nên nhiệt lượng hút ra như nhau: m_{đá}·λ = m_{hơi}·L ⇒ m_{đá} = 12 × 2,26×10^{6} / 3,34×10^{5} ≈ 81,2 kg.
+Mẹo: Tỉ số L/λ của nước xấp xỉ 6,77 ⇒ nhân ngay 12 × 6,77 ≈ 81,2 kg!
+
+Câu 16. [Chương II | Biết] Đặc điểm nào sau đây **không phải** của chất khí?
+A. Nhiệt độ càng cao thì các phân tử chuyển động càng nhanh.
+B. Lực tương tác giữa các phân tử rất nhỏ so với chất rắn và chất lỏng.
+C. Các phân tử chuyển động hỗn loạn không ngừng.
+*D. Các phân tử sắp xếp một cách có trật tự.
+Lời giải: Các phân tử sắp xếp có trật tự là đặc điểm của chất rắn kết tinh, không phải chất khí.
+Mẹo: Chất khí = hỗn loạn + khoảng cách lớn + không trật tự.
+
+Câu 17. [Chương I | Biết] Nội năng của một vật là
+*A. tổng động năng và thế năng tương tác của các phân tử cấu tạo nên vật.
+B. tổng nhiệt lượng và công mà vật nhận được.
+C. nhiệt lượng mà vật nhận được trong quá trình truyền nhiệt.
+D. tổng động năng và thế năng cơ học của vật.
+Lời giải: Theo định nghĩa, nội năng của một vật là tổng động năng và thế năng tương tác của các phân tử cấu tạo nên vật.
+Mẹo: Gặp từ khóa "các phân tử cấu tạo nên vật" thì chọn ngay; đừng nhầm với cơ năng của cả vật!
+
+Câu 18. [Chương II | Biết] Xét một lượng khí lí tưởng có khối lượng m, khối lượng mol M, áp suất p, thể tích V, nhiệt độ tuyệt đối T và hằng số khí R. Phương trình Clapeyron là
+A. pV = \frac{M}{m}RT
+*B. pV = \frac{m}{M}RT
+C. pT = \frac{m}{M}RV
+D. pM = mRVT
+Lời giải: Số mol n = m/M, thay vào pV = nRT ta được pV = (m/M)RT.
+Mẹo: Nhớ câu thần chú "Phở V bò = nhỏ Rừng Trúc" (pV = nRT với n = m/M).
+
+PHẦN II. Câu trắc nghiệm đúng sai (4,00 điểm)
+Thí sinh trả lời từ Câu 1 đến Câu 4 (2 câu Chương I + 2 câu Chương II). Trong mỗi ý **a), b), c), d)**, chọn **Đúng** hoặc **Sai**.
+//Barem chuẩn Bộ GD: Đúng 1 ý = 0,10đ · Đúng 2 ý = 0,25đ · Đúng 3 ý = 0,50đ · Đúng 4 ý = 1,00đ.//
+
+Câu 1. [Chương I · Vật lí nhiệt]
+Tiêu đề: Nội năng, Nhiệt lượng & Truyền nhiệt
+Xét các phát biểu về nội năng, nhiệt lượng và sự chuyển thể của các chất:
+a) [Đ] Nhiệt lượng là số đo độ biến thiên nội năng của vật trong quá trình truyền nhiệt.
+Vì: Đúng theo định nghĩa (khi A = 0 thì ΔU = Q).
+b) [Đ] Nước đá đang tan ở 0°C thì nội năng của nó tăng lên.
+Vì: Đá nhận nhiệt lượng (Q > 0) để phá vỡ liên kết tinh thể nên thế năng phân tử tăng ⇒ nội năng tăng.
+c) [Đ] Hơi nước ngưng tụ ở 100°C không đổi thì nội năng của nó giảm.
+Vì: Ngưng tụ tỏa nhiệt lượng ra ngoài (Q < 0) nên nội năng giảm.
+d) [S] Hai thanh thép A và B: nếu nhiệt độ thanh A lớn hơn thanh B thì nội năng thanh A chắc chắn lớn hơn thanh B.
+Vì: Sai! Nội năng còn phụ thuộc khối lượng (số phân tử) của mỗi thanh thép.
+Mẹo: ⚡ Đang nóng chảy/hóa hơi ⇒ nhận nhiệt ⇒ U TĂNG. Đang đông đặc/ngưng tụ ⇒ tỏa nhiệt ⇒ U GIẢM!
+
+Câu 2. [Chương II · Khí lí tưởng]
+Tiêu đề: Bình kín chứa O₂ đặt trên cân điện tử
+Một bình kín chứa khí O₂ (M = 32 g/mol) có thể tích 8 lít đặt trên cân điện tử thì cân chỉ 80 g. Áp suất và nhiệt độ khí đo được là 1,5 atm và −13°C. Lấy R = 0,082 (atm·lít)/(mol·K).
+a) [Đ] Khối lượng của vỏ bình xấp xỉ 62 g.
+Vì: n = pV/(RT) = (1,5×8)/(0,082×260) ≈ 0,563 mol ⇒ m_{khí} ≈ 18 g ⇒ m_{bình} = 80 − 18 = 62 g.
+b) [S] Khối lượng riêng của khí O₂ trong bình xấp xỉ 1,8 g/lít.
+Vì: Sai! ρ = m/V = 18 / 8 = 2,25 g/lít.
+c) [Đ] Nếu làm lạnh bình khí xuống −53°C rồi đặt lại lên cân thì số chỉ của cân vẫn là 80 g.
+Vì: Bình kín nên lượng khí không thoát ra, khối lượng toàn bình không đổi.
+d) [Đ] Khi làm lạnh xuống −53°C, áp suất khí trong bình xấp xỉ 1,27 atm.
+Vì: p₂ = p₁·(T₂/T₁) = 1,5 × (220/260) ≈ 1,27 atm.
+Mẹo: ⚡ Dùng R = 0,082 khi đề cho atm & lít giúp tiết kiệm 30 giây đổi đơn vị!
+
+Câu 3. [Chương I · Vật lí nhiệt]
+Tiêu đề: Đồ thị chuyển thể rắn → lỏng → khí (t − τ)
+Một vật đơn chất ban đầu ở thể rắn được cung cấp nhiệt với công suất không đổi. Đồ thị biểu diễn nhiệt độ t(°C) theo thời gian τ(phút) như hình bên (bỏ qua trao đổi nhiệt với môi trường).
+Hình: do-thi-chuyen-the.svg
+a) [Đ] Nhiệt độ nóng chảy của chất bằng −10°C.
+Vì: Đoạn nằm ngang đầu tiên (nóng chảy) nằm ở mức −10°C.
+b) [Đ] Thời gian khối chất nóng chảy hoàn toàn là 12 phút.
+Vì: Từ τ = 1 phút đến τ = 13 phút ⇒ Δτ = 12 phút.
+c) [S] Gọi nhiệt dung riêng thể rắn và thể lỏng là c_{r} và c_{l} thì c_{l} = \frac{1}{3}c_{r}.
+Vì: Sai! Rắn tăng 10°C trong 1 phút (dốc = 10); Lỏng tăng 40°C trong 11 phút (dốc = 40/11 ≈ 3,64). Vì c tỉ lệ nghịch với độ dốc nên c_{l} > c_{r} (cụ thể c_{l} = 2,75 c_{r}).
+d) [Đ] Độ chênh lệch giữa nhiệt độ sôi và nhiệt độ nóng chảy bằng 40 K.
+Vì: Nhiệt độ sôi 30°C, nóng chảy −10°C ⇒ ΔT = 30 − (−10) = 40°C = 40 K.
+Mẹo: ⚡ Chiêu 04: Đoạn nào dốc ĐỨNG hơn thì nhiệt dung riêng c NHỎ hơn!
+
+Câu 4. [Chương II · Khí lí tưởng]
+Tiêu đề: Hai bình cùng thể tích chứa O₂ và Ne
+Hai bình có cùng thể tích chứa khí lí tưởng: bình A chứa oxygen (O₂, M = 32 g/mol) và bình B chứa neon (Ne, M = 20 g/mol). Ban đầu, nhiệt độ (30°C) và áp suất (160 123 Pa) của khí trong hai bình là như nhau.
+a) [Đ] Các phân tử khí ở hai bình chuyển động hỗn loạn, không ngừng.
+Vì: Tính chất cơ bản của chất khí theo thuyết động học phân tử.
+b) [S] Số phân tử khí trong bình B nhỏ hơn số phân tử khí trong bình A.
+Vì: Sai! Cùng p, V, T ⇒ n = pV/(RT) bằng nhau ⇒ số phân tử N = n·N_{A} bằng nhau.
+c) [Đ] Mật độ phân tử khí trong hai bình có giá trị bằng nhau.
+Vì: Từ p = μkT, cùng p và T nên mật độ μ bằng nhau.
+d) [S] Khối lượng khí ở bình B lớn hơn khối lượng khí ở bình A.
+Vì: Sai! Cùng số mol n, vì M_{Ne} = 20 < M_{O₂} = 32 nên m_{B} < m_{A}.
+Mẹo: ⚡ Cùng p, V, T ⇒ cùng n, cùng N, cùng μ, cùng E_{đ}! Khối lượng m tỉ lệ thuận với M.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn (1,50 điểm)
+Thí sinh trả lời từ Câu 1 đến Câu 6. Nhập đáp số số học (chấp nhận cả dấu phẩy **,** và dấu chấm **.**). Mỗi câu đúng được **0,25 điểm**.
+
+Câu 1. [Chương I | Vận dụng cao] Nhiệt lượng kế A chứa 1 lít nước ở 60°C, nhiệt lượng kế B chứa 0.4 lít nước ở 20°C. Rót một lượng nước từ A sang B, nhiệt độ cân bằng trong B là t₁. Sau đó rót ngược lại từ B sang A sao cho thể tích nước ở B trở lại 0.4 lít, nhiệt độ cân bằng ở A là 56,8°C. Bỏ qua trao đổi nhiệt với bình và môi trường. Tìm t₁ (theo °C, làm tròn đến hàng đơn vị).
+Đáp án: 28
+Sai số: 0,1
+Lời giải: Áp dụng bảo toàn nhiệt lượng toàn hệ: m_{A}(t_{A} − t_{A,sau}) = m_{B}(t₁ − t_{B}) ⇒ 1·(60 − 56.8) = 0.4·(t₁ − 20) ⇒ t₁ = 28°C.
+Mẹo: ⚡ Chiêu 01: Không cần đặt ẩn Δm! Tổng nhiệt A mất = tổng nhiệt B nhận ⇒ bấm 1 dòng ra ngay!
+
+Câu 2. [Chương II | Vận dụng cao] Trong xilanh nằm ngang kín hai đầu có pit-tông cách nhiệt di chuyển không ma sát. Bên trái chứa khí He (M = 4 g/mol), bên phải chứa khí H₂ (M = 2 g/mol) có cùng khối lượng, cùng nhiệt độ 27°C và cùng áp suất 1 atm. Nung nóng khí He tới t(°C) làm pit-tông dịch chuyển đến chính giữa xilanh trong khi nhiệt độ H₂ giữ nguyên. Giá trị của t bằng bao nhiêu °C?
+Hình: xilanh-he-h2.svg
+Đáp án: 327
+Sai số: 0,5
+Lời giải: Khi pit-tông ở chính giữa: V_{He} = V_{H₂} và p_{He} = p_{H₂}, cùng khối lượng m ⇒ T_{He}/M_{He} = T_{H₂}/M_{H₂} ⇒ T_{He} = (4/2)·300 = 600 K ⇒ t = 600 − 273 = 327°C.
+Mẹo: ⚡ Chiêu 06: T₁' = (M₁/M₂)·T₂' = 2·T₀! Nhớ trừ 273 để ra °C.
+
+Câu 3. [Chương II | Vận dụng cao] Có 20 g khí Helium (M = 4 g/mol) biến đổi chậm từ (1) đến (2) theo đoạn thẳng trên đồ thị (p, V) như hình vẽ với V₁ = 30 lít, p₁ = 5 atm; V₂ = 10 lít, p₂ = 15 atm. Tìm nhiệt độ cao nhất T_{max} mà khí đạt được (đơn vị K, lấy 1 atm = 1,01325×10^{5} Pa, R = 8,31 J/(mol·K), làm tròn hàng đơn vị).
+Hình: doan-thang-pv.svg
+Đáp án: 488
+Sai số: 1,5
+Lời giải: Trung điểm cho (pV)_{max} = 10 atm × 20 lít = 200 atm·lít = 20 265 J. Với n = 20/4 = 5 mol ⇒ T_{max} = 20 265 / (5 × 8,31) ≈ 488 K.
+Mẹo: ⚡ Chiêu 05: Lấy ngay trung điểm (p = 10, V = 20) thay vào T = pV/(nR)!
+
+Câu 4. [Chương II | Vận dụng cao] Một bình hình trụ thẳng đứng có bán kính miệng R = 8 cm đậy kín bằng nắp phẳng nặng 1 kg. Ban đầu khí trong bình ở 127°C và áp suất khí quyển p₀ = 10^{5} Pa. Khi làm lạnh khí xuống 30°C (g = 9,8 m/s²), lực kéo thẳng đứng hướng lên tối thiểu để mở nắp bình là bao nhiêu N (làm tròn đến hàng đơn vị)?
+Đáp án: 497
+Sai số: 2
+Lời giải: Đẳng tích: p₂ = p₀·(303/400) = 75 750 Pa. Lực tối thiểu: F_{min} = mg + (p₀ − p₂)πR² = 9,8 + 24 250·π·0,08² ≈ 497 N.
+Mẹo: ⚡ Chiêu 09: F_{min} = mg + (p₀ − p₂)πR². Nhớ đổi R = 8 cm = 0,08 m!
+
+Câu 5. [Chương II | Vận dụng] Một bơm xe đạp hình trụ có đường kính trong 3 cm. Bịt kín đầu vòi và ấn pit-tông từ từ (đẳng nhiệt) để thể tích không khí trong bơm giảm đi 4 lần. Cho p₀ = 10^{5} Pa, π = 3,14. Lực cần tác dụng lên pit-tông bằng bao nhiêu N (làm tròn hàng đơn vị)?
+Đáp án: 212
+Sai số: 1,5
+Lời giải: V giảm 4 lần ⇒ p₂ = 4p₀ ⇒ độ chênh áp suất Δp = p₂ − p₀ = 3×10^{5} Pa. Lực F = Δp·π(d/2)² = 3×10^{5} × 3,14 × 0,015² ≈ 212 N.
+Mẹo: ⚡ Bẫy số 7: Luôn dùng Δp = (k − 1)p₀ = 3p₀, không dùng 4p₀!
+
+Câu 6. [Chương I | Thông hiểu] Một khối khí trong xilanh nhận nhiệt lượng Q = 180 kJ và dãn nở thực hiện công đẩy pit-tông có độ lớn |A| = 100 kJ. Độ biến thiên nội năng của khối khí bằng bao nhiêu kJ?
+Đáp án: 80
+Sai số: 0,1
+Lời giải: Nhận nhiệt Q = +180 kJ, thực hiện công A = −100 kJ ⇒ ΔU = Q + A = 80 kJ.
+Mẹo: ⚡ Nhận (+), sinh (−) ⇒ nhẩm ngay trong 2 giây!

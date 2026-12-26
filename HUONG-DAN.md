@@ -1,0 +1,97 @@
+# Hướng dẫn
+
+Mọi việc dưới đây làm trên trang github.com, không cần cài gì vào máy.
+
+## 1. Bật trang web (làm một lần)
+
+1. Mở kho trên GitHub, bấm **Settings**.
+2. Ở cột trái, bấm **Pages**.
+3. Mục **Source**, chọn **Deploy from a branch**.
+4. Mục **Branch**, chọn **main** và **/ (root)**, rồi bấm **Save**.
+5. Chờ vài phút, có lúc tới 10 phút, rồi tải lại trang Pages. Địa chỉ web hiện ở đầu trang.
+
+Ai có địa chỉ web đều xem được nội dung.
+
+## 2. Thêm một đề
+
+Đề là file chữ, tên theo số thứ tự: `de-11.txt`, `de-12.txt`... Trang web tự tìm thấy đề mới, không phải khai báo ở đâu.
+
+1. Mở trang web, bấm **Nạp thêm đề, thêm môn** ở cuối trang.
+2. Chọn môn, dán đề vào khung. Trang báo chỗ sai kèm số dòng và cho xem trước tờ đề.
+3. Khi trang báo **File đúng mẫu**, bấm **Tải file về máy**.
+4. Bấm **Mở chỗ tải lên**, kéo file vào trang GitHub vừa mở, bấm **Commit changes**.
+5. Chờ vài phút rồi tải lại trang web.
+
+Số thứ tự nên liền nhau. Muốn sửa một đề đã có, tải lên file cùng tên, file mới sẽ thay file cũ.
+
+## 3. Thêm hình cho đề
+
+1. Đặt tên hình không dấu, không cách, ví dụ `de-11-cau-5.png`.
+2. Tải hình lên thư mục `hinh` của môn, ví dụ `du-lieu/vat-li-12/hinh`.
+3. Trong đề, dưới nội dung câu hỏi, thêm một dòng: `Hình: de-11-cau-5.png`
+
+## 4. Thêm một môn
+
+1. Mở trang **Nạp thêm đề, thêm môn**, kéo xuống phần **Thêm môn mới**, gõ tên môn.
+2. Làm theo ba bước trang viết sẵn: tạo file `mon.txt`, thêm một dòng vào `du-lieu/trang-web.txt`, tải đề đầu tiên.
+
+Thư mục của một môn:
+
+```
+du-lieu/hoa-hoc-12/
+  mon.txt         tên môn, kí hiệu, số phút
+  cam-nang.txt    cẩm nang, có thể chưa cần
+  de/de-01.txt    các đề
+  hinh/           các hình
+```
+
+## 5. Cách viết một đề
+
+Xem đủ các kiểu câu trong `mau/de-mau.txt`. Phần chính:
+
+```
+Tên đề: Đề ôn tập số 11
+Mã đề: 1211
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn (4,5 điểm)
+
+Câu 1. [Chương I | Biết] Nội dung câu hỏi
+A. ...
+*B. dấu * đứng trước đáp án đúng
+C. ...
+D. ...
+Lời giải: ...
+Mẹo: ...
+
+PHẦN II. Câu trắc nghiệm đúng sai (4 điểm)
+
+Câu 1. Nội dung chung
+a) [Đ] ý đúng
+Vì: ...
+b) [S] ý sai
+c) [Đ] ...
+d) [S] ...
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn (1,5 điểm)
+
+Câu 1. Nội dung
+Đáp án: 28
+Đơn vị: cm
+```
+
+- **Số phần, số câu, số điểm** do bạn ghi trong đề. Trang chia đều điểm của phần cho các câu. Phần Đúng/Sai tính theo thang 0,1 · 0,25 · 0,5 · 1.
+- **Công thức:** viết LaTeX giữa hai dấu `$`, ví dụ `$\frac{a}{b}$`, `$\int_0^1 x\,dx$`, `$\vec{u}$`. Công thức hóa học: `$\ce{H2SO4}$`.
+- **Chữ:** `**đậm**`, `//nghiêng//`, `x_{1}`, `10^{-3}`, `<u>gạch chân</u>`.
+- **Bảng:** mỗi hàng một dòng, các ô cách nhau bằng dấu `|`.
+- **Bài đọc dùng chung:** viết `Ngữ liệu:` trước câu đầu tiên.
+- **Ghi chú** không hiện lên web: bắt đầu dòng bằng `#`.
+
+Có đề Word hay PDF nhiều công thức thì bấm **Chép câu lệnh nhờ Claude chuyển đề** ở trang nạp đề, rồi gửi câu lệnh đó cùng file đề cho Claude.
+
+## 6. Khi có gì đó chưa đúng
+
+- **Tải lên rồi mà chưa thấy đề:** chờ đủ 10 phút rồi tải lại trang. Kiểm tra tên file viết thường, đúng dạng `de-11.txt`, nằm trong thư mục `de` của môn.
+- **Số đề hiện dấu !** ở bảng chọn đề: bấm vào để xem dòng nào cần sửa. Các đề khác vẫn làm bình thường.
+- **Thiếu hình:** trang ghi tên hình bị thiếu. Kiểm tra tên trong đề và tên file có giống hệt nhau không, kể cả chữ hoa.
+- **Kéo thư mục mà GitHub không nhận:** dùng Chrome hoặc Edge trên máy tính, hoặc tải từng nhóm file. Mỗi lần tải tối đa 100 file, mỗi file tối đa 25 MB.
