@@ -95,7 +95,10 @@
       const hien = $('hienDapAn').checked, tl = {};
       kq.de.phan.forEach((p, pi) => { tl[pi] = {}; p.cau.forEach((c, ci) => { tl[pi][ci] = !hien ? undefined : p.loai === 'tn' ? c.dung : p.loai === 'ds' ? Object.fromEntries(c.y.map((y, i) => [i, y.dung])) : p.loai === 'tln' ? c.dapAnChu.split('|')[0].trim() : {}; }); });
       nhap.innerHTML = H.veDe(kq.de, Math.max(1, parseInt($('soDe').value, 10) || 1), mon, { tl, mo: () => hien, khoa: true, cheDo: 'xem', hinh });
-    } else if (loai === 'camnang' && kq.muc.length) nhap.innerHTML = H.veCamNang(kq.muc, { hinh });
+    } else if (loai === 'camnang' && kq.muc.length) {
+      nhap.innerHTML = H.veCamNang(kq.muc, { hinh });
+      Nhanh.gan(nhap, kq.muc, null, hinh);
+    }
     else if (nen && nen.lt.bai.length) {
       const k = Math.min(xemNen ? xemNen.vt : 0, nen.lt.bai.length - 1);
       xemNen = { lt: nen.lt, vt: k, bai: nen.lt.bai[k], lam: {}, nd: (x) => H.veNoiDung(x, { lopBang: 'compare-table', hinh }), xong: (n) => { if (n) H.veTex(n); } };

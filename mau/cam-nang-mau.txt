@@ -43,6 +43,28 @@ Lời giải:
 1. $y' = 3x^2 - 3 = 0 \iff x = \pm 1$.
 2. $y'$ đổi dấu từ dương sang âm tại $x = -1$, giá trị cực đại là $2$.
 
+[CÂU HỎI NHANH]
+Câu 1. Nếu $f'(x)>0$ trên một khoảng thì hàm số có tính chất nào trên khoảng đó?
+*A. Đồng biến
+B. Nghịch biến
+C. Không đổi
+D. Không xác định
+Lời giải: Đạo hàm dương cho biết hàm tăng trên khoảng đang xét.
+
+Câu 2. Đạo hàm của $x^3-3x$ là biểu thức nào?
+A. $3x-3$
+B. $3x^2$
+*C. $3x^2-3$
+D. $x^2-3$
+Lời giải: Đạo hàm của $x^3$ là $3x^2$, của $-3x$ là $-3$.
+
+Câu 3. Đạo hàm đổi dấu từ dương sang âm khi qua một điểm trong khoảng khả vi. Điểm đó là gì?
+A. Điểm cực tiểu
+*B. Điểm cực đại
+C. Điểm gián đoạn
+D. Điểm không xác định
+Lời giải: Hàm tăng trước điểm ấy rồi giảm sau điểm ấy, nên đạt cực đại tại đó.
+
 # Tài liệu dài: đặt một mục [CHƯƠNG] trước mỗi chương. Có từ 2 chương trở lên thì
 # web tự chia trang theo chương và hiện mục lục bên trái. Ví dụ:
 # [CHƯƠNG]

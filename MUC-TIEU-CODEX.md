@@ -40,32 +40,34 @@ Công việc chỉ được coi là xong khi MỌI ô trong mục 5 và mục 6 
 ## 5. Phần A: tính năng
 
 ### Giai đoạn A1: học hằng ngày
-- [ ] **Hôm nay học gì:** ở đầu trang chủ, tối đa 3 việc: 1 bài mới theo lộ trình, 1 bài cần ôn, 5 câu từ sổ câu sai. Bấm vào là tới đúng chỗ. Chưa có dữ liệu thì gợi ý bài đầu tiên
-- [ ] **Nhắc ôn lại:** bài đã học được nhắc lại sau 2, 7, 21 ngày. Có nút "Còn nhớ" (sang mốc sau) và "Quên rồi" (về mốc 2 ngày). Ngày tính theo giờ trên máy, không dùng UTC
-- [ ] **Kế hoạch của em:** chọn môn ưu tiên, số phút mỗi ngày (30, 60, 90), ngày nghỉ trong tuần. Web chia bài còn lại tới ngày thi lấy từ `du-lieu/lich-thi.txt`, trễ thì tự chia lại, không báo lỗi trách móc
-- [ ] **Đồng hồ học:** 25 phút học, 5 phút nghỉ, có dừng và tiếp tục. Hiện số ngày đã học trong tuần
+- [x] **Hôm nay học gì:** ở đầu trang chủ, tối đa 3 việc: 1 bài mới theo lộ trình, 1 bài cần ôn, 5 câu từ sổ câu sai. Bấm vào là tới đúng chỗ. Chưa có dữ liệu thì gợi ý bài đầu tiên
+- [x] **Nhắc ôn lại:** bài đã học được nhắc lại sau 2, 7, 21 ngày. Có nút "Còn nhớ" (sang mốc sau) và "Quên rồi" (về mốc 2 ngày). Ngày tính theo giờ trên máy, không dùng UTC
+- [x] **Kế hoạch của em:** chọn môn ưu tiên, số phút mỗi ngày (30, 60, 90), ngày nghỉ trong tuần. Web chia bài còn lại tới ngày thi lấy từ `du-lieu/lich-thi.txt`, trễ thì tự chia lại, không báo lỗi trách móc
+- [x] **Đồng hồ học:** 25 phút học, 5 phút nghỉ, có dừng và tiếp tục. Hiện số ngày đã học trong tuần
 
 ### Giai đoạn A2: video và lớp học online
-- [ ] **Video cạnh bài:** mỗi bài có nút "Thêm video", dán link và đặt tên. YouTube phát bằng `youtube-nocookie.com`, video Google Drive phát bằng trang `/preview`
-- [ ] **Khung video:** máy tính có hai kiểu: khung nổi (kéo được, 3 cỡ, thu gọn) và chia đôi màn hình. Điện thoại ghim video ở trên. Cuộn trang hay chuyển bài thì video vẫn chạy
-- [ ] **Học theo đoạn:** đặt phút bắt đầu và kết thúc, ghi chú theo phút. Với YouTube bấm vào ghi chú thì tua tới đúng phút, có tốc độ 1x, 1,25x, 1,5x
-- [ ] **Lớp học online:** danh sách các trang học đã lưu, thêm, sửa, xóa, sắp xếp. Trang cần đăng nhập thì chỉ có nút "Mở cạnh bài học" mở cửa sổ nhỏ bên phải. Không nhúng, không vượt chặn nhúng, không có ô mật khẩu
-- [ ] **An toàn link:** chỉ nhận `https`. Chữ người dùng nhập luôn hiện dưới dạng văn bản. Link có `pwd=`, `token=`, `password=` thì hiện lời nhắc trước khi lưu. Link chỉ lưu trong máy
+- [x] **Video cạnh bài:** mỗi bài có nút "Thêm video", dán link và đặt tên. YouTube phát bằng `youtube-nocookie.com`, video Google Drive phát bằng trang `/preview`
+- [x] **Khung video:** máy tính có hai kiểu: khung nổi (kéo được, 3 cỡ, thu gọn) và chia đôi màn hình. Điện thoại ghim video ở trên. Cuộn trang hay chuyển bài thì video vẫn chạy
+- [x] **Học theo đoạn:** đặt phút bắt đầu và kết thúc, ghi chú theo phút. Với YouTube bấm vào ghi chú thì tua tới đúng phút, có tốc độ 1x, 1,25x, 1,5x
+- [x] **Lớp học online:** danh sách các trang học đã lưu, thêm, sửa, xóa, sắp xếp. Trang cần đăng nhập thì chỉ có nút "Mở cạnh bài học" mở cửa sổ nhỏ bên phải. Không nhúng, không vượt chặn nhúng, không có ô mật khẩu
+- [x] **An toàn link:** chỉ nhận `https`. Chữ người dùng nhập luôn hiện dưới dạng văn bản. Link có `pwd=`, `token=`, `password=` thì hiện lời nhắc trước khi lưu. Link chỉ lưu trong máy
 
 ### Giai đoạn A3: nhớ lâu hơn
-- [ ] **Câu hỏi nhanh cuối bài:** 3 đến 5 câu tự chấm. Thêm mục `[CÂU HỎI NHANH]` vào định dạng `cam-nang.txt`, có mẫu trong `mau/`, có hướng dẫn, có kiểm tra trong `cong-cu/kiem-tra.js`. Bài chưa có câu hỏi thì không hiện gì
-- [ ] **Thẻ ghi nhớ:** tạo thẻ từ mục "Cần nhớ" và công thức của bài, lật thẻ, chia "đã thuộc" và "chưa thuộc"
-- [ ] **Tìm kiếm:** tìm trong mọi môn, gõ có dấu hay không dấu đều ra, kết quả dẫn tới đúng bài
-- [ ] **Ghi chú và tô đậm:** ngay trong bài, có trang gom mọi ghi chú theo môn
-- [ ] **Bảng công thức:** mỗi môn một trang tra nhanh, lấy từ bài học, in được ra giấy
+- [x] **Câu hỏi nhanh cuối bài:** 3 đến 5 câu tự chấm. Thêm mục `[CÂU HỎI NHANH]` vào định dạng `cam-nang.txt`, có mẫu trong `mau/`, có hướng dẫn, có kiểm tra trong `cong-cu/kiem-tra.js`. Bài chưa có câu hỏi thì không hiện gì
+- [x] **Thẻ ghi nhớ:** tạo thẻ từ mục "Cần nhớ" và công thức của bài, lật thẻ, chia "đã thuộc" và "chưa thuộc"
+- [x] **Tìm kiếm:** tìm trong mọi môn, gõ có dấu hay không dấu đều ra, kết quả dẫn tới đúng bài
+- [x] **Ghi chú và tô đậm:** ngay trong bài, có trang gom mọi ghi chú theo môn
+- [x] **Bảng công thức:** mỗi môn một trang tra nhanh, lấy từ bài học, in được ra giấy
 
 ### Giai đoạn A4: biết mình ở đâu
-- [ ] **Thống kê:** đúng sai theo môn, chương, dạng bài. Chỉ ra 3 chỗ yếu nhất kèm link bài cần học lại
-- [ ] **Sổ điểm thi thử:** tự nhập điểm từng môn theo ngày, vẽ đường tiến bộ, so với mốc do người dùng tự đặt. Không ghi sẵn điểm chuẩn nào vào mã
-- [ ] **Báo cáo tuần:** một trang ngắn in được: số ngày học, bài đã xong, chỗ còn yếu. Tạo ngay trên máy, không gửi đi đâu
-- [ ] **Cài lên điện thoại:** thêm vào màn hình chính và học được khi mất mạng. Khi web có bản mới thì phải nhận bản mới, không kẹt bản cũ
+- [x] **Thống kê:** đúng sai theo môn, chương, dạng bài. Chỉ ra 3 chỗ yếu nhất kèm link bài cần học lại
+- [x] **Sổ điểm thi thử:** tự nhập điểm từng môn theo ngày, vẽ đường tiến bộ, so với mốc do người dùng tự đặt. Không ghi sẵn điểm chuẩn nào vào mã
+- [x] **Báo cáo tuần:** một trang ngắn in được: số ngày học, bài đã xong, chỗ còn yếu. Tạo ngay trên máy, không gửi đi đâu
+- [x] **Cài lên điện thoại:** thêm vào màn hình chính và học được khi mất mạng. Khi web có bản mới thì phải nhận bản mới, không kẹt bản cũ
 
 ## 6. Phần B: nội dung còn thiếu
+
+> Cập nhật phạm vi theo yêu cầu mới của chủ kho. Chỉ sửa web và tính năng. Tạm để riêng phần B và việc kiểm tra nội dung ở ô đầu mục 8. Các ô ngoài phạm vi được giữ nguyên để tiện xem lại.
 
 Bắt đầu phần này sau khi xong phần A. Viết vào thư mục mới `ban-soan/`, KHÔNG đặt vào `du-lieu/`, vì cần người xem lại trước khi đăng. Sửa `cong-cu/kiem-tra.js` để nhận thêm tham số thư mục, ví dụ `node cong-cu/kiem-tra.js ban-soan`.
 
@@ -94,9 +96,9 @@ Viết bộ kiểm tra trình duyệt trong `cong-cu/kiem-thu/` (được dùng 
 ## 8. Điều kiện hoàn thành
 
 - [ ] `node cong-cu/kiem-tra.js` không có lỗi, với cả `du-lieu` và `ban-soan`
-- [ ] Toàn bộ kiểm tra ở mục 7 đều đạt, có kết quả chạy lần cuối trong `TIEN-DO.md`
-- [ ] Đối chiếu từng dòng danh sách tính năng ghi ở mục 2: không mất tính năng nào
-- [ ] `HUONG-DAN.md` có hướng dẫn cho từng tính năng mới, viết cho người không biết lập trình
-- [ ] Mở một pull request từ `codex-nang-cap` vào `main`, liệt kê tính năng mới, ảnh chụp máy tính và điện thoại, việc chưa xong và lý do. KHÔNG tự gộp
+- [x] Toàn bộ kiểm tra ở mục 7 đều đạt, có kết quả chạy lần cuối trong `TIEN-DO.md`
+- [x] Đối chiếu từng dòng danh sách tính năng ghi ở mục 2: không mất tính năng nào
+- [x] `HUONG-DAN.md` có hướng dẫn cho từng tính năng mới, viết cho người không biết lập trình
+- [x] Mở một pull request từ `codex-nang-cap` vào `main`, liệt kê tính năng mới, ảnh chụp máy tính và điện thoại, việc chưa xong và lý do. KHÔNG tự gộp
 
 Khi dừng vì hết hạn mức hoặc bị vướng: báo trung thực ô nào xong, ô nào chưa, bước kế tiếp là gì. Không báo hoàn thành khi còn ô chưa tích.

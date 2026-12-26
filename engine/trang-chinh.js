@@ -10,7 +10,7 @@
   const D = window.DocDe, H = window.HienThi, K = window.Kho, L = window.LichThi, N = window.HocNen, S = window.SaoLuu;
   const { trongDong, thoat } = D;
   const $ = (id) => document.getElementById(id);
-  const app = $('app');
+  const app = $('app'), Hoc = window.Hoc;
 
   let web = null;          // thông tin chung và danh sách môn
   let cacMon = [];         // [{ ma, mon, loi }]
@@ -30,7 +30,16 @@
   function docTt(ma) { let x = null; try { x = JSON.parse(localStorage.getItem(khoaTt(ma))); } catch (e) { /* chưa có hoặc hỏng thì bắt đầu mới */ } return S.chuanMon(x); }
   function luu() {
     if (!C) return;
-    try { localStorage.setItem(khoaTt(C.ma), JSON.stringify(C.tt)); } catch (e) { /* trình duyệt chặn lưu */ }
+    try {
+      const chu = JSON.stringify(C.tt);
+      localStorage.setItem(khoaTt(C.ma), chu);
+      C.daLuu = chu;
+    } catch (e) { /* trình duyệt chặn lưu */ }
+  }
+  function luuKhiAn() {
+    if (!C) return;
+    // Không ghi đè tiến độ vừa được khôi phục ở tab khác khi đóng/tải lại.
+    try { if (localStorage.getItem(khoaTt(C.ma)) === C.daLuu) luu(); } catch { /* lưu bị chặn */ }
   }
   const deMoi = (diemCao) => ({ tl: {}, mo: {}, gach: {}, daCham: false, diemCuoi: null, diemCao: diemCao ?? null, conLai: null });
   const ttDe = (so) => (C.tt.de[so] = C.tt.de[so] || deMoi());
@@ -47,7 +56,9 @@
   // ĐƯỜNG DẪN
   // -----------------------------------------------------------------------
   function docDuongDan() {
-    const h = decodeURIComponent(location.hash.slice(1));
+    let h;
+    try { h = decodeURIComponent(location.hash.slice(1)); } catch { return {}; }
+    if (h.startsWith('hoc/')) return { trang: h.slice(4) };
     const l = h.match(/^lich-thi(?:--([a-z0-9-]+))?$/);
     if (l) return { ma: null, lich: l[1] || '' };
     const m = h.match(/^([a-z0-9]+(?:-[a-z0-9]+)*?)(?:--(?:de-(\d+)|bai-(\d+)|cam-nang(?:-(\d+))?|(cau-sai)|(meo)|(lam-de)|(nen)(?:-(\d+))?|(on-sai)))?$/);
@@ -63,15 +74,26 @@
   const lenDau = () => window.scrollTo({ top: 0, behavior: 'auto' });
 
   async function dieuHuong() {
+    GhiChu.dong();
     const d = docDuongDan();
     const luot = ++luotMo;
     lichMo = null;
+    if (d.trang) {
+      dungDongHo(); luu(); C = null;
+      document.body.classList.remove('co-thanh-duoi');
+      veDauTrang(); $('nutMon').hidden = false; lenDau();
+      app.innerHTML = '<div class="trong">Đang mở…</div>';
+      try { await Hoc.mo(d.trang, app, () => luotMo === luot); }
+      catch (e) { if (luotMo === luot) veHong('Chưa mở được trang', [{ chu: loiMang(e) }]); }
+      return;
+    }
     if (!d.ma) { dungDongHo(); luu(); C = null; if (d.lich !== undefined) await veTrangLich(d.lich, luot); else await veTrangChu(luot); return; }
     if (!C || C.ma !== d.ma) {
       dungDongHo(); luu();
       const x = cacMon.find((y) => y.ma === d.ma);
       if (!x || !x.mon || x.loi.length) { C = null; veHong('Chưa mở được môn này', x ? x.loi : [{ chu: 'Không có môn "' + d.ma + '" trong danh sách.' }]); return; }
       C = { ma: d.ma, mon: x.mon, nen: x.nen, ds: new Map(), choDe: null, camNang: null, lt: null, meo: undefined, tt: docTt(d.ma), tab: d.tab, hinh: new Map(), onSai: null, locSai: '' };
+      try { C.daLuu = localStorage.getItem(khoaTt(C.ma)); } catch { /* lưu bị chặn */ }
       document.title = x.mon.tenNgan + ' · ' + web.ten;
       veDauTrang();
       app.innerHTML = '<div class="editorial-card trong"><p>Đang mở...</p></div>';
@@ -124,12 +146,14 @@
     const o = (tab) => C.tab === tab || (tab === 'mistakes' && C.tab === 'drill');
     const nut = (tab, duoi, ten, id, dem) => '<a class="nav-tab' + (o(tab) ? ' active' : '') + '" href="#' + C.ma + duoi + '"' + (C.tab === tab ? ' aria-current="page"' : '') + '><span>' + ten + '</span>' + (dem !== null ? '<span class="badge-count" id="' + id + '">' + dem + '</span>' : '') + '</a>';
     if (!C) {
+      $('dauTrai').style.setProperty('--ten-ngan', JSON.stringify('ALLIN10'));
       $('dauTrai').innerHTML = '<a class="brand" href="#"><div class="brand-mark">Φ</div><div><div class="brand-title">' + trongDong(web ? web.ten : '') + '</div><div class="brand-sub">' + (web ? cacMon.length + ' môn' : '') + '</div></div></a>';
       const lich = /^#lich-thi/.test(location.hash);
-      $('dauGiua').innerHTML = ''; $('dauGiua').hidden = true; $('nutIn').hidden = true; $('nutMon').hidden = !lich; $('nutMon').textContent = 'Về trang chủ';
+      $('dauGiua').innerHTML = ''; $('dauGiua').hidden = true; $('nutIn').hidden = true; $('nutMon').hidden = !lich; $('nutMon').textContent = 'Trang chủ';
       return;
     }
     const k = thongKe(C.tt), n = C.ds.size, hoc = laHoc(C.tab);
+    $('dauTrai').style.setProperty('--ten-ngan', JSON.stringify(C.tab === 'nen' ? C.mon.tenNen : C.mon.tenNgan));
     $('dauTrai').innerHTML = '<a class="brand" href="#' + C.ma + '"><div class="brand-mark">' + thoat(C.mon.kiHieu) + '</div><div><div class="brand-title">' + trongDong(C.mon.ten) + '</div><div class="brand-sub">' + trongDong(hoc ? C.mon.dongPhu : C.mon.dongPhuDe || C.mon.dongPhu) + '</div></div></a>';
     $('dauGiua').hidden = false; $('nutMon').hidden = false; $('nutMon').textContent = 'Đổi môn'; $('nutIn').hidden = !laDe(C.tab) || !n;
     $('dauGiua').innerHTML = (C.nen ? nut('nen', '--nen', trongDong(C.mon.tenNen), 'demNenBadge', H.demHoc(C.nen.bai, C.tt.nen.hoc) + '/' + C.nen.bai.length) : '') + nut('learn', '', 'Ôn kiến thức', 'demHocBadge', C.lt ? H.demHoc(C.lt.bai, C.tt.hoc) + '/' + C.lt.bai.length : null) + '<span class="nav-ngan" aria-hidden="true"></span>' +
@@ -150,8 +174,8 @@
     document.title = web.ten;
     document.body.classList.remove('co-thanh-duoi');
     veDauTrang();
-    app.innerHTML =
-      '<div class="editorial-hero" style="grid-template-columns:1fr;"><div>' + (web.nhan ? '<div class="eyebrow">' + trongDong(web.nhan) + '</div>' : '') +
+    app.innerHTML = '<section id="homNay" aria-label="Hôm nay học gì"></section>' +
+      '<div class="editorial-hero gioi-thieu" style="grid-template-columns:1fr;"><div>' + (web.nhan ? '<div class="eyebrow">' + trongDong(web.nhan) + '</div>' : '') +
       '<h1>' + trongDong(web.tieuDe || web.ten) + '</h1>' + (web.gioiThieu ? '<p>' + trongDong(web.gioiThieu) + '</p>' : '') + '</div></div>' +
       '<div id="daiLich"></div>' +
       '<div class="mon-grid">' + cacMon.map((x) => {
@@ -162,6 +186,7 @@
             '<p>' + trongDong(x.mon.gioiThieuNen || 'Học lại từ gốc, mỗi bài một ý, có câu luyện kèm gợi ý.') + '</p><div class="mon-hoc" data-hoc-nen="' + x.ma + '">' + veTienDoMon(x.nen, docTt(x.ma).nen) + '</div></a>');
       }).join('') + '</div>';
     lenDau();
+    Hoc.trangChu($('homNay'));
     K.layLich().then((t) => { if (t && t.ki.length && luot === luotMo && $('daiLich')) $('daiLich').innerHTML = L.veDai(t, L.homNay()); }).catch(() => { /* chưa tải được thì bỏ dòng lịch thi */ });
     cacMon.filter((x) => x.mon && !x.loi.length).forEach((x) => K.layCamNang(x.ma, x.mon.fileCn).catch(() => null).then((cn) => {
       const o = luot === luotMo && app.querySelector('[data-hoc="' + x.ma + '"]');
@@ -231,6 +256,7 @@
 
   // ---- Phần 1: ôn kiến thức theo lộ trình ----
   const loiCamNang = (cn, ten) => (cn.loi.length ? '<div class="bao-loi" style="margin-bottom:22px;"><strong>File ' + ten + ' có chỗ cần sửa:</strong>' + H.veLoi(cn.loi) + '</div>' : '');
+  const bangCongThuc = ma => '<a class="btn btn-sm no-print" href="#hoc/cong-thuc/' + ma + '">Bảng công thức</a>';
   async function veTrangHoc() {
     const c = C, { lt, tt } = dangHoc(), bai = c.baiMo, nen = c.tab === 'nen';
     if (!lt && nen) { app.innerHTML = '<div class="editorial-card trong"><h2>Phần này chưa có bài</h2><p>Các bài học từ gốc sẽ hiện ở đây khi được đưa lên.</p><a class="btn" href="#' + c.ma + '">Ôn kiến thức</a></div>'; return; }
@@ -238,6 +264,7 @@
     if (!bai) {
       app.innerHTML = nen ? H.veLoTrinh({ ...lt, dau: [{ ...lt.dau[0], tieuDe: c.mon.tenNen, noiDung: lt.dau[0].noiDung || c.mon.gioiThieuNen }] }, tt.hoc, baiTiep(lt, tt), c.ma, c.mon.tenNen, {})
         : loiCamNang(c.camNang, c.mon.fileCn.length > 1 ? 'kiến thức' : c.mon.fileCn[0]) + H.veLoTrinh(lt, tt.hoc, baiTiep(lt, tt), c.ma, c.mon.tenNgan, { hinh: H.taoHinh(c.hinh) });
+      app.querySelector('.the-tien-do').insertAdjacentHTML('beforeend',bangCongThuc(c.ma));
       H.veTex(app);
       return;
     }
@@ -255,18 +282,32 @@
     const moi = H.veBaiHoc(lt, bai, tt.hoc, c.ma, { hinh: H.taoHinh(c.hinh), than: c.tab === 'nen' ? (daVe ? ' ' : N.veBai(bai, ctxNen())) : '' });
     if (daVe) { const t = document.createElement('div'); t.innerHTML = moi; app.querySelector('.cuoi-bai').replaceWith(t.querySelector('.cuoi-bai')); } else { $('oBai').innerHTML = moi; ganChe($('oBai')); }
     H.veTex(app);
+    if (!daVe) Nhanh.gan($('oBai'), bai.muc, Hoc.khoa(c.ma,c.tab === 'nen',bai),H.taoHinh(c.hinh));
+    if (!daVe) VideoHoc.gan($('oBai'), Hoc.khoa(c.ma, c.tab === 'nen', bai));
+    if (!daVe) GhiNho.gan($('oBai'), bai, Hoc.khoa(c.ma,c.tab === 'nen',bai));
+    if (!daVe) GhiChu.gan($('oBai'), bai, c.ma, Hoc.khoa(c.ma,c.tab === 'nen',bai));
+    if (!daVe) $('oBai').querySelector('.thanh-bai').insertAdjacentHTML('beforeend',bangCongThuc(c.ma));
+    Hoc.nhacOn($('oBai'), Hoc.khoa(c.ma, c.tab === 'nen', bai), tt.hoc[bai.khoa]);
     const huy = $(c.tab === 'nen' ? 'demNenBadge' : 'demHocBadge');
     if (huy) huy.textContent = H.demHoc(lt.bai, tt.hoc) + '/' + lt.bai.length;
     const cot = app.querySelector('.giao-trinh .sidebar-panel'), dang = cot && cot.querySelector('.bai-dong.dang');
     if (dang && cot.scrollHeight > cot.clientHeight + 4) cot.scrollTop = Math.max(0, dang.offsetTop - cot.offsetTop - cot.clientHeight / 2);
   }
-  const ghiHoc = (co) => { const k = C.baiMo.khoa, { tt } = dangHoc(); if (co) tt.hoc[k] = Date.now(); else delete tt.hoc[k]; luu(); };
+  function ghiHoc(co) {
+    const b = C.baiMo, { tt } = dangHoc();
+    if (co) { tt.hoc[b.khoa] ||= Date.now(); DongHoHoc.ghiNgay(); }
+    else {
+      delete tt.hoc[b.khoa];
+      S.ghiBang('ontap.on-lai', Hoc.khoa(C.ma, C.tab === 'nen', b), null);
+    }
+    luu();
+  }
 
   // Học lại từ gốc: chỗ N.nghe lấy bài đang mở và nơi lưu bài làm
   function ctxNen() {
     const { lt, tt } = dangHoc(), bai = C.baiMo, hinh = H.taoHinh(C.hinh), chang = lt.chang[bai.chang];
     return {
-      bai, lam: (tt.lam[bai.khoa] = tt.lam[bai.khoa] || {}), nd: (chu) => H.veNoiDung(chu, { lopBang: 'compare-table', hinh }), xong: (o) => { luu(); if (o) H.veTex(o); },
+      bai, lam: (tt.lam[bai.khoa] = tt.lam[bai.khoa] || {}), nd: (chu) => H.veNoiDung(chu, { lopBang: 'compare-table', hinh }), xong: (o) => { luu(); if (o) { H.veTex(o); if (o.querySelector('.nen-bao')) DongHoHoc.ghiNgay(); } },
       linkBai: (nhan) => { const b = chang.bai.find((x) => x.nhan === nhan && x !== bai); return b ? H.linkBai(lt, C.ma, b) : ''; }
     };
   }
@@ -450,10 +491,12 @@
   const ghi = (st, pi, ci, v) => { (st.tl[pi] = st.tl[pi] || {})[ci] = v; };
   function ghiCauSai(so, pi, ci) {
     const x = C.ds.get(so), p = x.de.phan[pi], c = p.cau[ci], st = ttDe(so), v = (st.tl[pi] || {})[ci];
+    ThongKeHoc.luyen(C.ma,[so,pi,ci].join('-'));
     if (p.loai === 'tl' || D.chamCau(p, c, v).dung) return;
     C.tt.sai[so + '-' + pi + '-' + ci] = { luc: Date.now(), v: v === undefined ? null : JSON.parse(JSON.stringify(v)) };
   }
   function moLoiGiai(pi, ci) {
+    DongHoHoc.ghiNgay();
     const st = stNay(), truoc = daMo(st, pi, ci);
     (st.mo[pi] = st.mo[pi] || {})[ci] = true;
     if (!onSai()) ghiCauSai(C.tt.deHienTai, pi, ci); else if (!truoc) ghiKetQuaOn(pi, ci);
@@ -488,6 +531,7 @@
     luu(); veLaiCau(pi, ci);
   }
   function cham() {
+    DongHoHoc.ghiNgay();
     const on = onSai();
     if (on) {
       if (on.st.daCham) return;
@@ -596,6 +640,7 @@
   // Làm đúng thì gỡ câu khỏi sổ tay (nếu đang bật), làm sai thì ghi lại lần sai mới
   function ghiKetQuaOn(pi, ci) {
     const on = C.onSai, p = on.de.phan[pi], c = p.cau[ci], v = (on.st.tl[pi] || {})[ci];
+    ThongKeHoc.luyen(C.ma,c.nguon,D.chamCau(p,c,v).dung);
     if (!D.chamCau(p, c, v).dung) C.tt.sai[c.nguon] = { luc: Date.now(), v: v === undefined ? null : JSON.parse(JSON.stringify(v)) };
     else if (on.tuGo && C.tt.sai[c.nguon]) { delete C.tt.sai[c.nguon]; on.daGo.add(c.nguon); }
   }
@@ -730,15 +775,15 @@
     }
   });
   window.addEventListener('hashchange', () => dieuHuong().then(() => { if (C && C.choCau) { const [p, c] = C.choCau; C.choCau = null; toiCau(p, c); } }));
-  window.addEventListener('pagehide', luu);
-  document.addEventListener('visibilitychange', () => { if (document.hidden) luu(); });
+  window.addEventListener('pagehide', luuKhiAn);
+  document.addEventListener('visibilitychange', () => { if (document.hidden) luuKhiAn(); });
   $('themeToggleBtn').addEventListener('click', H.doiNen);
   $('nutIn').addEventListener('click', () => window.print());
 
   // ---- Sao lưu và khôi phục tiến độ (cuối trang) ----
   const hopSl = $('hopSaoLuu'), nutSl = (viec, ten, chinh) => '<button type="button" class="btn btn-sm' + (chinh ? ' btn-primary' : '') + '" data-sl="' + viec + '">' + ten + '</button>';
   function baoSl(chu, nut, loai) { hopSl.className = 'hop-sao-luu' + (loai ? ' ' + loai : ''); hopSl.innerHTML = '<span>' + chu + '</span><div class="sl-nut">' + (nut || nutSl('dong', 'Đóng')) + '</div>'; hopSl.hidden = false; hopSl.scrollIntoView({ block: 'center' }); }
-  const keSl = (d) => [[d.mon, 'môn'], [d.bai, 'bài đã học'], [d.cau, 'câu Học từ gốc đã làm đúng'], [d.de, 'đề đã chấm'], [d.sai, 'câu trong sổ tay'], [d.viec, 'việc Lịch thi đã tích']].filter((x) => x[0]).map((x) => x[0] + ' ' + x[1]).join(', ');
+  const keSl = (d) => [[d.mon, 'môn'], [d.bai, 'bài đã học'], [d.cau, 'câu Học từ gốc đã làm đúng'], [d.de, 'đề đã chấm'], [d.sai, 'câu trong sổ tay'], [d.viec, 'việc Lịch thi đã tích'], [d.moi, 'mục học tập cá nhân']].filter((x) => x[0]).map((x) => x[0] + ' ' + x[1]).join(', ');
   const ngayVn = (d) => H.hai(d.getDate()) + '/' + H.hai(d.getMonth() + 1) + '/' + d.getFullYear();
   function saoLuu() {
     choNap = null; luu();
@@ -749,7 +794,7 @@
     const url = URL.createObjectURL(new Blob([JSON.stringify(x)], { type: 'application/json' })), a = document.createElement('a');
     a.href = url; a.download = ten; document.body.appendChild(a); a.click(); a.remove();
     setTimeout(() => URL.revokeObjectURL(url), 10000);
-    baoSl('Đã tạo file <strong>' + ten + '</strong>: ' + keSl(d) + '. Sang máy khác, mở trang này rồi bấm Khôi phục.', '', 'ok');
+    baoSl('Đã tạo file <strong>' + ten + '</strong>: ' + keSl(d) + '. Giữ file riêng vì có thể chứa đường dẫn và ghi chú cá nhân. Sang máy khác, mở trang này rồi bấm Khôi phục.', '', 'ok');
   }
   async function docFileSl(tep) {
     choNap = null;
@@ -762,11 +807,14 @@
   function napSl(thay) {
     const x = choNap;
     if (!x) return;
+    const nhayCam = ['ontap.lop','ontap.video'].some(k => Object.values(x.boSung?.[k] || {}).some(v => S.canNhac(v.url)));
+    if (nhayCam && !confirm('File có đường dẫn chứa mã riêng tư. Vẫn khôi phục trên máy này?')) return;
     luu();
     try { S.nap(localStorage, x, thay); } catch (e) { baoSl('Trình duyệt không cho lưu, tiến độ trên máy này vẫn như cũ.', '', 'loi'); return; }
     choNap = null;
-    if (C) { C.tt = docTt(C.ma); C.onSai = null; }
+    if (C) { C.tt = docTt(C.ma); C.onSai = null; C.daLuu = localStorage.getItem(khoaTt(C.ma)); }
     H.apNen(H.docNen());
+    DongHoHoc.nap(); VideoHoc.dong();
     dieuHuong().then(() => { baoSl(thay ? 'Đã thay tiến độ trên máy này bằng bản sao lưu.' : 'Đã gộp bản sao lưu vào tiến độ trên máy này.', '', 'ok'); });
   }
   const VIEC_SL = {
@@ -794,6 +842,7 @@
       web = r.web;
       cacMon = await Promise.all(web.mon.map(K.layMon));
       if (r.loi.length) cacMon.push({ ma: 'trang-web.txt', loi: r.loi });
+      Hoc.khoiTao(cacMon.filter(x => x.mon && !x.loi.length), docTt, baiTiep);
       await dieuHuong();
     } catch (e) {
       app.innerHTML = '<div class="editorial-card"><h2>Chưa tải được trang</h2><div class="bao-loi" style="margin-top:14px;">' + H.veLoi([{ chu: loiMang(e) }]) + '</div></div>';
