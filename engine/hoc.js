@@ -127,6 +127,7 @@
     ];
     o.insertAdjacentHTML('beforeend','<nav class="cong-cu-hoc" aria-label="Công cụ học tập"><span class="tuan" data-tuan></span>' +
       congCu.map(([duong,ten,hinh])=>'<a class="btn" href="#hoc/'+duong+'"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'+hinh+'"/></svg>'+ten+'</a>').join('')+'</nav>');
+    BanHoc.gan(o);
     DongHoHoc.veTuan();
     if (kh && uuTien.length) {
       const lich = await ngayThi();

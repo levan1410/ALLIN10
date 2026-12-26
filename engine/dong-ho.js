@@ -61,6 +61,13 @@
     hop.classList.toggle('nghi',x.nghi);
     const hanhDong = x.den ? 'Tạm dừng' : x.con === HOC ? 'Bắt đầu' : 'Tiếp tục';
     if (nut.textContent !== hanhDong) nut.textContent = hanhDong;
+    const mat = document.querySelector('.phien-hoc');
+    if (mat) {
+      const dat = (k,v) => { const el=mat.querySelector(k); if (el.textContent!==v) el.textContent=v; };
+      dat('strong',chu); dat('small',x.nghi?'Nghỉ ngắn':'Tập trung'); dat('[data-bat]',hanhDong);
+      mat.style.setProperty('--con',100*giay/(x.nghi?300:1500)+'%');
+      mat.classList.toggle('dang-nghi',x.nghi);
+    }
     if (ngayVe !== maNgay(T.ngay())) {
       veTuan();
       const o = document.getElementById('homNay');
@@ -81,5 +88,5 @@
   window.addEventListener('storage', e => { if (!e.key || e.key === GIO || e.key === NGAY) nap(); });
   document.addEventListener('visibilitychange', ve);
   nap(); setInterval(ve, 1000);
-  window.DongHoHoc = { ghiNgay, veTuan, tuan, nap, maNgay };
+  window.DongHoHoc = { ghiNgay, veTuan, tuan, nap, maNgay, ve };
 })();

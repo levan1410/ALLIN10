@@ -155,6 +155,9 @@
     return { bai:x.bai, ten:x.ten, url:x.url, tu, den, ghi };
   }
   const boa = {
+    'ontap.viec': x => typeof x.ten === 'string' && x.ten.trim() && x.ten.length<=160 &&
+      typeof x.ngay==='string' && /^\d{4}-\d\d-\d\d$/.test(x.ngay) ?
+      {ten:x.ten,ngay:x.ngay,xong:!!x.xong,uuTien:!!x.uuTien} : null,
     'ontap.diem': x => so(x.diem) !== null && x.diem >= 0 && x.diem <= 10 &&
       typeof x.ma === 'string' && RE_MA.test(x.ma) && typeof x.ngay === 'string' &&
       (x.ngay === 'moc' || (/^\d{4}-\d\d-\d\d$/.test(x.ngay) && Number.isFinite(Date.parse(x.ngay)) &&

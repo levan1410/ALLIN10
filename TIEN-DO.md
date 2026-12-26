@@ -129,3 +129,7 @@ Rà từng ô A1–A4 với mục 6, 8–12 của `HUONG-DAN.md`, thêm mục l�
 [PR #1](https://github.com/levan1410/ALLIN10/pull/1) từ codex-nang-cap vào main, đang mở, không đặt tự gộp. Đã kiểm tra GitHub có 4 ảnh và không có khác biệt ở du-lieu hay ban-soan. Đã lấy main trước khi mở PR, mốc 4409c30.
 
 Lần chạy web cuối bằng `python cong-cu/kiem-thu/chay.py` đạt 22/22 lượt mỗi cỡ (duyệt trang và 21 ca 00–20). Mỗi cỡ có 249 bài, 7 lộ trình, 4 kì, toàn bộ đề, 4 mẫu, 6 bản in tra cứu, một bản báo cáo tuần, kiểm ngoại tuyến 132 tệp, 11 khóa mới cùng dữ liệu cũ. [Kết quả theo ca](cong-cu/kiem-thu/lan-cuoi.txt). Chrome 159 đạt 390 × 844 và 1440 × 960, 74,3 giây. Không có lỗi console, tràn ngang trang hoặc hình hỏng.
+
+### Bàn học Focus
+
+Đã đồng bộ main e5cee16 trước khi sửa. Giữ lộ trình ở giữa, thêm thanh công cụ, danh sách việc hôm nay, ngày mai, ưu tiên, đã xong và đồng hồ tròn dùng chung phiên học. Điện thoại dùng bố cục dọc. Không kết nối kho dữ liệu của tiện ích. Khóa ontap.viec được sao lưu. Chrome 390 và 1440 px đạt 23/23 lượt mỗi cỡ trong 87,3 giây gồm test_21_ban_hoc, thử ngoại tuyến 133 tệp, không tràn trang, không lỗi console. Xem ảnh và lan-cuoi.txt trong cong-cu/kiem-thu.

@@ -1,47 +1,49 @@
-390px: Chrome 159.0.8154.113
 1440px: Chrome 159.0.8154.113
+390px: Chrome 159.0.8154.113
 390px ✓ cac_trang 249 bài / 7 lộ trình, 4 kì, các đề và 4 mẫu
 1440px ✓ cac_trang 249 bài / 7 lộ trình, 4 kì, các đề và 4 mẫu
 390px ✓ test_00_cu
 1440px ✓ test_00_cu
 390px ✓ test_01_hom_nay
 1440px ✓ test_01_hom_nay
-390px ✓ test_02_on
 1440px ✓ test_02_on
-390px ✓ test_03_ke_hoach
+390px ✓ test_02_on
 1440px ✓ test_03_ke_hoach
-390px ✓ test_04_dong_ho
+390px ✓ test_03_ke_hoach
 1440px ✓ test_04_dong_ho
-390px ✓ test_05_video
+390px ✓ test_04_dong_ho
 1440px ✓ test_05_video
+390px ✓ test_05_video
 390px ✓ test_06_khung
 1440px ✓ test_06_khung
 390px ✓ test_07_doan
 1440px ✓ test_07_doan
 390px ✓ test_08_lop
-390px ✓ test_09_link
 1440px ✓ test_08_lop
+390px ✓ test_09_link
 1440px ✓ test_09_link
 390px ✓ test_10_nhanh
 1440px ✓ test_10_nhanh
 390px ✓ test_11_the
-390px ✓ test_12_tim
 1440px ✓ test_11_the
+390px ✓ test_12_tim
 1440px ✓ test_12_tim
 390px ✓ test_13_ghi
 1440px ✓ test_13_ghi
 390px ✓ test_14_cong_thuc 6 bản in / 1403 mục
 1440px ✓ test_14_cong_thuc 6 bản in / 1403 mục
 390px ✓ test_15_thong_ke
-390px ✓ test_16_diem
 1440px ✓ test_15_thong_ke
-390px ✓ test_17_tuan
+390px ✓ test_16_diem
 1440px ✓ test_16_diem
+390px ✓ test_17_tuan
 1440px ✓ test_17_tuan
-390px ✓ test_18_cai 132 tệp, mất mạng và nhận lại bản mới
-390px ✓ test_19_khoi_phuc 11 khóa mới và dữ liệu cũ
-1440px ✓ test_18_cai 132 tệp, mất mạng và nhận lại bản mới
+1440px ✓ test_18_cai 133 tệp, mất mạng và nhận lại bản mới
+390px ✓ test_18_cai 133 tệp, mất mạng và nhận lại bản mới
 1440px ✓ test_19_khoi_phuc 11 khóa mới và dữ liệu cũ
-390px ✓ test_20_doi_chieu
+390px ✓ test_19_khoi_phuc 11 khóa mới và dữ liệu cũ
 1440px ✓ test_20_doi_chieu
-ĐẠT cả hai bề ngang sau 74.3 s.
+390px ✓ test_20_doi_chieu
+1440px ✓ test_21_ban_hoc
+390px ✓ test_21_ban_hoc
+ĐẠT cả hai bề ngang sau 87.3 s.
