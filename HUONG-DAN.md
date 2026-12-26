@@ -1,6 +1,15 @@
 # Hướng dẫn
 
-Mọi việc dưới đây làm trên trang github.com, không cần cài gì vào máy.
+**Nếu em đang ôn thi**, mở trang học rồi chọn thẻ đầu tiên dưới **Hôm nay học gì?**. Đọc xong, bấm **Đánh dấu đã học** ở cuối bài. Em không cần tài khoản GitHub.
+
+- [Bắt đầu học, lên lịch và hẹn giờ](#8-học-mỗi-ngày)
+- [Xem video và mở lớp học](#9-học-cùng-video)
+- [Tìm bài, ghi chú, dùng thẻ và tra công thức](#10-ôn-kiến-thức)
+- [Xem thống kê, nhập điểm và in báo cáo](#11-theo-dõi-tiến-bộ)
+- [Cài trên điện thoại](#12-học-khi-mất-mạng)
+- [Sao lưu và khôi phục](#6-các-nút-giúp-học)
+
+**Nếu quản lý trang**, xem mục 1 đến 5 về cách đưa web và tài liệu lên GitHub.
 
 ## 1. Bật trang web (làm một lần)
 
@@ -133,7 +142,8 @@ Có đề Word hay PDF nhiều công thức thì bấm **Chép câu lệnh nhờ
 
 ## 6. Các nút giúp học
 
-- **Sao lưu tiến độ** (cuối trang): tải về một file `.json` chứa bài đã học, bài làm, sổ tay câu sai và việc đã tích ở Lịch thi. Sang máy khác, mở web rồi bấm **Khôi phục**, chọn file đó. **Gộp** giữ cả hai bên, **Thay hẳn** xóa tiến độ đang có trên máy.
+- **Sao lưu tiến độ** ở cuối trang tải một tệp `.json` về máy. Tệp có bài đã học, bài làm, sổ câu sai, việc trong lịch thi, lịch ôn, kế hoạch, đồng hồ, ngày học, thẻ, câu hỏi nhanh, ghi chú, điểm, mốc và cả đường dẫn em lưu. Cất tệp ở nơi riêng tư.
+- **Khôi phục** cho phép chọn cả tệp cũ. Chọn **Gộp** để kết hợp với tiến độ hiện có. Dùng **Thay hẳn** khi muốn lấy dữ liệu trong tệp thay cho dữ liệu trên máy. Trước khi thay, hãy tải một bản sao của tiến độ hiện tại. Web không tự gửi dữ liệu giữa các máy.
 - **Che công thức** (đầu mỗi bài có công thức, phím `H`): công thức phần lý thuyết bị làm mờ để tự nhớ lại, bấm từng ô để so. Ví dụ, bài tập và gợi ý không bị che.
 - **Gạch bỏ phương án** khi làm đề: bấm dấu ✕ ở cuối phương án, hoặc bấm chuột phải.
 - **Luyện lại câu sai**: mở **Sổ Tay Câu Sai**, bấm **Luyện lại**. Làm đúng thì câu đó tự rời khỏi sổ tay, bỏ dấu tích nếu muốn giữ.
@@ -161,7 +171,7 @@ Có đề Word hay PDF nhiều công thức thì bấm **Chép câu lệnh nhờ
 
 **Vừa xem vừa học.** Trên máy tính, kéo tên video để di chuyển, bấm **Cỡ** để đổi giữa ba kích thước hoặc chọn **Chia đôi**. Bấm **Khung nổi** để trở lại. Trên điện thoại, video nằm ngay dưới thanh đầu trang. **Thu gọn** chừa chỗ đọc và **Mở rộng** hiện lại video. Bấm bài khác trong lộ trình sẽ giữ nguyên trình phát. Tải lại cả trang hoặc đóng video sẽ dừng phát.
 
-**Học theo đoạn.** Mở mục dưới tên video. Điền phút bắt đầu và kết thúc (ví dụ 1:30 và 3:45), bấm **Lưu đoạn**, rồi mở video. Để trống kết thúc nếu muốn xem đến hết. Điền mốc thời gian và ghi chú riêng rồi bấm **Thêm ghi chú**. Với YouTube, bấm mốc để tua và chọn tốc độ 1×, 1,25× hoặc 1,5×. Lưu lại đoạn đang mở sẽ tải lại khung. Với Drive, em dùng các mốc để tự kéo thanh thời gian trong trình phát.
+**Học theo đoạn.** Mở **Học theo đoạn** dưới tên video. Với YouTube, chọn **Tốc độ YouTube** để xem ở 1×, 1,25× hoặc 1,5×. Điền phút bắt đầu và kết thúc (ví dụ 1:30 và 3:45), bấm **Lưu đoạn**, rồi mở video. Để trống kết thúc nếu muốn xem đến hết. Điền mốc thời gian và ghi chú riêng rồi bấm **Thêm ghi chú**. Với YouTube, bấm mốc để tua và chọn tốc độ 1×, 1,25× hoặc 1,5×. Lưu lại đoạn đang mở sẽ tải lại khung. Với Drive, em dùng các mốc để tự kéo thanh thời gian trong trình phát.
 
 **Lớp học online.** Từ trang chủ hoặc đầu bài, mở **Lớp học online**. Thêm tên và địa chỉ HTTPS của trang, dùng **Lên**, **Xuống**, **Sửa** hoặc **Xóa** để quản lí. Ngay trong bài đang học, chọn lớp rồi bấm **Mở cạnh bài học**. Trình duyệt có thể yêu cầu cho phép cửa sổ bật lên hoặc mở tab mới. Em đăng nhập trực tiếp trên trang của lớp. ALLIN10 không nhúng trang đăng nhập và không nhận mật khẩu.
 
@@ -181,10 +191,14 @@ Người soạn xem [mẫu cẩm nang](mau/cam-nang-mau.txt). Đặt một dòng
 
 **Bảng công thức.** Trong lộ trình hoặc đầu bài, chọn **Bảng công thức**. Đổi môn ở ô **Môn**, tìm bằng tên chủ đề hoặc kí hiệu. Ví dụ, ở Toán hãy gõ `dao ham`. Bấm tiêu đề để đọc lại ngữ cảnh, điều kiện áp dụng và ví dụ. Bảng lấy từ bài đang có, gồm cả biểu thức minh họa. Tin học có mẫu cú pháp, Ngữ văn có khung trả lời. **In bảng** chỉ in phần đang lọc. Xóa từ tìm nếu muốn in tất cả.
 
+## 11. Theo dõi tiến bộ
+
 **Thống kê.** Chọn **Thống kê** trên trang chủ, chọn một môn để xem theo chương và dạng bài. Bấm vào một trong ba bài có tỉ lệ sai cao nhất để đọc lại. Nếu bằng nhau, bài sai nhiều câu hơn được ưu tiên. Kết quả luyện lại thay cho kết quả trước của câu đó. Bài nền và câu hỏi nhanh tính theo lần kiểm tra còn lưu. Liên kết ôn tập được gợi ý theo nhãn chương và từ khóa của câu hỏi.
 
 **Sổ điểm thi thử.** Trên trang chủ chọn **Sổ điểm thi thử**, chọn môn, ngày thi rồi nhập điểm theo thang 10 và bấm **Lưu điểm**. Mỗi môn lưu một điểm mỗi ngày. Dùng **Sửa** để thay điểm ngày đó, **Xóa** để bỏ. Muốn so sánh, nhập mốc của riêng em và bấm **Lưu mốc**. Đường nét đứt biểu thị mốc, các chấm biểu thị từng ngày thi. Dùng **Bỏ mốc** khi không cần nữa. Chỉ nhập điểm của em trên thiết bị riêng và giữ kín tệp sao lưu.
 
 **Báo cáo tuần.** Chọn **Báo cáo tuần** trên trang chủ, rồi **In báo cáo** nếu muốn giữ một bản giấy. Số ngày và bài đánh dấu đã học tính từ thứ Hai đến hôm nay theo giờ trên máy. Báo cáo ghi tổng số theo môn và tối đa bốn bài mới xong để gọn trên một trang. Phần còn yếu dùng cả kết quả chưa khắc phục từ trước. Báo cáo được tạo trên thiết bị của em.
+
+## 12. Học khi mất mạng
 
 **Cài và học ngoại tuyến.** Khi có mạng, chọn **Học ngoại tuyến** trên trang chủ. Trên Android, dùng **Cài ứng dụng** nếu có hoặc chọn **Thêm vào màn hình chính** trong trình đơn Chrome. Trên iPhone, vào Safari → Chia sẻ → Thêm vào MH chính. Mở bằng biểu tượng mới, chọn **Tải để học ngoại tuyến** và đợi thông báo đã tải xong. Thử tắt mạng và mở một bài. Khi có mạng, mở lại web để nhận bản mới. Tải lại các bài trước khi đi học nếu có thêm nội dung. Video và lớp học bên ngoài cần kết nối. Nếu xóa dữ liệu trang hoặc máy tự dọn bộ nhớ, cần tải lại. Nhớ sao lưu tiến độ thường xuyên.

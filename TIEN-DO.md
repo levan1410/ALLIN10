@@ -119,3 +119,7 @@ Sắp công cụ theo hai cột trên điện thoại và bốn cột trên máy
 ### 8.3 · Đối chiếu C1–C10
 
 Đã điền bằng chứng tại từng dòng trong bảng đầu tệp. `test_20_doi_chieu` kiểm bổ sung bàn phím kí hiệu, in đề, điểm cao, mở lại, xóa, hủy xóa và ôn tiếp. Không phát hiện mất tính năng trong danh sách. Chrome 159 đạt 390 × 844 và 1440 × 960, 77,7 giây. Không có lỗi console, tràn ngang trang hoặc hình hỏng.
+
+### 8.4 · Hướng dẫn cho học sinh
+
+Rà từng ô A1–A4 với mục 6, 8–12 của `HUONG-DAN.md`, thêm mục lục riêng, giải thích tệp sao lưu có đường dẫn riêng, thao tác chọn tốc độ, cài đặt và tải lại. Đã chạy lại toàn bộ 21 ca và duyệt trang. Chrome 159 đạt 390 × 844 và 1440 × 960, 77,7 giây. Không có lỗi console, tràn ngang trang hoặc hình hỏng.

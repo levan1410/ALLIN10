@@ -11,5 +11,6 @@ Bộ chạy mở máy chủ chỉ trên 127.0.0.1 và hai cửa sổ Chrome khô
 - `05–09` kiểm nhúng, bố cục, ghi chú theo phút, cửa sổ riêng và xử lý URL.
 - `10–14` kiểm giao diện câu hỏi nhanh bằng mẫu, thẻ, tìm kiếm, ghi chú và bảng tra cứu.
 - `15–19` kiểm thống kê, sổ điểm, báo cáo một trang, ngoại tuyến và bản sao lưu chung.
+- `20` kiểm thêm phím kí hiệu, bản đồ câu, in, điểm cao và toàn bộ vòng luyện lại câu sai.
 
 Nếu ca nào lỗi, đọc tên ca, địa chỉ và lỗi ở cuối đầu ra. Chỉ khi có dòng **ĐẠT cả hai bề ngang** và mã thoát 0 mới tính là đạt. Ảnh trong thư mục `anh` chụp từ hồ sơ trống. Kiểm tra kích thước bằng Chrome không thay thế thử cài trực tiếp trên điện thoại.

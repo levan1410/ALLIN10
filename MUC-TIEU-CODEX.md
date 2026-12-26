@@ -98,7 +98,7 @@ Viết bộ kiểm tra trình duyệt trong `cong-cu/kiem-thu/` (được dùng 
 - [ ] `node cong-cu/kiem-tra.js` không có lỗi, với cả `du-lieu` và `ban-soan`
 - [x] Toàn bộ kiểm tra ở mục 7 đều đạt, có kết quả chạy lần cuối trong `TIEN-DO.md`
 - [x] Đối chiếu từng dòng danh sách tính năng ghi ở mục 2: không mất tính năng nào
-- [ ] `HUONG-DAN.md` có hướng dẫn cho từng tính năng mới, viết cho người không biết lập trình
+- [x] `HUONG-DAN.md` có hướng dẫn cho từng tính năng mới, viết cho người không biết lập trình
 - [ ] Mở một pull request từ `codex-nang-cap` vào `main`, liệt kê tính năng mới, ảnh chụp máy tính và điện thoại, việc chưa xong và lý do. KHÔNG tự gộp
 
 Khi dừng vì hết hạn mức hoặc bị vướng: báo trung thực ô nào xong, ô nào chưa, bước kế tiếp là gì. Không báo hoàn thành khi còn ô chưa tích.
