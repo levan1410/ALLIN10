@@ -1734,3 +1734,11 @@ mark[data-ghi] { background:var(--amber-soft); color:var(--ink); font-weight:700
 .so-diem ul { padding:0; }
 .do-thi { width:100%; max-width:600px; display:block; margin:12px auto; }
 .do-thi text { fill:currentColor; font-size:12px; }
+
+.bao-tuan h2 { margin:20px 0 10px; }
+.bao-tuan ul { padding-left:20px; }
+.bao-tuan li { margin:8px 0; }
+@media print {
+  .bao-tuan { padding:0; box-shadow:none; border:none; background:white; font-size:10pt; }
+  .bao-tuan h2 { font-size:14pt; }
+}

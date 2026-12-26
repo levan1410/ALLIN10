@@ -149,5 +149,22 @@
     chon.onchange = ve;
     ve();
   });
+  Hoc.trang.set('tuan',async o=>{
+    const ds = await Hoc.danhMuc(), {dem,thieu} = await tongHop(ds);
+    const nay = Hoc.ngay(), dau = Hoc.congNgay(nay,-((nay.getDay()+6)%7));
+    const xong = ds.flatMap(x=>x.ds).filter(x=>x.luc>=dau && x.luc<=Date.now());
+    const mon = new Map();
+    for (const x of xong) mon.set(x.ten,(mon.get(x.ten)||0)+1);
+    const ngay = n => new Date(n).toLocaleDateString('vi-VN');
+    o.innerHTML = '<div class="hom-dau"><h1>Báo cáo tuần</h1><button class="btn btn-primary no-print">In báo cáo</button></div>' +
+      '<article class="editorial-card bao-tuan"><p class="eyebrow">'+ngay(dau)+' – '+ngay(nay)+'</p>' +
+      '<h2>Đã học '+DongHoHoc.tuan()+' ngày · Hoàn thành '+xong.length+' bài</h2>' +
+      '<p>'+[...mon].map(([m,n])=>D.thoat(m)+' ('+n+')').join(' · ')+'</p>' +
+      '<ul>'+xong.sort((a,b)=>b.luc-a.luc).slice(0,4).map(x=>'<li><a href="'+x.href+'">'+HienThi.tenBai(x.b)+'</a></li>').join('')+'</ul>' +
+      (xong.length>4?'<p>Và '+(xong.length-4)+' bài khác.</p>':'') +
+      '<h2>Chỗ còn yếu</h2><p class="nen-nho">Theo kết quả gần nhất còn lưu, kể cả các tuần trước.</p>' +
+      canOn(dem) + (thieu?'<p>Thiếu dữ liệu của '+thieu+' đề.</p>':'') + '</article>';
+    o.querySelector('button').onclick = async () => { await HienThi.veTex(o); await document.fonts.ready; window.print(); };
+  });
   window.ThongKeHoc = { tongHop, canOn, luyen };
 })();

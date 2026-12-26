@@ -93,3 +93,7 @@ Lấy trực tiếp lý thuyết từ từng bài, giữ liên kết ngược, l
 ### A4.2 · Sổ điểm thi thử theo ngày
 
 Mỗi môn một điểm mỗi ngày theo thang 10, xác nhận trước khi thay. Mốc tự chọn, không có mốc mặc định. `test_16_diem` kiểm từ chối số ngoài thang, ngày đảo thứ tự, nét đứt SVG, so sánh, đổi môn, sửa, xóa và sao lưu `ontap.diem`. Đạt bộ cũ và ca mới ở 390/1440 px (65,9 giây cho Chrome). Không còn vướng ở ô này.
+
+### A4.3 · Báo cáo tuần trên thiết bị
+
+Từ thứ Hai đến nay, tổng bài từng môn, bốn bài gần nhất và điểm yếu còn tồn tại. `test_17_tuan` đặt 00:30 UTC+7, thử 9 bài gồm 1 bài tuần trước, 2 ngày học, 3 chỗ yếu, xuất đúng 1 trang A4. Đạt bộ cũ và ca mới ở 390/1440 px (68,6 giây cho Chrome). Không còn vướng ở ô này.
