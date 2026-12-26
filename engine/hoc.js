@@ -35,10 +35,10 @@
     return +d;
   }
   function chonMoi(ds) {
-    // Tiếp tục lộ trình đang dở. Lần đầu ưu tiên bài học từ gốc.
+    // Tiếp tục lộ trình đã học xong bài gần nhất, rồi mới tới môn chỉ mở xem. Lần đầu ưu tiên bài học từ gốc.
     const cac = ds.filter(x => x.ds.some(b => !b.luc));
     const moi = x => Math.max(0, ...x.ds.map(b => b.luc || 0));
-    const diem = x => x.ds.some(b => !b.luc && b.b.khoa === x.tt.bai) ? 2 : moi(x) ? 1 : 0;
+    const diem = x => moi(x) ? 2 : x.ds.some(b => b.b.khoa === x.tt.bai) ? 1 : 0;
     cac.sort((a,b) => diem(b) - diem(a) || moi(b) - moi(a) || Number(!!b.lt.duoi) - Number(!!a.lt.duoi));
     const x = cac[0];
     return x && x.ds[baiTiep(x.lt, x.tt).vt];

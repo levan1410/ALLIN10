@@ -1729,6 +1729,9 @@ mark[data-ghi] { background:var(--amber-soft); color:var(--ink); font-weight:700
   .bang-ct .katex { white-space:normal; }
 }
 
+/* Trang Học ngoại tuyến: chừa khoảng giữa nút và mục kế tiếp */
+.trang-hoc .btn[data-tai-bai], .trang-hoc .btn[data-cai] { margin-top:12px; }
+.trang-hoc .btn[data-tai-bai] + [role=status] { margin:10px 0 20px; }
 .kq-hoc section { margin-top:16px; }
 .on-yeu { padding-left:20px; }
 .on-yeu li { margin-top:12px; }
