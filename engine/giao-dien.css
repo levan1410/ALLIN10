@@ -1438,7 +1438,7 @@ body .bai-dong { color: var(--ink); }
 .nen-ds.chon.dung { border-color: var(--ok); background: var(--ok-soft); color: var(--ok); }
 .nen-ds.chon.sai { border-color: var(--amber); background: var(--amber-soft); }
 .nen-phim { display: none; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
-.nen-cau:focus-within .nen-phim { display: flex; }
+.nen-cau.co-phim .nen-phim { display: flex; }
 .nen-phim button { min-width: 42px; height: 38px; padding: 0 10px; border-radius: 8px; border: 1px solid var(--line-strong); background: var(--bg-elevated); color: var(--ink); font: 600 14.5px var(--mono); cursor: pointer; touch-action: manipulation; }
 .nen-phim button:active { background: var(--terracotta-soft); }
 .nen-goi-y, .nen-bao, .nen-giai { margin-top: 12px; padding: 11px 15px; border-radius: 10px; font-size: 14.8px; line-height: 1.65; }
@@ -1567,4 +1567,14 @@ body .lt-dai { color: var(--ink); }
   .opt-wrap .opt-btn { padding-right: 14px; }
   .thanh-duoi, .chan-trang { display: none !important; }
   body.co-thanh-duoi { padding-bottom: 0; }
+}
+
+/* Giữ vùng cuộn riêng cho bảng và biểu thức dài hơn thân bài. */
+.split-panel > *, .tricks-grid > *, .nap-luoi > *, .truong { min-width: 0; }
+.guide-text .tex:not(.tex-khoi), .guide-list .tex:not(.tex-khoi), .q-stem .tex:not(.tex-khoi) {
+  display: inline-block;
+  max-width: 100%;
+  overflow-x: auto;
+  vertical-align: middle;
+  padding-block: .12em;
 }

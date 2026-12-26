@@ -594,6 +594,10 @@
       if (x) viec(x, nut.dataset, nut);
     });
     const laGo = (n) => n && n.dataset && n.dataset.nenGo !== undefined;
+    // Chỉ mở khi gõ. Mở lúc nút nhận focus sẽ đẩy chính nút khỏi con trỏ trước sự kiện click.
+    vung.addEventListener('focusin', (e) => {
+      if (laGo(e.target)) e.target.closest('.nen-cau').classList.add('co-phim');
+    });
     vung.addEventListener('input', (e) => { const x = laGo(e.target) && lay(); if (x) { tt(x, e.target.dataset.cau).v[e.target.dataset.o] = e.target.value; x.xong(); } });
     vung.addEventListener('keydown', (e) => { const x = e.key === 'Enter' && laGo(e.target) && lay(); if (x) { e.preventDefault(); kiemTra(x, e.target.dataset.cau); } });
     // Phím kí hiệu: chèn vào chỗ con trỏ, không làm mất bàn phím

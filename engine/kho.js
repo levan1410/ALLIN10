@@ -11,8 +11,19 @@
   const tenDe = (so) => 'de-' + String(so).padStart(2, '0') + '.txt';
 
   // Trả về chữ trong file, null nếu không có file. Lỗi mạng thì ném lỗi.
-  async function layChu(url) {
-    const r = await fetch(url, { cache: 'no-cache' });
+  // Khi không có Service Worker vẫn dò được trên máy chủ tĩnh như trước.
+  const sanSang = (async () => {
+    if (!('serviceWorker' in navigator) || location.protocol === 'file:') return;
+    const sw = navigator.serviceWorker;
+    await sw.register('./sw.js', { updateViaCache: 'none' });
+    if (!sw.controller) await new Promise(ok => {
+      sw.addEventListener('controllerchange', ok, { once: true });
+      setTimeout(ok, 3000);
+    });
+  })().catch(() => {});
+  async function layChu(url, doFile = false) {
+    const r = await fetch(url, { cache: 'no-cache', headers: doFile ? { 'X-Do-File': '1' } : {} });
+    if (r.status === 204) return null;
     if (r.status >= 400 && r.status < 500) return null;
     if (!r.ok) throw new Error('Máy chủ trả lỗi ' + r.status + ' khi tải ' + url);
     const chu = D.giaiMa(await r.arrayBuffer());
@@ -20,6 +31,7 @@
   }
 
   async function layWeb() {
+    await sanSang;
     const chu = await layChu('du-lieu/trang-web.txt');
     if (chu === null) throw new Error('Không thấy file du-lieu/trang-web.txt.');
     return D.docTrangWeb(chu);
@@ -47,7 +59,7 @@
   function layCamNang(ma, ten) {
     const ds = [].concat(ten || 'cam-nang.txt'), url = goc(ma) + ds.join(',');
     if (!nhoCn.has(url)) {
-      const lay = (t) => layChu(goc(ma) + t).catch(async (e) => { if (e.sai || !(await layChu(goc(ma) + 'mon.txt'))) throw e; return null; });
+      const lay = (t) => layChu(goc(ma) + t, true).catch(async (e) => { if (e.sai || !(await layChu(goc(ma) + 'mon.txt'))) throw e; return null; });
       nhoCn.set(url, Promise.all(ds.map(lay)).then((chu) => {
         const co = chu.map((x, i) => x !== null && { ten: ds[i], ...D.docCamNang(x) }).filter(Boolean);
         if (!co.length) return null;
@@ -68,7 +80,7 @@
       let hongMang = null;
       const kq = await Promise.all(so.map(async (n) => {
         try {
-          const chu = await layChu(goc(ma) + 'de/' + tenDe(n));
+          const chu = await layChu(goc(ma) + 'de/' + tenDe(n), true);
           return chu === null ? null : { so: n, ...D.docDe(chu) };
         } catch (e) {
           if (e.sai === 'ma-hoa') return { so: n, de: null, loi: [{ chu: e.message }], canhBao: [] };
@@ -90,7 +102,7 @@
   async function demDe(ma) {
     let n = 0;
     for (let tu = 1; ; tu += NHOM) {
-      const kq = await Promise.all(Array.from({ length: NHOM }, (_, k) => fetch(goc(ma) + 'de/' + tenDe(tu + k), { method: 'HEAD', cache: 'no-cache' }).then((r) => r.ok && !/html/.test(r.headers.get('content-type') || ''), () => false)));
+      const kq = await Promise.all(Array.from({ length: NHOM }, (_, k) => fetch(goc(ma) + 'de/' + tenDe(tu + k), { method: 'HEAD', headers: { 'X-Do-File': '1' }, cache: 'no-cache' }).then((r) => r.ok && r.status !== 204 && !/html/.test(r.headers.get('content-type') || ''), () => false)));
       const co = kq.filter(Boolean).length;
       if (!co) return n;
       n += co;

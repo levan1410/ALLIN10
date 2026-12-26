@@ -23,3 +23,9 @@ Nhánh làm việc `codex-nang-cap`. Mốc ban đầu `4409c30` trên main, 26/1
 
 Mỗi dòng “đạt bộ cũ” ghi nhận đã chạy lại `node cong-cu/kiem-tra.js`, `python cong-cu/kiem-thu/chay.py` (Chrome thật ở cả hai cỡ, múi giờ Việt Nam, mọi bài đang đăng, mọi đề, lịch, mẫu, kiểm tra console, hình, chiều rộng, thao tác cũ và toàn bộ ca đã thêm). Từ phần B chạy thêm bộ soát bản soạn và mã tính độc lập. Dữ liệu thử nằm trong hồ sơ trình duyệt tạm, không dùng dữ liệu cá nhân.
 
+
+### Kiểm tra trước A1
+
+- Sửa lưới mẹo và công thức dài, giữ phông gốc ngay trong web kèm giấy phép OFL. Khi dò đề, chương chưa xuất bản, Service Worker trả kết quả trống cho đúng yêu cầu dò bị 404, vẫn báo lỗi file bắt buộc. Không thay đổi cách nạp bài.
+- Lần bấm gợi ý đầu có thể trượt vì nút nhận focus làm bật bàn phím. Đã sửa để chỉ bật khi chọn ô nhập.
+- Chạy lại Node và Chrome 390/1440 trong 18,5 giây cho phần trình duyệt. Đạt kiểm tra trang và thao tác `test_00_cu`, không lỗi console, hình hay tràn ngang. Không sửa nội dung đang đăng.
