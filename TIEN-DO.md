@@ -105,3 +105,9 @@ Manifest, biểu tượng và kho riêng theo thư mục. Tải chủ động đ
 ### B1 · Toán nền 1.3 đến 1.32 và bộ kiểm chứng
 
 Đã đồng bộ main `4409c30` trước B1. 30 bài, tính lại đủ 420 kết quả gồm 90 ví dụ, 30 tự làm và 300 câu luyện. Không còn đáp án số chưa kiểm. `test_19_ban_soan` chấm từng câu trong trang nạp, mở gợi ý và lời giải. Dùng dạng luyện lặp thay dữ kiện và thêm nhận diện sai lệch ở mức vừa. Đã bắt và sửa trùng chu vi ở 1.28. Mã kiểm số không thay cho duyệt lập luận. Đạt bộ cũ và ca mới ở 390/1440 px (100,7 giây cho Chrome). Không còn vướng ở ô này.
+
+### Cập nhật phạm vi sau B1
+
+Chủ kho chỉ yêu cầu web và tính năng, bỏ khâu soạn và kiểm tra nội dung. Đã tách toàn bộ bản soạn khỏi thay đổi gửi duyệt, giữ riêng trên máy, không sửa dữ liệu đang đăng. Dòng B1 là lịch sử trước khi đổi phạm vi. Giữ trống ba ô phần B và ô kiểm nội dung ở mục 8. Từ mốc này chạy bộ kiểm tra web, không chạy bộ kiểm nội dung.
+
+Sắp công cụ theo hai cột trên điện thoại và bốn cột trên máy tính, tăng vùng chạm và thử thêm sao lưu đồng thời 11 khóa bổ sung cùng khóa cũ. Chrome đạt cả hai cỡ trong 87,9 giây.

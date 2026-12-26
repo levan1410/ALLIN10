@@ -115,7 +115,18 @@
     o.innerHTML = '<div class="hom-dau"><h1>Hôm nay học gì?</h1><span class="eyebrow">' +
       ngay().toLocaleDateString('vi-VN', {weekday:'long',day:'numeric',month:'long'}) + '</span></div>' +
       '<div class="viec-hoc">' + (nut.join('') || 'Hôm nay đã xong. Em có thể chọn bài bên dưới để đọc lại.') + '</div>';
-    o.insertAdjacentHTML('beforeend','<div class="hang cong-cu-hoc"><span class="tuan" data-tuan></span><a class="btn" href="#hoc/tim">Tìm bài học</a><a class="btn" href="#hoc/ke-hoach">Kế hoạch của em</a><a class="btn" href="#hoc/lop">Lớp học online</a><a class="btn" href="#hoc/ghi">Ghi chú</a><a class="btn" href="#hoc/thong-ke">Thống kê</a><a class="btn" href="#hoc/diem">Sổ điểm thi thử</a><a class="btn" href="#hoc/tuan">Báo cáo tuần</a><a class="btn" href="#hoc/cai">Học ngoại tuyến</a></div>');
+    const congCu = [
+      ['tim','Tìm bài học','M17 17l5 5 M18 10a8 8 0 1 1-16 0a8 8 0 1 1 16 0'],
+      ['ke-hoach','Kế hoạch của em','M3 5h18v16H3z M3 10h18 M8 3v4 M16 3v4 M8 15l3 3 5-5'],
+      ['lop','Lớp học online','M2 4h20v13H2z M12 17v4 M7 21h10 M10 8l5 3-5 3z'],
+      ['ghi','Ghi chú','M4 3h16v13l-5 5H4z M15 21v-5h5 M8 8h8 M8 12h6'],
+      ['thong-ke','Thống kê','M3 21V3 M3 21h18 M8 17v-5 M13 17V6 M18 17V9'],
+      ['diem','Sổ điểm thi thử','M3 3v18h18 M6 15l5-6 4 3 6-8 M16 4h5v5'],
+      ['tuan','Báo cáo tuần','M5 2h10l4 4v16H5z M14 2v5h5 M9 11h6 M9 15h6'],
+      ['cai','Học ngoại tuyến','M12 2v13 M6 9l6 6 6-6 M3 15v6h18v-6']
+    ];
+    o.insertAdjacentHTML('beforeend','<nav class="cong-cu-hoc" aria-label="Công cụ học tập"><span class="tuan" data-tuan></span>' +
+      congCu.map(([duong,ten,hinh])=>'<a class="btn" href="#hoc/'+duong+'"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'+hinh+'"/></svg>'+ten+'</a>').join('')+'</nav>');
     DongHoHoc.veTuan();
     if (kh && uuTien.length) {
       const lich = await ngayThi();
