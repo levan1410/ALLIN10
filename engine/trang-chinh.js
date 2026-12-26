@@ -274,12 +274,13 @@
   // ---- Che công thức để tự nhớ lại ----
   // Che công thức cần nhớ trong phần lý thuyết, để nguyên kí hiệu đơn (x, m), ví dụ, bài tập, gợi ý và lời giải
   const QUAN_HE = /[=<>]|\\(?:approx|leq?|geq?|leqslant|geqslant|neq?|equiv|sim|Leftrightarrow|Rightarrow|iff|perp|parallel)(?![a-zA-Z])/;
+  const KI_HIEU = /^[+\-\\]*[a-zA-Z0-9]+(?:_\{?\w+\}?)?'*$/; // x, x_0, +\infty, 2
   function nenChe(n) {
     if (n.closest('.vi-du, .xem-giai, h1, h2, h3, summary, a, button, .trick-formula, .cuoi-bai, .bai-ke')) return false;
     const phan = n.closest('.nen-phan');
     if (phan ? !/^nen-(canNho|viSao)$/.test(phan.id) : n.closest('.nen-dau')) return false;
     const tex = n.dataset.tex, o = n.closest('td');
-    return n.classList.contains('tex-khoi') || QUAN_HE.test(tex) || (!!o && !!o.previousElementSibling && tex.length > 2);
+    return n.classList.contains('tex-khoi') || QUAN_HE.test(tex) || /\\(?:d?frac|sqrt|int|sum|lim)(?![a-zA-Z])/.test(tex) || (!!o && !!o.previousElementSibling && !KI_HIEU.test(tex));
   }
   const dangChe = () => { try { return localStorage.getItem(S.CHE) === '1'; } catch (e) { return false; } };
   const vungChe = () => app.querySelector('[data-che]');
@@ -614,23 +615,27 @@
       '<div class="exam-layout"><aside class="sidebar-panel no-print">' +
         '<div class="editorial-card" style="padding:18px;"><a class="ve-lo-trinh" href="#' + c.ma + '--cau-sai">← Sổ Tay Câu Sai</a><div class="scope-card-title">Ôn câu sai</div>' +
           '<div class="mode-switch"><button type="button" class="mode-btn' + (het ? '' : ' active') + '" data-v="on-chedo" data-gt="practice" aria-pressed="' + !het + '">Luyện tức thì</button><button type="button" class="mode-btn' + (het ? ' active' : '') + '" data-v="on-chedo" data-gt="mock" aria-pressed="' + het + '">Làm hết rồi chấm</button></div>' +
-          '<label class="lt-viec on-tu-go"><input type="checkbox" data-tu-go' + (on.tuGo ? ' checked' : '') + '><span>Làm đúng thì gỡ khỏi sổ tay</span></label>' +
+          '<label class="lt-viec on-tu-go"><input type="checkbox" data-tu-go' + (on.tuGo ? ' checked' : '') + '><span>Làm đúng thì gỡ khỏi sổ tay</span></label><div class="che-chu" id="conSai" role="status"></div>' +
           '<div style="margin-top:12px; display:flex; gap:8px; flex-wrap:wrap;" id="oNutCham"></div></div>' +
         '<details class="editorial-card" style="padding:18px;"' + (nho ? '' : ' open') + '><summary><span class="scope-card-title" style="margin-bottom:0;">Bản đồ câu hỏi (' + soCau(on.de) + ' câu)</span><span style="font-family:var(--mono); font-size:11px; color:var(--sec);" data-tien-do></span></summary><div id="banDo"></div></details>' +
-      '</aside><div><div id="scoreResultMount"></div>' + H.veDe(on.de, 0, c.mon, ctx()) + '</div></div>' +
+      '</aside><div><div id="scoreResultMount"></div>' + H.veDe(on.de, 0, c.mon, ctx()) + '<div id="ketQuaCuoi"></div></div></div>' +
       '<div class="thanh-duoi no-print"><span data-tien-do></span><button type="button" class="btn btn-primary btn-sm" data-v="cham">Chấm điểm</button></div>';
     C.daVe = true;
     veNutCham(); veBanDo(); veKetQuaOn(); H.veTex(app);
   }
   function veKetQuaOn() {
-    const o = $('scoreResultMount'), on = C.onSai, go = on.daGo.size, con = dsCauSai().length;
+    const on = C.onSai, go = on.daGo.size, con = dsCauSai().length, conChu = con ? 'Sổ tay còn ' + con + ' câu.' : 'Sổ tay không còn câu nào.';
     const xong = on.st.daCham || on.de.phan.every((p, pi) => p.cau.every((c, ci) => ctx().mo(pi, ci)));
-    if (!xong && !go) { o.innerHTML = ''; return; }
+    // Chấm cả đề thì trang cuộn lên đầu, làm từng câu thì người học đang ở cuối tờ đề
+    const o = $(on.st.daCham ? 'scoreResultMount' : 'ketQuaCuoi');
+    $('conSai').textContent = (go ? 'Đã gỡ ' + go + ' câu. ' : '') + conChu;
+    $('scoreResultMount').innerHTML = $('ketQuaCuoi').innerHTML = '';
+    if (!xong) return;
     const r = D.chamDe(on.de, on.st.tl), dung = r.phan.reduce((s, p) => s + p.soDung, 0);
-    o.innerHTML = '<div class="score-banner no-print" role="status"><div><div class="eyebrow" style="margin-bottom:4px;">' + (xong ? 'Kết quả ôn câu sai' : 'Đang ôn câu sai') + '</div>' +
-      '<div style="font-size:14.5px; font-weight:600;">' + (xong ? 'Đúng ' + dung + '/' + soCau(on.de) + ' câu' : 'Đã làm đúng ' + go + ' câu') + (go ? ', gỡ ' + go + ' câu khỏi sổ tay' : '') + '</div>' +
-      '<div style="font-size:13px; color:var(--sec); margin-top:3px;">' + (con ? 'Sổ tay còn ' + con + ' câu.' : 'Sổ tay không còn câu nào.') + '</div>' +
-      (xong ? '<div style="display:flex; gap:8px; flex-wrap:wrap; margin-top:10px;">' + (con ? '<button type="button" class="btn btn-sm btn-primary" data-v="on-tiep">Ôn tiếp ' + con + ' câu còn lại</button>' : '') + '<a class="btn btn-sm" href="#' + C.ma + '--cau-sai">Về sổ tay</a></div>' : '') + '</div></div>';
+    o.innerHTML = '<div class="score-banner no-print" role="status"><div><div class="eyebrow" style="margin-bottom:4px;">' + 'Kết quả ôn câu sai' + '</div>' +
+      '<div style="font-size:14.5px; font-weight:600;">' + 'Đúng ' + dung + '/' + soCau(on.de) + ' câu' + (go ? ', gỡ ' + go + ' câu khỏi sổ tay' : '') + '</div>' +
+      '<div style="font-size:13px; color:var(--sec); margin-top:3px;">' + conChu + '</div>' +
+      '<div style="display:flex; gap:8px; flex-wrap:wrap; margin-top:10px;">' + (con ? '<button type="button" class="btn btn-sm btn-primary" data-v="on-tiep">Ôn tiếp ' + con + ' câu còn lại</button>' : '') + '<a class="btn btn-sm" href="#' + C.ma + '--cau-sai">Về sổ tay</a></div></div></div>';
   }
 
   // -----------------------------------------------------------------------
@@ -732,7 +737,7 @@
 
   // ---- Sao lưu và khôi phục tiến độ (cuối trang) ----
   const hopSl = $('hopSaoLuu'), nutSl = (viec, ten, chinh) => '<button type="button" class="btn btn-sm' + (chinh ? ' btn-primary' : '') + '" data-sl="' + viec + '">' + ten + '</button>';
-  function baoSl(chu, nut, loai) { hopSl.className = 'hop-sao-luu' + (loai ? ' ' + loai : ''); hopSl.innerHTML = '<span>' + chu + '</span><div class="sl-nut">' + (nut || nutSl('dong', 'Đóng')) + '</div>'; hopSl.hidden = false; }
+  function baoSl(chu, nut, loai) { hopSl.className = 'hop-sao-luu' + (loai ? ' ' + loai : ''); hopSl.innerHTML = '<span>' + chu + '</span><div class="sl-nut">' + (nut || nutSl('dong', 'Đóng')) + '</div>'; hopSl.hidden = false; hopSl.scrollIntoView({ block: 'center' }); }
   const keSl = (d) => [[d.mon, 'môn'], [d.bai, 'bài đã học'], [d.cau, 'câu Học từ gốc đã làm đúng'], [d.de, 'đề đã chấm'], [d.sai, 'câu trong sổ tay'], [d.viec, 'việc Lịch thi đã tích']].filter((x) => x[0]).map((x) => x[0] + ' ' + x[1]).join(', ');
   const ngayVn = (d) => H.hai(d.getDate()) + '/' + H.hai(d.getMonth() + 1) + '/' + d.getFullYear();
   function saoLuu() {
@@ -762,7 +767,7 @@
     choNap = null;
     if (C) { C.tt = docTt(C.ma); C.onSai = null; }
     H.apNen(H.docNen());
-    dieuHuong().then(() => { baoSl(thay ? 'Đã thay tiến độ trên máy này bằng bản sao lưu.' : 'Đã gộp bản sao lưu vào tiến độ trên máy này.', '', 'ok'); hopSl.scrollIntoView({ block: 'nearest' }); });
+    dieuHuong().then(() => { baoSl(thay ? 'Đã thay tiến độ trên máy này bằng bản sao lưu.' : 'Đã gộp bản sao lưu vào tiến độ trên máy này.', '', 'ok'); });
   }
   const VIEC_SL = {
     dong: () => { choNap = null; hopSl.hidden = true; },
