@@ -11,3 +11,4 @@ Lưu ý đề: Đề luyện tập, không phải đề thi chính thức.
 Dòng cuối đề: HẾT
 Phần nền: Toán nền
 Giới thiệu phần nền: Học lại từ gốc theo từng chương. Mỗi bài một ý, có ví dụ giải từng bước và câu luyện kèm gợi ý.
+File phần nền: nen-1.txt

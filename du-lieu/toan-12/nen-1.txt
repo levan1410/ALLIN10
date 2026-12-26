@@ -1,0 +1,566 @@
+# Toán 12 học từ số 0
+
+Bạn đã quên gần như toàn bộ kiến thức từ lớp 6 đến lớp 11 và muốn tự học lại Toán 12 từ con số 0? Bạn hoàn toàn có thể đi từng bước chắc chắn. Mỗi bài học nhỏ chỉ tập trung đúng một ý hoặc một dạng tính toán để đầu óc không bị quá tải.
+
+Bạn không cần vội vàng, cũng đừng lo nếu ban đầu còn nhầm dấu hay quên quy tắc: mọi kí hiệu mới đều có hướng dẫn cách đọc, ý nghĩa rõ ràng, và mọi bước biến đổi đều ghi cụ thể lí do để bạn tự đọc một mình vẫn hiểu trọn vẹn.
+
+## Chương I. Ứng dụng đạo hàm để khảo sát và vẽ đồ thị hàm số
+
+Chương I được chia thành 32 bài học nhỏ, xếp từ kiến thức nền móng lớp 6–11 đến các dạng bài chuẩn của Toán 12. Riêng 12 bài đầu dành để dựng lại nền móng: nhiều học sinh thấy Toán 12 khó không phải vì khái niệm mới quá phức tạp, mà vì hay vấp phải các lỗi cộng, trừ, nhân, chia số nguyên, quy tắc dấu ngoặc và thứ tự phép tính ngay từ những dòng tính toán đầu tiên.
+
+### Bài 1.1. Số âm, quy tắc cộng trừ số nguyên và quy tắc dấu ngoặc
+
+**Cần nhớ**
+
+Trước hết, ta nhắc lại những con số quen thuộc dùng để đếm đồ vật hằng ngày: 0, 1, 2, 3, 4, 5, ... gọi là các **số tự nhiên** (dấu ba chấm "..." nghĩa là còn kéo dài mãi không hết). Với hai số tự nhiên, phép cộng ($+$) là gộp lại (chẳng hạn $5 + 3 = 8$) và phép trừ ($-$) là lấy bớt đi (chẳng hạn $9 - 4 = 5$).
+
+Ngoài ra, ta dùng dấu $>$ (đọc là "lớn hơn", đầu nhọn chĩa về phía số bé, ví dụ $10 > 6$), dấu $<$ (đọc là "nhỏ hơn", ví dụ $4 < 9$) và dùng các chữ cái như $a, b, c$ trong công thức để đại diện cho những con số bất kì.
+
+Từ nền tảng số tự nhiên đó, ta mở rộng sang các khái niệm và kí hiệu mới xuất hiện xuyên suốt Toán 12:
+
+| Khái niệm / Kí hiệu | Cách đọc | Ý nghĩa và ví dụ |
+|---|---|---|
+| **Số nguyên âm** (ví dụ $-3$, $-10$) | "âm ba", "âm mười" | Là số nhỏ hơn 0, luôn có dấu trừ ($-$) đứng ngay phía trước. |
+| **Số nguyên dương** (ví dụ $+3$ hay $3$) | "dương ba" hay "ba" | Là số lớn hơn 0. Khi làm bài ta thường bỏ dấu cộng ($+$) phía trước cho gọn. |
+| **Số $0$** | "không" | Nằm đúng ở giữa; không phải số âm và cũng không phải số dương. |
+| $\mathbb{Z}$ | "tập hợp Zét" | Tập hợp số nguyên, gồm tất cả số nguyên âm, số $0$ và số nguyên dương: $\mathbb{Z} = \{\dots; -3; -2; -1; 0; 1; 2; 3; \dots\}$. |
+| **Phần số tự nhiên** | (đọc thẳng con số) | Là con số đứng sau dấu của số nguyên. Ví dụ: số $-7$ mang dấu âm ($-$) và có phần số tự nhiên là $7$; số $5$ mang dấu dương ($+$) và có phần số tự nhiên là $5$. |
+| **Số đối** | "số đối của..." | Hai số có cùng phần số tự nhiên nhưng trái dấu nhau. Ví dụ: số đối của $5$ là $-5$; số đối của $-8$ là $8$; số đối của $0$ là $0$. Hai số đối nhau cộng lại luôn bằng $0$: $a + (-a) = 0$. |
+| **Dấu ngoặc tròn (...)** | "mở ngoặc ... đóng ngoặc" | Dùng để gom nhiều số thành một cụm, hoặc bọc lấy một số âm khi nó đứng cạnh dấu cộng hay dấu trừ khác cho dễ nhìn (ví dụ viết $6 + (-10)$ thay vì viết $6 + -10$). |
+
+Khi thực hiện phép cộng, phép trừ số nguyên và bỏ dấu ngoặc, bạn cần nắm chắc 4 quy tắc sau (hãy đọc lời giải thích trước rồi mới nhìn công thức):
+
+**Quy tắc 1 – Cộng hai số cùng dấu âm:** Bỏ dấu trừ ra ngoài, cộng hai phần số tự nhiên với nhau, rồi đặt dấu $-$ phía trước kết quả. Với $a, b$ là hai số dương, ta có công thức:
+
+$$(-a) + (-b) = -(a + b)$$
+
+**Quy tắc 2 – Cộng hai số khác dấu (một số dương, một số âm):** Trước hết ta so sánh phần số tự nhiên của hai số.
+
+- Nếu hai phần số bằng nhau (hai số đối nhau) thì tổng bằng $0$.
+- Nếu hai phần số khác nhau, ta lấy phần số lớn hơn trừ đi phần số nhỏ hơn, rồi đặt trước kết quả dấu của số có phần số lớn hơn.
+
+**Quy tắc 3 – Trừ hai số nguyên:** Muốn lấy số $a$ trừ đi số $b$, ta chuyển phép trừ thành phép cộng với số đối của $b$, viết là:
+
+$$a - b = a + (-b)$$
+
+Một trường hợp đặc biệt cực kì hay gặp là trừ đi một số âm: hai dấu trừ đứng liền nhau qua dấu ngoặc sẽ đổi thành dấu cộng:
+
+$$a - (-b) = a + b$$
+
+**Quy tắc 4 – Quy tắc dấu ngoặc (bỏ dấu ngoặc):** Khi bỏ một cặp dấu ngoặc, ta luôn nhìn dấu đứng ngay phía trước ngoặc đó. Nếu trước ngoặc là dấu $+$ (hoặc không ghi dấu gì phía trước), ta giữ nguyên dấu của tất cả các số hạng bên trong ngoặc:
+
+$$+(a + b - c) = a + b - c$$
+
+Ngược lại, nếu trước ngoặc là dấu $-$, ta phải đổi dấu **tất cả** các số hạng bên trong ngoặc (dấu $+$ đổi thành dấu $-$, dấu $-$ đổi thành dấu $+$):
+
+$$-(a + b - c) = -a - b + c$$
+
+Một lưu ý rất hay bị bỏ sót: số đứng đầu tiên trong ngoặc nếu không có dấu nào phía trước (như chữ $a$ ở công thức trên) thì luôn ngầm hiểu là mang dấu $+$, nên khi đổi dấu sẽ trở thành dấu $-$.
+
+**Bảng tra cứu nhanh các tình huống thường gặp:**
+
+| Tình huống gặp trong bài | Cách làm ngắn gọn | Ví dụ minh họa |
+|---|---|---|
+| Cộng hai số cùng âm: $(-a) + (-b)$ | Cộng hai phần số, đặt dấu $-$ phía trước | $(-2) + (-3) = -5$ |
+| Cộng hai số khác dấu | Lấy phần số lớn trừ phần số nhỏ, lấy dấu của số có phần số lớn hơn | $6 + (-10) = -4$; $(-3) + 8 = 5$ |
+| Trừ đi một số dương: $a - b$ | Đổi thành cộng với số âm: $a + (-b)$ | $5 - 12 = 5 + (-12) = -7$ |
+| Trừ đi một số âm: $a - (-b)$ | Đổi thành phép cộng: $a + b$ | $(-2) - (-8) = -2 + 8 = 6$ |
+| Bỏ ngoặc trước có dấu $+$ | Giữ nguyên toàn bộ dấu bên trong ngoặc | $+(-5 + 2) = -5 + 2$ |
+| Bỏ ngoặc trước có dấu $-$ | Đổi dấu toàn bộ số hạng bên trong ngoặc | $-(14 - 9) = -14 + 9$ |
+
+**Vì sao**
+
+Để không bao giờ phải học vẹt 4 quy tắc trên, bạn hãy dùng hai hình dung đời thường rất gần gũi là mô hình **"Tiền có – Tiền nợ"** và **Trục số**. Trong mô hình "Tiền có – Tiền nợ", hãy coi số dương là số tiền bạn đang có trong túi, còn số âm là số tiền bạn đang nợ người khác. Chẳng hạn, nếu trong túi chưa có đồng nào mà bạn phải mượn bạn bè 10 nghìn đồng, ta ghi tình trạng tài chính của bạn là $-10$ nghìn đồng.
+
+Nhờ cách nghĩ này, mọi phép cộng trừ số âm đều trở nên tự nhiên:
+
+- Khi gặp $(-4) + (-7)$, bạn hình dung hôm qua nợ 4 nghìn đồng, hôm nay mượn thêm 7 nghìn đồng nữa; gộp hai khoản nợ lại thì số nợ tăng lên thành 11 nghìn đồng, tức là $-11$, vì nợ cộng thêm nợ vẫn là nợ chứ không thể tự dưng biến thành tiền có.
+- Khi gặp $6 + (-10)$, bạn có 6 nghìn đồng trong túi nhưng đang nợ 10 nghìn đồng; lấy hết 6 nghìn đi trả bớt nợ thì bạn vẫn còn nợ $10 - 6 = 4$ nghìn đồng, nên kết quả mang dấu âm là $-4$.
+- Ngược lại, nếu bạn có 8 nghìn đồng mà chỉ nợ 3 nghìn đồng thì trả xong vẫn còn dư $8 - 3 = 5$ nghìn đồng, kết quả mang dấu dương là $5$.
+- Còn với phép trừ số âm như $6 - (-4) = 6 + 4 = 10$, dấu trừ ở giữa mang nghĩa "bỏ bớt đi": được ai đó bỏ bớt (xóa) cho một món nợ 4 nghìn đồng thì số tiền thực tế của bạn tăng lên đúng 4 nghìn đồng, giống hệt phép cộng thêm $4$.
+
+Với quy tắc dấu ngoặc, hãy tưởng tượng bạn cầm 10 nghìn đồng đi mua món hàng có giá ghi 14 nghìn đồng nhưng chủ quán giảm giá cho bạn 9 nghìn đồng. Số tiền còn lại của bạn là $10 - (14 - 9)$. Vì phải trả món hàng giá 14 nghìn nên tiền bị trừ $14$, nhưng nhờ được giảm giá 9 nghìn nên bạn giữ lại được 9 nghìn (tức là cộng lại $9$). Do đó $10 - (14 - 9) = 10 - 14 + 9$. Nếu quên đổi dấu số $-9$ mà viết thành $10 - 14 - 9$, ta vô tình đã bắt bản thân trả thêm 9 nghìn nữa thay vì được giảm giá.
+
+Trên trục số, bạn hãy để ý một chi tiết rất quan trọng: ở bên trái số $0$, số nào đứng càng xa số $0$ thì lại càng nhỏ (chẳng hạn $-10 < -4$, giống như nợ 10 nghìn thì ít tiền hơn nợ 4 nghìn). Mỗi khi còn phân vân kết quả phép tính của mình mang dấu âm hay dấu dương, bạn chỉ cần nhẩm nhanh "Tiền có nhiều hơn hay tiền nợ nhiều hơn?" hoặc phác nhanh một vạch trục số trên giấy nháp là tự kiểm tra được ngay.
+
+**Ví dụ mẫu**
+
+**Ví dụ 1 [Rất dễ].** Thực hiện các phép cộng sau:
+
+a) $(-4) + (-7)$
+
+b) $6 + (-10)$
+
+**Lời giải câu a):**
+
+1. Quan sát dấu của hai số: số thứ nhất là $-4$ (số âm), số thứ hai là $-7$ (số âm). Đây là phép cộng hai số cùng dấu âm.
+2. Cộng hai phần số tự nhiên với nhau: $4 + 7 = 11$.
+3. Vì cả hai số đều là số âm (nợ 4 nghìn rồi nợ thêm 7 nghìn), ta đặt dấu $-$ phía trước kết quả vừa tính:
+
+$$(-4) + (-7) = -(4 + 7) = -11$$
+
+**Lời giải câu b):**
+
+1. Quan sát dấu của hai số: số $6$ là số dương (tiền có), số $-10$ là số âm (tiền nợ). Đây là phép cộng hai số khác dấu.
+2. So sánh hai phần số tự nhiên: $10 > 6$. Vì phần số của số âm ($10$) lớn hơn phần số của số dương ($6$), kết quả sẽ mang dấu của số $-10$, tức là dấu âm ($-$).
+3. Lấy phần số lớn trừ phần số nhỏ ($10 - 6 = 4$), rồi đặt dấu $-$ phía trước:
+
+$$6 + (-10) = -(10 - 6) = -4$$
+
+**Ví dụ 2 [Dễ].** Thực hiện các phép trừ sau:
+
+a) $5 - 12$
+
+b) $(-3) - (-8)$
+
+**Lời giải câu a):**
+
+1. Áp dụng quy tắc trừ hai số nguyên $a - b = a + (-b)$ để đổi phép trừ $12$ thành phép cộng với số đối là $-12$:
+
+$$5 - 12 = 5 + (-12)$$
+
+2. Thực hiện cộng hai số khác dấu $5$ và $-12$. So sánh hai phần số tự nhiên thấy $12 > 5$, nên kết quả mang dấu của số $-12$ (dấu $-$).
+3. Lấy $12 - 5 = 7$ rồi đặt dấu $-$ trước kết quả:
+
+$$5 - 12 = 5 + (-12) = -(12 - 5) = -7$$
+
+**Lời giải câu b):**
+
+1. Quan sát thấy phép trừ đứng ngay trước số âm $-8$. Áp dụng quy tắc trừ đi một số âm thì thành cộng với số dương đối của nó ($a - (-b) = a + b$, số đối của $-8$ là $8$):
+
+$$(-3) - (-8) = (-3) + 8$$
+
+2. Thực hiện cộng hai số khác dấu $-3$ và $8$. So sánh hai phần số tự nhiên thấy $8 > 3$, nên kết quả mang dấu của số $8$ (dấu $+$).
+3. Lấy $8 - 3 = 5$, giữ dấu dương (bỏ dấu $+$ cho gọn):
+
+$$(-3) - (-8) = (-3) + 8 = 8 - 3 = 5$$
+
+**Ví dụ 3 [Vừa].** Bỏ dấu ngoặc rồi tính giá trị biểu thức:
+
+$$A = 10 - (14 - 9) + (-5 + 2)$$
+
+**Lời giải:**
+
+1. Xử lí dấu ngoặc thứ nhất $-(14 - 9)$: vì trước ngoặc là dấu $-$, ta đổi dấu tất cả các số hạng bên trong ngoặc — số $14$ (ngầm hiểu $+14$) đổi thành $-14$, còn số $-9$ đổi thành $+9$.
+2. Xử lí dấu ngoặc thứ hai $+(-5 + 2)$: vì trước ngoặc là dấu $+$, ta giữ nguyên dấu của mọi số hạng bên trong — số $-5$ giữ nguyên là $-5$, còn $+2$ giữ nguyên là $+2$. Biểu thức sau khi bỏ ngoặc viết lại thành:
+
+$$A = 10 - 14 + 9 - 5 + 2$$
+
+3. Tính cặp đầu tiên từ trái sang phải: $10 - 14 = 10 + (-14) = -(14 - 10) = -4$ (khác dấu, phần số $14 > 10$ nên lấy dấu âm). Biểu thức rút gọn thành $A = -4 + 9 - 5 + 2$.
+4. Tính tiếp hai số đầu: $-4 + 9 = +(9 - 4) = 5$ (khác dấu, phần số $9 > 4$ nên lấy dấu dương). Biểu thức rút gọn thành $A = 5 - 5 + 2$.
+5. Tính tiếp $5 - 5 = 0$ (hai số đối nhau cộng lại bằng $0$), biểu thức còn $A = 0 + 2 = 2$. Vậy $A = 2$.
+
+**Mẹo tự kiểm tra kết quả:** Bạn có thể thử tính trong từng ngoặc trước xem có khớp không. Ta có $14 - 9 = 5$ và $-5 + 2 = -3$; thay vào biểu thức được $A = 10 - 5 + (-3) = 5 + (-3) = 2$. Hai cách ra cùng kết quả $2$ nên ta yên tâm đã bỏ ngoặc chính xác.
+
+**Tự làm lại**
+
+Bạn hãy lấy giấy nháp, tự điền vào các chỗ trống [......] để tính giá trị biểu thức:
+
+$$B = 8 - (12 - 5) + (-6 + 4)$$
+
+1. Bỏ ngoặc thứ nhất $-(12 - 5)$: vì trước ngoặc có dấu $-$, ta đổi dấu $12$ thành [......] và đổi dấu $-5$ thành [......].
+2. Bỏ ngoặc thứ hai $+(-6 + 4)$: vì trước ngoặc có dấu $+$, ta giữ nguyên bên trong thành [......]. Viết lại toàn bộ biểu thức sau khi bỏ hai ngoặc: $B = 8$ [......].
+3. Tính cặp đầu từ trái sang phải: $8 - 12 =$ [......], nên biểu thức còn $B =$ [......] $+ 5 - 6 + 4$.
+4. Lấy kết quả vừa tìm cộng với $5$ được [......], biểu thức còn $B =$ [......] $- 6 + 4$.
+5. Lấy kết quả đó trừ đi $6$ được [......], rồi cộng tiếp với $4$ ta được đáp số cuối cùng: $B =$ [......].
+
+Lời giải:
+
+**Bước 1:** Trước ngoặc $(12 - 5)$ là dấu $-$, nên đổi $+12$ thành $-12$ và đổi $-5$ thành $+5$.
+
+**Bước 2:** Trước ngoặc $(-6 + 4)$ là dấu $+$, nên giữ nguyên $-6$ và $+4$. Biểu thức viết lại là $B = 8 - 12 + 5 - 6 + 4$.
+
+**Bước 3:** Tính $8 - 12 = 8 + (-12) = -(12 - 8) = -4$ (khác dấu, $12 > 8$ nên lấy dấu âm). Biểu thức còn $B = -4 + 5 - 6 + 4$.
+
+**Bước 4:** Tính $-4 + 5 = +(5 - 4) = 1$ (khác dấu, $5 > 4$ nên lấy dấu dương). Biểu thức còn $B = 1 - 6 + 4$.
+
+**Bước 5:** Tính $1 - 6 = 1 + (-6) = -(6 - 1) = -5$ (khác dấu, $6 > 1$ nên lấy dấu âm), rồi tính $-5 + 4 = -(5 - 4) = -1$ (khác dấu, $5 > 4$ nên lấy dấu âm). Vậy $B = -1$.
+
+Kiểm tra chéo bằng cách tính trong ngoặc trước: $12 - 5 = 7$ và $-6 + 4 = -2$; suy ra $8 - 7 + (-2) = 1 + (-2) = -1$, trùng khớp.
+
+**Luyện tập**
+
+Câu 1. [Rất dễ] Tính: $(-5) + (-3)$
+Gợi ý 1: Kiểm tra xem hai số đang cộng có cùng dấu hay khác dấu.
+Gợi ý 2: Vì cả hai số đều là số âm, hãy cộng phần số tự nhiên $5$ và $3$, rồi đặt dấu $-$ trước kết quả.
+Đáp án: $-8$
+Lời giải:
+1. Nhận xét $-5$ và $-3$ là hai số cùng dấu âm.
+2. Cộng hai phần số tự nhiên: $5 + 3 = 8$.
+3. Đặt dấu $-$ trước kết quả (nợ 5 cộng nợ 3 thành nợ 8): $(-5) + (-3) = -(5 + 3) = -8$.
+Nếu sai: Thường nhầm thành $+8$ (do lẫn với quy tắc nhân hai số âm) hoặc tính ra $-2$ (lấy $5 - 3$). Bạn hãy xem lại Quy tắc 1 và phần Vì sao (mô hình "Tiền có – Tiền nợ") của Bài 1.1.
+
+Câu 2. [Rất dễ] Tính: $(-9) + 4$
+Gợi ý 1: Xác định dấu của từng số ($-9$ âm, $4$ dương) để biết đây là phép cộng hai số khác dấu.
+Gợi ý 2: So sánh $9$ với $4$ để chọn dấu của kết quả, sau đó lấy số lớn trừ số nhỏ.
+Đáp án: $-5$
+Lời giải:
+1. Đây là phép cộng hai số khác dấu: $-9$ (số âm) và $4$ (số dương).
+2. So sánh hai phần số tự nhiên thấy $9 > 4$, nên kết quả mang dấu của số $-9$ (dấu $-$).
+3. Lấy $9 - 4 = 5$, rồi đặt dấu $-$ trước kết quả: $(-9) + 4 = -(9 - 4) = -5$.
+Nếu sai: Thường nhầm thành $-13$ (cộng $9 + 4$ thay vì trừ) hoặc $+5$ (quên đặt dấu của số có phần số lớn hơn). Bạn hãy xem lại Quy tắc 2 và Ví dụ 1b của Bài 1.1.
+
+Câu 3. [Rất dễ] Tính: $7 + (-13)$
+Gợi ý 1: Nhận diện đây là phép cộng một số dương ($7$) với một số âm ($-13$).
+Gợi ý 2: Vì phần số $13 > 7$, kết quả mang dấu âm; hãy lấy $13 - 7$ rồi gắn dấu $-$.
+Đáp án: $-6$
+Lời giải:
+1. Đây là phép cộng hai số khác dấu ($7$ dương, $-13$ âm).
+2. So sánh phần số tự nhiên thấy $13 > 7$, nên kết quả mang dấu của $-13$ là dấu $-$.
+3. Tính hiệu hai phần số $13 - 7 = 6$, gắn dấu $-$ phía trước: $7 + (-13) = -(13 - 7) = -6$.
+Nếu sai: Thường nhầm thành $6$ (quên dấu trừ) hoặc $-20$ (lấy $7 + 13$). Bạn hãy xem lại Quy tắc 2 và Ví dụ 1b của Bài 1.1.
+
+Câu 4. [Rất dễ] Tính: $6 - (-4)$
+Gợi ý 1: Chú ý dấu trừ đứng ngay trước số âm $-4$.
+Gợi ý 2: Áp dụng quy tắc trừ đi một số âm thành cộng với số dương đối của nó: $a - (-b) = a + b$.
+Đáp án: $10$
+Lời giải:
+1. Chuyển phép trừ số âm thành phép cộng số đối (số đối của $-4$ là $4$): $6 - (-4) = 6 + 4$.
+2. Cộng hai số dương: $6 + 4 = 10$.
+Nếu sai: Thường nhầm thành $2$ (lấy $6 - 4$, bỏ qua một dấu trừ). Bạn hãy xem lại Quy tắc 3 và Ví dụ 2b của Bài 1.1.
+
+Câu 5. [Dễ] Tính: $(-8) - 5$
+Gợi ý 1: Đổi phép trừ $5$ thành phép cộng với số đối của $5$ là $-5$.
+Gợi ý 2: Sau khi đổi thành $(-8) + (-5)$, áp dụng quy tắc cộng hai số cùng dấu âm.
+Đáp án: $-13$
+Lời giải:
+1. Đổi phép trừ thành phép cộng với số đối: $(-8) - 5 = (-8) + (-5)$.
+2. Cộng hai số cùng dấu âm bằng cách cộng hai phần số ($8 + 5 = 13$) rồi đặt dấu $-$ phía trước: $(-8) + (-5) = -(8 + 5) = -13$.
+Nếu sai: Thường nhầm thành $-3$ (lấy $8 - 5$ vì thấy dấu trừ ở giữa). Hãy nhớ đang nợ 8 nghìn mà chi thêm 5 nghìn thì thành nợ 13 nghìn; bạn xem lại Quy tắc 1 và Quy tắc 3 của Bài 1.1.
+
+Câu 6. [Dễ] Tính: $(-11) - (-15)$
+Gợi ý 1: Xử lí hai dấu trừ đứng sát nhau ở phần $-(-15)$ trước để đổi thành $+15$.
+Gợi ý 2: Thực hiện cộng hai số khác dấu $(-11) + 15$ bằng cách so sánh $15$ với $11$.
+Đáp án: $4$
+Lời giải:
+1. Đổi phép trừ số âm $-(-15)$ thành phép cộng $+15$ (vì số đối của $-15$ là $15$): $(-11) - (-15) = (-11) + 15$.
+2. Cộng hai số khác dấu $-11$ và $15$. Vì $15 > 11$, kết quả mang dấu của $15$ là dấu dương.
+3. Lấy $15 - 11 = 4$, nên $(-11) + 15 = +(15 - 11) = 4$.
+Nếu sai: Thường nhầm thành $-26$ (đổi sai dấu thành $-11 - 15$) hoặc $-4$ (đặt nhầm dấu âm). Bạn hãy xem lại Ví dụ 2b của Bài 1.1.
+
+Câu 7. [Dễ] Tính: $-4 + 9 - 7$
+Gợi ý 1: Biểu thức chỉ có phép cộng và trừ, không có dấu ngoặc; hãy tính lần lượt từ trái sang phải.
+Gợi ý 2: Tính $-4 + 9$ trước, sau đó lấy kết quả đó trừ đi $7$.
+Đáp án: $-2$
+Lời giải:
+1. Tính hai số đầu tiên từ trái sang phải: $-4 + 9$. Vì đây là cộng hai số khác dấu và $9 > 4$, kết quả mang dấu dương: $-4 + 9 = 9 - 4 = 5$.
+2. Thay vào biểu thức ta còn $5 - 7$.
+3. Đổi phép trừ thành cộng với số đối: $5 - 7 = 5 + (-7)$. Vì $7 > 5$, kết quả mang dấu âm: $5 + (-7) = -(7 - 5) = -2$.
+Nếu sai: Thường nhầm khi gộp bừa phần sau $9 - 7 = 2$ rồi lại lấy $4 + 2 = 6$ mà quên dấu trừ đứng trước số $4$. Bạn hãy xem lại cách làm từng bước từ trái sang phải ở Ví dụ 3 của Bài 1.1.
+
+Câu 8. [Dễ] Bỏ dấu ngoặc rồi tính: $12 - (7 + 9)$
+Gợi ý 1: Nhìn dấu đứng ngay trước dấu ngoặc $(7 + 9)$ là dấu $-$, nên phải đổi dấu cả hai số bên trong.
+Gợi ý 2: Nhớ rằng số $7$ đứng đầu trong ngoặc ngầm hiểu là $+7$, nên khi đổi dấu thành $-7$, còn $+9$ đổi thành $-9$.
+Đáp án: $-4$
+Lời giải:
+1. Bỏ dấu ngoặc có dấu $-$ đằng trước bằng cách đổi dấu tất cả số hạng bên trong ($+7$ thành $-7$, $+9$ thành $-9$): $12 - (7 + 9) = 12 - 7 - 9$.
+2. Tính từ trái sang phải: $12 - 7 = 5$, biểu thức còn $5 - 9$.
+3. Tính $5 - 9 = 5 + (-9) = -(9 - 5) = -4$ (khác dấu, $9 > 5$ nên lấy dấu âm).
+Nếu sai: Thường chỉ đổi dấu số đầu thành $12 - 7 + 9 = 14$ mà quên đổi dấu số $+9$ phía sau. Bạn hãy xem lại Quy tắc 4 và phần Vì sao (ví dụ mua hàng giảm giá) của Bài 1.1.
+
+Câu 9. [Vừa] Bỏ dấu ngoặc rồi tính: $(-6) - (4 - 13) + (-2)$
+Gợi ý 1: Bỏ từng dấu ngoặc một: ngoặc $(-6)$ không có dấu phía trước nên giữ nguyên; ngoặc $-(4 - 13)$ có dấu $-$ phía trước nên đổi dấu cả $4$ và $-13$; ngoặc $+(-2)$ có dấu $+$ phía trước nên giữ nguyên.
+Gợi ý 2: Sau khi viết lại thành $-6 - 4 + 13 - 2$, hãy tính lần lượt từ trái sang phải từng cặp một.
+Đáp án: $1$
+Lời giải:
+1. Bỏ lần lượt 3 dấu ngoặc theo đúng quy tắc dấu ngoặc: $(-6)$ không có dấu phía trước (ngầm hiểu dấu $+$) nên giữ nguyên là $-6$; $-(4 - 13)$ có dấu $-$ phía trước nên đổi $+4$ thành $-4$ và đổi $-13$ thành $+13$; $+(-2)$ có dấu $+$ phía trước nên giữ nguyên là $-2$. Biểu thức viết lại thành $-6 - 4 + 13 - 2$.
+2. Tính cặp đầu từ trái sang phải: $-6 - 4 = (-6) + (-4) = -(6 + 4) = -10$ (cùng dấu âm). Biểu thức còn $-10 + 13 - 2$.
+3. Tính tiếp $-10 + 13 = +(13 - 10) = 3$ (khác dấu, $13 > 10$ nên lấy dấu dương). Biểu thức còn $3 - 2$.
+4. Tính bước cuối: $3 - 2 = 1$.
+Nếu sai: Hay nhầm ở chỗ $-6 - 4$ tính thành $-2$, hoặc bỏ ngoặc $-(4 - 13)$ quên đổi $-13$ thành $+13$ nên tính ra $-25$. Bạn hãy xem lại Quy tắc 4 và Ví dụ 3 của Bài 1.1.
+
+Câu 10. [Vừa] Bỏ dấu ngoặc rồi tính: $15 - (15 - 9) - (-2 + 12)$
+Gợi ý 1: Cả hai dấu ngoặc đều có dấu $-$ đứng ngay phía trước, nên mọi số hạng bên trong cả hai ngoặc đều phải đổi dấu.
+Gợi ý 2: Chú ý dấu của số $-2$ trong ngoặc thứ hai: khi đổi dấu thì $-2$ thành $+2$, còn $+12$ thành $-12$.
+Đáp án: $-1$
+Lời giải:
+1. Bỏ ngoặc thứ nhất $-(15 - 9)$: trước ngoặc là dấu $-$, nên đổi $+15$ thành $-15$ và $-9$ thành $+9$.
+2. Bỏ ngoặc thứ hai $-(-2 + 12)$: trước ngoặc là dấu $-$, nên đổi $-2$ thành $+2$ và $+12$ thành $-12$. Biểu thức viết lại thành $15 - 15 + 9 + 2 - 12$.
+3. Tính từ trái sang phải: $15 - 15 = 0$ (hai số đối nhau), biểu thức còn $0 + 9 + 2 - 12 = 9 + 2 - 12$.
+4. Tính tiếp $9 + 2 = 11$, biểu thức còn $11 - 12$.
+5. Tính bước cuối: $11 - 12 = 11 + (-12) = -(12 - 11) = -1$ (khác dấu, $12 > 11$ nên lấy dấu âm).
+Nếu sai: Thường quên đổi dấu ở ngoặc thứ hai (để nguyên $-2$ hoặc $+12$). Bạn hãy kiểm tra chéo bằng cách tính trong ngoặc trước ($15 - 9 = 6$, $-2 + 12 = 10$, rồi $15 - 6 - 10 = -1$) và xem lại Quy tắc 4 cùng Ví dụ 3 của Bài 1.1.
+
+**Từ khóa tìm video**
+
+- Cộng trừ số nguyên mất gốc toán 6
+- Quy tắc dấu ngoặc bỏ ngoặc đổi dấu toán 6
+
+### Bài 1.2. Quy tắc dấu khi nhân chia, thứ tự phép tính và lũy thừa số âm
+
+**Cần nhớ**
+
+Ở bài này, ta dùng lại khái niệm số âm, số dương, dấu ngoặc của Bài 1.1 cùng bảng nhân, chia số tự nhiên quen thuộc (như $4 \cdot 5 = 20$, $24 : 4 = 6$). Về kí hiệu mới cần chú ý: từ THCS lên THPT, phép nhân thường được viết bằng dấu chấm $\cdot$ (đọc là "nhân") thay cho dấu $\times$ để tránh nhầm với chữ $x$ trong phương trình; phép chia viết bằng dấu hai chấm $:$ (đọc là "chia").
+
+Dưới đây là 3 nhóm kiến thức cốt lõi bạn cần nắm chắc trước khi chuyển sang phân số và đạo hàm:
+
+**1. Quy tắc dấu khi nhân và chia hai số nguyên**
+
+Bạn chỉ cần nhớ đúng một câu ngắn gọn: **"Cùng dấu ra DƯƠNG, khác dấu ra ÂM"**, rồi lấy hai phần số tự nhiên nhân (hoặc chia) với nhau bình thường. Cụ thể:
+
+- Hai số cùng dấu dương cho kết quả dương: $(+) \cdot (+) = (+)$ và $(+) : (+) = (+)$.
+- Hai số cùng dấu âm cũng cho kết quả dương: $(-) \cdot (-) = (+)$ và $(-) : (-) = (+)$.
+- Hai số khác dấu (một dương, một âm) luôn cho kết quả âm: $(+) \cdot (-) = (-)$, $(-) \cdot (+) = (-)$, $(+) : (-) = (-)$ và $(-) : (+) = (-)$.
+
+Rất nhiều người sau khi học đủ 4 phép tính hay trộn lẫn quy tắc dấu của phép cộng với phép nhân. Bạn hãy giữ bảng đối chiếu sau bên cạnh để phân biệt thật rạch ròi với Bài 1.1:
+
+| Dấu của hai số | Phép CỘNG (Bài 1.1) | Phép NHÂN và CHIA (Bài 1.2) |
+|---|---|---|
+| Cùng dấu âm: $(-)$ và $(-)$ | Luôn ra ÂM — ví dụ $(-3) + (-2) = -5$ | Luôn ra DƯƠNG — ví dụ $(-3) \cdot (-2) = 6$ |
+| Khác dấu: $(+)$ và $(-)$ | Lấy dấu của số có phần số lớn hơn — ví dụ $5 + (-3) = 2$ nhưng $3 + (-5) = -2$ | Luôn ra ÂM — ví dụ $5 \cdot (-3) = -15$ và $(-5) \cdot 3 = -15$ |
+
+**2. Lũy thừa với số mũ tự nhiên và lũy thừa của số âm**
+
+Khi nhân nhiều con số giống hệt nhau, người ta viết gọn bằng kí hiệu lũy thừa $a^n$, đọc là "a mũ n" (hoặc "a lũy thừa n"). Trong đó, $a$ gọi là **cơ số** (con số được đem đi nhân lặp lại) và $n$ gọi là **số mũ** (cho biết có bao nhiêu thừa số $a$ nhân với nhau). Với $n$ là số tự nhiên từ 1 trở lên, ta có công thức:
+
+$$a^n = \underbrace{a \cdot a \cdot \dots \cdot a}_{n \text{ thừa số}}$$
+
+Ngoài cách đọc thông thường, $a^2$ còn gọi là "a bình phương" ($a^2 = a \cdot a$), $a^3$ gọi là "a lập phương" ($a^3 = a \cdot a \cdot a$), và quy ước $a^1 = a$.
+
+Khi cơ số là số âm, bạn bắt buộc phải phân biệt giữa **có ngoặc bọc dấu trừ** và **không có ngoặc bọc dấu trừ**, vì đây là chi tiết cực kì quan trọng khi thay số vào công thức hàm số Toán 12:
+
+| Cách viết | Ý nghĩa phạm vi số mũ | Khai triển và kết quả | Quy tắc ghi nhớ |
+|---|---|---|---|
+| $(-5)^2$ | Có ngoặc: số mũ 2 tác động lên cả dấu $-$ lẫn số $5$ | $(-5) \cdot (-5) = 25$ | Cơ số âm trong ngoặc, mũ chẵn (2, 4, 6, ...) cho kết quả DƯƠNG |
+| $(-2)^3$ | Có ngoặc: số mũ 3 tác động lên cả dấu $-$ lẫn số $2$ | $(-2) \cdot (-2) \cdot (-2) = 4 \cdot (-2) = -8$ | Cơ số âm trong ngoặc, mũ lẻ (1, 3, 5, ...) cho kết quả ÂM |
+| $-5^2$ | Không ngoặc: số mũ 2 chỉ tác động lên số $5$, dấu $-$ đứng ngoài | $-(5 \cdot 5) = -25$ | Tính lũy thừa của phần số trước, rồi mới giữ dấu $-$ phía trước |
+
+**3. Thứ tự thực hiện các phép tính (4 tầng ưu tiên)**
+
+Khi trong một biểu thức có nhiều phép tính đứng chung với nhau, ta luôn thực hiện theo đúng thứ tự 4 bước sau:
+
+1. **Trong dấu ngoặc trước:** Lần lượt từ ngoặc tròn (...) đến ngoặc vuông [...] rồi mới đến ngoặc nhọn {...}.
+2. **Lũy thừa:** Tính tất cả các phép nâng lên lũy thừa trước khi nhân hay chia.
+3. **Nhân và Chia:** Nếu phép nhân và phép chia đứng liền nhau, tính lần lượt từ trái sang phải.
+4. **Cộng và Trừ:** Làm sau cùng, lần lượt từ trái sang phải.
+
+**Vì sao**
+
+**Tại sao nhân hai số âm lại cho kết quả dương?** Hãy hình dung qua một tình huống chi tiêu hằng ngày. Giả sử mỗi ngày bạn tiêu hết 4 nghìn đồng (mỗi ngày tiền trong túi thay đổi $-4$ nghìn). Hỏi sau 5 ngày nữa ($+5$), số tiền trong túi bạn thay đổi thế nào so với hôm nay? Ta tính $(-4) \cdot 5 = -20$, tức là ít hơn hôm nay 20 nghìn đồng.
+
+Bây giờ hỏi ngược lại: 3 ngày trước (lùi thời gian lại $-3$ ngày), số tiền trong túi bạn so với hôm nay nhiều hơn hay ít hơn? Vì mỗi ngày đều tiêu bớt 4 nghìn, nên 3 ngày trước bạn phải có nhiều hơn hôm nay 12 nghìn đồng — đó chính là $(-4) \cdot (-3) = +12$.
+
+Một cách nhớ khác còn ngắn gọn hơn: hãy xem mỗi dấu trừ trong phép nhân là một lệnh "quay ngược hướng". Quay ngược 1 lần thì đi theo chiều âm; quay ngược 2 lần liên tiếp — tức là $(-) \cdot (-)$ — thì bạn lại quay trở về đúng chiều dương ban đầu.
+
+**Tại sao $(-5)^2$ và $-5^2$ lại ra hai số đối nhau?** Hãy coi cặp dấu ngoặc tròn (...) giống như một chiếc túi buộc kín. Trong $(-5)^2$, cả dấu trừ lẫn số $5$ cùng nằm bên trong chiếc túi, nên bình phương lên là nhân hai chiếc túi với nhau: $(-5) \cdot (-5)$, có hai dấu trừ nhân nhau thành dương $25$. Còn trong $-5^2$, không có chiếc túi nào bọc lấy dấu trừ; dấu trừ đứng ngoài chờ sẵn, chỉ mình số $5$ tự bình phương lên thành $25$, rồi dấu trừ phía trước mới ghép vào thành $-25$.
+
+Sau này ở Chương I Toán 12, khi gặp hàm số $y = x^2$ và muốn tính $y$ tại $x = -5$, bạn đang thay toàn bộ số $-5$ vào chỗ của chữ $x$, nên phải viết có ngoặc là $(-5)^2 = 25$ (kể cả khi bấm trên máy tính cầm tay).
+
+**Tại sao phải tuân theo thứ tự phép tính?** Nếu không có quy ước chung, với cùng một phép tính $2 \cdot 5^2$, người lấy $2 \cdot 5 = 10$ trước rồi bình phương sẽ ra $10^2 = 100$, còn người tính $5^2 = 25$ trước rồi nhân $2$ lại ra $50$. Tương tự, với phép tính có cả chia và nhân như $36 : 4 \cdot 3$, nhiều người hay tiện tay nhân $4 \cdot 3 = 12$ trước rồi lấy $36 : 12 = 3$, trong khi đúng quy ước từ trái sang phải phải tính $36 : 4 = 9$ trước, rồi $9 \cdot 3 = 27$. Thứ tự 4 tầng giống như luật ưu tiên ở ngã tư: bước nào đi trước, bước nào đi sau rõ ràng thì ai tính cũng ra đúng một kết quả thống nhất.
+
+**Ví dụ mẫu**
+
+**Ví dụ 1 [Rất dễ].** Thực hiện các phép tính nhân, chia sau:
+
+a) $(-4) \cdot 5$
+
+b) $(-6) \cdot (-3)$
+
+c) $(-24) : (-4)$
+
+**Lời giải câu a):**
+
+1. Xét dấu của hai thừa số: $-4$ mang dấu âm ($-$), $5$ mang dấu dương ($+$). Hai số khác dấu nên tích mang dấu âm ($-$).
+2. Nhân hai phần số tự nhiên: $4 \cdot 5 = 20$.
+3. Đặt dấu âm trước kết quả: $(-4) \cdot 5 = -(4 \cdot 5) = -20$.
+
+**Lời giải câu b):**
+
+1. Xét dấu của hai thừa số: $-6$ mang dấu âm ($-$), $-3$ mang dấu âm ($-$). Hai số cùng dấu nên tích mang dấu dương ($+$).
+2. Nhân hai phần số tự nhiên: $6 \cdot 3 = 18$.
+3. Giữ dấu dương (bỏ dấu $+$ cho gọn): $(-6) \cdot (-3) = +(6 \cdot 3) = 18$.
+
+**Lời giải câu c):**
+
+1. Xét dấu của hai số: $-24$ mang dấu âm ($-$), $-4$ mang dấu âm ($-$). Hai số cùng dấu nên thương mang dấu dương ($+$).
+2. Chia hai phần số tự nhiên: $24 : 4 = 6$.
+3. Giữ dấu dương: $(-24) : (-4) = +(24 : 4) = 6$.
+
+**Ví dụ 2 [Dễ].** Tính và so sánh:
+
+a) $(-5)^2$ và $-5^2$
+
+b) $(-2)^3$
+
+**Lời giải câu a):**
+
+1. Tính $(-5)^2$: vì có dấu ngoặc bọc cả dấu $-$ và số $5$, số mũ là 2 nên ta viết thành tích của 2 thừa số $(-5)$:
+
+$$(-5)^2 = (-5) \cdot (-5)$$
+
+Hai thừa số cùng dấu âm nên tích mang dấu dương và $5 \cdot 5 = 25$. Vậy $(-5)^2 = 25$.
+
+2. Tính $-5^2$: vì không có dấu ngoặc bọc dấu $-$, theo thứ tự phép tính ta tính lũy thừa $5^2$ trước rồi mới đặt dấu $-$ ở đằng trước:
+
+$$-5^2 = -(5 \cdot 5) = -25$$
+
+3. So sánh: hai kết quả hoàn toàn khác nhau ($25$ là số dương, còn $-25$ là số âm).
+
+**Lời giải câu b):**
+
+1. Vì dấu ngoặc ôm cả dấu $-$ và số $2$, số mũ là 3 nên ta viết thành tích của 3 thừa số $(-2)$:
+
+$$(-2)^3 = (-2) \cdot (-2) \cdot (-2)$$
+
+2. Nhân lần lượt từ trái sang phải; hai thừa số đầu tiên cho $(-2) \cdot (-2) = 4$ (cùng dấu âm nên ra dương, $2 \cdot 2 = 4$).
+3. Lấy kết quả $4$ nhân tiếp với thừa số thứ ba là $-2$: vì $4$ dương và $-2$ âm là khác dấu nên tích mang dấu âm, $4 \cdot 2 = 8$, suy ra $4 \cdot (-2) = -8$. Vậy $(-2)^3 = -8$. (Khớp quy tắc: cơ số âm trong ngoặc với số mũ lẻ 3 cho kết quả âm.)
+
+**Ví dụ 3 [Vừa].** Tính giá trị các biểu thức sau:
+
+a) $P = (-2) \cdot (-3) \cdot (-5)$
+
+b) $Q = (-6)^2 : (-4)$
+
+**Lời giải câu a):**
+
+1. Biểu thức chỉ có phép nhân, nên ta thực hiện lần lượt từ trái sang phải.
+2. Tính tích hai thừa số đầu tiên: $(-2) \cdot (-3) = 6$ (cùng dấu âm nên ra dương, $2 \cdot 3 = 6$). Biểu thức trở thành $P = 6 \cdot (-5)$.
+3. Thực hiện phép nhân còn lại: $6$ dương và $-5$ âm là khác dấu nên tích mang dấu âm; $6 \cdot 5 = 30$. Vậy $P = 6 \cdot (-5) = -30$.
+
+**Lời giải câu b):**
+
+1. Kiểm tra thứ tự ưu tiên phép tính: biểu thức có phép nâng lên lũy thừa $(-6)^2$ và phép chia cho $-4$. Theo quy tắc, ta phải tính lũy thừa trước, rồi mới thực hiện phép chia.
+2. Tính $(-6)^2 = (-6) \cdot (-6) = 36$ (có ngoặc bọc dấu trừ, hai số cùng dấu âm nhân nhau ra dương, $6 \cdot 6 = 36$). Thay vào biểu thức ta được $Q = 36 : (-4)$.
+3. Thực hiện phép chia: $36$ mang dấu dương, $-4$ mang dấu âm (khác dấu nên thương mang dấu âm) và $36 : 4 = 9$. Vậy $Q = 36 : (-4) = -9$.
+
+**Tự làm lại**
+
+Bạn hãy tự điền vào các chỗ trống [......] để tính hai biểu thức tương tự Ví dụ 3:
+
+a) $R = (-3) \cdot (-2) \cdot (-4)$
+
+b) $S = (-6)^2 : (-9)$
+
+Khung các bước câu a):
+
+1. Tính tích hai số đầu từ trái sang phải: $(-3) \cdot (-2) =$ [......] (vì hai số cùng dấu âm nên kết quả mang dấu [......], còn $3 \cdot 2 =$ [......]).
+2. Thay kết quả đó vào biểu thức: $R =$ [......] $\cdot (-4)$.
+3. Nhân hai số còn lại: vì hai số [......] dấu nên kết quả mang dấu [......], phần số là [......] $\cdot 4 =$ [......]. Vậy $R =$ [......].
+
+Khung các bước câu b):
+
+1. Tính lũy thừa trước khi chia: $(-6)^2 = (-6) \cdot (-6) =$ [......].
+2. Thay kết quả vào biểu thức: $S =$ [......] $: (-9)$.
+3. Thực hiện phép chia: số bị chia mang dấu [......], số chia mang dấu [......] (hai số [......] dấu) nên thương mang dấu [......]; lấy [......] $: 9 =$ [......]. Vậy $S =$ [......].
+
+Lời giải:
+
+**Bước 1, câu a):** Tính tích hai số đầu tiên từ trái sang phải: $(-3) \cdot (-2) = 6$ (cùng dấu âm nên ra dấu dương, $3 \cdot 2 = 6$).
+
+**Bước 2, câu a):** Thay vào biểu thức ta được $R = 6 \cdot (-4)$.
+
+**Bước 3, câu a):** Vì $6$ dương và $-4$ âm là khác dấu nên tích mang dấu âm; $6 \cdot 4 = 24$. Vậy $R = -24$.
+
+**Bước 1, câu b):** Tính lũy thừa trước khi chia: $(-6)^2 = (-6) \cdot (-6) = 36$ (cùng dấu âm nhân nhau ra dương, $6 \cdot 6 = 36$).
+
+**Bước 2, câu b):** Thay vào biểu thức ta được $S = 36 : (-9)$.
+
+**Bước 3, câu b):** Vì $36$ dương và $-9$ âm là khác dấu nên thương mang dấu âm; $36 : 9 = 4$. Vậy $S = -4$.
+
+**Luyện tập**
+
+Câu 1. [Rất dễ] Tính: $(-7) \cdot 4$
+Gợi ý 1: Xác định xem $-7$ và $4$ cùng dấu hay khác dấu.
+Gợi ý 2: Khác dấu nhân nhau ra âm; hãy tính $7 \cdot 4$ rồi đặt dấu $-$ trước kết quả.
+Đáp án: $-28$
+Lời giải:
+1. Số $-7$ mang dấu âm, số $4$ mang dấu dương (khác dấu) nên tích mang dấu âm ($-$).
+2. Nhân hai phần số tự nhiên: $7 \cdot 4 = 28$.
+3. Ghép dấu âm: $(-7) \cdot 4 = -(7 \cdot 4) = -28$.
+Nếu sai: Thường nhầm thành $+28$ (quên dấu trừ) hoặc cộng nhầm $7 + 4$. Bạn hãy xem lại Quy tắc dấu khi nhân và chia và Ví dụ 1a của Bài 1.2.
+
+Câu 2. [Rất dễ] Tính: $(-8) \cdot (-5)$
+Gợi ý 1: Cả hai thừa số $-8$ và $-5$ đều mang dấu âm.
+Gợi ý 2: Áp dụng quy tắc "cùng dấu nhân nhau ra dương", rồi nhân $8 \cdot 5$.
+Đáp án: $40$
+Lời giải:
+1. Hai thừa số $-8$ và $-5$ cùng dấu âm nên tích mang dấu dương ($+$).
+2. Nhân hai phần số tự nhiên: $8 \cdot 5 = 40$.
+3. Giữ dấu dương: $(-8) \cdot (-5) = +(8 \cdot 5) = 40$.
+Nếu sai: Thường nhầm thành $-40$ (do trộn lẫn với phép cộng hai số âm ở Bài 1.1). Bạn hãy xem lại Bảng đối chiếu dấu của phép cộng và phép nhân trong mục Cần nhớ của Bài 1.2.
+
+Câu 3. [Rất dễ] Tính: $36 : (-9)$
+Gợi ý 1: Phép chia dùng đúng quy tắc dấu giống phép nhân: xét xem $36$ và $-9$ cùng dấu hay khác dấu.
+Gợi ý 2: Hai số khác dấu chia nhau ra âm; lấy $36 : 9$ rồi đặt dấu $-$ phía trước.
+Đáp án: $-4$
+Lời giải:
+1. Số bị chia $36$ là số dương, số chia $-9$ là số âm (khác dấu) nên thương mang dấu âm ($-$).
+2. Chia hai phần số tự nhiên: $36 : 9 = 4$.
+3. Ghép dấu âm: $36 : (-9) = -(36 : 9) = -4$.
+Nếu sai: Thường quên đặt dấu $-$ nên ghi $4$. Bạn hãy xem lại Quy tắc dấu khi nhân và chia của Bài 1.2.
+
+Câu 4. [Rất dễ] Tính: $(-42) : (-6)$
+Gợi ý 1: Cả số bị chia $-42$ và số chia $-6$ đều là số âm.
+Gợi ý 2: Cùng dấu chia nhau ra dương; tính $42 : 6$ là ra kết quả.
+Đáp án: $7$
+Lời giải:
+1. Hai số $-42$ và $-6$ cùng dấu âm nên thương mang dấu dương ($+$).
+2. Chia hai phần số tự nhiên: $42 : 6 = 7$.
+3. Giữ dấu dương: $(-42) : (-6) = +(42 : 6) = 7$.
+Nếu sai: Thường nhầm thành $-7$ (tưởng số âm chia số âm vẫn ra âm). Bạn hãy xem lại Ví dụ 1c của Bài 1.2.
+
+Câu 5. [Dễ] Tính: $(-6)^2$
+Gợi ý 1: Nhìn kĩ xem có dấu ngoặc bọc lấy dấu trừ không; ở đây có ngoặc ôm cả $(-6)$.
+Gợi ý 2: Viết $(-6)^2$ thành $(-6) \cdot (-6)$ rồi áp dụng quy tắc nhân hai số cùng dấu âm.
+Đáp án: $36$
+Lời giải:
+1. Vì có dấu ngoặc ôm cả dấu $-$ và số $6$, số mũ 2 tác động lên toàn bộ $(-6)$, ta viết $(-6)^2 = (-6) \cdot (-6)$.
+2. Hai số cùng dấu âm nhân nhau ra dương và $6 \cdot 6 = 36$. Vậy $(-6)^2 = 36$.
+Nếu sai: Thường nhầm thành $-36$ (giữ dấu trừ lại) hoặc thành $12$ (lấy $6 \cdot 2$ thay vì $6 \cdot 6$). Hãy nhớ $a^2$ là $a \cdot a$, không phải $a \cdot 2$; bạn xem lại Mục 2 (Lũy thừa) và Ví dụ 2a của Bài 1.2.
+
+Câu 6. [Dễ] Tính: $-6^2$
+Gợi ý 1: Quan sát thấy KHÔNG có dấu ngoặc bọc dấu trừ.
+Gợi ý 2: Tính lũy thừa $6^2$ trước rồi mới giữ dấu $-$ ở đằng trước kết quả.
+Đáp án: $-36$
+Lời giải:
+1. Vì không có dấu ngoặc, số mũ 2 chỉ tác động lên số $6$, dấu trừ đứng bên ngoài: $-6^2 = -(6 \cdot 6)$.
+2. Tính $6 \cdot 6 = 36$, rồi giữ dấu $-$ ở phía trước: $-6^2 = -36$.
+Nếu sai: Thường nhầm thành $36$ (làm giống Câu 5). Bạn hãy xem lại hình ảnh "chiếc túi dấu ngoặc" ở phần Vì sao và Ví dụ 2a của Bài 1.2.
+
+Câu 7. [Dễ] Tính: $(-3)^3$
+Gợi ý 1: Viết lũy thừa bậc 3 thành tích của 3 thừa số $(-3)$ nhân với nhau.
+Gợi ý 2: Nhân hai thừa số đầu $(-3) \cdot (-3)$ trước, rồi lấy kết quả đó nhân với thừa số $(-3)$ cuối cùng.
+Đáp án: $-27$
+Lời giải:
+1. Viết khai triển lũy thừa: $(-3)^3 = (-3) \cdot (-3) \cdot (-3)$.
+2. Nhân hai thừa số đầu tiên: $(-3) \cdot (-3) = 9$ (cùng dấu âm nên ra dương, $3 \cdot 3 = 9$).
+3. Nhân tiếp với thừa số thứ ba: $9 \cdot (-3) = -27$ (khác dấu nên ra âm, $9 \cdot 3 = 27$). Vậy $(-3)^3 = -27$.
+Nếu sai: Thường nhầm thành $-9$ (lấy $3 \cdot 3$ thay vì $3 \cdot 3 \cdot 3$) hoặc thành $+27$ (nhầm mũ lẻ thành kết quả dương). Bạn hãy xem lại Ví dụ 2b của Bài 1.2.
+
+Câu 8. [Dễ] Tính: $(-3) \cdot 5 \cdot (-2)$
+Gợi ý 1: Biểu thức chỉ gồm các phép nhân, hãy làm lần lượt từ trái sang phải.
+Gợi ý 2: Tính $(-3) \cdot 5$ trước, rồi lấy kết quả đó nhân với $(-2)$.
+Đáp án: $30$
+Lời giải:
+1. Tính tích hai số đầu từ trái sang phải: $(-3) \cdot 5 = -15$ (vì $-3$ âm, $5$ dương là khác dấu nên ra âm; $3 \cdot 5 = 15$).
+2. Thay vào biểu thức ta còn $(-15) \cdot (-2)$.
+3. Thực hiện phép nhân còn lại: $-15$ và $-2$ cùng dấu âm nên tích mang dấu dương; $15 \cdot 2 = 30$. Vậy $(-3) \cdot 5 \cdot (-2) = 30$.
+Nếu sai: Thường nhầm thành $-30$ (quên đổi dấu dương khi nhân $-15$ với $-2$). Bạn hãy xem lại Ví dụ 3a của Bài 1.2.
+
+Câu 9. [Vừa] Tính: $(-2)^3 \cdot (-3)^2$
+Gợi ý 1: Theo thứ tự thực hiện phép tính, ta phải tính hai lũy thừa $(-2)^3$ và $(-3)^2$ trước rồi mới nhân hai kết quả với nhau.
+Gợi ý 2: Chú ý số mũ: $(-2)^3$ mũ lẻ sẽ ra số âm, còn $(-3)^2$ mũ chẵn sẽ ra số dương.
+Đáp án: $-72$
+Lời giải:
+1. Ưu tiên tính lũy thừa thứ nhất trước phép nhân: $(-2)^3 = (-2) \cdot (-2) \cdot (-2) = 4 \cdot (-2) = -8$.
+2. Tính lũy thừa thứ hai: $(-3)^2 = (-3) \cdot (-3) = 9$ (cùng dấu âm nhân nhau ra dương).
+3. Thay hai kết quả vừa tính vào biểu thức ban đầu: $(-2)^3 \cdot (-3)^2 = (-8) \cdot 9$.
+4. Nhân hai số khác dấu ($-8$ âm, $9$ dương nên tích mang dấu âm; $8 \cdot 9 = 72$): $(-8) \cdot 9 = -72$.
+Nếu sai: Thường nhân hai cơ số trước thành $(-2) \cdot (-3) = 6$ (sai thứ tự ưu tiên) hoặc tính nhầm $(-3)^2 = -9$ nên ra $+72$. Bạn hãy xem lại Thứ tự thực hiện các phép tính và Ví dụ 2, Ví dụ 3b của Bài 1.2.
+
+Câu 10. [Vừa] Tính giá trị hai biểu thức a) $M = (-3)^2 \cdot (-2)$ và b) $N = -3^2 \cdot (-2)$, rồi cho biết $M$ và $N$ có bằng nhau không.
+Gợi ý 1: Tính riêng từng biểu thức bằng cách xử lí phần lũy thừa trước khi nhân với $(-2)$.
+Gợi ý 2: Phân biệt thật kĩ $(-3)^2$ (có ngoặc bọc dấu trừ) ở biểu thức $M$ với $-3^2$ (không có ngoặc) ở biểu thức $N$.
+Đáp án: a) $M = -18$; b) $N = 18$
+Lời giải:
+1. Tính lũy thừa trong biểu thức $M$: vì $(-3)^2$ có ngoặc bọc dấu trừ nên $(-3)^2 = (-3) \cdot (-3) = 9$ (cùng dấu âm ra dương, $3 \cdot 3 = 9$).
+2. Thay vào biểu thức $M$: $M = 9 \cdot (-2) = -18$ (khác dấu nên tích mang dấu âm, $9 \cdot 2 = 18$).
+3. Tính lũy thừa trong biểu thức $N$: vì $-3^2$ không có ngoặc nên số mũ 2 chỉ tác động lên số $3$, còn dấu trừ đứng ngoài, suy ra $-3^2 = -(3 \cdot 3) = -9$.
+4. Thay vào biểu thức $N$: $N = (-9) \cdot (-2) = 18$ (cùng dấu âm nên tích mang dấu dương, $9 \cdot 2 = 18$).
+5. Kết luận: vì $M = -18$ và $N = 18$, nên $M$ và $N$ không bằng nhau (chúng là hai số đối nhau).
+Nếu sai: Thường tính ra cả $M$ và $N$ cùng bằng $-18$ hoặc cùng bằng $18$ do bỏ qua tác dụng của dấu ngoặc ở số mũ. Bạn hãy xem lại Ví dụ 2a và phần Vì sao của Bài 1.2.
+
+**Từ khóa tìm video**
+
+- Quy tắc nhân chia số nguyên mất gốc toán 6
+- Phân biệt (-2)^2 và -2^2 lũy thừa số âm dễ hiểu

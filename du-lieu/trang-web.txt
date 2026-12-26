@@ -2,7 +2,7 @@
 # Dòng bắt đầu bằng dấu # là ghi chú, không hiện lên web.
 
 Tên web: Hệ Thống Ôn Tập 20/80
-Nhãn: Ba môn · Ba lộ trình
+Nhãn: Học theo lộ trình
 Tiêu đề: Ôn kiến thức theo //lộ trình//, học chắc //từng bài//.
 Giới thiệu: Chọn một môn rồi học lần lượt từng bài theo thứ tự. Học xong bài nào thì đánh dấu bài đó để biết mình đang ở đâu. Phần làm đề theo mẫu nằm riêng trong từng môn.
 
