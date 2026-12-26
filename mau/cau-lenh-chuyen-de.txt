@@ -15,6 +15,7 @@ Quy tắc:
 - Sau mỗi câu có thể thêm dòng Lời giải: ... và dòng Mẹo: ...
 - Đoạn văn dùng chung cho nhiều câu: đặt trước câu đầu tiên, mở bằng Ngữ liệu:
 - Công thức toán viết bằng LaTeX giữa hai dấu $, ví dụ $\frac{a}{b}$, $\int_0^1 x\,dx$, $\vec{u}$. Công thức hóa học viết $\ce{H2SO4}$
+- Mã lệnh nhiều dòng (Python, HTML, SQL): đặt giữa một dòng ``` ở trên và một dòng ``` ở dưới. Mã lệnh ngắn trong câu viết ``<p>``
 - Bảng viết mỗi hàng một dòng, các ô cách nhau bằng dấu |, đầu và cuối hàng cũng có dấu |
 - Hình vẽ ghi một dòng Hình: ten-hinh.png, tên không dấu, không cách
 - Đề không có đáp án thì tự giải, rồi thêm dòng "# CẦN KIỂM TRA LẠI ĐÁP ÁN" ngay trên câu đó

@@ -17,7 +17,10 @@ function bao(f, kq) {
 // Thử mọi công thức $...$ trong file
 function soatTex(chu) {
   const loi = [];
+  let trongMa = false;
   D.chuanHoa(chu).split('\n').forEach((l, i) => {
+    if (/^\s*```/.test(l)) { trongMa = !trongMa; return; }
+    if (trongMa) return;
     if (/^\s*#(\s|$)/.test(l)) return;
     for (const m of D.trongDong(l).matchAll(/data-tex="([^"]*)"/g)) {
       const tex = m[1].replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');

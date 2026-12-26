@@ -152,13 +152,15 @@
   // Các dòng "- ..." thành danh sách, "1. ..." thành các bước, phần còn lại là đoạn văn, bảng, hình
   function veNoiDung(chu, ctx) {
     const out = [];
-    let ds = [], khac = [], so = null;
+    let ds = [], khac = [], so = null, trongMa = false;
     const xa = () => {
       if (ds.length) out.push('<' + (so ? 'ol class="guide-list co-so" start="' + so + '" style="counter-reset:buoc ' + (so - 1) + ';"' : 'ul class="guide-list"') + '>' + ds.map((x) => '<li>' + trongDong(x) + '</li>').join('') + (so ? '</ol>' : '</ul>'));
       if (khac.join('').trim()) out.push('<div class="guide-text">' + D.khoi(khac.join('\n').trim(), ctx) + '</div>');
       ds = []; khac = []; so = null;
     };
     chu.split('\n').forEach((l) => {
+      const rao = /^\s*```/.test(l);
+      if (rao || trongMa) { if (ds.length) xa(); khac.push(l); if (rao) trongMa = !trongMa; return; }
       const m = l.match(/^\s*(?:[-•]|(\d{1,2})[.)])\s+(.*)$/);
       if (m) {
         if (khac.join('').trim() || (ds.length && !so !== !m[1])) xa();

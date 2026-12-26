@@ -51,7 +51,7 @@
   const thoatThuocTinh = (s) => thoat(s).replace(/"/g, '&quot;');
 
   // -----------------------------------------------------------------------
-  // ĐỊNH DẠNG TRONG DÒNG: **đậm**, //nghiêng//, `công thức`, x_{i}, 10^{-3},
+  // ĐỊNH DẠNG TRONG DÒNG: **đậm**, //nghiêng//, `công thức`, ``mã lệnh``, x_{i}, 10^{-3},
   // \frac{a}{b}, \overline{v}, \sqrt{x}, $LaTeX$ và các thẻ <u> <sub> <sup> <br>
   // Mọi thẻ HTML khác bị hiện thành chữ, không chạy.
   // -----------------------------------------------------------------------
@@ -113,6 +113,11 @@
         out += '$'; i++; continue;
       }
 
+      // ``mã lệnh``: giữ nguyên từng kí tự, kể cả thẻ HTML
+      if (con.startsWith('``')) {
+        const k = s.indexOf('``', i + 2);
+        if (k > i + 2) { out += '<code class="ma">' + thoat(s.slice(i + 2, k)) + '</code>'; i = k + 2; continue; }
+      }
       if (c === '`') {
         const k = s.indexOf('`', i + 1);
         if (k > 0) { out += '<span class="math">' + trongDong(s.slice(i + 1, k), bao) + '</span>'; i = k + 1; continue; }
@@ -144,6 +149,7 @@
   // -----------------------------------------------------------------------
   // KHỐI CHỮ NHIỀU DÒNG: bảng bằng dấu |, dòng "Hình: ten-file.svg", đoạn văn
   // -----------------------------------------------------------------------
+  const RE_RAO = /^\s*```/; // dòng mở và đóng một khối mã lệnh
   const RE_HINH = /^\s*(?:Hình vẽ|Hình ảnh|Hình|Ảnh)\s*:\s*(.+)$/iu;
   const RE_DUOI = /\.(svg|png|jpe?g|webp|gif)$/i;
 
@@ -160,7 +166,7 @@
     const o = [''];
     const l = line.trim().replace(/^\|/, '');
     for (let i = 0; i < l.length; i++) {
-      const k = l[i] === '$' ? dongDoLa(l, i) : -1;
+      const k = l[i] === '$' ? dongDoLa(l, i) : l.startsWith('``', i) && l.indexOf('``', i + 2) > 0 ? l.indexOf('``', i + 2) + 1 : -1;
       if (k > 0) { o[o.length - 1] += l.slice(i, k + 1); i = k; }
       else if (l[i] === '\\' && l[i + 1] === '|') { o[o.length - 1] += '\\|'; i++; }
       else if (l[i] === '|') o.push('');
@@ -194,7 +200,13 @@
     for (let i = 0; i < dong.length; i++) {
       const l = dong[i];
       const h = docDongHinh(l);
-      if (h) {
+      if (RE_RAO.test(l)) {
+        xaDoan();
+        const ma = [];
+        while (++i < dong.length && !RE_RAO.test(dong[i])) ma.push(dong[i]);
+        if (i >= dong.length && t.bao) t.bao('khối mã mở bằng ``` mà chưa có ``` đóng');
+        out.push({ khoi: '<pre class="ma-nguon"><code>' + thoat(ma.join('\n')) + '</code></pre>' });
+      } else if (h) {
         xaDoan();
         out.push({ khoi: '<div class="svg-box">' + h.ten.map((ten) => (t.hinh ? t.hinh(ten, h.moTa) : '')).join('') + '</div>' });
       } else if (/^\s*\|/.test(l)) {
@@ -282,7 +294,7 @@
     const de = { ten: '', ma: '', trongTam: '', phut: 0, ghiChu: '', phan: [] };
     const dongs = chuanHoa(raw).split('\n');
 
-    let phan = null, cau = null, o = null, nguLieu = null, cheDo = 'dau';
+    let phan = null, cau = null, o = null, nguLieu = null, cheDo = 'dau', trongMa = false;
     const them = (chu) => { if (o) o.obj[o.khoa] = o.obj[o.khoa] ? o.obj[o.khoa] + '\n' + chu : chu; };
     const moO = (obj, khoa, chu) => { o = { obj, khoa }; if (chu) them(chu); };
     const tenCau = () => 'Câu ' + cau.so + ' phần ' + phan.so;
@@ -333,6 +345,9 @@
       const dong = i + 1;
       const l = goc.replace(/\s+$/, '');
       let m;
+      // Trong khối mã lệnh mọi dòng được giữ nguyên, kể cả dòng bắt đầu bằng # hay A.
+      if (RE_RAO.test(l)) { trongMa = !trongMa; if (o) them(l.trim()); return; }
+      if (trongMa) { if (o) them(l); return; }
       if (/^\s*#(\s|$)/.test(l)) return;
 
       if (RE_HET.test(l)) { cheDo = 'het'; o = null; return; }
@@ -606,9 +621,11 @@
 
   function docCamNang(raw) {
     const loi = [], canhBao = [], muc = [];
-    let m = null, o = null;
+    let m = null, o = null, trongMa = false;
     chuanHoa(raw).split('\n').forEach((l, i) => {
       const dong = i + 1;
+      if (m && RE_RAO.test(l)) { trongMa = !trongMa; m[o] += (m[o] ? '\n' : '') + l.trim(); return; }
+      if (trongMa) { m[o] += '\n' + l.trimEnd(); return; }
       if (/^\s*#(\s|$)/.test(l)) return;
       let x = l.match(/^\s*\[([^\]]+)\]\s*$/u);
       if (x) {
