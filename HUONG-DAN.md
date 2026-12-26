@@ -91,6 +91,8 @@ Câu 1. Nội dung
 - **Số phần, số câu, số điểm** do bạn ghi trong đề. Trang chia đều điểm của phần cho các câu. Phần Đúng/Sai tính theo thang 0,1 · 0,25 · 0,5 · 1.
 - **Công thức:** viết LaTeX giữa hai dấu `$`, ví dụ `$\frac{a}{b}$`, `$\int_0^1 x\,dx$`, `$\vec{u}$`. Công thức hóa học: `$\ce{H2SO4}$`.
 - **Chữ:** `**đậm**`, `//nghiêng//`, `x_{1}`, `10^{-3}`, `<u>gạch chân</u>`.
+- **Mã lệnh trong dòng:** đặt giữa hai cặp dấu huyền, ví dụ ``` ``<a href="#top">`` ```. Chữ bên trong hiện nguyên từng kí tự, thẻ HTML không chạy.
+- **Đoạn mã nhiều dòng:** đặt giữa một dòng ```` ```python ```` (hoặc `html`, `css`, `sql`, `cpp`) và một dòng ```` ``` ````. Dùng được trong đề, lời giải và giáo trình.
 - **Bảng:** mỗi hàng một dòng, các ô cách nhau bằng dấu `|`.
 - **Bài đọc dùng chung:** viết `Ngữ liệu:` trước câu đầu tiên.
 - **Ghi chú** không hiện lên web: bắt đầu dòng bằng `#`.
