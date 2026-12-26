@@ -63,7 +63,7 @@ Công việc chỉ được coi là xong khi MỌI ô trong mục 5 và mục 6 
 - [x] **Thống kê:** đúng sai theo môn, chương, dạng bài. Chỉ ra 3 chỗ yếu nhất kèm link bài cần học lại
 - [x] **Sổ điểm thi thử:** tự nhập điểm từng môn theo ngày, vẽ đường tiến bộ, so với mốc do người dùng tự đặt. Không ghi sẵn điểm chuẩn nào vào mã
 - [x] **Báo cáo tuần:** một trang ngắn in được: số ngày học, bài đã xong, chỗ còn yếu. Tạo ngay trên máy, không gửi đi đâu
-- [ ] **Cài lên điện thoại:** thêm vào màn hình chính và học được khi mất mạng. Khi web có bản mới thì phải nhận bản mới, không kẹt bản cũ
+- [x] **Cài lên điện thoại:** thêm vào màn hình chính và học được khi mất mạng. Khi web có bản mới thì phải nhận bản mới, không kẹt bản cũ
 
 ## 6. Phần B: nội dung còn thiếu
 

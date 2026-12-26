@@ -97,3 +97,7 @@ Mỗi môn một điểm mỗi ngày theo thang 10, xác nhận trước khi tha
 ### A4.3 · Báo cáo tuần trên thiết bị
 
 Từ thứ Hai đến nay, tổng bài từng môn, bốn bài gần nhất và điểm yếu còn tồn tại. `test_17_tuan` đặt 00:30 UTC+7, thử 9 bài gồm 1 bài tuần trước, 2 ngày học, 3 chỗ yếu, xuất đúng 1 trang A4. Đạt bộ cũ và ca mới ở 390/1440 px (68,6 giây cho Chrome). Không còn vướng ở ô này.
+
+### A4.4 · Cài trên điện thoại và học ngoại tuyến
+
+Manifest, biểu tượng và kho riêng theo thư mục. Tải chủ động để tiết kiệm dữ liệu, ưu tiên bản mạng khi mở lại. `test_18_cai` kiểm 132 tệp, hình, chế độ mất mạng rồi thay bản cũ. Kiểm thêm đề Vật lí dưới /ALLIN10/ ngoại tuyến. Đã thử Chrome theo chiều rộng điện thoại, chưa cài trực tiếp trên thiết bị iOS hay Android. Đạt bộ cũ và ca mới ở 390/1440 px (71,3 giây cho Chrome). Không còn vướng ở ô này.
