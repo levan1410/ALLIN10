@@ -57,7 +57,7 @@ Công việc chỉ được coi là xong khi MỌI ô trong mục 5 và mục 6 
 - [x] **Thẻ ghi nhớ:** tạo thẻ từ mục "Cần nhớ" và công thức của bài, lật thẻ, chia "đã thuộc" và "chưa thuộc"
 - [x] **Tìm kiếm:** tìm trong mọi môn, gõ có dấu hay không dấu đều ra, kết quả dẫn tới đúng bài
 - [x] **Ghi chú và tô đậm:** ngay trong bài, có trang gom mọi ghi chú theo môn
-- [ ] **Bảng công thức:** mỗi môn một trang tra nhanh, lấy từ bài học, in được ra giấy
+- [x] **Bảng công thức:** mỗi môn một trang tra nhanh, lấy từ bài học, in được ra giấy
 
 ### Giai đoạn A4: biết mình ở đâu
 - [ ] **Thống kê:** đúng sai theo môn, chương, dạng bài. Chỉ ra 3 chỗ yếu nhất kèm link bài cần học lại

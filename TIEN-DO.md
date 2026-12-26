@@ -81,3 +81,7 @@ Tìm cả nội dung lẫn tiêu đề, lọc môn, giữ truy vấn khi quay l�
 ### A3.4 · Ghi chú và tô đậm
 
 Lưu riêng lời nhắc và đoạn chữ trong `ontap.ghi-chu`. Chỉ đánh dấu trong phần đọc, bỏ qua công thức và điều khiển. Giữ lời nhắc nếu đoạn gốc thay đổi. `test_13_ghi` chọn cả phần mở đầu, thử sửa, xóa, hai môn, liên kết ngược, chữ có dấu HTML và khôi phục chính xác. Đạt bộ cũ và ca mới ở 390/1440 px (50,0 giây cho Chrome). Không còn vướng ở ô này.
+
+### A3.5 · Bảng công thức tra nhanh và in theo môn
+
+Lấy trực tiếp lý thuyết từ từng bài, giữ liên kết ngược, lọc rồi in. Tin có mẫu cú pháp, Văn có khung trả lời vì hai môn chưa dùng công thức toán. `test_14_cong_thuc` mở 1.403 mục, tạo đủ 6 bản PDF A4 ở từng cỡ. Thử thêm vùng in 700 px, số mục tràn bằng 0. Đạt bộ cũ và ca mới ở 390/1440 px (60,9 giây cho Chrome). Không còn vướng ở ô này.

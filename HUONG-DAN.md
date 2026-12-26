@@ -178,3 +178,5 @@ Người soạn xem [mẫu cẩm nang](mau/cam-nang-mau.txt). Đặt một dòng
 **Tìm bài học.** Chọn kính lúp ở đầu trang, gõ một phần tiêu đề hoặc nội dung. Ví dụ, `dao ham` và `đạo hàm` cho cùng kết quả. Chọn môn nếu cần thu hẹp, bấm kết quả để đến thẳng bài. Nút quay lại của trình duyệt đưa em về danh sách vừa tìm.
 
 **Ghi chú và tô đậm.** Mở **Ghi chú** trong bài, gõ lời nhắc rồi lưu. Để đánh dấu một đoạn chữ, kéo chuột hoặc nhấn giữ và chọn đoạn trong phần đọc, bấm **Tô đậm** hoặc **Ghi chú đoạn này**. Chọn đoạn ngắn, tối đa 2.000 kí tự, tránh kéo qua công thức hay nút bấm. Bấm vùng đã tô để sửa. Trang chủ → **Ghi chú** gom tất cả theo môn. Bấm tên bài để trở lại. Nếu bài được biên tập và đoạn cũ không còn, lời nhắc vẫn có trong danh sách.
+
+**Bảng công thức.** Trong lộ trình hoặc đầu bài, chọn **Bảng công thức**. Đổi môn ở ô **Môn**, tìm bằng tên chủ đề hoặc kí hiệu. Ví dụ, ở Toán hãy gõ `dao ham`. Bấm tiêu đề để đọc lại ngữ cảnh, điều kiện áp dụng và ví dụ. Bảng lấy từ bài đang có, gồm cả biểu thức minh họa. Tin học có mẫu cú pháp, Ngữ văn có khung trả lời. **In bảng** chỉ in phần đang lọc. Xóa từ tìm nếu muốn in tất cả.

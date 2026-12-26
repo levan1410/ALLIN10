@@ -1699,3 +1699,19 @@ mark[data-ghi] { background:var(--amber-soft); color:var(--ink); font-weight:700
   #dauTrai .brand-title { font-size:0; white-space:normal; }
   #dauTrai .brand-title::after { content:var(--ten-ngan); font-size:16px; }
 }
+
+.the-tien-do .tiep-ten { margin-bottom:12px; }
+.bang-ct section { margin:12px 0; }
+.bang-ct h2 { font-size:20px; margin-bottom:16px; }
+.bang-ct ul { display:flex; flex-wrap:wrap; gap:10px; list-style:none; padding:0; }
+.bang-ct li { border:1px solid var(--line); border-radius:8px; padding:8px 12px; max-width:100%; overflow-x:auto; overflow-wrap:anywhere; }
+.bang-ct code { font:14px var(--mono); }
+@media print {
+  .trang-hoc { color:#111; --ink:#111; --sec:#444; --card:#fff; --line:#ccc; }
+  body .trang-hoc a { color:#111; text-decoration:none; }
+  .bang-ct section { border:none; padding:0; box-shadow:none; }
+  .bang-ct h2 { font-size:12pt; margin-bottom:6pt; break-after:avoid; }
+  .bang-ct ul { display:block; }
+  .bang-ct li { display:inline-block; vertical-align:middle; max-width:calc(100% - 4pt); margin:2pt; padding:4pt 9pt; overflow:visible; break-inside:avoid; font-size:9pt; }
+  .bang-ct .katex { white-space:normal; }
+}

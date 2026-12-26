@@ -256,6 +256,7 @@
 
   // ---- Phần 1: ôn kiến thức theo lộ trình ----
   const loiCamNang = (cn, ten) => (cn.loi.length ? '<div class="bao-loi" style="margin-bottom:22px;"><strong>File ' + ten + ' có chỗ cần sửa:</strong>' + H.veLoi(cn.loi) + '</div>' : '');
+  const bangCongThuc = ma => '<a class="btn btn-sm no-print" href="#hoc/cong-thuc/' + ma + '">Bảng công thức</a>';
   async function veTrangHoc() {
     const c = C, { lt, tt } = dangHoc(), bai = c.baiMo, nen = c.tab === 'nen';
     if (!lt && nen) { app.innerHTML = '<div class="editorial-card trong"><h2>Phần này chưa có bài</h2><p>Các bài học từ gốc sẽ hiện ở đây khi được đưa lên.</p><a class="btn" href="#' + c.ma + '">Ôn kiến thức</a></div>'; return; }
@@ -263,6 +264,7 @@
     if (!bai) {
       app.innerHTML = nen ? H.veLoTrinh({ ...lt, dau: [{ ...lt.dau[0], tieuDe: c.mon.tenNen, noiDung: lt.dau[0].noiDung || c.mon.gioiThieuNen }] }, tt.hoc, baiTiep(lt, tt), c.ma, c.mon.tenNen, {})
         : loiCamNang(c.camNang, c.mon.fileCn.length > 1 ? 'kiến thức' : c.mon.fileCn[0]) + H.veLoTrinh(lt, tt.hoc, baiTiep(lt, tt), c.ma, c.mon.tenNgan, { hinh: H.taoHinh(c.hinh) });
+      app.querySelector('.the-tien-do').insertAdjacentHTML('beforeend',bangCongThuc(c.ma));
       H.veTex(app);
       return;
     }
@@ -284,6 +286,7 @@
     if (!daVe) VideoHoc.gan($('oBai'), Hoc.khoa(c.ma, c.tab === 'nen', bai));
     if (!daVe) GhiNho.gan($('oBai'), bai, Hoc.khoa(c.ma,c.tab === 'nen',bai));
     if (!daVe) GhiChu.gan($('oBai'), bai, c.ma, Hoc.khoa(c.ma,c.tab === 'nen',bai));
+    if (!daVe) $('oBai').querySelector('.thanh-bai').insertAdjacentHTML('beforeend',bangCongThuc(c.ma));
     Hoc.nhacOn($('oBai'), Hoc.khoa(c.ma, c.tab === 'nen', bai), tt.hoc[bai.khoa]);
     const huy = $(c.tab === 'nen' ? 'demNenBadge' : 'demHocBadge');
     if (huy) huy.textContent = H.demHoc(lt.bai, tt.hoc) + '/' + lt.bai.length;
