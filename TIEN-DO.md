@@ -111,3 +111,7 @@ Manifest, biểu tượng và kho riêng theo thư mục. Tải chủ động đ
 Chủ kho chỉ yêu cầu web và tính năng, bỏ khâu soạn và kiểm tra nội dung. Đã tách toàn bộ bản soạn khỏi thay đổi gửi duyệt, giữ riêng trên máy, không sửa dữ liệu đang đăng. Dòng B1 là lịch sử trước khi đổi phạm vi. Giữ trống ba ô phần B và ô kiểm nội dung ở mục 8. Từ mốc này chạy bộ kiểm tra web, không chạy bộ kiểm nội dung.
 
 Sắp công cụ theo hai cột trên điện thoại và bốn cột trên máy tính, tăng vùng chạm và thử thêm sao lưu đồng thời 11 khóa bổ sung cùng khóa cũ. Chrome đạt cả hai cỡ trong 87,9 giây.
+
+### 8.2 · Bằng chứng kiểm thử web
+
+`python cong-cu/kiem-thu/chay.py` đạt `cac_trang` và 20 ca 00–19 ở từng cỡ. 249 bài, 7 lộ trình, 4 kì, các đề và 4 mẫu trang nạp. Gồm dữ liệu cũ, 00:30 UTC+7, sao lưu rồi xóa và khôi phục chung. Đã sửa cắt tên web ở đầu trang nhỏ. Ảnh thật và cách chạy trong `cong-cu/kiem-thu/`. Chrome 159 đạt 390 × 844 và 1440 × 960, 84,1 giây. Không có lỗi console, tràn ngang trang hoặc hình hỏng.

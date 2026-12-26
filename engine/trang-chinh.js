@@ -149,7 +149,7 @@
       $('dauTrai').style.setProperty('--ten-ngan', JSON.stringify('ALLIN10'));
       $('dauTrai').innerHTML = '<a class="brand" href="#"><div class="brand-mark">Φ</div><div><div class="brand-title">' + trongDong(web ? web.ten : '') + '</div><div class="brand-sub">' + (web ? cacMon.length + ' môn' : '') + '</div></div></a>';
       const lich = /^#lich-thi/.test(location.hash);
-      $('dauGiua').innerHTML = ''; $('dauGiua').hidden = true; $('nutIn').hidden = true; $('nutMon').hidden = !lich; $('nutMon').textContent = 'Về trang chủ';
+      $('dauGiua').innerHTML = ''; $('dauGiua').hidden = true; $('nutIn').hidden = true; $('nutMon').hidden = !lich; $('nutMon').textContent = 'Trang chủ';
       return;
     }
     const k = thongKe(C.tt), n = C.ds.size, hoc = laHoc(C.tab);

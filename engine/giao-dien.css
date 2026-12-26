@@ -1707,7 +1707,10 @@ mark[data-ghi] { background:var(--amber-soft); color:var(--ink); font-weight:700
   body.co-thanh-duoi #dauTrai .brand-title { position:absolute; clip-path:inset(50%); width:1px; height:1px; overflow:hidden; }
   body.co-thanh-duoi #dauTrai .brand { gap:0; }
   #dauTrai .brand-title { font-size:0; white-space:normal; }
-  #dauTrai .brand-title::after { content:var(--ten-ngan); font-size:16px; }
+  #dauTrai .brand-title::after { content:var(--ten-ngan); font-size:15px; }
+  #dauTrai .brand { gap:7px; }
+  #dauTrai .brand-title { overflow-wrap:anywhere; }
+  #dauTrai .brand-mark { flex-shrink:0; }
 }
 
 .the-tien-do .tiep-ten { margin-bottom:12px; }
