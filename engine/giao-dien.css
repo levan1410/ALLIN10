@@ -1681,3 +1681,10 @@ body a.viec:hover { border-color:var(--terracotta); background:var(--card-hover)
 .mat-the small { font:12px var(--mono); color:var(--terracotta-strong); }
 .mat-the > span { min-width:0; overflow:auto; overflow-wrap:anywhere; }
 .mat-the[aria-pressed=true] { background:var(--ok-soft); border-color:var(--ok-border); }
+.tim-bai .truong:first-child { flex:3 1 350px; }
+.ket-qua { list-style:none; }
+body .ket-qua a { display:grid; gap:5px; padding:18px 4px; border-bottom:1px solid var(--line); color:var(--ink); text-decoration:none; overflow-wrap:anywhere; }
+.ket-qua strong { font:500 22px/1.25 var(--serif); }
+.ket-qua a:hover strong,.ket-qua small { color:var(--terracotta-strong); }
+.ket-qua a > span { color:var(--sec); font-size:14px; }
+@media(max-width:420px) { .top-actions .tim-nut { padding-inline:5px; } }

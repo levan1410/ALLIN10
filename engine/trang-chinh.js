@@ -56,7 +56,8 @@
   // ĐƯỜNG DẪN
   // -----------------------------------------------------------------------
   function docDuongDan() {
-    const h = decodeURIComponent(location.hash.slice(1));
+    let h;
+    try { h = decodeURIComponent(location.hash.slice(1)); } catch { return {}; }
     if (h.startsWith('hoc/')) return { trang: h.slice(4) };
     const l = h.match(/^lich-thi(?:--([a-z0-9-]+))?$/);
     if (l) return { ma: null, lich: l[1] || '' };

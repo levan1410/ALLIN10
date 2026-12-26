@@ -73,3 +73,7 @@ Chỉ nhận HTTPS, tên/ghi chú hiện dạng chữ. Cảnh báo trước khi 
 ### A3.2 · Thẻ ghi nhớ
 
 Trích Cần nhớ, bảng và công thức lý thuyết. Đã sửa trùng thẻ và dấu gạch đứng trong công thức. Duyệt thêm hai mặt 1.454 thẻ bằng Chrome và KaTeX, không có lỗi công thức. `test_11_the` kiểm lật, phân nhóm, lọc và khôi phục `ontap.the`. Đạt bộ cũ và ca mới ở 390/1440 px (45,4 giây cho Chrome). Không còn vướng ở ô này.
+
+### A3.3 · Tìm bài trong mọi môn
+
+Tìm cả nội dung lẫn tiêu đề, lọc môn, giữ truy vấn khi quay lại trong phiên mở. `test_12_tim` đối chiếu chữ có dấu, không dấu và dấu tổ hợp, thử đủ sáu môn và liên kết thẳng đến bài. Gõ “dao ham” ở 390 px trả 65 bài trên dữ liệu hiện tại. Đạt bộ cũ và ca mới ở 390/1440 px (47,0 giây cho Chrome). Không còn vướng ở ô này.

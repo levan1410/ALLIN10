@@ -115,7 +115,7 @@
     o.innerHTML = '<div class="hom-dau"><h1>Hôm nay học gì?</h1><span class="eyebrow">' +
       ngay().toLocaleDateString('vi-VN', {weekday:'long',day:'numeric',month:'long'}) + '</span></div>' +
       '<div class="viec-hoc">' + (nut.join('') || 'Hôm nay đã xong. Em có thể chọn bài bên dưới để đọc lại.') + '</div>';
-    o.insertAdjacentHTML('beforeend','<div class="hang cong-cu-hoc"><span class="tuan" data-tuan></span><a class="btn" href="#hoc/ke-hoach">Kế hoạch của em</a><a class="btn" href="#hoc/lop">Lớp học online</a></div>');
+    o.insertAdjacentHTML('beforeend','<div class="hang cong-cu-hoc"><span class="tuan" data-tuan></span><a class="btn" href="#hoc/tim">Tìm bài học</a><a class="btn" href="#hoc/ke-hoach">Kế hoạch của em</a><a class="btn" href="#hoc/lop">Lớp học online</a></div>');
     DongHoHoc.veTuan();
     if (kh && uuTien.length) {
       const lich = await ngayThi();
