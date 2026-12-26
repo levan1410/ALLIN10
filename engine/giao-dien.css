@@ -1208,6 +1208,17 @@ td code.ma, th code.ma { overflow-wrap: break-word; }
   .brand-title, .brand-sub { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .nav-tabs, .top-actions { flex: none; }
 }
+/* Trang đề có bốn mục và nhiều nút: màn hình vừa thì thu gọn để tên môn không bị ép mất chữ. */
+@media (min-width: 1120px) and (max-width: 1439px) {
+  .topbar-inner:has(.nav-tab ~ .nav-tab ~ .nav-tab ~ .nav-tab) .nhan-nut,
+  .topbar-inner:has(.nav-tab ~ .nav-tab ~ .nav-tab ~ .nav-tab) .brand-sub { display: none; }
+  .topbar-inner:has(.nav-tab ~ .nav-tab ~ .nav-tab ~ .nav-tab) .nav-tab { padding-inline: 9px; }
+  .topbar-inner:has(.nav-tab ~ .nav-tab ~ .nav-tab ~ .nav-tab) .brand-title { font-size: 0; }
+  .topbar-inner:has(.nav-tab ~ .nav-tab ~ .nav-tab ~ .nav-tab) .brand-title::after { content: var(--ten-ngan); font-size: 19px; }
+}
+@media (min-width: 1120px) and (max-width: 1239px) {
+  .topbar-inner:has(.nav-tab ~ .nav-tab ~ .nav-tab ~ .nav-tab) { flex-wrap: wrap; }
+}
 .tex-khoi { display: block; overflow-x: auto; margin: 6px 0; }
 .opt-btn > span:last-child, .tf-row > div:first-child { min-width: 0; overflow-wrap: break-word; }
 .opt-btn .tex, .q-stem .tex { max-width: 100%; }
