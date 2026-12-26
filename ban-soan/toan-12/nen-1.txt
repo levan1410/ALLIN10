@@ -1,0 +1,3541 @@
+## Chương I. Ứng dụng đạo hàm để khảo sát và vẽ đồ thị hàm số
+
+### Bài 1.3. Cộng hai phân số khác mẫu
+
+**Cần nhớ**
+
+Trong $\frac{a}{b}$, số trên là tử, số dưới là mẫu khác không. Mẫu cho biết một đơn vị được chia thành bao nhiêu phần bằng nhau.
+
+**Vì sao**
+
+Hai nửa ghép từ bốn phần tư. Muốn cộng, trước hết hãy đổi về cùng cỡ phần. Nhân cả tử và mẫu với cùng số khác không giữ nguyên giá trị.
+
+**Ví dụ mẫu**
+
+**Ví dụ 1.** Tính $\frac{1}{2}+\frac{15}{6}$.
+
+- **Bước 1:** Vì $6=2\times3$, ta có $\frac{1}{2}=\frac{3}{6}$.
+- **Bước 2:** Cùng mẫu nên cộng hai tử, được $\frac{3+15}{6}=\frac{18}{6}$. Kết quả là $3$.
+
+**Ví dụ 2.** Tính $\frac{3}{2}+\frac{33}{6}$.
+
+- **Bước 1:** Vì $6=2\times3$, ta có $\frac{3}{2}=\frac{9}{6}$.
+- **Bước 2:** Cùng mẫu nên cộng hai tử, được $\frac{9+33}{6}=\frac{42}{6}$. Kết quả là $7$.
+
+**Ví dụ 3.** Tính $\frac{12}{2}+\frac{78}{6}$. Có bạn ghi $21$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+
+- **Bước 1:** Vì $6=2\times3$, ta có $\frac{12}{2}=\frac{36}{6}$.
+- **Bước 2:** Cùng mẫu nên cộng hai tử, được $\frac{36+78}{6}=\frac{114}{6}$.
+- **Bước 3:** Đối chiếu với $21$. Số bạn ghi lớn hơn kết quả đúng $2$ đơn vị. Kết quả là $19$.
+
+**Tự làm lại**
+
+Tính $\frac{2}{2}+\frac{36}{6}$.
+
+- Đổi nửa thành phần sáu. Mỗi nửa bằng mấy phần sáu?
+- Nhân tử thứ nhất với $3$, cộng $36$ rồi chia cho $6$.
+
+Lời giải:
+
+**Bước 1:** Vì $6=2\times3$, ta có $\frac{2}{2}=\frac{6}{6}$.
+
+**Bước 2:** Cùng mẫu nên cộng hai tử, được $\frac{6+36}{6}=\frac{42}{6}$. Kết quả là $7$.
+
+**Luyện tập**
+
+Câu 1. [Rất dễ] Tính $\frac{1}{2}+\frac{9}{6}$.
+Gợi ý 1: Đổi nửa thành phần sáu. Mỗi nửa bằng mấy phần sáu?
+Gợi ý 2: Nhân tử thứ nhất với $3$, cộng $9$ rồi chia cho $6$.
+Đáp án: $2$
+Lời giải: Vì $6=2\times3$, ta có $\frac{1}{2}=\frac{3}{6}$. Cùng mẫu nên cộng hai tử, được $\frac{3+9}{6}=\frac{12}{6}$. Kết quả là $2$.
+Nếu sai: Không cộng hai mẫu. Xem lại Bài 1.3, mục Cần nhớ.
+
+Câu 2. [Rất dễ] Tính $\frac{2}{2}+\frac{12}{6}$.
+Gợi ý 1: Đổi nửa thành phần sáu. Mỗi nửa bằng mấy phần sáu?
+Gợi ý 2: Nhân tử thứ nhất với $3$, cộng $12$ rồi chia cho $6$.
+Đáp án: $3$
+Lời giải: Vì $6=2\times3$, ta có $\frac{2}{2}=\frac{6}{6}$. Cùng mẫu nên cộng hai tử, được $\frac{6+12}{6}=\frac{18}{6}$. Kết quả là $3$.
+Nếu sai: Không cộng hai mẫu. Xem lại Bài 1.3, mục Cần nhớ.
+
+Câu 3. [Rất dễ] Tính $\frac{2}{2}+\frac{24}{6}$.
+Gợi ý 1: Đổi nửa thành phần sáu. Mỗi nửa bằng mấy phần sáu?
+Gợi ý 2: Nhân tử thứ nhất với $3$, cộng $24$ rồi chia cho $6$.
+Đáp án: $5$
+Lời giải: Vì $6=2\times3$, ta có $\frac{2}{2}=\frac{6}{6}$. Cùng mẫu nên cộng hai tử, được $\frac{6+24}{6}=\frac{30}{6}$. Kết quả là $5$.
+Nếu sai: Không cộng hai mẫu. Xem lại Bài 1.3, mục Cần nhớ.
+
+Câu 4. [Rất dễ] Tính $\frac{3}{2}+\frac{21}{6}$.
+Gợi ý 1: Đổi nửa thành phần sáu. Mỗi nửa bằng mấy phần sáu?
+Gợi ý 2: Nhân tử thứ nhất với $3$, cộng $21$ rồi chia cho $6$.
+Đáp án: $5$
+Lời giải: Vì $6=2\times3$, ta có $\frac{3}{2}=\frac{9}{6}$. Cùng mẫu nên cộng hai tử, được $\frac{9+21}{6}=\frac{30}{6}$. Kết quả là $5$.
+Nếu sai: Không cộng hai mẫu. Xem lại Bài 1.3, mục Cần nhớ.
+
+Câu 5. [Dễ] Tính $\frac{4}{2}+\frac{30}{6}$.
+Gợi ý 1: Đổi nửa thành phần sáu. Mỗi nửa bằng mấy phần sáu?
+Gợi ý 2: Nhân tử thứ nhất với $3$, cộng $30$ rồi chia cho $6$.
+Đáp án: $7$
+Lời giải: Vì $6=2\times3$, ta có $\frac{4}{2}=\frac{12}{6}$. Cùng mẫu nên cộng hai tử, được $\frac{12+30}{6}=\frac{42}{6}$. Kết quả là $7$.
+Nếu sai: Không cộng hai mẫu. Xem lại Bài 1.3, mục Cần nhớ.
+
+Câu 6. [Dễ] Tính $\frac{3}{2}+\frac{51}{6}$.
+Gợi ý 1: Đổi nửa thành phần sáu. Mỗi nửa bằng mấy phần sáu?
+Gợi ý 2: Nhân tử thứ nhất với $3$, cộng $51$ rồi chia cho $6$.
+Đáp án: $10$
+Lời giải: Vì $6=2\times3$, ta có $\frac{3}{2}=\frac{9}{6}$. Cùng mẫu nên cộng hai tử, được $\frac{9+51}{6}=\frac{60}{6}$. Kết quả là $10$.
+Nếu sai: Không cộng hai mẫu. Xem lại Bài 1.3, mục Cần nhớ.
+
+Câu 7. [Dễ] Tính $\frac{6}{2}+\frac{48}{6}$.
+Gợi ý 1: Đổi nửa thành phần sáu. Mỗi nửa bằng mấy phần sáu?
+Gợi ý 2: Nhân tử thứ nhất với $3$, cộng $48$ rồi chia cho $6$.
+Đáp án: $11$
+Lời giải: Vì $6=2\times3$, ta có $\frac{6}{2}=\frac{18}{6}$. Cùng mẫu nên cộng hai tử, được $\frac{18+48}{6}=\frac{66}{6}$. Kết quả là $11$.
+Nếu sai: Không cộng hai mẫu. Xem lại Bài 1.3, mục Cần nhớ.
+
+Câu 8. [Dễ] Tính $\frac{5}{2}+\frac{63}{6}$.
+Gợi ý 1: Đổi nửa thành phần sáu. Mỗi nửa bằng mấy phần sáu?
+Gợi ý 2: Nhân tử thứ nhất với $3$, cộng $63$ rồi chia cho $6$.
+Đáp án: $13$
+Lời giải: Vì $6=2\times3$, ta có $\frac{5}{2}=\frac{15}{6}$. Cùng mẫu nên cộng hai tử, được $\frac{15+63}{6}=\frac{78}{6}$. Kết quả là $13$.
+Nếu sai: Không cộng hai mẫu. Xem lại Bài 1.3, mục Cần nhớ.
+
+Câu 9. [Vừa] Tính $\frac{9}{2}+\frac{93}{6}$. Có bạn ghi $23$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+Gợi ý 1: Đổi nửa thành phần sáu. Mỗi nửa bằng mấy phần sáu?
+Gợi ý 2: Nhân tử thứ nhất với $3$, cộng $93$ rồi chia cho $6$.
+Đáp án: $20$
+Lời giải: Vì $6=2\times3$, ta có $\frac{9}{2}=\frac{27}{6}$. Cùng mẫu nên cộng hai tử, được $\frac{27+93}{6}=\frac{120}{6}$. Đối chiếu với $23$. Số bạn ghi lớn hơn kết quả đúng $3$ đơn vị. Kết quả là $20$.
+Nếu sai: Không cộng hai mẫu. Xem lại Bài 1.3, mục Cần nhớ.
+
+Câu 10. [Vừa] Tính $\frac{13}{2}+\frac{93}{6}$. Có bạn ghi $18$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+Gợi ý 1: Đổi nửa thành phần sáu. Mỗi nửa bằng mấy phần sáu?
+Gợi ý 2: Nhân tử thứ nhất với $3$, cộng $93$ rồi chia cho $6$.
+Đáp án: $22$
+Lời giải: Vì $6=2\times3$, ta có $\frac{13}{2}=\frac{39}{6}$. Cùng mẫu nên cộng hai tử, được $\frac{39+93}{6}=\frac{132}{6}$. Đối chiếu với $18$. Số bạn ghi nhỏ hơn kết quả đúng $4$ đơn vị. Kết quả là $22$.
+Nếu sai: Không cộng hai mẫu. Xem lại Bài 1.3, mục Cần nhớ.
+
+**Từ khóa tìm video**
+
+- Cộng hai phân số khác mẫu từ cơ bản
+- Bài tập cộng hai phân số khác mẫu có lời giải
+
+### Bài 1.4. Bình phương của một tổng
+
+**Cần nhớ**
+
+$x$ là số có thể thay đổi. $x^2$ đọc là bình phương của $x$, tức $x$ nhân chính nó. Hằng đẳng thức là đẳng thức đúng với mọi giá trị của chữ.
+
+**Vì sao**
+
+Trong $(x+a)(x+a)$, nhân từng hạng của ngoặc đầu với cả ngoặc sau được $x^2+ax+ax+a^2$. Hai tích chéo cùng bằng $ax$.
+
+**Ví dụ mẫu**
+
+**Ví dụ 1.** Tính $(x+2)^2-x^2$ khi $x=1$.
+
+- **Bước 1:** Theo hằng đẳng thức, $(x+2)^2=x^2+4x+4$.
+- **Bước 2:** Trừ $x^2$ còn $4x+4$. Thay số được $4\times 1+4=8$. Kết quả là $8$.
+
+**Ví dụ 2.** Tính $(x+4)^2-x^2$ khi $x=3$.
+
+- **Bước 1:** Theo hằng đẳng thức, $(x+4)^2=x^2+8x+16$.
+- **Bước 2:** Trừ $x^2$ còn $8x+16$. Thay số được $8\times 3+16=40$. Kết quả là $40$.
+
+**Ví dụ 3.** Tính $(x+7)^2-x^2$ khi $x=12$. Có bạn ghi $219$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+
+- **Bước 1:** Theo hằng đẳng thức, $(x+7)^2=x^2+14x+49$.
+- **Bước 2:** Trừ $x^2$ còn $14x+49$. Thay số được $14\times 12+49=217$.
+- **Bước 3:** Đối chiếu với $219$. Số bạn ghi lớn hơn kết quả đúng $2$ đơn vị. Kết quả là $217$.
+
+**Tự làm lại**
+
+Tính $(x+5)^2-x^2$ khi $x=2$.
+
+- Khai triển bình phương, giữ đủ hai tích chéo.
+- Bỏ hai hạng $x^2$ trái dấu rồi thay $x=2$.
+
+Lời giải:
+
+**Bước 1:** Theo hằng đẳng thức, $(x+5)^2=x^2+10x+25$.
+
+**Bước 2:** Trừ $x^2$ còn $10x+25$. Thay số được $10\times 2+25=45$. Kết quả là $45$.
+
+**Luyện tập**
+
+Câu 1. [Rất dễ] Tính $(x+1)^2-x^2$ khi $x=1$.
+Gợi ý 1: Khai triển bình phương, giữ đủ hai tích chéo.
+Gợi ý 2: Bỏ hai hạng $x^2$ trái dấu rồi thay $x=1$.
+Đáp án: $3$
+Lời giải: Theo hằng đẳng thức, $(x+1)^2=x^2+2x+1$. Trừ $x^2$ còn $2x+1$. Thay số được $2\times 1+1=3$. Kết quả là $3$.
+Nếu sai: Đừng bỏ mất tích chéo. Xem lại Bài 1.4, mục Cần nhớ.
+
+Câu 2. [Rất dễ] Tính $(x+1)^2-x^2$ khi $x=2$.
+Gợi ý 1: Khai triển bình phương, giữ đủ hai tích chéo.
+Gợi ý 2: Bỏ hai hạng $x^2$ trái dấu rồi thay $x=2$.
+Đáp án: $5$
+Lời giải: Theo hằng đẳng thức, $(x+1)^2=x^2+2x+1$. Trừ $x^2$ còn $2x+1$. Thay số được $2\times 2+1=5$. Kết quả là $5$.
+Nếu sai: Đừng bỏ mất tích chéo. Xem lại Bài 1.4, mục Cần nhớ.
+
+Câu 3. [Rất dễ] Tính $(x+3)^2-x^2$ khi $x=2$.
+Gợi ý 1: Khai triển bình phương, giữ đủ hai tích chéo.
+Gợi ý 2: Bỏ hai hạng $x^2$ trái dấu rồi thay $x=2$.
+Đáp án: $21$
+Lời giải: Theo hằng đẳng thức, $(x+3)^2=x^2+6x+9$. Trừ $x^2$ còn $6x+9$. Thay số được $6\times 2+9=21$. Kết quả là $21$.
+Nếu sai: Đừng bỏ mất tích chéo. Xem lại Bài 1.4, mục Cần nhớ.
+
+Câu 4. [Rất dễ] Tính $(x+2)^2-x^2$ khi $x=3$.
+Gợi ý 1: Khai triển bình phương, giữ đủ hai tích chéo.
+Gợi ý 2: Bỏ hai hạng $x^2$ trái dấu rồi thay $x=3$.
+Đáp án: $16$
+Lời giải: Theo hằng đẳng thức, $(x+2)^2=x^2+4x+4$. Trừ $x^2$ còn $4x+4$. Thay số được $4\times 3+4=16$. Kết quả là $16$.
+Nếu sai: Đừng bỏ mất tích chéo. Xem lại Bài 1.4, mục Cần nhớ.
+
+Câu 5. [Dễ] Tính $(x+3)^2-x^2$ khi $x=4$.
+Gợi ý 1: Khai triển bình phương, giữ đủ hai tích chéo.
+Gợi ý 2: Bỏ hai hạng $x^2$ trái dấu rồi thay $x=4$.
+Đáp án: $33$
+Lời giải: Theo hằng đẳng thức, $(x+3)^2=x^2+6x+9$. Trừ $x^2$ còn $6x+9$. Thay số được $6\times 4+9=33$. Kết quả là $33$.
+Nếu sai: Đừng bỏ mất tích chéo. Xem lại Bài 1.4, mục Cần nhớ.
+
+Câu 6. [Dễ] Tính $(x+7)^2-x^2$ khi $x=3$.
+Gợi ý 1: Khai triển bình phương, giữ đủ hai tích chéo.
+Gợi ý 2: Bỏ hai hạng $x^2$ trái dấu rồi thay $x=3$.
+Đáp án: $91$
+Lời giải: Theo hằng đẳng thức, $(x+7)^2=x^2+14x+49$. Trừ $x^2$ còn $14x+49$. Thay số được $14\times 3+49=91$. Kết quả là $91$.
+Nếu sai: Đừng bỏ mất tích chéo. Xem lại Bài 1.4, mục Cần nhớ.
+
+Câu 7. [Dễ] Tính $(x+5)^2-x^2$ khi $x=6$.
+Gợi ý 1: Khai triển bình phương, giữ đủ hai tích chéo.
+Gợi ý 2: Bỏ hai hạng $x^2$ trái dấu rồi thay $x=6$.
+Đáp án: $85$
+Lời giải: Theo hằng đẳng thức, $(x+5)^2=x^2+10x+25$. Trừ $x^2$ còn $10x+25$. Thay số được $10\times 6+25=85$. Kết quả là $85$.
+Nếu sai: Đừng bỏ mất tích chéo. Xem lại Bài 1.4, mục Cần nhớ.
+
+Câu 8. [Dễ] Tính $(x+8)^2-x^2$ khi $x=5$.
+Gợi ý 1: Khai triển bình phương, giữ đủ hai tích chéo.
+Gợi ý 2: Bỏ hai hạng $x^2$ trái dấu rồi thay $x=5$.
+Đáp án: $144$
+Lời giải: Theo hằng đẳng thức, $(x+8)^2=x^2+16x+64$. Trừ $x^2$ còn $16x+64$. Thay số được $16\times 5+64=144$. Kết quả là $144$.
+Nếu sai: Đừng bỏ mất tích chéo. Xem lại Bài 1.4, mục Cần nhớ.
+
+Câu 9. [Vừa] Tính $(x+11)^2-x^2$ khi $x=9$. Có bạn ghi $322$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+Gợi ý 1: Khai triển bình phương, giữ đủ hai tích chéo.
+Gợi ý 2: Bỏ hai hạng $x^2$ trái dấu rồi thay $x=9$.
+Đáp án: $319$
+Lời giải: Theo hằng đẳng thức, $(x+11)^2=x^2+22x+121$. Trừ $x^2$ còn $22x+121$. Thay số được $22\times 9+121=319$. Đối chiếu với $322$. Số bạn ghi lớn hơn kết quả đúng $3$ đơn vị. Kết quả là $319$.
+Nếu sai: Đừng bỏ mất tích chéo. Xem lại Bài 1.4, mục Cần nhớ.
+
+Câu 10. [Vừa] Tính $(x+9)^2-x^2$ khi $x=13$. Có bạn ghi $311$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+Gợi ý 1: Khai triển bình phương, giữ đủ hai tích chéo.
+Gợi ý 2: Bỏ hai hạng $x^2$ trái dấu rồi thay $x=13$.
+Đáp án: $315$
+Lời giải: Theo hằng đẳng thức, $(x+9)^2=x^2+18x+81$. Trừ $x^2$ còn $18x+81$. Thay số được $18\times 13+81=315$. Đối chiếu với $311$. Số bạn ghi nhỏ hơn kết quả đúng $4$ đơn vị. Kết quả là $315$.
+Nếu sai: Đừng bỏ mất tích chéo. Xem lại Bài 1.4, mục Cần nhớ.
+
+**Từ khóa tìm video**
+
+- Bình phương của một tổng từ cơ bản
+- Bài tập bình phương của một tổng có lời giải
+
+### Bài 1.5. Tìm số chưa biết trong phương trình bậc nhất
+
+**Cần nhớ**
+
+Nghiệm là giá trị của ẩn $x$ làm hai vế bằng nhau. Bậc nhất nghĩa là $x$ chỉ có số mũ một và hệ số khác không.
+
+**Vì sao**
+
+Hai đĩa cân đang bằng nhau. Bớt cùng lượng rồi chia đều cả hai bên vẫn giữ cân bằng.
+
+**Ví dụ mẫu**
+
+**Ví dụ 1.** Giải $2x+1=5$.
+
+- **Bước 1:** Trừ cùng $1$ để tách phần chứa ẩn, được $2x=5-1=4$.
+- **Bước 2:** Chia cho $2$ khác không, ta có $x=4:2=2$. Kết quả là $2$.
+
+**Ví dụ 2.** Giải $4x+3=19$.
+
+- **Bước 1:** Trừ cùng $3$ để tách phần chứa ẩn, được $4x=19-3=16$.
+- **Bước 2:** Chia cho $4$ khác không, ta có $x=16:4=4$. Kết quả là $4$.
+
+**Ví dụ 3.** Giải $13x+12=103$. Có bạn ghi $9$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+
+- **Bước 1:** Trừ cùng $12$ để tách phần chứa ẩn, được $13x=103-12=91$.
+- **Bước 2:** Chia cho $13$ khác không, ta có $x=91:13=7$.
+- **Bước 3:** Đối chiếu với $9$. Số bạn ghi lớn hơn kết quả đúng $2$ đơn vị. Kết quả là $7$.
+
+**Tự làm lại**
+
+Giải $3x+2=17$.
+
+- Trừ $2$ ở cả hai vế.
+- Chia hai vế cho hệ số $3$ của $x$.
+
+Lời giải:
+
+**Bước 1:** Trừ cùng $2$ để tách phần chứa ẩn, được $3x=17-2=15$.
+
+**Bước 2:** Chia cho $3$ khác không, ta có $x=15:3=5$. Kết quả là $5$.
+
+**Luyện tập**
+
+Câu 1. [Rất dễ] Giải $2x+1=3$.
+Gợi ý 1: Trừ $1$ ở cả hai vế.
+Gợi ý 2: Chia hai vế cho hệ số $2$ của $x$.
+Đáp án: $1$
+Lời giải: Trừ cùng $1$ để tách phần chứa ẩn, được $2x=3-1=2$. Chia cho $2$ khác không, ta có $x=2:2=1$. Kết quả là $1$.
+Nếu sai: Khi chuyển một số hạng qua dấu bằng hãy đổi dấu của nó. Xem lại Bài 1.5, mục Cần nhớ.
+
+Câu 2. [Rất dễ] Giải $3x+2=5$.
+Gợi ý 1: Trừ $2$ ở cả hai vế.
+Gợi ý 2: Chia hai vế cho hệ số $3$ của $x$.
+Đáp án: $1$
+Lời giải: Trừ cùng $2$ để tách phần chứa ẩn, được $3x=5-2=3$. Chia cho $3$ khác không, ta có $x=3:3=1$. Kết quả là $1$.
+Nếu sai: Khi chuyển một số hạng qua dấu bằng hãy đổi dấu của nó. Xem lại Bài 1.5, mục Cần nhớ.
+
+Câu 3. [Rất dễ] Giải $3x+2=11$.
+Gợi ý 1: Trừ $2$ ở cả hai vế.
+Gợi ý 2: Chia hai vế cho hệ số $3$ của $x$.
+Đáp án: $3$
+Lời giải: Trừ cùng $2$ để tách phần chứa ẩn, được $3x=11-2=9$. Chia cho $3$ khác không, ta có $x=9:3=3$. Kết quả là $3$.
+Nếu sai: Khi chuyển một số hạng qua dấu bằng hãy đổi dấu của nó. Xem lại Bài 1.5, mục Cần nhớ.
+
+Câu 4. [Rất dễ] Giải $4x+3=11$.
+Gợi ý 1: Trừ $3$ ở cả hai vế.
+Gợi ý 2: Chia hai vế cho hệ số $4$ của $x$.
+Đáp án: $2$
+Lời giải: Trừ cùng $3$ để tách phần chứa ẩn, được $4x=11-3=8$. Chia cho $4$ khác không, ta có $x=8:4=2$. Kết quả là $2$.
+Nếu sai: Khi chuyển một số hạng qua dấu bằng hãy đổi dấu của nó. Xem lại Bài 1.5, mục Cần nhớ.
+
+Câu 5. [Dễ] Giải $5x+4=19$.
+Gợi ý 1: Trừ $4$ ở cả hai vế.
+Gợi ý 2: Chia hai vế cho hệ số $5$ của $x$.
+Đáp án: $3$
+Lời giải: Trừ cùng $4$ để tách phần chứa ẩn, được $5x=19-4=15$. Chia cho $5$ khác không, ta có $x=15:5=3$. Kết quả là $3$.
+Nếu sai: Khi chuyển một số hạng qua dấu bằng hãy đổi dấu của nó. Xem lại Bài 1.5, mục Cần nhớ.
+
+Câu 6. [Dễ] Giải $4x+3=31$.
+Gợi ý 1: Trừ $3$ ở cả hai vế.
+Gợi ý 2: Chia hai vế cho hệ số $4$ của $x$.
+Đáp án: $7$
+Lời giải: Trừ cùng $3$ để tách phần chứa ẩn, được $4x=31-3=28$. Chia cho $4$ khác không, ta có $x=28:4=7$. Kết quả là $7$.
+Nếu sai: Khi chuyển một số hạng qua dấu bằng hãy đổi dấu của nó. Xem lại Bài 1.5, mục Cần nhớ.
+
+Câu 7. [Dễ] Giải $7x+6=41$.
+Gợi ý 1: Trừ $6$ ở cả hai vế.
+Gợi ý 2: Chia hai vế cho hệ số $7$ của $x$.
+Đáp án: $5$
+Lời giải: Trừ cùng $6$ để tách phần chứa ẩn, được $7x=41-6=35$. Chia cho $7$ khác không, ta có $x=35:7=5$. Kết quả là $5$.
+Nếu sai: Khi chuyển một số hạng qua dấu bằng hãy đổi dấu của nó. Xem lại Bài 1.5, mục Cần nhớ.
+
+Câu 8. [Dễ] Giải $6x+5=53$.
+Gợi ý 1: Trừ $5$ ở cả hai vế.
+Gợi ý 2: Chia hai vế cho hệ số $6$ của $x$.
+Đáp án: $8$
+Lời giải: Trừ cùng $5$ để tách phần chứa ẩn, được $6x=53-5=48$. Chia cho $6$ khác không, ta có $x=48:6=8$. Kết quả là $8$.
+Nếu sai: Khi chuyển một số hạng qua dấu bằng hãy đổi dấu của nó. Xem lại Bài 1.5, mục Cần nhớ.
+
+Câu 9. [Vừa] Giải $10x+9=119$. Có bạn ghi $14$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+Gợi ý 1: Trừ $9$ ở cả hai vế.
+Gợi ý 2: Chia hai vế cho hệ số $10$ của $x$.
+Đáp án: $11$
+Lời giải: Trừ cùng $9$ để tách phần chứa ẩn, được $10x=119-9=110$. Chia cho $10$ khác không, ta có $x=110:10=11$. Đối chiếu với $14$. Số bạn ghi lớn hơn kết quả đúng $3$ đơn vị. Kết quả là $11$.
+Nếu sai: Khi chuyển một số hạng qua dấu bằng hãy đổi dấu của nó. Xem lại Bài 1.5, mục Cần nhớ.
+
+Câu 10. [Vừa] Giải $14x+13=139$. Có bạn ghi $5$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+Gợi ý 1: Trừ $13$ ở cả hai vế.
+Gợi ý 2: Chia hai vế cho hệ số $14$ của $x$.
+Đáp án: $9$
+Lời giải: Trừ cùng $13$ để tách phần chứa ẩn, được $14x=139-13=126$. Chia cho $14$ khác không, ta có $x=126:14=9$. Đối chiếu với $5$. Số bạn ghi nhỏ hơn kết quả đúng $4$ đơn vị. Kết quả là $9$.
+Nếu sai: Khi chuyển một số hạng qua dấu bằng hãy đổi dấu của nó. Xem lại Bài 1.5, mục Cần nhớ.
+
+**Từ khóa tìm video**
+
+- Tìm số chưa biết trong phương trình bậc nhất từ cơ bản
+- Bài tập tìm số chưa biết trong phương trình bậc nhất có lời giải
+
+### Bài 1.6. Giải phương trình bậc hai bằng tích
+
+**Cần nhớ**
+
+Phương trình bậc hai có số mũ cao nhất của ẩn $x$ là hai. Hai ngoặc viết liền nghĩa là nhân.
+
+**Vì sao**
+
+Một tích bằng không khi ít nhất một thừa số bằng không. Nếu cả hai khác không ta có thể chia cho chúng và không thể thu được không.
+
+**Ví dụ mẫu**
+
+**Ví dụ 1.** Tìm nghiệm lớn hơn của $x^2-4x+3=0$.
+
+- **Bước 1:** Vì $1+3=4$ và $1\times 3=3$, vế trái là $(x-1)(x-3)$.
+- **Bước 2:** Tích bằng không nên $x=1$ hoặc $x=3$. Vì $3>1$ nên lấy số sau. Kết quả là $3$.
+
+**Ví dụ 2.** Tìm nghiệm lớn hơn của $x^2-10x+21=0$.
+
+- **Bước 1:** Vì $3+7=10$ và $3\times 7=21$, vế trái là $(x-3)(x-7)$.
+- **Bước 2:** Tích bằng không nên $x=3$ hoặc $x=7$. Vì $7>3$ nên lấy số sau. Kết quả là $7$.
+
+**Ví dụ 3.** Tìm nghiệm lớn hơn của $x^2-31x+228=0$. Có bạn ghi $21$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+
+- **Bước 1:** Vì $12+19=31$ và $12\times 19=228$, vế trái là $(x-12)(x-19)$.
+- **Bước 2:** Tích bằng không nên $x=12$ hoặc $x=19$. Vì $19>12$ nên lấy số sau.
+- **Bước 3:** Đối chiếu với $21$. Số bạn ghi lớn hơn kết quả đúng $2$ đơn vị. Kết quả là $19$.
+
+**Tự làm lại**
+
+Tìm nghiệm lớn hơn của $x^2-9x+14=0$.
+
+- Tìm hai số có tổng $9$ và tích $14$. Thử số $2$.
+- Cho từng ngoặc bằng không rồi so sánh hai nghiệm.
+
+Lời giải:
+
+**Bước 1:** Vì $2+7=9$ và $2\times 7=14$, vế trái là $(x-2)(x-7)$.
+
+**Bước 2:** Tích bằng không nên $x=2$ hoặc $x=7$. Vì $7>2$ nên lấy số sau. Kết quả là $7$.
+
+**Luyện tập**
+
+Câu 1. [Rất dễ] Tìm nghiệm lớn hơn của $x^2-3x+2=0$.
+Gợi ý 1: Tìm hai số có tổng $3$ và tích $2$. Thử số $1$.
+Gợi ý 2: Cho từng ngoặc bằng không rồi so sánh hai nghiệm.
+Đáp án: $2$
+Lời giải: Vì $1+2=3$ và $1\times 2=2$, vế trái là $(x-1)(x-2)$. Tích bằng không nên $x=1$ hoặc $x=2$. Vì $2>1$ nên lấy số sau. Kết quả là $2$.
+Nếu sai: Hai dấu trừ trong ngoặc cho hai nghiệm dương. Xem lại Bài 1.6, mục Cần nhớ.
+
+Câu 2. [Rất dễ] Tìm nghiệm lớn hơn của $x^2-5x+6=0$.
+Gợi ý 1: Tìm hai số có tổng $5$ và tích $6$. Thử số $2$.
+Gợi ý 2: Cho từng ngoặc bằng không rồi so sánh hai nghiệm.
+Đáp án: $3$
+Lời giải: Vì $2+3=5$ và $2\times 3=6$, vế trái là $(x-2)(x-3)$. Tích bằng không nên $x=2$ hoặc $x=3$. Vì $3>2$ nên lấy số sau. Kết quả là $3$.
+Nếu sai: Hai dấu trừ trong ngoặc cho hai nghiệm dương. Xem lại Bài 1.6, mục Cần nhớ.
+
+Câu 3. [Rất dễ] Tìm nghiệm lớn hơn của $x^2-7x+10=0$.
+Gợi ý 1: Tìm hai số có tổng $7$ và tích $10$. Thử số $2$.
+Gợi ý 2: Cho từng ngoặc bằng không rồi so sánh hai nghiệm.
+Đáp án: $5$
+Lời giải: Vì $2+5=7$ và $2\times 5=10$, vế trái là $(x-2)(x-5)$. Tích bằng không nên $x=2$ hoặc $x=5$. Vì $5>2$ nên lấy số sau. Kết quả là $5$.
+Nếu sai: Hai dấu trừ trong ngoặc cho hai nghiệm dương. Xem lại Bài 1.6, mục Cần nhớ.
+
+Câu 4. [Rất dễ] Tìm nghiệm lớn hơn của $x^2-8x+15=0$.
+Gợi ý 1: Tìm hai số có tổng $8$ và tích $15$. Thử số $3$.
+Gợi ý 2: Cho từng ngoặc bằng không rồi so sánh hai nghiệm.
+Đáp án: $5$
+Lời giải: Vì $3+5=8$ và $3\times 5=15$, vế trái là $(x-3)(x-5)$. Tích bằng không nên $x=3$ hoặc $x=5$. Vì $5>3$ nên lấy số sau. Kết quả là $5$.
+Nếu sai: Hai dấu trừ trong ngoặc cho hai nghiệm dương. Xem lại Bài 1.6, mục Cần nhớ.
+
+Câu 5. [Dễ] Tìm nghiệm lớn hơn của $x^2-11x+28=0$.
+Gợi ý 1: Tìm hai số có tổng $11$ và tích $28$. Thử số $4$.
+Gợi ý 2: Cho từng ngoặc bằng không rồi so sánh hai nghiệm.
+Đáp án: $7$
+Lời giải: Vì $4+7=11$ và $4\times 7=28$, vế trái là $(x-4)(x-7)$. Tích bằng không nên $x=4$ hoặc $x=7$. Vì $7>4$ nên lấy số sau. Kết quả là $7$.
+Nếu sai: Hai dấu trừ trong ngoặc cho hai nghiệm dương. Xem lại Bài 1.6, mục Cần nhớ.
+
+Câu 6. [Dễ] Tìm nghiệm lớn hơn của $x^2-13x+30=0$.
+Gợi ý 1: Tìm hai số có tổng $13$ và tích $30$. Thử số $3$.
+Gợi ý 2: Cho từng ngoặc bằng không rồi so sánh hai nghiệm.
+Đáp án: $10$
+Lời giải: Vì $3+10=13$ và $3\times 10=30$, vế trái là $(x-3)(x-10)$. Tích bằng không nên $x=3$ hoặc $x=10$. Vì $10>3$ nên lấy số sau. Kết quả là $10$.
+Nếu sai: Hai dấu trừ trong ngoặc cho hai nghiệm dương. Xem lại Bài 1.6, mục Cần nhớ.
+
+Câu 7. [Dễ] Tìm nghiệm lớn hơn của $x^2-17x+66=0$.
+Gợi ý 1: Tìm hai số có tổng $17$ và tích $66$. Thử số $6$.
+Gợi ý 2: Cho từng ngoặc bằng không rồi so sánh hai nghiệm.
+Đáp án: $11$
+Lời giải: Vì $6+11=17$ và $6\times 11=66$, vế trái là $(x-6)(x-11)$. Tích bằng không nên $x=6$ hoặc $x=11$. Vì $11>6$ nên lấy số sau. Kết quả là $11$.
+Nếu sai: Hai dấu trừ trong ngoặc cho hai nghiệm dương. Xem lại Bài 1.6, mục Cần nhớ.
+
+Câu 8. [Dễ] Tìm nghiệm lớn hơn của $x^2-18x+65=0$.
+Gợi ý 1: Tìm hai số có tổng $18$ và tích $65$. Thử số $5$.
+Gợi ý 2: Cho từng ngoặc bằng không rồi so sánh hai nghiệm.
+Đáp án: $13$
+Lời giải: Vì $5+13=18$ và $5\times 13=65$, vế trái là $(x-5)(x-13)$. Tích bằng không nên $x=5$ hoặc $x=13$. Vì $13>5$ nên lấy số sau. Kết quả là $13$.
+Nếu sai: Hai dấu trừ trong ngoặc cho hai nghiệm dương. Xem lại Bài 1.6, mục Cần nhớ.
+
+Câu 9. [Vừa] Tìm nghiệm lớn hơn của $x^2-29x+180=0$. Có bạn ghi $23$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+Gợi ý 1: Tìm hai số có tổng $29$ và tích $180$. Thử số $9$.
+Gợi ý 2: Cho từng ngoặc bằng không rồi so sánh hai nghiệm.
+Đáp án: $20$
+Lời giải: Vì $9+20=29$ và $9\times 20=180$, vế trái là $(x-9)(x-20)$. Tích bằng không nên $x=9$ hoặc $x=20$. Vì $20>9$ nên lấy số sau. Đối chiếu với $23$. Số bạn ghi lớn hơn kết quả đúng $3$ đơn vị. Kết quả là $20$.
+Nếu sai: Hai dấu trừ trong ngoặc cho hai nghiệm dương. Xem lại Bài 1.6, mục Cần nhớ.
+
+Câu 10. [Vừa] Tìm nghiệm lớn hơn của $x^2-35x+286=0$. Có bạn ghi $18$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+Gợi ý 1: Tìm hai số có tổng $35$ và tích $286$. Thử số $13$.
+Gợi ý 2: Cho từng ngoặc bằng không rồi so sánh hai nghiệm.
+Đáp án: $22$
+Lời giải: Vì $13+22=35$ và $13\times 22=286$, vế trái là $(x-13)(x-22)$. Tích bằng không nên $x=13$ hoặc $x=22$. Vì $22>13$ nên lấy số sau. Đối chiếu với $18$. Số bạn ghi nhỏ hơn kết quả đúng $4$ đơn vị. Kết quả là $22$.
+Nếu sai: Hai dấu trừ trong ngoặc cho hai nghiệm dương. Xem lại Bài 1.6, mục Cần nhớ.
+
+**Từ khóa tìm video**
+
+- Giải phương trình bậc hai bằng tích từ cơ bản
+- Bài tập giải phương trình bậc hai bằng tích có lời giải
+
+### Bài 1.7. Đọc khoảng và đoạn trong tập xác định
+
+**Cần nhớ**
+
+Tập xác định gồm các số $x$ thay vào được. $[a;b]$ lấy cả hai đầu, $(a;b)$ bỏ cả hai. Dấu $\le$ đọc là nhỏ hơn hoặc bằng. Căn bậc hai $\sqrt{u}$ cần $u$ không âm.
+
+**Vì sao**
+
+Trong số thực, bình phương không âm và không thể chia cho không. Phải đồng thời kiểm tra cả căn lẫn mẫu.
+
+**Ví dụ mẫu**
+
+**Ví dụ 1.** Có bao nhiêu số nguyên thuộc tập xác định của $\frac{\sqrt{x-1}}{\sqrt{3-x}}$?
+
+- **Bước 1:** Cần $x-1\ge0$ và $3-x>0$ vì mẫu phải khác không. Suy ra $1\le x<3$.
+- **Bước 2:** Tập xác định là $[1;3)$. Từ $1$ tới $2$ có $2-1+1=2$ số. Kết quả là $2$.
+
+**Ví dụ 2.** Có bao nhiêu số nguyên thuộc tập xác định của $\frac{\sqrt{x-3}}{\sqrt{7-x}}$?
+
+- **Bước 1:** Cần $x-3\ge0$ và $7-x>0$ vì mẫu phải khác không. Suy ra $3\le x<7$.
+- **Bước 2:** Tập xác định là $[3;7)$. Từ $3$ tới $6$ có $6-3+1=4$ số. Kết quả là $4$.
+
+**Ví dụ 3.** Có bao nhiêu số nguyên thuộc tập xác định của $\frac{\sqrt{x-12}}{\sqrt{19-x}}$? Có bạn ghi $9$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+
+- **Bước 1:** Cần $x-12\ge0$ và $19-x>0$ vì mẫu phải khác không. Suy ra $12\le x<19$.
+- **Bước 2:** Tập xác định là $[12;19)$. Từ $12$ tới $18$ có $18-12+1=7$ số.
+- **Bước 3:** Đối chiếu với $9$. Số bạn ghi lớn hơn kết quả đúng $2$ đơn vị. Kết quả là $7$.
+
+**Tự làm lại**
+
+Có bao nhiêu số nguyên thuộc tập xác định của $\frac{\sqrt{x-2}}{\sqrt{7-x}}$?
+
+- Căn ở tử cho phép bằng không. Căn dưới mẫu có được bằng không không?
+- Liệt kê từ $2$ đến số nguyên ngay trước $7$.
+
+Lời giải:
+
+**Bước 1:** Cần $x-2\ge0$ và $7-x>0$ vì mẫu phải khác không. Suy ra $2\le x<7$.
+
+**Bước 2:** Tập xác định là $[2;7)$. Từ $2$ tới $6$ có $6-2+1=5$ số. Kết quả là $5$.
+
+**Luyện tập**
+
+Câu 1. [Rất dễ] Có bao nhiêu số nguyên thuộc tập xác định của $\frac{\sqrt{x-1}}{\sqrt{2-x}}$?
+Gợi ý 1: Căn ở tử cho phép bằng không. Căn dưới mẫu có được bằng không không?
+Gợi ý 2: Liệt kê từ $1$ đến số nguyên ngay trước $2$.
+Đáp án: $1$
+Lời giải: Cần $x-1\ge0$ và $2-x>0$ vì mẫu phải khác không. Suy ra $1\le x<2$. Tập xác định là $[1;2)$. Từ $1$ tới $1$ có $1-1+1=1$ số. Kết quả là $1$.
+Nếu sai: Nhìn vị trí của căn trước khi chọn ngoặc. Xem lại Bài 1.7, mục Cần nhớ.
+
+Câu 2. [Rất dễ] Có bao nhiêu số nguyên thuộc tập xác định của $\frac{\sqrt{x-2}}{\sqrt{3-x}}$?
+Gợi ý 1: Căn ở tử cho phép bằng không. Căn dưới mẫu có được bằng không không?
+Gợi ý 2: Liệt kê từ $2$ đến số nguyên ngay trước $3$.
+Đáp án: $1$
+Lời giải: Cần $x-2\ge0$ và $3-x>0$ vì mẫu phải khác không. Suy ra $2\le x<3$. Tập xác định là $[2;3)$. Từ $2$ tới $2$ có $2-2+1=1$ số. Kết quả là $1$.
+Nếu sai: Nhìn vị trí của căn trước khi chọn ngoặc. Xem lại Bài 1.7, mục Cần nhớ.
+
+Câu 3. [Rất dễ] Có bao nhiêu số nguyên thuộc tập xác định của $\frac{\sqrt{x-2}}{\sqrt{5-x}}$?
+Gợi ý 1: Căn ở tử cho phép bằng không. Căn dưới mẫu có được bằng không không?
+Gợi ý 2: Liệt kê từ $2$ đến số nguyên ngay trước $5$.
+Đáp án: $3$
+Lời giải: Cần $x-2\ge0$ và $5-x>0$ vì mẫu phải khác không. Suy ra $2\le x<5$. Tập xác định là $[2;5)$. Từ $2$ tới $4$ có $4-2+1=3$ số. Kết quả là $3$.
+Nếu sai: Nhìn vị trí của căn trước khi chọn ngoặc. Xem lại Bài 1.7, mục Cần nhớ.
+
+Câu 4. [Rất dễ] Có bao nhiêu số nguyên thuộc tập xác định của $\frac{\sqrt{x-3}}{\sqrt{5-x}}$?
+Gợi ý 1: Căn ở tử cho phép bằng không. Căn dưới mẫu có được bằng không không?
+Gợi ý 2: Liệt kê từ $3$ đến số nguyên ngay trước $5$.
+Đáp án: $2$
+Lời giải: Cần $x-3\ge0$ và $5-x>0$ vì mẫu phải khác không. Suy ra $3\le x<5$. Tập xác định là $[3;5)$. Từ $3$ tới $4$ có $4-3+1=2$ số. Kết quả là $2$.
+Nếu sai: Nhìn vị trí của căn trước khi chọn ngoặc. Xem lại Bài 1.7, mục Cần nhớ.
+
+Câu 5. [Dễ] Có bao nhiêu số nguyên thuộc tập xác định của $\frac{\sqrt{x-4}}{\sqrt{7-x}}$?
+Gợi ý 1: Căn ở tử cho phép bằng không. Căn dưới mẫu có được bằng không không?
+Gợi ý 2: Liệt kê từ $4$ đến số nguyên ngay trước $7$.
+Đáp án: $3$
+Lời giải: Cần $x-4\ge0$ và $7-x>0$ vì mẫu phải khác không. Suy ra $4\le x<7$. Tập xác định là $[4;7)$. Từ $4$ tới $6$ có $6-4+1=3$ số. Kết quả là $3$.
+Nếu sai: Nhìn vị trí của căn trước khi chọn ngoặc. Xem lại Bài 1.7, mục Cần nhớ.
+
+Câu 6. [Dễ] Có bao nhiêu số nguyên thuộc tập xác định của $\frac{\sqrt{x-3}}{\sqrt{10-x}}$?
+Gợi ý 1: Căn ở tử cho phép bằng không. Căn dưới mẫu có được bằng không không?
+Gợi ý 2: Liệt kê từ $3$ đến số nguyên ngay trước $10$.
+Đáp án: $7$
+Lời giải: Cần $x-3\ge0$ và $10-x>0$ vì mẫu phải khác không. Suy ra $3\le x<10$. Tập xác định là $[3;10)$. Từ $3$ tới $9$ có $9-3+1=7$ số. Kết quả là $7$.
+Nếu sai: Nhìn vị trí của căn trước khi chọn ngoặc. Xem lại Bài 1.7, mục Cần nhớ.
+
+Câu 7. [Dễ] Có bao nhiêu số nguyên thuộc tập xác định của $\frac{\sqrt{x-6}}{\sqrt{11-x}}$?
+Gợi ý 1: Căn ở tử cho phép bằng không. Căn dưới mẫu có được bằng không không?
+Gợi ý 2: Liệt kê từ $6$ đến số nguyên ngay trước $11$.
+Đáp án: $5$
+Lời giải: Cần $x-6\ge0$ và $11-x>0$ vì mẫu phải khác không. Suy ra $6\le x<11$. Tập xác định là $[6;11)$. Từ $6$ tới $10$ có $10-6+1=5$ số. Kết quả là $5$.
+Nếu sai: Nhìn vị trí của căn trước khi chọn ngoặc. Xem lại Bài 1.7, mục Cần nhớ.
+
+Câu 8. [Dễ] Có bao nhiêu số nguyên thuộc tập xác định của $\frac{\sqrt{x-5}}{\sqrt{13-x}}$?
+Gợi ý 1: Căn ở tử cho phép bằng không. Căn dưới mẫu có được bằng không không?
+Gợi ý 2: Liệt kê từ $5$ đến số nguyên ngay trước $13$.
+Đáp án: $8$
+Lời giải: Cần $x-5\ge0$ và $13-x>0$ vì mẫu phải khác không. Suy ra $5\le x<13$. Tập xác định là $[5;13)$. Từ $5$ tới $12$ có $12-5+1=8$ số. Kết quả là $8$.
+Nếu sai: Nhìn vị trí của căn trước khi chọn ngoặc. Xem lại Bài 1.7, mục Cần nhớ.
+
+Câu 9. [Vừa] Có bao nhiêu số nguyên thuộc tập xác định của $\frac{\sqrt{x-9}}{\sqrt{20-x}}$? Có bạn ghi $14$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+Gợi ý 1: Căn ở tử cho phép bằng không. Căn dưới mẫu có được bằng không không?
+Gợi ý 2: Liệt kê từ $9$ đến số nguyên ngay trước $20$.
+Đáp án: $11$
+Lời giải: Cần $x-9\ge0$ và $20-x>0$ vì mẫu phải khác không. Suy ra $9\le x<20$. Tập xác định là $[9;20)$. Từ $9$ tới $19$ có $19-9+1=11$ số. Đối chiếu với $14$. Số bạn ghi lớn hơn kết quả đúng $3$ đơn vị. Kết quả là $11$.
+Nếu sai: Nhìn vị trí của căn trước khi chọn ngoặc. Xem lại Bài 1.7, mục Cần nhớ.
+
+Câu 10. [Vừa] Có bao nhiêu số nguyên thuộc tập xác định của $\frac{\sqrt{x-13}}{\sqrt{22-x}}$? Có bạn ghi $5$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+Gợi ý 1: Căn ở tử cho phép bằng không. Căn dưới mẫu có được bằng không không?
+Gợi ý 2: Liệt kê từ $13$ đến số nguyên ngay trước $22$.
+Đáp án: $9$
+Lời giải: Cần $x-13\ge0$ và $22-x>0$ vì mẫu phải khác không. Suy ra $13\le x<22$. Tập xác định là $[13;22)$. Từ $13$ tới $21$ có $21-13+1=9$ số. Đối chiếu với $5$. Số bạn ghi nhỏ hơn kết quả đúng $4$ đơn vị. Kết quả là $9$.
+Nếu sai: Nhìn vị trí của căn trước khi chọn ngoặc. Xem lại Bài 1.7, mục Cần nhớ.
+
+**Từ khóa tìm video**
+
+- Đọc khoảng và đoạn trong tập xác định từ cơ bản
+- Bài tập đọc khoảng và đoạn trong tập xác định có lời giải
+
+### Bài 1.8. Xét dấu của tích hai nhân tử
+
+**Cần nhớ**
+
+Nhân tử là mỗi phần được nhân với nhau. Tích hai số trái dấu âm, cùng dấu dương. Dấu $<$ đọc là nhỏ hơn.
+
+**Vì sao**
+
+Hai nhân tử dạng $x-a$ đổi dấu ngay khi $x$ đi qua $a$. Chia trục số tại các điểm này để xét từng khoảng.
+
+**Ví dụ mẫu**
+
+**Ví dụ 1.** Đếm số nguyên $x$ sao cho $(x-1)(x-4)<0$.
+
+- **Bước 1:** Các mốc là $1$ và $4$. Ở ngoài hai mốc, cả hai nhân tử cùng âm hoặc cùng dương.
+- **Bước 2:** Giữa hai mốc, nhân tử đầu dương, sau âm. Bỏ hai đầu, từ $2$ đến $3$ có $3-2+1=2$ số. Kết quả là $2$.
+
+**Ví dụ 2.** Đếm số nguyên $x$ sao cho $(x-3)(x-8)<0$.
+
+- **Bước 1:** Các mốc là $3$ và $8$. Ở ngoài hai mốc, cả hai nhân tử cùng âm hoặc cùng dương.
+- **Bước 2:** Giữa hai mốc, nhân tử đầu dương, sau âm. Bỏ hai đầu, từ $4$ đến $7$ có $7-4+1=4$ số. Kết quả là $4$.
+
+**Ví dụ 3.** Đếm số nguyên $x$ sao cho $(x-12)(x-20)<0$. Có bạn ghi $9$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+
+- **Bước 1:** Các mốc là $12$ và $20$. Ở ngoài hai mốc, cả hai nhân tử cùng âm hoặc cùng dương.
+- **Bước 2:** Giữa hai mốc, nhân tử đầu dương, sau âm. Bỏ hai đầu, từ $13$ đến $19$ có $19-13+1=7$ số.
+- **Bước 3:** Đối chiếu với $9$. Số bạn ghi lớn hơn kết quả đúng $2$ đơn vị. Kết quả là $7$.
+
+**Tự làm lại**
+
+Đếm số nguyên $x$ sao cho $(x-2)(x-8)<0$.
+
+- Gạch hai mốc làm tích bằng không trên trục số.
+- Giữa hai mốc, thừa số nào dương và thừa số nào âm?
+
+Lời giải:
+
+**Bước 1:** Các mốc là $2$ và $8$. Ở ngoài hai mốc, cả hai nhân tử cùng âm hoặc cùng dương.
+
+**Bước 2:** Giữa hai mốc, nhân tử đầu dương, sau âm. Bỏ hai đầu, từ $3$ đến $7$ có $7-3+1=5$ số. Kết quả là $5$.
+
+**Luyện tập**
+
+Câu 1. [Rất dễ] Đếm số nguyên $x$ sao cho $(x-1)(x-3)<0$.
+Gợi ý 1: Gạch hai mốc làm tích bằng không trên trục số.
+Gợi ý 2: Giữa hai mốc, thừa số nào dương và thừa số nào âm?
+Đáp án: $1$
+Lời giải: Các mốc là $1$ và $3$. Ở ngoài hai mốc, cả hai nhân tử cùng âm hoặc cùng dương. Giữa hai mốc, nhân tử đầu dương, sau âm. Bỏ hai đầu, từ $2$ đến $2$ có $2-2+1=1$ số. Kết quả là $1$.
+Nếu sai: Đừng tính cả hai mốc khi bất đẳng thức là nghiêm ngặt. Xem lại Bài 1.8, mục Cần nhớ.
+
+Câu 2. [Rất dễ] Đếm số nguyên $x$ sao cho $(x-2)(x-4)<0$.
+Gợi ý 1: Gạch hai mốc làm tích bằng không trên trục số.
+Gợi ý 2: Giữa hai mốc, thừa số nào dương và thừa số nào âm?
+Đáp án: $1$
+Lời giải: Các mốc là $2$ và $4$. Ở ngoài hai mốc, cả hai nhân tử cùng âm hoặc cùng dương. Giữa hai mốc, nhân tử đầu dương, sau âm. Bỏ hai đầu, từ $3$ đến $3$ có $3-3+1=1$ số. Kết quả là $1$.
+Nếu sai: Đừng tính cả hai mốc khi bất đẳng thức là nghiêm ngặt. Xem lại Bài 1.8, mục Cần nhớ.
+
+Câu 3. [Rất dễ] Đếm số nguyên $x$ sao cho $(x-2)(x-6)<0$.
+Gợi ý 1: Gạch hai mốc làm tích bằng không trên trục số.
+Gợi ý 2: Giữa hai mốc, thừa số nào dương và thừa số nào âm?
+Đáp án: $3$
+Lời giải: Các mốc là $2$ và $6$. Ở ngoài hai mốc, cả hai nhân tử cùng âm hoặc cùng dương. Giữa hai mốc, nhân tử đầu dương, sau âm. Bỏ hai đầu, từ $3$ đến $5$ có $5-3+1=3$ số. Kết quả là $3$.
+Nếu sai: Đừng tính cả hai mốc khi bất đẳng thức là nghiêm ngặt. Xem lại Bài 1.8, mục Cần nhớ.
+
+Câu 4. [Rất dễ] Đếm số nguyên $x$ sao cho $(x-3)(x-6)<0$.
+Gợi ý 1: Gạch hai mốc làm tích bằng không trên trục số.
+Gợi ý 2: Giữa hai mốc, thừa số nào dương và thừa số nào âm?
+Đáp án: $2$
+Lời giải: Các mốc là $3$ và $6$. Ở ngoài hai mốc, cả hai nhân tử cùng âm hoặc cùng dương. Giữa hai mốc, nhân tử đầu dương, sau âm. Bỏ hai đầu, từ $4$ đến $5$ có $5-4+1=2$ số. Kết quả là $2$.
+Nếu sai: Đừng tính cả hai mốc khi bất đẳng thức là nghiêm ngặt. Xem lại Bài 1.8, mục Cần nhớ.
+
+Câu 5. [Dễ] Đếm số nguyên $x$ sao cho $(x-4)(x-8)<0$.
+Gợi ý 1: Gạch hai mốc làm tích bằng không trên trục số.
+Gợi ý 2: Giữa hai mốc, thừa số nào dương và thừa số nào âm?
+Đáp án: $3$
+Lời giải: Các mốc là $4$ và $8$. Ở ngoài hai mốc, cả hai nhân tử cùng âm hoặc cùng dương. Giữa hai mốc, nhân tử đầu dương, sau âm. Bỏ hai đầu, từ $5$ đến $7$ có $7-5+1=3$ số. Kết quả là $3$.
+Nếu sai: Đừng tính cả hai mốc khi bất đẳng thức là nghiêm ngặt. Xem lại Bài 1.8, mục Cần nhớ.
+
+Câu 6. [Dễ] Đếm số nguyên $x$ sao cho $(x-3)(x-11)<0$.
+Gợi ý 1: Gạch hai mốc làm tích bằng không trên trục số.
+Gợi ý 2: Giữa hai mốc, thừa số nào dương và thừa số nào âm?
+Đáp án: $7$
+Lời giải: Các mốc là $3$ và $11$. Ở ngoài hai mốc, cả hai nhân tử cùng âm hoặc cùng dương. Giữa hai mốc, nhân tử đầu dương, sau âm. Bỏ hai đầu, từ $4$ đến $10$ có $10-4+1=7$ số. Kết quả là $7$.
+Nếu sai: Đừng tính cả hai mốc khi bất đẳng thức là nghiêm ngặt. Xem lại Bài 1.8, mục Cần nhớ.
+
+Câu 7. [Dễ] Đếm số nguyên $x$ sao cho $(x-6)(x-12)<0$.
+Gợi ý 1: Gạch hai mốc làm tích bằng không trên trục số.
+Gợi ý 2: Giữa hai mốc, thừa số nào dương và thừa số nào âm?
+Đáp án: $5$
+Lời giải: Các mốc là $6$ và $12$. Ở ngoài hai mốc, cả hai nhân tử cùng âm hoặc cùng dương. Giữa hai mốc, nhân tử đầu dương, sau âm. Bỏ hai đầu, từ $7$ đến $11$ có $11-7+1=5$ số. Kết quả là $5$.
+Nếu sai: Đừng tính cả hai mốc khi bất đẳng thức là nghiêm ngặt. Xem lại Bài 1.8, mục Cần nhớ.
+
+Câu 8. [Dễ] Đếm số nguyên $x$ sao cho $(x-5)(x-14)<0$.
+Gợi ý 1: Gạch hai mốc làm tích bằng không trên trục số.
+Gợi ý 2: Giữa hai mốc, thừa số nào dương và thừa số nào âm?
+Đáp án: $8$
+Lời giải: Các mốc là $5$ và $14$. Ở ngoài hai mốc, cả hai nhân tử cùng âm hoặc cùng dương. Giữa hai mốc, nhân tử đầu dương, sau âm. Bỏ hai đầu, từ $6$ đến $13$ có $13-6+1=8$ số. Kết quả là $8$.
+Nếu sai: Đừng tính cả hai mốc khi bất đẳng thức là nghiêm ngặt. Xem lại Bài 1.8, mục Cần nhớ.
+
+Câu 9. [Vừa] Đếm số nguyên $x$ sao cho $(x-9)(x-21)<0$. Có bạn ghi $14$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+Gợi ý 1: Gạch hai mốc làm tích bằng không trên trục số.
+Gợi ý 2: Giữa hai mốc, thừa số nào dương và thừa số nào âm?
+Đáp án: $11$
+Lời giải: Các mốc là $9$ và $21$. Ở ngoài hai mốc, cả hai nhân tử cùng âm hoặc cùng dương. Giữa hai mốc, nhân tử đầu dương, sau âm. Bỏ hai đầu, từ $10$ đến $20$ có $20-10+1=11$ số. Đối chiếu với $14$. Số bạn ghi lớn hơn kết quả đúng $3$ đơn vị. Kết quả là $11$.
+Nếu sai: Đừng tính cả hai mốc khi bất đẳng thức là nghiêm ngặt. Xem lại Bài 1.8, mục Cần nhớ.
+
+Câu 10. [Vừa] Đếm số nguyên $x$ sao cho $(x-13)(x-23)<0$. Có bạn ghi $5$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+Gợi ý 1: Gạch hai mốc làm tích bằng không trên trục số.
+Gợi ý 2: Giữa hai mốc, thừa số nào dương và thừa số nào âm?
+Đáp án: $9$
+Lời giải: Các mốc là $13$ và $23$. Ở ngoài hai mốc, cả hai nhân tử cùng âm hoặc cùng dương. Giữa hai mốc, nhân tử đầu dương, sau âm. Bỏ hai đầu, từ $14$ đến $22$ có $22-14+1=9$ số. Đối chiếu với $5$. Số bạn ghi nhỏ hơn kết quả đúng $4$ đơn vị. Kết quả là $9$.
+Nếu sai: Đừng tính cả hai mốc khi bất đẳng thức là nghiêm ngặt. Xem lại Bài 1.8, mục Cần nhớ.
+
+**Từ khóa tìm video**
+
+- Xét dấu của tích hai nhân tử từ cơ bản
+- Bài tập xét dấu của tích hai nhân tử có lời giải
+
+### Bài 1.9. Đọc độ cao trên đồ thị đoạn thẳng
+
+**Cần nhớ**
+
+Điểm $(x;y)$ có hoành độ $x$ đọc ngang và tung độ $y$ đọc dọc. Đồ thị là hình gồm những điểm biểu diễn các cặp này.
+
+**Vì sao**
+
+Trên đoạn thẳng không thẳng đứng, đi những bước ngang bằng nhau thì độ thay đổi theo chiều dọc cũng bằng nhau.
+
+**Ví dụ mẫu**
+
+**Ví dụ 1.** Đồ thị là đoạn nối $(0;1)$ với $(2;5)$. Đọc tung độ tại $x=1$.
+
+- **Bước 1:** Từ đầu đến cuối, độ cao tăng $5-1=4$.
+- **Bước 2:** Đi nửa đoạn, độ cao tăng $4:2=2$. Cộng vào độ cao đầu được $1+2=3$. Kết quả là $3$.
+
+**Ví dụ 2.** Đồ thị là đoạn nối $(0;3)$ với $(2;11)$. Đọc tung độ tại $x=1$.
+
+- **Bước 1:** Từ đầu đến cuối, độ cao tăng $11-3=8$.
+- **Bước 2:** Đi nửa đoạn, độ cao tăng $8:2=4$. Cộng vào độ cao đầu được $3+4=7$. Kết quả là $7$.
+
+**Ví dụ 3.** Đồ thị là đoạn nối $(0;12)$ với $(2;26)$. Đọc tung độ tại $x=1$. Có bạn ghi $21$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+
+- **Bước 1:** Từ đầu đến cuối, độ cao tăng $26-12=14$.
+- **Bước 2:** Đi nửa đoạn, độ cao tăng $14:2=7$. Cộng vào độ cao đầu được $12+7=19$.
+- **Bước 3:** Đối chiếu với $21$. Số bạn ghi lớn hơn kết quả đúng $2$ đơn vị. Kết quả là $19$.
+
+**Tự làm lại**
+
+Đồ thị là đoạn nối $(0;2)$ với $(2;12)$. Đọc tung độ tại $x=1$.
+
+- Đánh dấu $1$ nằm giữa $0$ và $2$.
+- Lấy nửa phần tăng của tung độ, cộng vào độ cao ban đầu.
+
+Lời giải:
+
+**Bước 1:** Từ đầu đến cuối, độ cao tăng $12-2=10$.
+
+**Bước 2:** Đi nửa đoạn, độ cao tăng $10:2=5$. Cộng vào độ cao đầu được $2+5=7$. Kết quả là $7$.
+
+**Luyện tập**
+
+Câu 1. [Rất dễ] Đồ thị là đoạn nối $(0;1)$ với $(2;3)$. Đọc tung độ tại $x=1$.
+Gợi ý 1: Đánh dấu $1$ nằm giữa $0$ và $2$.
+Gợi ý 2: Lấy nửa phần tăng của tung độ, cộng vào độ cao ban đầu.
+Đáp án: $2$
+Lời giải: Từ đầu đến cuối, độ cao tăng $3-1=2$. Đi nửa đoạn, độ cao tăng $2:2=1$. Cộng vào độ cao đầu được $1+1=2$. Kết quả là $2$.
+Nếu sai: Tung độ là độ cao, không phải độ tăng. Xem lại Bài 1.9, mục Cần nhớ.
+
+Câu 2. [Rất dễ] Đồ thị là đoạn nối $(0;2)$ với $(2;4)$. Đọc tung độ tại $x=1$.
+Gợi ý 1: Đánh dấu $1$ nằm giữa $0$ và $2$.
+Gợi ý 2: Lấy nửa phần tăng của tung độ, cộng vào độ cao ban đầu.
+Đáp án: $3$
+Lời giải: Từ đầu đến cuối, độ cao tăng $4-2=2$. Đi nửa đoạn, độ cao tăng $2:2=1$. Cộng vào độ cao đầu được $2+1=3$. Kết quả là $3$.
+Nếu sai: Tung độ là độ cao, không phải độ tăng. Xem lại Bài 1.9, mục Cần nhớ.
+
+Câu 3. [Rất dễ] Đồ thị là đoạn nối $(0;2)$ với $(2;8)$. Đọc tung độ tại $x=1$.
+Gợi ý 1: Đánh dấu $1$ nằm giữa $0$ và $2$.
+Gợi ý 2: Lấy nửa phần tăng của tung độ, cộng vào độ cao ban đầu.
+Đáp án: $5$
+Lời giải: Từ đầu đến cuối, độ cao tăng $8-2=6$. Đi nửa đoạn, độ cao tăng $6:2=3$. Cộng vào độ cao đầu được $2+3=5$. Kết quả là $5$.
+Nếu sai: Tung độ là độ cao, không phải độ tăng. Xem lại Bài 1.9, mục Cần nhớ.
+
+Câu 4. [Rất dễ] Đồ thị là đoạn nối $(0;3)$ với $(2;7)$. Đọc tung độ tại $x=1$.
+Gợi ý 1: Đánh dấu $1$ nằm giữa $0$ và $2$.
+Gợi ý 2: Lấy nửa phần tăng của tung độ, cộng vào độ cao ban đầu.
+Đáp án: $5$
+Lời giải: Từ đầu đến cuối, độ cao tăng $7-3=4$. Đi nửa đoạn, độ cao tăng $4:2=2$. Cộng vào độ cao đầu được $3+2=5$. Kết quả là $5$.
+Nếu sai: Tung độ là độ cao, không phải độ tăng. Xem lại Bài 1.9, mục Cần nhớ.
+
+Câu 5. [Dễ] Đồ thị là đoạn nối $(0;4)$ với $(2;10)$. Đọc tung độ tại $x=1$.
+Gợi ý 1: Đánh dấu $1$ nằm giữa $0$ và $2$.
+Gợi ý 2: Lấy nửa phần tăng của tung độ, cộng vào độ cao ban đầu.
+Đáp án: $7$
+Lời giải: Từ đầu đến cuối, độ cao tăng $10-4=6$. Đi nửa đoạn, độ cao tăng $6:2=3$. Cộng vào độ cao đầu được $4+3=7$. Kết quả là $7$.
+Nếu sai: Tung độ là độ cao, không phải độ tăng. Xem lại Bài 1.9, mục Cần nhớ.
+
+Câu 6. [Dễ] Đồ thị là đoạn nối $(0;3)$ với $(2;17)$. Đọc tung độ tại $x=1$.
+Gợi ý 1: Đánh dấu $1$ nằm giữa $0$ và $2$.
+Gợi ý 2: Lấy nửa phần tăng của tung độ, cộng vào độ cao ban đầu.
+Đáp án: $10$
+Lời giải: Từ đầu đến cuối, độ cao tăng $17-3=14$. Đi nửa đoạn, độ cao tăng $14:2=7$. Cộng vào độ cao đầu được $3+7=10$. Kết quả là $10$.
+Nếu sai: Tung độ là độ cao, không phải độ tăng. Xem lại Bài 1.9, mục Cần nhớ.
+
+Câu 7. [Dễ] Đồ thị là đoạn nối $(0;6)$ với $(2;16)$. Đọc tung độ tại $x=1$.
+Gợi ý 1: Đánh dấu $1$ nằm giữa $0$ và $2$.
+Gợi ý 2: Lấy nửa phần tăng của tung độ, cộng vào độ cao ban đầu.
+Đáp án: $11$
+Lời giải: Từ đầu đến cuối, độ cao tăng $16-6=10$. Đi nửa đoạn, độ cao tăng $10:2=5$. Cộng vào độ cao đầu được $6+5=11$. Kết quả là $11$.
+Nếu sai: Tung độ là độ cao, không phải độ tăng. Xem lại Bài 1.9, mục Cần nhớ.
+
+Câu 8. [Dễ] Đồ thị là đoạn nối $(0;5)$ với $(2;21)$. Đọc tung độ tại $x=1$.
+Gợi ý 1: Đánh dấu $1$ nằm giữa $0$ và $2$.
+Gợi ý 2: Lấy nửa phần tăng của tung độ, cộng vào độ cao ban đầu.
+Đáp án: $13$
+Lời giải: Từ đầu đến cuối, độ cao tăng $21-5=16$. Đi nửa đoạn, độ cao tăng $16:2=8$. Cộng vào độ cao đầu được $5+8=13$. Kết quả là $13$.
+Nếu sai: Tung độ là độ cao, không phải độ tăng. Xem lại Bài 1.9, mục Cần nhớ.
+
+Câu 9. [Vừa] Đồ thị là đoạn nối $(0;9)$ với $(2;31)$. Đọc tung độ tại $x=1$. Có bạn ghi $23$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+Gợi ý 1: Đánh dấu $1$ nằm giữa $0$ và $2$.
+Gợi ý 2: Lấy nửa phần tăng của tung độ, cộng vào độ cao ban đầu.
+Đáp án: $20$
+Lời giải: Từ đầu đến cuối, độ cao tăng $31-9=22$. Đi nửa đoạn, độ cao tăng $22:2=11$. Cộng vào độ cao đầu được $9+11=20$. Đối chiếu với $23$. Số bạn ghi lớn hơn kết quả đúng $3$ đơn vị. Kết quả là $20$.
+Nếu sai: Tung độ là độ cao, không phải độ tăng. Xem lại Bài 1.9, mục Cần nhớ.
+
+Câu 10. [Vừa] Đồ thị là đoạn nối $(0;13)$ với $(2;31)$. Đọc tung độ tại $x=1$. Có bạn ghi $18$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+Gợi ý 1: Đánh dấu $1$ nằm giữa $0$ và $2$.
+Gợi ý 2: Lấy nửa phần tăng của tung độ, cộng vào độ cao ban đầu.
+Đáp án: $22$
+Lời giải: Từ đầu đến cuối, độ cao tăng $31-13=18$. Đi nửa đoạn, độ cao tăng $18:2=9$. Cộng vào độ cao đầu được $13+9=22$. Đối chiếu với $18$. Số bạn ghi nhỏ hơn kết quả đúng $4$ đơn vị. Kết quả là $22$.
+Nếu sai: Tung độ là độ cao, không phải độ tăng. Xem lại Bài 1.9, mục Cần nhớ.
+
+**Từ khóa tìm video**
+
+- Đọc độ cao trên đồ thị đoạn thẳng từ cơ bản
+- Bài tập đọc độ cao trên đồ thị đoạn thẳng có lời giải
+
+### Bài 1.10. Giới hạn khi mẫu tiến tới không
+
+**Cần nhớ**
+
+$\lim_{x\to a}$ đọc là giới hạn khi $x$ tiến tới $a$. Chỉ xét giá trị gần $a$, có thể bỏ chính điểm đó.
+
+**Vì sao**
+
+Nếu hai biểu thức bằng nhau quanh một điểm, trừ chính điểm ấy, chúng có cùng giới hạn ở đó.
+
+**Ví dụ mẫu**
+
+**Ví dụ 1.** Tính $\lim_{x\to 1}\frac{(x-1)(x+2)}{x-1}$.
+
+- **Bước 1:** Với $x\ne 1$, chia tử và mẫu cho $x-1$ còn $x+2$.
+- **Bước 2:** Khi $x$ tiến tới $1$, tổng tiến tới $1+2=3$. Kết quả là $3$.
+
+**Ví dụ 2.** Tính $\lim_{x\to 3}\frac{(x-3)(x+4)}{x-3}$.
+
+- **Bước 1:** Với $x\ne 3$, chia tử và mẫu cho $x-3$ còn $x+4$.
+- **Bước 2:** Khi $x$ tiến tới $3$, tổng tiến tới $3+4=7$. Kết quả là $7$.
+
+**Ví dụ 3.** Tính $\lim_{x\to 12}\frac{(x-12)(x+7)}{x-12}$. Có bạn ghi $21$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+
+- **Bước 1:** Với $x\ne 12$, chia tử và mẫu cho $x-12$ còn $x+7$.
+- **Bước 2:** Khi $x$ tiến tới $12$, tổng tiến tới $12+7=19$.
+- **Bước 3:** Đối chiếu với $21$. Số bạn ghi lớn hơn kết quả đúng $2$ đơn vị. Kết quả là $19$.
+
+**Tự làm lại**
+
+Tính $\lim_{x\to 2}\frac{(x-2)(x+5)}{x-2}$.
+
+- Giữ $x$ khác $2$ khi rút gọn.
+- Sau khi bỏ nhân tử chung, xem tổng tiến tới số nào.
+
+Lời giải:
+
+**Bước 1:** Với $x\ne 2$, chia tử và mẫu cho $x-2$ còn $x+5$.
+
+**Bước 2:** Khi $x$ tiến tới $2$, tổng tiến tới $2+5=7$. Kết quả là $7$.
+
+**Luyện tập**
+
+Câu 1. [Rất dễ] Tính $\lim_{x\to 1}\frac{(x-1)(x+1)}{x-1}$.
+Gợi ý 1: Giữ $x$ khác $1$ khi rút gọn.
+Gợi ý 2: Sau khi bỏ nhân tử chung, xem tổng tiến tới số nào.
+Đáp án: $2$
+Lời giải: Với $x\ne 1$, chia tử và mẫu cho $x-1$ còn $x+1$. Khi $x$ tiến tới $1$, tổng tiến tới $1+1=2$. Kết quả là $2$.
+Nếu sai: Không thay số khi mẫu vẫn bằng không. Xem lại Bài 1.10, mục Cần nhớ.
+
+Câu 2. [Rất dễ] Tính $\lim_{x\to 2}\frac{(x-2)(x+1)}{x-2}$.
+Gợi ý 1: Giữ $x$ khác $2$ khi rút gọn.
+Gợi ý 2: Sau khi bỏ nhân tử chung, xem tổng tiến tới số nào.
+Đáp án: $3$
+Lời giải: Với $x\ne 2$, chia tử và mẫu cho $x-2$ còn $x+1$. Khi $x$ tiến tới $2$, tổng tiến tới $2+1=3$. Kết quả là $3$.
+Nếu sai: Không thay số khi mẫu vẫn bằng không. Xem lại Bài 1.10, mục Cần nhớ.
+
+Câu 3. [Rất dễ] Tính $\lim_{x\to 2}\frac{(x-2)(x+3)}{x-2}$.
+Gợi ý 1: Giữ $x$ khác $2$ khi rút gọn.
+Gợi ý 2: Sau khi bỏ nhân tử chung, xem tổng tiến tới số nào.
+Đáp án: $5$
+Lời giải: Với $x\ne 2$, chia tử và mẫu cho $x-2$ còn $x+3$. Khi $x$ tiến tới $2$, tổng tiến tới $2+3=5$. Kết quả là $5$.
+Nếu sai: Không thay số khi mẫu vẫn bằng không. Xem lại Bài 1.10, mục Cần nhớ.
+
+Câu 4. [Rất dễ] Tính $\lim_{x\to 3}\frac{(x-3)(x+2)}{x-3}$.
+Gợi ý 1: Giữ $x$ khác $3$ khi rút gọn.
+Gợi ý 2: Sau khi bỏ nhân tử chung, xem tổng tiến tới số nào.
+Đáp án: $5$
+Lời giải: Với $x\ne 3$, chia tử và mẫu cho $x-3$ còn $x+2$. Khi $x$ tiến tới $3$, tổng tiến tới $3+2=5$. Kết quả là $5$.
+Nếu sai: Không thay số khi mẫu vẫn bằng không. Xem lại Bài 1.10, mục Cần nhớ.
+
+Câu 5. [Dễ] Tính $\lim_{x\to 4}\frac{(x-4)(x+3)}{x-4}$.
+Gợi ý 1: Giữ $x$ khác $4$ khi rút gọn.
+Gợi ý 2: Sau khi bỏ nhân tử chung, xem tổng tiến tới số nào.
+Đáp án: $7$
+Lời giải: Với $x\ne 4$, chia tử và mẫu cho $x-4$ còn $x+3$. Khi $x$ tiến tới $4$, tổng tiến tới $4+3=7$. Kết quả là $7$.
+Nếu sai: Không thay số khi mẫu vẫn bằng không. Xem lại Bài 1.10, mục Cần nhớ.
+
+Câu 6. [Dễ] Tính $\lim_{x\to 3}\frac{(x-3)(x+7)}{x-3}$.
+Gợi ý 1: Giữ $x$ khác $3$ khi rút gọn.
+Gợi ý 2: Sau khi bỏ nhân tử chung, xem tổng tiến tới số nào.
+Đáp án: $10$
+Lời giải: Với $x\ne 3$, chia tử và mẫu cho $x-3$ còn $x+7$. Khi $x$ tiến tới $3$, tổng tiến tới $3+7=10$. Kết quả là $10$.
+Nếu sai: Không thay số khi mẫu vẫn bằng không. Xem lại Bài 1.10, mục Cần nhớ.
+
+Câu 7. [Dễ] Tính $\lim_{x\to 6}\frac{(x-6)(x+5)}{x-6}$.
+Gợi ý 1: Giữ $x$ khác $6$ khi rút gọn.
+Gợi ý 2: Sau khi bỏ nhân tử chung, xem tổng tiến tới số nào.
+Đáp án: $11$
+Lời giải: Với $x\ne 6$, chia tử và mẫu cho $x-6$ còn $x+5$. Khi $x$ tiến tới $6$, tổng tiến tới $6+5=11$. Kết quả là $11$.
+Nếu sai: Không thay số khi mẫu vẫn bằng không. Xem lại Bài 1.10, mục Cần nhớ.
+
+Câu 8. [Dễ] Tính $\lim_{x\to 5}\frac{(x-5)(x+8)}{x-5}$.
+Gợi ý 1: Giữ $x$ khác $5$ khi rút gọn.
+Gợi ý 2: Sau khi bỏ nhân tử chung, xem tổng tiến tới số nào.
+Đáp án: $13$
+Lời giải: Với $x\ne 5$, chia tử và mẫu cho $x-5$ còn $x+8$. Khi $x$ tiến tới $5$, tổng tiến tới $5+8=13$. Kết quả là $13$.
+Nếu sai: Không thay số khi mẫu vẫn bằng không. Xem lại Bài 1.10, mục Cần nhớ.
+
+Câu 9. [Vừa] Tính $\lim_{x\to 9}\frac{(x-9)(x+11)}{x-9}$. Có bạn ghi $23$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+Gợi ý 1: Giữ $x$ khác $9$ khi rút gọn.
+Gợi ý 2: Sau khi bỏ nhân tử chung, xem tổng tiến tới số nào.
+Đáp án: $20$
+Lời giải: Với $x\ne 9$, chia tử và mẫu cho $x-9$ còn $x+11$. Khi $x$ tiến tới $9$, tổng tiến tới $9+11=20$. Đối chiếu với $23$. Số bạn ghi lớn hơn kết quả đúng $3$ đơn vị. Kết quả là $20$.
+Nếu sai: Không thay số khi mẫu vẫn bằng không. Xem lại Bài 1.10, mục Cần nhớ.
+
+Câu 10. [Vừa] Tính $\lim_{x\to 13}\frac{(x-13)(x+9)}{x-13}$. Có bạn ghi $18$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+Gợi ý 1: Giữ $x$ khác $13$ khi rút gọn.
+Gợi ý 2: Sau khi bỏ nhân tử chung, xem tổng tiến tới số nào.
+Đáp án: $22$
+Lời giải: Với $x\ne 13$, chia tử và mẫu cho $x-13$ còn $x+9$. Khi $x$ tiến tới $13$, tổng tiến tới $13+9=22$. Đối chiếu với $18$. Số bạn ghi nhỏ hơn kết quả đúng $4$ đơn vị. Kết quả là $22$.
+Nếu sai: Không thay số khi mẫu vẫn bằng không. Xem lại Bài 1.10, mục Cần nhớ.
+
+**Từ khóa tìm video**
+
+- Giới hạn khi mẫu tiến tới không từ cơ bản
+- Bài tập giới hạn khi mẫu tiến tới không có lời giải
+
+### Bài 1.11. Đạo hàm từ độ thay đổi
+
+**Cần nhớ**
+
+$f(x)$ là giá trị hàm số tại $x$. $h$ là bước dịch khác không. Đạo hàm $f'(x)$ là giới hạn của $\frac{f(x+h)-f(x)}{h}$ khi $h$ tiến về không.
+
+**Vì sao**
+
+Thương này đo mức tăng trên một đơn vị ngang. Thu nhỏ bước dịch cho ta độ dốc ngay tại điểm đang xét.
+
+**Ví dụ mẫu**
+
+**Ví dụ 1.** Cho $f(x)=x^2+2x$. Tính $f'(1)$.
+
+- **Bước 1:** Hiệu $f(x+h)-f(x)=2xh+h^2+2h$. Chia cho $h$ được $2x+h+2$.
+- **Bước 2:** Cho $h$ tiến về không còn $2x+2$. Thay $x=1$ được $2\times 1+2=4$. Kết quả là $4$.
+
+**Ví dụ 2.** Cho $f(x)=x^2+4x$. Tính $f'(3)$.
+
+- **Bước 1:** Hiệu $f(x+h)-f(x)=2xh+h^2+4h$. Chia cho $h$ được $2x+h+4$.
+- **Bước 2:** Cho $h$ tiến về không còn $2x+4$. Thay $x=3$ được $2\times 3+4=10$. Kết quả là $10$.
+
+**Ví dụ 3.** Cho $f(x)=x^2+7x$. Tính $f'(12)$. Có bạn ghi $33$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+
+- **Bước 1:** Hiệu $f(x+h)-f(x)=2xh+h^2+7h$. Chia cho $h$ được $2x+h+7$.
+- **Bước 2:** Cho $h$ tiến về không còn $2x+7$. Thay $x=12$ được $2\times 12+7=31$.
+- **Bước 3:** Đối chiếu với $33$. Số bạn ghi lớn hơn kết quả đúng $2$ đơn vị. Kết quả là $31$.
+
+**Tự làm lại**
+
+Cho $f(x)=x^2+5x$. Tính $f'(2)$.
+
+- Khai triển $(x+h)^2$ rồi trừ $x^2$.
+- Rút $h$ ở tử trước khi cho $h$ tiến về không.
+
+Lời giải:
+
+**Bước 1:** Hiệu $f(x+h)-f(x)=2xh+h^2+5h$. Chia cho $h$ được $2x+h+5$.
+
+**Bước 2:** Cho $h$ tiến về không còn $2x+5$. Thay $x=2$ được $2\times 2+5=9$. Kết quả là $9$.
+
+**Luyện tập**
+
+Câu 1. [Rất dễ] Cho $f(x)=x^2+1x$. Tính $f'(1)$.
+Gợi ý 1: Khai triển $(x+h)^2$ rồi trừ $x^2$.
+Gợi ý 2: Rút $h$ ở tử trước khi cho $h$ tiến về không.
+Đáp án: $3$
+Lời giải: Hiệu $f(x+h)-f(x)=2xh+h^2+1h$. Chia cho $h$ được $2x+h+1$. Cho $h$ tiến về không còn $2x+1$. Thay $x=1$ được $2\times 1+1=3$. Kết quả là $3$.
+Nếu sai: Trừ cả giá trị cũ, kể cả phần bậc nhất. Xem lại Bài 1.11, mục Cần nhớ.
+
+Câu 2. [Rất dễ] Cho $f(x)=x^2+1x$. Tính $f'(2)$.
+Gợi ý 1: Khai triển $(x+h)^2$ rồi trừ $x^2$.
+Gợi ý 2: Rút $h$ ở tử trước khi cho $h$ tiến về không.
+Đáp án: $5$
+Lời giải: Hiệu $f(x+h)-f(x)=2xh+h^2+1h$. Chia cho $h$ được $2x+h+1$. Cho $h$ tiến về không còn $2x+1$. Thay $x=2$ được $2\times 2+1=5$. Kết quả là $5$.
+Nếu sai: Trừ cả giá trị cũ, kể cả phần bậc nhất. Xem lại Bài 1.11, mục Cần nhớ.
+
+Câu 3. [Rất dễ] Cho $f(x)=x^2+3x$. Tính $f'(2)$.
+Gợi ý 1: Khai triển $(x+h)^2$ rồi trừ $x^2$.
+Gợi ý 2: Rút $h$ ở tử trước khi cho $h$ tiến về không.
+Đáp án: $7$
+Lời giải: Hiệu $f(x+h)-f(x)=2xh+h^2+3h$. Chia cho $h$ được $2x+h+3$. Cho $h$ tiến về không còn $2x+3$. Thay $x=2$ được $2\times 2+3=7$. Kết quả là $7$.
+Nếu sai: Trừ cả giá trị cũ, kể cả phần bậc nhất. Xem lại Bài 1.11, mục Cần nhớ.
+
+Câu 4. [Rất dễ] Cho $f(x)=x^2+2x$. Tính $f'(3)$.
+Gợi ý 1: Khai triển $(x+h)^2$ rồi trừ $x^2$.
+Gợi ý 2: Rút $h$ ở tử trước khi cho $h$ tiến về không.
+Đáp án: $8$
+Lời giải: Hiệu $f(x+h)-f(x)=2xh+h^2+2h$. Chia cho $h$ được $2x+h+2$. Cho $h$ tiến về không còn $2x+2$. Thay $x=3$ được $2\times 3+2=8$. Kết quả là $8$.
+Nếu sai: Trừ cả giá trị cũ, kể cả phần bậc nhất. Xem lại Bài 1.11, mục Cần nhớ.
+
+Câu 5. [Dễ] Cho $f(x)=x^2+3x$. Tính $f'(4)$.
+Gợi ý 1: Khai triển $(x+h)^2$ rồi trừ $x^2$.
+Gợi ý 2: Rút $h$ ở tử trước khi cho $h$ tiến về không.
+Đáp án: $11$
+Lời giải: Hiệu $f(x+h)-f(x)=2xh+h^2+3h$. Chia cho $h$ được $2x+h+3$. Cho $h$ tiến về không còn $2x+3$. Thay $x=4$ được $2\times 4+3=11$. Kết quả là $11$.
+Nếu sai: Trừ cả giá trị cũ, kể cả phần bậc nhất. Xem lại Bài 1.11, mục Cần nhớ.
+
+Câu 6. [Dễ] Cho $f(x)=x^2+7x$. Tính $f'(3)$.
+Gợi ý 1: Khai triển $(x+h)^2$ rồi trừ $x^2$.
+Gợi ý 2: Rút $h$ ở tử trước khi cho $h$ tiến về không.
+Đáp án: $13$
+Lời giải: Hiệu $f(x+h)-f(x)=2xh+h^2+7h$. Chia cho $h$ được $2x+h+7$. Cho $h$ tiến về không còn $2x+7$. Thay $x=3$ được $2\times 3+7=13$. Kết quả là $13$.
+Nếu sai: Trừ cả giá trị cũ, kể cả phần bậc nhất. Xem lại Bài 1.11, mục Cần nhớ.
+
+Câu 7. [Dễ] Cho $f(x)=x^2+5x$. Tính $f'(6)$.
+Gợi ý 1: Khai triển $(x+h)^2$ rồi trừ $x^2$.
+Gợi ý 2: Rút $h$ ở tử trước khi cho $h$ tiến về không.
+Đáp án: $17$
+Lời giải: Hiệu $f(x+h)-f(x)=2xh+h^2+5h$. Chia cho $h$ được $2x+h+5$. Cho $h$ tiến về không còn $2x+5$. Thay $x=6$ được $2\times 6+5=17$. Kết quả là $17$.
+Nếu sai: Trừ cả giá trị cũ, kể cả phần bậc nhất. Xem lại Bài 1.11, mục Cần nhớ.
+
+Câu 8. [Dễ] Cho $f(x)=x^2+8x$. Tính $f'(5)$.
+Gợi ý 1: Khai triển $(x+h)^2$ rồi trừ $x^2$.
+Gợi ý 2: Rút $h$ ở tử trước khi cho $h$ tiến về không.
+Đáp án: $18$
+Lời giải: Hiệu $f(x+h)-f(x)=2xh+h^2+8h$. Chia cho $h$ được $2x+h+8$. Cho $h$ tiến về không còn $2x+8$. Thay $x=5$ được $2\times 5+8=18$. Kết quả là $18$.
+Nếu sai: Trừ cả giá trị cũ, kể cả phần bậc nhất. Xem lại Bài 1.11, mục Cần nhớ.
+
+Câu 9. [Vừa] Cho $f(x)=x^2+11x$. Tính $f'(9)$. Có bạn ghi $32$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+Gợi ý 1: Khai triển $(x+h)^2$ rồi trừ $x^2$.
+Gợi ý 2: Rút $h$ ở tử trước khi cho $h$ tiến về không.
+Đáp án: $29$
+Lời giải: Hiệu $f(x+h)-f(x)=2xh+h^2+11h$. Chia cho $h$ được $2x+h+11$. Cho $h$ tiến về không còn $2x+11$. Thay $x=9$ được $2\times 9+11=29$. Đối chiếu với $32$. Số bạn ghi lớn hơn kết quả đúng $3$ đơn vị. Kết quả là $29$.
+Nếu sai: Trừ cả giá trị cũ, kể cả phần bậc nhất. Xem lại Bài 1.11, mục Cần nhớ.
+
+Câu 10. [Vừa] Cho $f(x)=x^2+9x$. Tính $f'(13)$. Có bạn ghi $31$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+Gợi ý 1: Khai triển $(x+h)^2$ rồi trừ $x^2$.
+Gợi ý 2: Rút $h$ ở tử trước khi cho $h$ tiến về không.
+Đáp án: $35$
+Lời giải: Hiệu $f(x+h)-f(x)=2xh+h^2+9h$. Chia cho $h$ được $2x+h+9$. Cho $h$ tiến về không còn $2x+9$. Thay $x=13$ được $2\times 13+9=35$. Đối chiếu với $31$. Số bạn ghi nhỏ hơn kết quả đúng $4$ đơn vị. Kết quả là $35$.
+Nếu sai: Trừ cả giá trị cũ, kể cả phần bậc nhất. Xem lại Bài 1.11, mục Cần nhớ.
+
+**Từ khóa tìm video**
+
+- Đạo hàm từ độ thay đổi từ cơ bản
+- Bài tập đạo hàm từ độ thay đổi có lời giải
+
+### Bài 1.12. Đạo hàm của một tích
+
+**Cần nhớ**
+
+Với hai hàm có đạo hàm $u,v$, dấu phẩy trên chỉ đạo hàm. Quy tắc tích là $(uv)'=u'v+uv'$. Đạo hàm của $x$ là một, của hằng số là không.
+
+**Vì sao**
+
+Khi cả hai thừa số đổi, tách phần thay đổi do từng thừa số bằng cách cộng rồi trừ tích của giá trị mới thứ nhất và giá trị cũ thứ hai. Chia cho bước dịch rồi lấy giới hạn được hai hạng trên.
+
+**Ví dụ mẫu**
+
+**Ví dụ 1.** Tính đạo hàm của $f(x)=(x+1)(x+2)$ tại $x=2$.
+
+- **Bước 1:** Cả hai ngoặc có đạo hàm bằng $1$. Theo quy tắc tích, $f'(x)=(x+2)+(x+1)$.
+- **Bước 2:** Tại $x=2$ ta được $(2+2)+(2+1)=4+3=7$. Kết quả là $7$.
+
+**Ví dụ 2.** Tính đạo hàm của $f(x)=(x+3)(x+4)$ tại $x=2$.
+
+- **Bước 1:** Cả hai ngoặc có đạo hàm bằng $1$. Theo quy tắc tích, $f'(x)=(x+4)+(x+3)$.
+- **Bước 2:** Tại $x=2$ ta được $(2+4)+(2+3)=6+5=11$. Kết quả là $11$.
+
+**Ví dụ 3.** Tính đạo hàm của $f(x)=(x+12)(x+7)$ tại $x=2$. Có bạn ghi $25$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+
+- **Bước 1:** Cả hai ngoặc có đạo hàm bằng $1$. Theo quy tắc tích, $f'(x)=(x+7)+(x+12)$.
+- **Bước 2:** Tại $x=2$ ta được $(2+7)+(2+12)=9+14=23$.
+- **Bước 3:** Đối chiếu với $25$. Số bạn ghi lớn hơn kết quả đúng $2$ đơn vị. Kết quả là $23$.
+
+**Tự làm lại**
+
+Tính đạo hàm của $f(x)=(x+2)(x+5)$ tại $x=2$.
+
+- Đạo hàm của mỗi ngoặc bằng bao nhiêu?
+- Giữ nguyên một ngoặc khi lấy đạo hàm ngoặc kia rồi cộng lại.
+
+Lời giải:
+
+**Bước 1:** Cả hai ngoặc có đạo hàm bằng $1$. Theo quy tắc tích, $f'(x)=(x+5)+(x+2)$.
+
+**Bước 2:** Tại $x=2$ ta được $(2+5)+(2+2)=7+4=11$. Kết quả là $11$.
+
+**Luyện tập**
+
+Câu 1. [Rất dễ] Tính đạo hàm của $f(x)=(x+1)(x+1)$ tại $x=2$.
+Gợi ý 1: Đạo hàm của mỗi ngoặc bằng bao nhiêu?
+Gợi ý 2: Giữ nguyên một ngoặc khi lấy đạo hàm ngoặc kia rồi cộng lại.
+Đáp án: $6$
+Lời giải: Cả hai ngoặc có đạo hàm bằng $1$. Theo quy tắc tích, $f'(x)=(x+1)+(x+1)$. Tại $x=2$ ta được $(2+1)+(2+1)=3+3=6$. Kết quả là $6$.
+Nếu sai: Không nhân hai đạo hàm với nhau. Xem lại Bài 1.12, mục Cần nhớ.
+
+Câu 2. [Rất dễ] Tính đạo hàm của $f(x)=(x+2)(x+1)$ tại $x=2$.
+Gợi ý 1: Đạo hàm của mỗi ngoặc bằng bao nhiêu?
+Gợi ý 2: Giữ nguyên một ngoặc khi lấy đạo hàm ngoặc kia rồi cộng lại.
+Đáp án: $7$
+Lời giải: Cả hai ngoặc có đạo hàm bằng $1$. Theo quy tắc tích, $f'(x)=(x+1)+(x+2)$. Tại $x=2$ ta được $(2+1)+(2+2)=3+4=7$. Kết quả là $7$.
+Nếu sai: Không nhân hai đạo hàm với nhau. Xem lại Bài 1.12, mục Cần nhớ.
+
+Câu 3. [Rất dễ] Tính đạo hàm của $f(x)=(x+2)(x+3)$ tại $x=2$.
+Gợi ý 1: Đạo hàm của mỗi ngoặc bằng bao nhiêu?
+Gợi ý 2: Giữ nguyên một ngoặc khi lấy đạo hàm ngoặc kia rồi cộng lại.
+Đáp án: $9$
+Lời giải: Cả hai ngoặc có đạo hàm bằng $1$. Theo quy tắc tích, $f'(x)=(x+3)+(x+2)$. Tại $x=2$ ta được $(2+3)+(2+2)=5+4=9$. Kết quả là $9$.
+Nếu sai: Không nhân hai đạo hàm với nhau. Xem lại Bài 1.12, mục Cần nhớ.
+
+Câu 4. [Rất dễ] Tính đạo hàm của $f(x)=(x+3)(x+2)$ tại $x=2$.
+Gợi ý 1: Đạo hàm của mỗi ngoặc bằng bao nhiêu?
+Gợi ý 2: Giữ nguyên một ngoặc khi lấy đạo hàm ngoặc kia rồi cộng lại.
+Đáp án: $9$
+Lời giải: Cả hai ngoặc có đạo hàm bằng $1$. Theo quy tắc tích, $f'(x)=(x+2)+(x+3)$. Tại $x=2$ ta được $(2+2)+(2+3)=4+5=9$. Kết quả là $9$.
+Nếu sai: Không nhân hai đạo hàm với nhau. Xem lại Bài 1.12, mục Cần nhớ.
+
+Câu 5. [Dễ] Tính đạo hàm của $f(x)=(x+4)(x+3)$ tại $x=2$.
+Gợi ý 1: Đạo hàm của mỗi ngoặc bằng bao nhiêu?
+Gợi ý 2: Giữ nguyên một ngoặc khi lấy đạo hàm ngoặc kia rồi cộng lại.
+Đáp án: $11$
+Lời giải: Cả hai ngoặc có đạo hàm bằng $1$. Theo quy tắc tích, $f'(x)=(x+3)+(x+4)$. Tại $x=2$ ta được $(2+3)+(2+4)=5+6=11$. Kết quả là $11$.
+Nếu sai: Không nhân hai đạo hàm với nhau. Xem lại Bài 1.12, mục Cần nhớ.
+
+Câu 6. [Dễ] Tính đạo hàm của $f(x)=(x+3)(x+7)$ tại $x=2$.
+Gợi ý 1: Đạo hàm của mỗi ngoặc bằng bao nhiêu?
+Gợi ý 2: Giữ nguyên một ngoặc khi lấy đạo hàm ngoặc kia rồi cộng lại.
+Đáp án: $14$
+Lời giải: Cả hai ngoặc có đạo hàm bằng $1$. Theo quy tắc tích, $f'(x)=(x+7)+(x+3)$. Tại $x=2$ ta được $(2+7)+(2+3)=9+5=14$. Kết quả là $14$.
+Nếu sai: Không nhân hai đạo hàm với nhau. Xem lại Bài 1.12, mục Cần nhớ.
+
+Câu 7. [Dễ] Tính đạo hàm của $f(x)=(x+6)(x+5)$ tại $x=2$.
+Gợi ý 1: Đạo hàm của mỗi ngoặc bằng bao nhiêu?
+Gợi ý 2: Giữ nguyên một ngoặc khi lấy đạo hàm ngoặc kia rồi cộng lại.
+Đáp án: $15$
+Lời giải: Cả hai ngoặc có đạo hàm bằng $1$. Theo quy tắc tích, $f'(x)=(x+5)+(x+6)$. Tại $x=2$ ta được $(2+5)+(2+6)=7+8=15$. Kết quả là $15$.
+Nếu sai: Không nhân hai đạo hàm với nhau. Xem lại Bài 1.12, mục Cần nhớ.
+
+Câu 8. [Dễ] Tính đạo hàm của $f(x)=(x+5)(x+8)$ tại $x=2$.
+Gợi ý 1: Đạo hàm của mỗi ngoặc bằng bao nhiêu?
+Gợi ý 2: Giữ nguyên một ngoặc khi lấy đạo hàm ngoặc kia rồi cộng lại.
+Đáp án: $17$
+Lời giải: Cả hai ngoặc có đạo hàm bằng $1$. Theo quy tắc tích, $f'(x)=(x+8)+(x+5)$. Tại $x=2$ ta được $(2+8)+(2+5)=10+7=17$. Kết quả là $17$.
+Nếu sai: Không nhân hai đạo hàm với nhau. Xem lại Bài 1.12, mục Cần nhớ.
+
+Câu 9. [Vừa] Tính đạo hàm của $f(x)=(x+9)(x+11)$ tại $x=2$. Có bạn ghi $27$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+Gợi ý 1: Đạo hàm của mỗi ngoặc bằng bao nhiêu?
+Gợi ý 2: Giữ nguyên một ngoặc khi lấy đạo hàm ngoặc kia rồi cộng lại.
+Đáp án: $24$
+Lời giải: Cả hai ngoặc có đạo hàm bằng $1$. Theo quy tắc tích, $f'(x)=(x+11)+(x+9)$. Tại $x=2$ ta được $(2+11)+(2+9)=13+11=24$. Đối chiếu với $27$. Số bạn ghi lớn hơn kết quả đúng $3$ đơn vị. Kết quả là $24$.
+Nếu sai: Không nhân hai đạo hàm với nhau. Xem lại Bài 1.12, mục Cần nhớ.
+
+Câu 10. [Vừa] Tính đạo hàm của $f(x)=(x+13)(x+9)$ tại $x=2$. Có bạn ghi $22$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+Gợi ý 1: Đạo hàm của mỗi ngoặc bằng bao nhiêu?
+Gợi ý 2: Giữ nguyên một ngoặc khi lấy đạo hàm ngoặc kia rồi cộng lại.
+Đáp án: $26$
+Lời giải: Cả hai ngoặc có đạo hàm bằng $1$. Theo quy tắc tích, $f'(x)=(x+9)+(x+13)$. Tại $x=2$ ta được $(2+9)+(2+13)=11+15=26$. Đối chiếu với $22$. Số bạn ghi nhỏ hơn kết quả đúng $4$ đơn vị. Kết quả là $26$.
+Nếu sai: Không nhân hai đạo hàm với nhau. Xem lại Bài 1.12, mục Cần nhớ.
+
+**Từ khóa tìm video**
+
+- Đạo hàm của một tích từ cơ bản
+- Bài tập đạo hàm của một tích có lời giải
+
+### Bài 1.13. Nhận biết đồng biến qua hai giá trị
+
+**Cần nhớ**
+
+Hàm đồng biến trên một khoảng nếu với mọi hai số trong khoảng, số lớn hơn luôn cho giá trị hàm lớn hơn. Hiệu là kết quả phép trừ.
+
+**Vì sao**
+
+Đường thẳng có hệ số của $x$ dương đi lên khi đọc từ trái sang phải. Khi lấy hiệu hai giá trị, phần hằng số triệt tiêu.
+
+**Ví dụ mẫu**
+
+**Ví dụ 1.** Cho $f(x)=2x-2$. Từ $x=1$ đến $x=3$, giá trị hàm tăng bao nhiêu?
+
+- **Bước 1:** Hệ số $2$ dương nên hàm đồng biến. Đầu trái có $f(1)=2-2=0$.
+- **Bước 2:** Đầu phải có $f(3)=2\times 3-2=4$. Mức tăng là $4-(0)=4$. Kết quả là $4$.
+
+**Ví dụ 2.** Cho $f(x)=4x-4$. Từ $x=1$ đến $x=5$, giá trị hàm tăng bao nhiêu?
+
+- **Bước 1:** Hệ số $4$ dương nên hàm đồng biến. Đầu trái có $f(1)=4-4=0$.
+- **Bước 2:** Đầu phải có $f(5)=4\times 5-4=16$. Mức tăng là $16-(0)=16$. Kết quả là $16$.
+
+**Ví dụ 3.** Cho $f(x)=13x-7$. Từ $x=1$ đến $x=8$, giá trị hàm tăng bao nhiêu? Có bạn ghi $93$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+
+- **Bước 1:** Hệ số $13$ dương nên hàm đồng biến. Đầu trái có $f(1)=13-7=6$.
+- **Bước 2:** Đầu phải có $f(8)=13\times 8-7=97$. Mức tăng là $97-(6)=91$.
+- **Bước 3:** Đối chiếu với $93$. Số bạn ghi lớn hơn kết quả đúng $2$ đơn vị. Kết quả là $91$.
+
+**Tự làm lại**
+
+Cho $f(x)=3x-5$. Từ $x=1$ đến $x=6$, giá trị hàm tăng bao nhiêu?
+
+- Tính giá trị ở đầu phải và đầu trái.
+- Lấy giá trị cuối trừ giá trị đầu. Dấu của hiệu nói lên điều gì?
+
+Lời giải:
+
+**Bước 1:** Hệ số $3$ dương nên hàm đồng biến. Đầu trái có $f(1)=3-5=-2$.
+
+**Bước 2:** Đầu phải có $f(6)=3\times 6-5=13$. Mức tăng là $13-(-2)=15$. Kết quả là $15$.
+
+**Luyện tập**
+
+Câu 1. [Rất dễ] Cho $f(x)=2x-1$. Từ $x=1$ đến $x=2$, giá trị hàm tăng bao nhiêu?
+Gợi ý 1: Tính giá trị ở đầu phải và đầu trái.
+Gợi ý 2: Lấy giá trị cuối trừ giá trị đầu. Dấu của hiệu nói lên điều gì?
+Đáp án: $2$
+Lời giải: Hệ số $2$ dương nên hàm đồng biến. Đầu trái có $f(1)=2-1=1$. Đầu phải có $f(2)=2\times 2-1=3$. Mức tăng là $3-(1)=2$. Kết quả là $2$.
+Nếu sai: Trừ theo chiều cuối trừ đầu, kể cả khi giá trị đầu âm. Xem lại Bài 1.13, mục Cần nhớ.
+
+Câu 2. [Rất dễ] Cho $f(x)=3x-1$. Từ $x=1$ đến $x=2$, giá trị hàm tăng bao nhiêu?
+Gợi ý 1: Tính giá trị ở đầu phải và đầu trái.
+Gợi ý 2: Lấy giá trị cuối trừ giá trị đầu. Dấu của hiệu nói lên điều gì?
+Đáp án: $3$
+Lời giải: Hệ số $3$ dương nên hàm đồng biến. Đầu trái có $f(1)=3-1=2$. Đầu phải có $f(2)=3\times 2-1=5$. Mức tăng là $5-(2)=3$. Kết quả là $3$.
+Nếu sai: Trừ theo chiều cuối trừ đầu, kể cả khi giá trị đầu âm. Xem lại Bài 1.13, mục Cần nhớ.
+
+Câu 3. [Rất dễ] Cho $f(x)=3x-3$. Từ $x=1$ đến $x=4$, giá trị hàm tăng bao nhiêu?
+Gợi ý 1: Tính giá trị ở đầu phải và đầu trái.
+Gợi ý 2: Lấy giá trị cuối trừ giá trị đầu. Dấu của hiệu nói lên điều gì?
+Đáp án: $9$
+Lời giải: Hệ số $3$ dương nên hàm đồng biến. Đầu trái có $f(1)=3-3=0$. Đầu phải có $f(4)=3\times 4-3=9$. Mức tăng là $9-(0)=9$. Kết quả là $9$.
+Nếu sai: Trừ theo chiều cuối trừ đầu, kể cả khi giá trị đầu âm. Xem lại Bài 1.13, mục Cần nhớ.
+
+Câu 4. [Rất dễ] Cho $f(x)=4x-2$. Từ $x=1$ đến $x=3$, giá trị hàm tăng bao nhiêu?
+Gợi ý 1: Tính giá trị ở đầu phải và đầu trái.
+Gợi ý 2: Lấy giá trị cuối trừ giá trị đầu. Dấu của hiệu nói lên điều gì?
+Đáp án: $8$
+Lời giải: Hệ số $4$ dương nên hàm đồng biến. Đầu trái có $f(1)=4-2=2$. Đầu phải có $f(3)=4\times 3-2=10$. Mức tăng là $10-(2)=8$. Kết quả là $8$.
+Nếu sai: Trừ theo chiều cuối trừ đầu, kể cả khi giá trị đầu âm. Xem lại Bài 1.13, mục Cần nhớ.
+
+Câu 5. [Dễ] Cho $f(x)=5x-3$. Từ $x=1$ đến $x=4$, giá trị hàm tăng bao nhiêu?
+Gợi ý 1: Tính giá trị ở đầu phải và đầu trái.
+Gợi ý 2: Lấy giá trị cuối trừ giá trị đầu. Dấu của hiệu nói lên điều gì?
+Đáp án: $15$
+Lời giải: Hệ số $5$ dương nên hàm đồng biến. Đầu trái có $f(1)=5-3=2$. Đầu phải có $f(4)=5\times 4-3=17$. Mức tăng là $17-(2)=15$. Kết quả là $15$.
+Nếu sai: Trừ theo chiều cuối trừ đầu, kể cả khi giá trị đầu âm. Xem lại Bài 1.13, mục Cần nhớ.
+
+Câu 6. [Dễ] Cho $f(x)=4x-7$. Từ $x=1$ đến $x=8$, giá trị hàm tăng bao nhiêu?
+Gợi ý 1: Tính giá trị ở đầu phải và đầu trái.
+Gợi ý 2: Lấy giá trị cuối trừ giá trị đầu. Dấu của hiệu nói lên điều gì?
+Đáp án: $28$
+Lời giải: Hệ số $4$ dương nên hàm đồng biến. Đầu trái có $f(1)=4-7=-3$. Đầu phải có $f(8)=4\times 8-7=25$. Mức tăng là $25-(-3)=28$. Kết quả là $28$.
+Nếu sai: Trừ theo chiều cuối trừ đầu, kể cả khi giá trị đầu âm. Xem lại Bài 1.13, mục Cần nhớ.
+
+Câu 7. [Dễ] Cho $f(x)=7x-5$. Từ $x=1$ đến $x=6$, giá trị hàm tăng bao nhiêu?
+Gợi ý 1: Tính giá trị ở đầu phải và đầu trái.
+Gợi ý 2: Lấy giá trị cuối trừ giá trị đầu. Dấu của hiệu nói lên điều gì?
+Đáp án: $35$
+Lời giải: Hệ số $7$ dương nên hàm đồng biến. Đầu trái có $f(1)=7-5=2$. Đầu phải có $f(6)=7\times 6-5=37$. Mức tăng là $37-(2)=35$. Kết quả là $35$.
+Nếu sai: Trừ theo chiều cuối trừ đầu, kể cả khi giá trị đầu âm. Xem lại Bài 1.13, mục Cần nhớ.
+
+Câu 8. [Dễ] Cho $f(x)=6x-8$. Từ $x=1$ đến $x=9$, giá trị hàm tăng bao nhiêu?
+Gợi ý 1: Tính giá trị ở đầu phải và đầu trái.
+Gợi ý 2: Lấy giá trị cuối trừ giá trị đầu. Dấu của hiệu nói lên điều gì?
+Đáp án: $48$
+Lời giải: Hệ số $6$ dương nên hàm đồng biến. Đầu trái có $f(1)=6-8=-2$. Đầu phải có $f(9)=6\times 9-8=46$. Mức tăng là $46-(-2)=48$. Kết quả là $48$.
+Nếu sai: Trừ theo chiều cuối trừ đầu, kể cả khi giá trị đầu âm. Xem lại Bài 1.13, mục Cần nhớ.
+
+Câu 9. [Vừa] Cho $f(x)=10x-11$. Từ $x=1$ đến $x=12$, giá trị hàm tăng bao nhiêu? Có bạn ghi $113$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+Gợi ý 1: Tính giá trị ở đầu phải và đầu trái.
+Gợi ý 2: Lấy giá trị cuối trừ giá trị đầu. Dấu của hiệu nói lên điều gì?
+Đáp án: $110$
+Lời giải: Hệ số $10$ dương nên hàm đồng biến. Đầu trái có $f(1)=10-11=-1$. Đầu phải có $f(12)=10\times 12-11=109$. Mức tăng là $109-(-1)=110$. Đối chiếu với $113$. Số bạn ghi lớn hơn kết quả đúng $3$ đơn vị. Kết quả là $110$.
+Nếu sai: Trừ theo chiều cuối trừ đầu, kể cả khi giá trị đầu âm. Xem lại Bài 1.13, mục Cần nhớ.
+
+Câu 10. [Vừa] Cho $f(x)=14x-9$. Từ $x=1$ đến $x=10$, giá trị hàm tăng bao nhiêu? Có bạn ghi $122$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+Gợi ý 1: Tính giá trị ở đầu phải và đầu trái.
+Gợi ý 2: Lấy giá trị cuối trừ giá trị đầu. Dấu của hiệu nói lên điều gì?
+Đáp án: $126$
+Lời giải: Hệ số $14$ dương nên hàm đồng biến. Đầu trái có $f(1)=14-9=5$. Đầu phải có $f(10)=14\times 10-9=131$. Mức tăng là $131-(5)=126$. Đối chiếu với $122$. Số bạn ghi nhỏ hơn kết quả đúng $4$ đơn vị. Kết quả là $126$.
+Nếu sai: Trừ theo chiều cuối trừ đầu, kể cả khi giá trị đầu âm. Xem lại Bài 1.13, mục Cần nhớ.
+
+**Từ khóa tìm video**
+
+- Nhận biết đồng biến qua hai giá trị từ cơ bản
+- Bài tập nhận biết đồng biến qua hai giá trị có lời giải
+
+### Bài 1.14. Tìm khoảng nghịch biến bằng dấu đạo hàm
+
+**Cần nhớ**
+
+Nghịch biến nghĩa là khi đầu vào tăng thì đầu ra giảm. Đạo hàm âm trên một khoảng là điều kiện đủ để hàm nghịch biến trên đó.
+
+**Vì sao**
+
+Trên mỗi đoạn con, độ dốc nối hai đầu bằng đạo hàm tại một điểm ở giữa theo định lý giá trị trung bình. Nếu đạo hàm luôn âm, đường nối đi xuống.
+
+**Ví dụ mẫu**
+
+**Ví dụ 1.** Hàm có $f'(x)=2x-6$. Trên đoạn $[0;5]$, phần có đạo hàm âm dài bao nhiêu?
+
+- **Bước 1:** Muốn đạo hàm âm cần $2x<6$. Chia cho số dương $2$ giữ chiều nên $x<3$.
+- **Bước 2:** Trong đoạn đã cho lấy từ $0$ đến ngay trước $3$. Độ dài là $3-0=3$. Kết quả là $3$.
+
+**Ví dụ 2.** Hàm có $f'(x)=4x-20$. Trên đoạn $[0;7]$, phần có đạo hàm âm dài bao nhiêu?
+
+- **Bước 1:** Muốn đạo hàm âm cần $4x<20$. Chia cho số dương $4$ giữ chiều nên $x<5$.
+- **Bước 2:** Trong đoạn đã cho lấy từ $0$ đến ngay trước $5$. Độ dài là $5-0=5$. Kết quả là $5$.
+
+**Ví dụ 3.** Hàm có $f'(x)=13x-104$. Trên đoạn $[0;10]$, phần có đạo hàm âm dài bao nhiêu? Có bạn ghi $10$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+
+- **Bước 1:** Muốn đạo hàm âm cần $13x<104$. Chia cho số dương $13$ giữ chiều nên $x<8$.
+- **Bước 2:** Trong đoạn đã cho lấy từ $0$ đến ngay trước $8$. Độ dài là $8-0=8$.
+- **Bước 3:** Đối chiếu với $10$. Số bạn ghi lớn hơn kết quả đúng $2$ đơn vị. Kết quả là $8$.
+
+**Tự làm lại**
+
+Hàm có $f'(x)=3x-18$. Trên đoạn $[0;8]$, phần có đạo hàm âm dài bao nhiêu?
+
+- Chuyển số hạng âm sang vế phải của bất đẳng thức $f'(x)<0$.
+- Chia cho $3$ rồi giới hạn kết quả trong đoạn đã cho.
+
+Lời giải:
+
+**Bước 1:** Muốn đạo hàm âm cần $3x<18$. Chia cho số dương $3$ giữ chiều nên $x<6$.
+
+**Bước 2:** Trong đoạn đã cho lấy từ $0$ đến ngay trước $6$. Độ dài là $6-0=6$. Kết quả là $6$.
+
+**Luyện tập**
+
+Câu 1. [Rất dễ] Hàm có $f'(x)=2x-4$. Trên đoạn $[0;4]$, phần có đạo hàm âm dài bao nhiêu?
+Gợi ý 1: Chuyển số hạng âm sang vế phải của bất đẳng thức $f'(x)<0$.
+Gợi ý 2: Chia cho $2$ rồi giới hạn kết quả trong đoạn đã cho.
+Đáp án: $2$
+Lời giải: Muốn đạo hàm âm cần $2x<4$. Chia cho số dương $2$ giữ chiều nên $x<2$. Trong đoạn đã cho lấy từ $0$ đến ngay trước $2$. Độ dài là $2-0=2$. Kết quả là $2$.
+Nếu sai: Phân biệt điểm cuối với độ dài của khoảng. Xem lại Bài 1.14, mục Cần nhớ.
+
+Câu 2. [Rất dễ] Hàm có $f'(x)=3x-6$. Trên đoạn $[0;4]$, phần có đạo hàm âm dài bao nhiêu?
+Gợi ý 1: Chuyển số hạng âm sang vế phải của bất đẳng thức $f'(x)<0$.
+Gợi ý 2: Chia cho $3$ rồi giới hạn kết quả trong đoạn đã cho.
+Đáp án: $2$
+Lời giải: Muốn đạo hàm âm cần $3x<6$. Chia cho số dương $3$ giữ chiều nên $x<2$. Trong đoạn đã cho lấy từ $0$ đến ngay trước $2$. Độ dài là $2-0=2$. Kết quả là $2$.
+Nếu sai: Phân biệt điểm cuối với độ dài của khoảng. Xem lại Bài 1.14, mục Cần nhớ.
+
+Câu 3. [Rất dễ] Hàm có $f'(x)=3x-12$. Trên đoạn $[0;6]$, phần có đạo hàm âm dài bao nhiêu?
+Gợi ý 1: Chuyển số hạng âm sang vế phải của bất đẳng thức $f'(x)<0$.
+Gợi ý 2: Chia cho $3$ rồi giới hạn kết quả trong đoạn đã cho.
+Đáp án: $4$
+Lời giải: Muốn đạo hàm âm cần $3x<12$. Chia cho số dương $3$ giữ chiều nên $x<4$. Trong đoạn đã cho lấy từ $0$ đến ngay trước $4$. Độ dài là $4-0=4$. Kết quả là $4$.
+Nếu sai: Phân biệt điểm cuối với độ dài của khoảng. Xem lại Bài 1.14, mục Cần nhớ.
+
+Câu 4. [Rất dễ] Hàm có $f'(x)=4x-12$. Trên đoạn $[0;5]$, phần có đạo hàm âm dài bao nhiêu?
+Gợi ý 1: Chuyển số hạng âm sang vế phải của bất đẳng thức $f'(x)<0$.
+Gợi ý 2: Chia cho $4$ rồi giới hạn kết quả trong đoạn đã cho.
+Đáp án: $3$
+Lời giải: Muốn đạo hàm âm cần $4x<12$. Chia cho số dương $4$ giữ chiều nên $x<3$. Trong đoạn đã cho lấy từ $0$ đến ngay trước $3$. Độ dài là $3-0=3$. Kết quả là $3$.
+Nếu sai: Phân biệt điểm cuối với độ dài của khoảng. Xem lại Bài 1.14, mục Cần nhớ.
+
+Câu 5. [Dễ] Hàm có $f'(x)=5x-20$. Trên đoạn $[0;6]$, phần có đạo hàm âm dài bao nhiêu?
+Gợi ý 1: Chuyển số hạng âm sang vế phải của bất đẳng thức $f'(x)<0$.
+Gợi ý 2: Chia cho $5$ rồi giới hạn kết quả trong đoạn đã cho.
+Đáp án: $4$
+Lời giải: Muốn đạo hàm âm cần $5x<20$. Chia cho số dương $5$ giữ chiều nên $x<4$. Trong đoạn đã cho lấy từ $0$ đến ngay trước $4$. Độ dài là $4-0=4$. Kết quả là $4$.
+Nếu sai: Phân biệt điểm cuối với độ dài của khoảng. Xem lại Bài 1.14, mục Cần nhớ.
+
+Câu 6. [Dễ] Hàm có $f'(x)=4x-32$. Trên đoạn $[0;10]$, phần có đạo hàm âm dài bao nhiêu?
+Gợi ý 1: Chuyển số hạng âm sang vế phải của bất đẳng thức $f'(x)<0$.
+Gợi ý 2: Chia cho $4$ rồi giới hạn kết quả trong đoạn đã cho.
+Đáp án: $8$
+Lời giải: Muốn đạo hàm âm cần $4x<32$. Chia cho số dương $4$ giữ chiều nên $x<8$. Trong đoạn đã cho lấy từ $0$ đến ngay trước $8$. Độ dài là $8-0=8$. Kết quả là $8$.
+Nếu sai: Phân biệt điểm cuối với độ dài của khoảng. Xem lại Bài 1.14, mục Cần nhớ.
+
+Câu 7. [Dễ] Hàm có $f'(x)=7x-42$. Trên đoạn $[0;8]$, phần có đạo hàm âm dài bao nhiêu?
+Gợi ý 1: Chuyển số hạng âm sang vế phải của bất đẳng thức $f'(x)<0$.
+Gợi ý 2: Chia cho $7$ rồi giới hạn kết quả trong đoạn đã cho.
+Đáp án: $6$
+Lời giải: Muốn đạo hàm âm cần $7x<42$. Chia cho số dương $7$ giữ chiều nên $x<6$. Trong đoạn đã cho lấy từ $0$ đến ngay trước $6$. Độ dài là $6-0=6$. Kết quả là $6$.
+Nếu sai: Phân biệt điểm cuối với độ dài của khoảng. Xem lại Bài 1.14, mục Cần nhớ.
+
+Câu 8. [Dễ] Hàm có $f'(x)=6x-54$. Trên đoạn $[0;11]$, phần có đạo hàm âm dài bao nhiêu?
+Gợi ý 1: Chuyển số hạng âm sang vế phải của bất đẳng thức $f'(x)<0$.
+Gợi ý 2: Chia cho $6$ rồi giới hạn kết quả trong đoạn đã cho.
+Đáp án: $9$
+Lời giải: Muốn đạo hàm âm cần $6x<54$. Chia cho số dương $6$ giữ chiều nên $x<9$. Trong đoạn đã cho lấy từ $0$ đến ngay trước $9$. Độ dài là $9-0=9$. Kết quả là $9$.
+Nếu sai: Phân biệt điểm cuối với độ dài của khoảng. Xem lại Bài 1.14, mục Cần nhớ.
+
+Câu 9. [Vừa] Hàm có $f'(x)=10x-120$. Trên đoạn $[0;14]$, phần có đạo hàm âm dài bao nhiêu? Có bạn ghi $15$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+Gợi ý 1: Chuyển số hạng âm sang vế phải của bất đẳng thức $f'(x)<0$.
+Gợi ý 2: Chia cho $10$ rồi giới hạn kết quả trong đoạn đã cho.
+Đáp án: $12$
+Lời giải: Muốn đạo hàm âm cần $10x<120$. Chia cho số dương $10$ giữ chiều nên $x<12$. Trong đoạn đã cho lấy từ $0$ đến ngay trước $12$. Độ dài là $12-0=12$. Đối chiếu với $15$. Số bạn ghi lớn hơn kết quả đúng $3$ đơn vị. Kết quả là $12$.
+Nếu sai: Phân biệt điểm cuối với độ dài của khoảng. Xem lại Bài 1.14, mục Cần nhớ.
+
+Câu 10. [Vừa] Hàm có $f'(x)=14x-140$. Trên đoạn $[0;12]$, phần có đạo hàm âm dài bao nhiêu? Có bạn ghi $6$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+Gợi ý 1: Chuyển số hạng âm sang vế phải của bất đẳng thức $f'(x)<0$.
+Gợi ý 2: Chia cho $14$ rồi giới hạn kết quả trong đoạn đã cho.
+Đáp án: $10$
+Lời giải: Muốn đạo hàm âm cần $14x<140$. Chia cho số dương $14$ giữ chiều nên $x<10$. Trong đoạn đã cho lấy từ $0$ đến ngay trước $10$. Độ dài là $10-0=10$. Đối chiếu với $6$. Số bạn ghi nhỏ hơn kết quả đúng $4$ đơn vị. Kết quả là $10$.
+Nếu sai: Phân biệt điểm cuối với độ dài của khoảng. Xem lại Bài 1.14, mục Cần nhớ.
+
+**Từ khóa tìm video**
+
+- Tìm khoảng nghịch biến bằng dấu đạo hàm từ cơ bản
+- Bài tập tìm khoảng nghịch biến bằng dấu đạo hàm có lời giải
+
+### Bài 1.15. Tìm tham số để hàm luôn tăng
+
+**Cần nhớ**
+
+Tham số $m$ là một số cố định khi xét mỗi hàm. Đạo hàm không âm trên toàn trục số và chỉ bằng không tại hữu hạn điểm vẫn cho hàm đồng biến.
+
+**Vì sao**
+
+Ngoài những điểm riêng lẻ có độ dốc bằng không, hàm vẫn tăng ở cả hai phía. Ghép các khoảng tăng qua các điểm đó nhờ tính liên tục.
+
+**Ví dụ mẫu**
+
+**Ví dụ 1.** Biết $f'(x)=(x-1)^2+m-2$. Tìm số nguyên $m$ nhỏ nhất để hàm đồng biến trên toàn trục số.
+
+- **Bước 1:** Vì $(x-1)^2\ge0$ và bằng không tại $x=1$, giá trị nhỏ nhất của đạo hàm là $m-2$.
+- **Bước 2:** Nếu $m<2$ thì đạo hàm âm tại $1$, không đạt. Với $m=2$ đạo hàm chỉ bằng không tại $1$ và dương ở mọi điểm khác nên đủ. Kết quả là $2$.
+
+**Ví dụ 2.** Biết $f'(x)=(x-3)^2+m-4$. Tìm số nguyên $m$ nhỏ nhất để hàm đồng biến trên toàn trục số.
+
+- **Bước 1:** Vì $(x-3)^2\ge0$ và bằng không tại $x=3$, giá trị nhỏ nhất của đạo hàm là $m-4$.
+- **Bước 2:** Nếu $m<4$ thì đạo hàm âm tại $3$, không đạt. Với $m=4$ đạo hàm chỉ bằng không tại $3$ và dương ở mọi điểm khác nên đủ. Kết quả là $4$.
+
+**Ví dụ 3.** Biết $f'(x)=(x-12)^2+m-7$. Tìm số nguyên $m$ nhỏ nhất để hàm đồng biến trên toàn trục số. Có bạn ghi $9$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+
+- **Bước 1:** Vì $(x-12)^2\ge0$ và bằng không tại $x=12$, giá trị nhỏ nhất của đạo hàm là $m-7$.
+- **Bước 2:** Nếu $m<7$ thì đạo hàm âm tại $12$, không đạt. Với $m=7$ đạo hàm chỉ bằng không tại $12$ và dương ở mọi điểm khác nên đủ.
+- **Bước 3:** Đối chiếu với $9$. Số bạn ghi lớn hơn kết quả đúng $2$ đơn vị. Kết quả là $7$.
+
+**Tự làm lại**
+
+Biết $f'(x)=(x-2)^2+m-5$. Tìm số nguyên $m$ nhỏ nhất để hàm đồng biến trên toàn trục số.
+
+- Bình phương nhỏ nhất tại giá trị nào của $x$?
+- Thay $x=2$ và buộc giá trị nhỏ nhất của đạo hàm không âm.
+
+Lời giải:
+
+**Bước 1:** Vì $(x-2)^2\ge0$ và bằng không tại $x=2$, giá trị nhỏ nhất của đạo hàm là $m-5$.
+
+**Bước 2:** Nếu $m<5$ thì đạo hàm âm tại $2$, không đạt. Với $m=5$ đạo hàm chỉ bằng không tại $2$ và dương ở mọi điểm khác nên đủ. Kết quả là $5$.
+
+**Luyện tập**
+
+Câu 1. [Rất dễ] Biết $f'(x)=(x-1)^2+m-1$. Tìm số nguyên $m$ nhỏ nhất để hàm đồng biến trên toàn trục số.
+Gợi ý 1: Bình phương nhỏ nhất tại giá trị nào của $x$?
+Gợi ý 2: Thay $x=1$ và buộc giá trị nhỏ nhất của đạo hàm không âm.
+Đáp án: $1$
+Lời giải: Vì $(x-1)^2\ge0$ và bằng không tại $x=1$, giá trị nhỏ nhất của đạo hàm là $m-1$. Nếu $m<1$ thì đạo hàm âm tại $1$, không đạt. Với $m=1$ đạo hàm chỉ bằng không tại $1$ và dương ở mọi điểm khác nên đủ. Kết quả là $1$.
+Nếu sai: Một điểm đạo hàm bằng không chưa làm mất tính đồng biến. Xem lại Bài 1.15, mục Cần nhớ.
+
+Câu 2. [Rất dễ] Biết $f'(x)=(x-2)^2+m-1$. Tìm số nguyên $m$ nhỏ nhất để hàm đồng biến trên toàn trục số.
+Gợi ý 1: Bình phương nhỏ nhất tại giá trị nào của $x$?
+Gợi ý 2: Thay $x=2$ và buộc giá trị nhỏ nhất của đạo hàm không âm.
+Đáp án: $1$
+Lời giải: Vì $(x-2)^2\ge0$ và bằng không tại $x=2$, giá trị nhỏ nhất của đạo hàm là $m-1$. Nếu $m<1$ thì đạo hàm âm tại $2$, không đạt. Với $m=1$ đạo hàm chỉ bằng không tại $2$ và dương ở mọi điểm khác nên đủ. Kết quả là $1$.
+Nếu sai: Một điểm đạo hàm bằng không chưa làm mất tính đồng biến. Xem lại Bài 1.15, mục Cần nhớ.
+
+Câu 3. [Rất dễ] Biết $f'(x)=(x-2)^2+m-3$. Tìm số nguyên $m$ nhỏ nhất để hàm đồng biến trên toàn trục số.
+Gợi ý 1: Bình phương nhỏ nhất tại giá trị nào của $x$?
+Gợi ý 2: Thay $x=2$ và buộc giá trị nhỏ nhất của đạo hàm không âm.
+Đáp án: $3$
+Lời giải: Vì $(x-2)^2\ge0$ và bằng không tại $x=2$, giá trị nhỏ nhất của đạo hàm là $m-3$. Nếu $m<3$ thì đạo hàm âm tại $2$, không đạt. Với $m=3$ đạo hàm chỉ bằng không tại $2$ và dương ở mọi điểm khác nên đủ. Kết quả là $3$.
+Nếu sai: Một điểm đạo hàm bằng không chưa làm mất tính đồng biến. Xem lại Bài 1.15, mục Cần nhớ.
+
+Câu 4. [Rất dễ] Biết $f'(x)=(x-3)^2+m-2$. Tìm số nguyên $m$ nhỏ nhất để hàm đồng biến trên toàn trục số.
+Gợi ý 1: Bình phương nhỏ nhất tại giá trị nào của $x$?
+Gợi ý 2: Thay $x=3$ và buộc giá trị nhỏ nhất của đạo hàm không âm.
+Đáp án: $2$
+Lời giải: Vì $(x-3)^2\ge0$ và bằng không tại $x=3$, giá trị nhỏ nhất của đạo hàm là $m-2$. Nếu $m<2$ thì đạo hàm âm tại $3$, không đạt. Với $m=2$ đạo hàm chỉ bằng không tại $3$ và dương ở mọi điểm khác nên đủ. Kết quả là $2$.
+Nếu sai: Một điểm đạo hàm bằng không chưa làm mất tính đồng biến. Xem lại Bài 1.15, mục Cần nhớ.
+
+Câu 5. [Dễ] Biết $f'(x)=(x-4)^2+m-3$. Tìm số nguyên $m$ nhỏ nhất để hàm đồng biến trên toàn trục số.
+Gợi ý 1: Bình phương nhỏ nhất tại giá trị nào của $x$?
+Gợi ý 2: Thay $x=4$ và buộc giá trị nhỏ nhất của đạo hàm không âm.
+Đáp án: $3$
+Lời giải: Vì $(x-4)^2\ge0$ và bằng không tại $x=4$, giá trị nhỏ nhất của đạo hàm là $m-3$. Nếu $m<3$ thì đạo hàm âm tại $4$, không đạt. Với $m=3$ đạo hàm chỉ bằng không tại $4$ và dương ở mọi điểm khác nên đủ. Kết quả là $3$.
+Nếu sai: Một điểm đạo hàm bằng không chưa làm mất tính đồng biến. Xem lại Bài 1.15, mục Cần nhớ.
+
+Câu 6. [Dễ] Biết $f'(x)=(x-3)^2+m-7$. Tìm số nguyên $m$ nhỏ nhất để hàm đồng biến trên toàn trục số.
+Gợi ý 1: Bình phương nhỏ nhất tại giá trị nào của $x$?
+Gợi ý 2: Thay $x=3$ và buộc giá trị nhỏ nhất của đạo hàm không âm.
+Đáp án: $7$
+Lời giải: Vì $(x-3)^2\ge0$ và bằng không tại $x=3$, giá trị nhỏ nhất của đạo hàm là $m-7$. Nếu $m<7$ thì đạo hàm âm tại $3$, không đạt. Với $m=7$ đạo hàm chỉ bằng không tại $3$ và dương ở mọi điểm khác nên đủ. Kết quả là $7$.
+Nếu sai: Một điểm đạo hàm bằng không chưa làm mất tính đồng biến. Xem lại Bài 1.15, mục Cần nhớ.
+
+Câu 7. [Dễ] Biết $f'(x)=(x-6)^2+m-5$. Tìm số nguyên $m$ nhỏ nhất để hàm đồng biến trên toàn trục số.
+Gợi ý 1: Bình phương nhỏ nhất tại giá trị nào của $x$?
+Gợi ý 2: Thay $x=6$ và buộc giá trị nhỏ nhất của đạo hàm không âm.
+Đáp án: $5$
+Lời giải: Vì $(x-6)^2\ge0$ và bằng không tại $x=6$, giá trị nhỏ nhất của đạo hàm là $m-5$. Nếu $m<5$ thì đạo hàm âm tại $6$, không đạt. Với $m=5$ đạo hàm chỉ bằng không tại $6$ và dương ở mọi điểm khác nên đủ. Kết quả là $5$.
+Nếu sai: Một điểm đạo hàm bằng không chưa làm mất tính đồng biến. Xem lại Bài 1.15, mục Cần nhớ.
+
+Câu 8. [Dễ] Biết $f'(x)=(x-5)^2+m-8$. Tìm số nguyên $m$ nhỏ nhất để hàm đồng biến trên toàn trục số.
+Gợi ý 1: Bình phương nhỏ nhất tại giá trị nào của $x$?
+Gợi ý 2: Thay $x=5$ và buộc giá trị nhỏ nhất của đạo hàm không âm.
+Đáp án: $8$
+Lời giải: Vì $(x-5)^2\ge0$ và bằng không tại $x=5$, giá trị nhỏ nhất của đạo hàm là $m-8$. Nếu $m<8$ thì đạo hàm âm tại $5$, không đạt. Với $m=8$ đạo hàm chỉ bằng không tại $5$ và dương ở mọi điểm khác nên đủ. Kết quả là $8$.
+Nếu sai: Một điểm đạo hàm bằng không chưa làm mất tính đồng biến. Xem lại Bài 1.15, mục Cần nhớ.
+
+Câu 9. [Vừa] Biết $f'(x)=(x-9)^2+m-11$. Tìm số nguyên $m$ nhỏ nhất để hàm đồng biến trên toàn trục số. Có bạn ghi $14$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+Gợi ý 1: Bình phương nhỏ nhất tại giá trị nào của $x$?
+Gợi ý 2: Thay $x=9$ và buộc giá trị nhỏ nhất của đạo hàm không âm.
+Đáp án: $11$
+Lời giải: Vì $(x-9)^2\ge0$ và bằng không tại $x=9$, giá trị nhỏ nhất của đạo hàm là $m-11$. Nếu $m<11$ thì đạo hàm âm tại $9$, không đạt. Với $m=11$ đạo hàm chỉ bằng không tại $9$ và dương ở mọi điểm khác nên đủ. Đối chiếu với $14$. Số bạn ghi lớn hơn kết quả đúng $3$ đơn vị. Kết quả là $11$.
+Nếu sai: Một điểm đạo hàm bằng không chưa làm mất tính đồng biến. Xem lại Bài 1.15, mục Cần nhớ.
+
+Câu 10. [Vừa] Biết $f'(x)=(x-13)^2+m-9$. Tìm số nguyên $m$ nhỏ nhất để hàm đồng biến trên toàn trục số. Có bạn ghi $5$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+Gợi ý 1: Bình phương nhỏ nhất tại giá trị nào của $x$?
+Gợi ý 2: Thay $x=13$ và buộc giá trị nhỏ nhất của đạo hàm không âm.
+Đáp án: $9$
+Lời giải: Vì $(x-13)^2\ge0$ và bằng không tại $x=13$, giá trị nhỏ nhất của đạo hàm là $m-9$. Nếu $m<9$ thì đạo hàm âm tại $13$, không đạt. Với $m=9$ đạo hàm chỉ bằng không tại $13$ và dương ở mọi điểm khác nên đủ. Đối chiếu với $5$. Số bạn ghi nhỏ hơn kết quả đúng $4$ đơn vị. Kết quả là $9$.
+Nếu sai: Một điểm đạo hàm bằng không chưa làm mất tính đồng biến. Xem lại Bài 1.15, mục Cần nhớ.
+
+**Từ khóa tìm video**
+
+- Tìm tham số để hàm luôn tăng từ cơ bản
+- Bài tập tìm tham số để hàm luôn tăng có lời giải
+
+### Bài 1.16. Đọc dấu đổi chiều để tìm cực đại
+
+**Cần nhớ**
+
+Cực đại là giá trị lớn hơn các giá trị đủ gần hai bên. Hoành độ cực đại là đầu vào nơi hàm đạt giá trị đó.
+
+**Vì sao**
+
+Nếu đạo hàm đổi từ dương sang âm, hàm tăng tới đỉnh rồi giảm. Cần nhìn cả hai phía, không chỉ giải phương trình đạo hàm bằng không.
+
+**Ví dụ mẫu**
+
+**Ví dụ 1.** Cho $f'(x)=(x-1)(x-3)$. Tìm hoành độ cực đại.
+
+- **Bước 1:** Hai mốc là $1$ và $3$. Trước $1$ cả hai thừa số âm nên tích dương. Giữa hai mốc tích âm.
+- **Bước 2:** Sau $3$ tích lại dương. Chỉ ở $x=1$ dấu đổi từ dương sang âm nên đó là hoành độ cực đại. Kết quả là $1$.
+
+**Ví dụ 2.** Cho $f'(x)=(x-3)(x-7)$. Tìm hoành độ cực đại.
+
+- **Bước 1:** Hai mốc là $3$ và $7$. Trước $3$ cả hai thừa số âm nên tích dương. Giữa hai mốc tích âm.
+- **Bước 2:** Sau $7$ tích lại dương. Chỉ ở $x=3$ dấu đổi từ dương sang âm nên đó là hoành độ cực đại. Kết quả là $3$.
+
+**Ví dụ 3.** Cho $f'(x)=(x-12)(x-19)$. Tìm hoành độ cực đại. Có bạn ghi $14$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+
+- **Bước 1:** Hai mốc là $12$ và $19$. Trước $12$ cả hai thừa số âm nên tích dương. Giữa hai mốc tích âm.
+- **Bước 2:** Sau $19$ tích lại dương. Chỉ ở $x=12$ dấu đổi từ dương sang âm nên đó là hoành độ cực đại.
+- **Bước 3:** Đối chiếu với $14$. Số bạn ghi lớn hơn kết quả đúng $2$ đơn vị. Kết quả là $12$.
+
+**Tự làm lại**
+
+Cho $f'(x)=(x-2)(x-7)$. Tìm hoành độ cực đại.
+
+- Xếp hai nghiệm của đạo hàm theo thứ tự tăng.
+- Xét dấu tích ở bên trái rồi giữa hai nghiệm.
+
+Lời giải:
+
+**Bước 1:** Hai mốc là $2$ và $7$. Trước $2$ cả hai thừa số âm nên tích dương. Giữa hai mốc tích âm.
+
+**Bước 2:** Sau $7$ tích lại dương. Chỉ ở $x=2$ dấu đổi từ dương sang âm nên đó là hoành độ cực đại. Kết quả là $2$.
+
+**Luyện tập**
+
+Câu 1. [Rất dễ] Cho $f'(x)=(x-1)(x-2)$. Tìm hoành độ cực đại.
+Gợi ý 1: Xếp hai nghiệm của đạo hàm theo thứ tự tăng.
+Gợi ý 2: Xét dấu tích ở bên trái rồi giữa hai nghiệm.
+Đáp án: $1$
+Lời giải: Hai mốc là $1$ và $2$. Trước $1$ cả hai thừa số âm nên tích dương. Giữa hai mốc tích âm. Sau $2$ tích lại dương. Chỉ ở $x=1$ dấu đổi từ dương sang âm nên đó là hoành độ cực đại. Kết quả là $1$.
+Nếu sai: Dấu âm sang dương báo cực tiểu. Xem lại Bài 1.16, mục Cần nhớ.
+
+Câu 2. [Rất dễ] Cho $f'(x)=(x-2)(x-3)$. Tìm hoành độ cực đại.
+Gợi ý 1: Xếp hai nghiệm của đạo hàm theo thứ tự tăng.
+Gợi ý 2: Xét dấu tích ở bên trái rồi giữa hai nghiệm.
+Đáp án: $2$
+Lời giải: Hai mốc là $2$ và $3$. Trước $2$ cả hai thừa số âm nên tích dương. Giữa hai mốc tích âm. Sau $3$ tích lại dương. Chỉ ở $x=2$ dấu đổi từ dương sang âm nên đó là hoành độ cực đại. Kết quả là $2$.
+Nếu sai: Dấu âm sang dương báo cực tiểu. Xem lại Bài 1.16, mục Cần nhớ.
+
+Câu 3. [Rất dễ] Cho $f'(x)=(x-2)(x-5)$. Tìm hoành độ cực đại.
+Gợi ý 1: Xếp hai nghiệm của đạo hàm theo thứ tự tăng.
+Gợi ý 2: Xét dấu tích ở bên trái rồi giữa hai nghiệm.
+Đáp án: $2$
+Lời giải: Hai mốc là $2$ và $5$. Trước $2$ cả hai thừa số âm nên tích dương. Giữa hai mốc tích âm. Sau $5$ tích lại dương. Chỉ ở $x=2$ dấu đổi từ dương sang âm nên đó là hoành độ cực đại. Kết quả là $2$.
+Nếu sai: Dấu âm sang dương báo cực tiểu. Xem lại Bài 1.16, mục Cần nhớ.
+
+Câu 4. [Rất dễ] Cho $f'(x)=(x-3)(x-5)$. Tìm hoành độ cực đại.
+Gợi ý 1: Xếp hai nghiệm của đạo hàm theo thứ tự tăng.
+Gợi ý 2: Xét dấu tích ở bên trái rồi giữa hai nghiệm.
+Đáp án: $3$
+Lời giải: Hai mốc là $3$ và $5$. Trước $3$ cả hai thừa số âm nên tích dương. Giữa hai mốc tích âm. Sau $5$ tích lại dương. Chỉ ở $x=3$ dấu đổi từ dương sang âm nên đó là hoành độ cực đại. Kết quả là $3$.
+Nếu sai: Dấu âm sang dương báo cực tiểu. Xem lại Bài 1.16, mục Cần nhớ.
+
+Câu 5. [Dễ] Cho $f'(x)=(x-4)(x-7)$. Tìm hoành độ cực đại.
+Gợi ý 1: Xếp hai nghiệm của đạo hàm theo thứ tự tăng.
+Gợi ý 2: Xét dấu tích ở bên trái rồi giữa hai nghiệm.
+Đáp án: $4$
+Lời giải: Hai mốc là $4$ và $7$. Trước $4$ cả hai thừa số âm nên tích dương. Giữa hai mốc tích âm. Sau $7$ tích lại dương. Chỉ ở $x=4$ dấu đổi từ dương sang âm nên đó là hoành độ cực đại. Kết quả là $4$.
+Nếu sai: Dấu âm sang dương báo cực tiểu. Xem lại Bài 1.16, mục Cần nhớ.
+
+Câu 6. [Dễ] Cho $f'(x)=(x-3)(x-10)$. Tìm hoành độ cực đại.
+Gợi ý 1: Xếp hai nghiệm của đạo hàm theo thứ tự tăng.
+Gợi ý 2: Xét dấu tích ở bên trái rồi giữa hai nghiệm.
+Đáp án: $3$
+Lời giải: Hai mốc là $3$ và $10$. Trước $3$ cả hai thừa số âm nên tích dương. Giữa hai mốc tích âm. Sau $10$ tích lại dương. Chỉ ở $x=3$ dấu đổi từ dương sang âm nên đó là hoành độ cực đại. Kết quả là $3$.
+Nếu sai: Dấu âm sang dương báo cực tiểu. Xem lại Bài 1.16, mục Cần nhớ.
+
+Câu 7. [Dễ] Cho $f'(x)=(x-6)(x-11)$. Tìm hoành độ cực đại.
+Gợi ý 1: Xếp hai nghiệm của đạo hàm theo thứ tự tăng.
+Gợi ý 2: Xét dấu tích ở bên trái rồi giữa hai nghiệm.
+Đáp án: $6$
+Lời giải: Hai mốc là $6$ và $11$. Trước $6$ cả hai thừa số âm nên tích dương. Giữa hai mốc tích âm. Sau $11$ tích lại dương. Chỉ ở $x=6$ dấu đổi từ dương sang âm nên đó là hoành độ cực đại. Kết quả là $6$.
+Nếu sai: Dấu âm sang dương báo cực tiểu. Xem lại Bài 1.16, mục Cần nhớ.
+
+Câu 8. [Dễ] Cho $f'(x)=(x-5)(x-13)$. Tìm hoành độ cực đại.
+Gợi ý 1: Xếp hai nghiệm của đạo hàm theo thứ tự tăng.
+Gợi ý 2: Xét dấu tích ở bên trái rồi giữa hai nghiệm.
+Đáp án: $5$
+Lời giải: Hai mốc là $5$ và $13$. Trước $5$ cả hai thừa số âm nên tích dương. Giữa hai mốc tích âm. Sau $13$ tích lại dương. Chỉ ở $x=5$ dấu đổi từ dương sang âm nên đó là hoành độ cực đại. Kết quả là $5$.
+Nếu sai: Dấu âm sang dương báo cực tiểu. Xem lại Bài 1.16, mục Cần nhớ.
+
+Câu 9. [Vừa] Cho $f'(x)=(x-9)(x-20)$. Tìm hoành độ cực đại. Có bạn ghi $12$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+Gợi ý 1: Xếp hai nghiệm của đạo hàm theo thứ tự tăng.
+Gợi ý 2: Xét dấu tích ở bên trái rồi giữa hai nghiệm.
+Đáp án: $9$
+Lời giải: Hai mốc là $9$ và $20$. Trước $9$ cả hai thừa số âm nên tích dương. Giữa hai mốc tích âm. Sau $20$ tích lại dương. Chỉ ở $x=9$ dấu đổi từ dương sang âm nên đó là hoành độ cực đại. Đối chiếu với $12$. Số bạn ghi lớn hơn kết quả đúng $3$ đơn vị. Kết quả là $9$.
+Nếu sai: Dấu âm sang dương báo cực tiểu. Xem lại Bài 1.16, mục Cần nhớ.
+
+Câu 10. [Vừa] Cho $f'(x)=(x-13)(x-22)$. Tìm hoành độ cực đại. Có bạn ghi $9$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+Gợi ý 1: Xếp hai nghiệm của đạo hàm theo thứ tự tăng.
+Gợi ý 2: Xét dấu tích ở bên trái rồi giữa hai nghiệm.
+Đáp án: $13$
+Lời giải: Hai mốc là $13$ và $22$. Trước $13$ cả hai thừa số âm nên tích dương. Giữa hai mốc tích âm. Sau $22$ tích lại dương. Chỉ ở $x=13$ dấu đổi từ dương sang âm nên đó là hoành độ cực đại. Đối chiếu với $9$. Số bạn ghi nhỏ hơn kết quả đúng $4$ đơn vị. Kết quả là $13$.
+Nếu sai: Dấu âm sang dương báo cực tiểu. Xem lại Bài 1.16, mục Cần nhớ.
+
+**Từ khóa tìm video**
+
+- Đọc dấu đổi chiều để tìm cực đại từ cơ bản
+- Bài tập đọc dấu đổi chiều để tìm cực đại có lời giải
+
+### Bài 1.17. Phân biệt điểm cực tiểu và giá trị cực tiểu
+
+**Cần nhớ**
+
+Cực tiểu là đáy cục bộ. Biết vị trí đáy $x_0$ rồi thì cần thay vào hàm gốc để tìm độ cao $f(x_0)$. Chỉ số nhỏ $0$ dùng để đặt tên cho vị trí ấy.
+
+**Vì sao**
+
+Bình phương luôn không âm nên hàm dạng bình phương cộng hằng số đạt đáy khi phần bình phương triệt tiêu.
+
+**Ví dụ mẫu**
+
+**Ví dụ 1.** Tìm giá trị cực tiểu của $f(x)=x^2-2x+3$.
+
+- **Bước 1:** Viết $3=1+2$ nên $f(x)=(x-1)^2+2$.
+- **Bước 2:** Hạng bình phương thấp nhất bằng không tại $x=1$. Thay vào, $f(1)=0+2=2$. Kết quả là $2$.
+
+**Ví dụ 2.** Tìm giá trị cực tiểu của $f(x)=x^2-6x+13$.
+
+- **Bước 1:** Viết $13=9+4$ nên $f(x)=(x-3)^2+4$.
+- **Bước 2:** Hạng bình phương thấp nhất bằng không tại $x=3$. Thay vào, $f(3)=0+4=4$. Kết quả là $4$.
+
+**Ví dụ 3.** Tìm giá trị cực tiểu của $f(x)=x^2-24x+151$. Có bạn ghi $9$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+
+- **Bước 1:** Viết $151=144+7$ nên $f(x)=(x-12)^2+7$.
+- **Bước 2:** Hạng bình phương thấp nhất bằng không tại $x=12$. Thay vào, $f(12)=0+7=7$.
+- **Bước 3:** Đối chiếu với $9$. Số bạn ghi lớn hơn kết quả đúng $2$ đơn vị. Kết quả là $7$.
+
+**Tự làm lại**
+
+Tìm giá trị cực tiểu của $f(x)=x^2-4x+9$.
+
+- Ghép $x^2-4x$ với $4$ để tạo bình phương.
+- Tách phần hằng số còn thừa và cho bình phương bằng không.
+
+Lời giải:
+
+**Bước 1:** Viết $9=4+5$ nên $f(x)=(x-2)^2+5$.
+
+**Bước 2:** Hạng bình phương thấp nhất bằng không tại $x=2$. Thay vào, $f(2)=0+5=5$. Kết quả là $5$.
+
+**Luyện tập**
+
+Câu 1. [Rất dễ] Tìm giá trị cực tiểu của $f(x)=x^2-2x+2$.
+Gợi ý 1: Ghép $x^2-2x$ với $1$ để tạo bình phương.
+Gợi ý 2: Tách phần hằng số còn thừa và cho bình phương bằng không.
+Đáp án: $1$
+Lời giải: Viết $2=1+1$ nên $f(x)=(x-1)^2+1$. Hạng bình phương thấp nhất bằng không tại $x=1$. Thay vào, $f(1)=0+1=1$. Kết quả là $1$.
+Nếu sai: Không trả lời bằng hoành độ khi đề hỏi giá trị. Xem lại Bài 1.17, mục Cần nhớ.
+
+Câu 2. [Rất dễ] Tìm giá trị cực tiểu của $f(x)=x^2-4x+5$.
+Gợi ý 1: Ghép $x^2-4x$ với $4$ để tạo bình phương.
+Gợi ý 2: Tách phần hằng số còn thừa và cho bình phương bằng không.
+Đáp án: $1$
+Lời giải: Viết $5=4+1$ nên $f(x)=(x-2)^2+1$. Hạng bình phương thấp nhất bằng không tại $x=2$. Thay vào, $f(2)=0+1=1$. Kết quả là $1$.
+Nếu sai: Không trả lời bằng hoành độ khi đề hỏi giá trị. Xem lại Bài 1.17, mục Cần nhớ.
+
+Câu 3. [Rất dễ] Tìm giá trị cực tiểu của $f(x)=x^2-4x+7$.
+Gợi ý 1: Ghép $x^2-4x$ với $4$ để tạo bình phương.
+Gợi ý 2: Tách phần hằng số còn thừa và cho bình phương bằng không.
+Đáp án: $3$
+Lời giải: Viết $7=4+3$ nên $f(x)=(x-2)^2+3$. Hạng bình phương thấp nhất bằng không tại $x=2$. Thay vào, $f(2)=0+3=3$. Kết quả là $3$.
+Nếu sai: Không trả lời bằng hoành độ khi đề hỏi giá trị. Xem lại Bài 1.17, mục Cần nhớ.
+
+Câu 4. [Rất dễ] Tìm giá trị cực tiểu của $f(x)=x^2-6x+11$.
+Gợi ý 1: Ghép $x^2-6x$ với $9$ để tạo bình phương.
+Gợi ý 2: Tách phần hằng số còn thừa và cho bình phương bằng không.
+Đáp án: $2$
+Lời giải: Viết $11=9+2$ nên $f(x)=(x-3)^2+2$. Hạng bình phương thấp nhất bằng không tại $x=3$. Thay vào, $f(3)=0+2=2$. Kết quả là $2$.
+Nếu sai: Không trả lời bằng hoành độ khi đề hỏi giá trị. Xem lại Bài 1.17, mục Cần nhớ.
+
+Câu 5. [Dễ] Tìm giá trị cực tiểu của $f(x)=x^2-8x+19$.
+Gợi ý 1: Ghép $x^2-8x$ với $16$ để tạo bình phương.
+Gợi ý 2: Tách phần hằng số còn thừa và cho bình phương bằng không.
+Đáp án: $3$
+Lời giải: Viết $19=16+3$ nên $f(x)=(x-4)^2+3$. Hạng bình phương thấp nhất bằng không tại $x=4$. Thay vào, $f(4)=0+3=3$. Kết quả là $3$.
+Nếu sai: Không trả lời bằng hoành độ khi đề hỏi giá trị. Xem lại Bài 1.17, mục Cần nhớ.
+
+Câu 6. [Dễ] Tìm giá trị cực tiểu của $f(x)=x^2-6x+16$.
+Gợi ý 1: Ghép $x^2-6x$ với $9$ để tạo bình phương.
+Gợi ý 2: Tách phần hằng số còn thừa và cho bình phương bằng không.
+Đáp án: $7$
+Lời giải: Viết $16=9+7$ nên $f(x)=(x-3)^2+7$. Hạng bình phương thấp nhất bằng không tại $x=3$. Thay vào, $f(3)=0+7=7$. Kết quả là $7$.
+Nếu sai: Không trả lời bằng hoành độ khi đề hỏi giá trị. Xem lại Bài 1.17, mục Cần nhớ.
+
+Câu 7. [Dễ] Tìm giá trị cực tiểu của $f(x)=x^2-12x+41$.
+Gợi ý 1: Ghép $x^2-12x$ với $36$ để tạo bình phương.
+Gợi ý 2: Tách phần hằng số còn thừa và cho bình phương bằng không.
+Đáp án: $5$
+Lời giải: Viết $41=36+5$ nên $f(x)=(x-6)^2+5$. Hạng bình phương thấp nhất bằng không tại $x=6$. Thay vào, $f(6)=0+5=5$. Kết quả là $5$.
+Nếu sai: Không trả lời bằng hoành độ khi đề hỏi giá trị. Xem lại Bài 1.17, mục Cần nhớ.
+
+Câu 8. [Dễ] Tìm giá trị cực tiểu của $f(x)=x^2-10x+33$.
+Gợi ý 1: Ghép $x^2-10x$ với $25$ để tạo bình phương.
+Gợi ý 2: Tách phần hằng số còn thừa và cho bình phương bằng không.
+Đáp án: $8$
+Lời giải: Viết $33=25+8$ nên $f(x)=(x-5)^2+8$. Hạng bình phương thấp nhất bằng không tại $x=5$. Thay vào, $f(5)=0+8=8$. Kết quả là $8$.
+Nếu sai: Không trả lời bằng hoành độ khi đề hỏi giá trị. Xem lại Bài 1.17, mục Cần nhớ.
+
+Câu 9. [Vừa] Tìm giá trị cực tiểu của $f(x)=x^2-18x+92$. Có bạn ghi $14$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+Gợi ý 1: Ghép $x^2-18x$ với $81$ để tạo bình phương.
+Gợi ý 2: Tách phần hằng số còn thừa và cho bình phương bằng không.
+Đáp án: $11$
+Lời giải: Viết $92=81+11$ nên $f(x)=(x-9)^2+11$. Hạng bình phương thấp nhất bằng không tại $x=9$. Thay vào, $f(9)=0+11=11$. Đối chiếu với $14$. Số bạn ghi lớn hơn kết quả đúng $3$ đơn vị. Kết quả là $11$.
+Nếu sai: Không trả lời bằng hoành độ khi đề hỏi giá trị. Xem lại Bài 1.17, mục Cần nhớ.
+
+Câu 10. [Vừa] Tìm giá trị cực tiểu của $f(x)=x^2-26x+178$. Có bạn ghi $5$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+Gợi ý 1: Ghép $x^2-26x$ với $169$ để tạo bình phương.
+Gợi ý 2: Tách phần hằng số còn thừa và cho bình phương bằng không.
+Đáp án: $9$
+Lời giải: Viết $178=169+9$ nên $f(x)=(x-13)^2+9$. Hạng bình phương thấp nhất bằng không tại $x=13$. Thay vào, $f(13)=0+9=9$. Đối chiếu với $5$. Số bạn ghi nhỏ hơn kết quả đúng $4$ đơn vị. Kết quả là $9$.
+Nếu sai: Không trả lời bằng hoành độ khi đề hỏi giá trị. Xem lại Bài 1.17, mục Cần nhớ.
+
+**Từ khóa tìm video**
+
+- Phân biệt điểm cực tiểu và giá trị cực tiểu từ cơ bản
+- Bài tập phân biệt điểm cực tiểu và giá trị cực tiểu có lời giải
+
+### Bài 1.18. Giá trị lớn nhất của hàm tăng trên đoạn
+
+**Cần nhớ**
+
+Giá trị lớn nhất là giá trị hàm đạt được và không bị bất kì giá trị nào khác trong miền xét vượt qua. Đoạn kín lấy cả hai đầu.
+
+**Vì sao**
+
+Hàm tăng đưa đầu vào lớn nhất tới đầu ra lớn nhất. Nếu bỏ đầu phải của đoạn thì chưa chắc có giá trị lớn nhất.
+
+**Ví dụ mẫu**
+
+**Ví dụ 1.** Tìm giá trị lớn nhất của $f(x)=2x+2$ trên $[-1;3]$.
+
+- **Bước 1:** Vì hệ số $2>0$, hàm tăng trên cả đoạn. Đầu phải $x=3$ được lấy.
+- **Bước 2:** Thay đầu phải vào, được $f(3)=2\times 3+2=8$. Kết quả là $8$.
+
+**Ví dụ 2.** Tìm giá trị lớn nhất của $f(x)=4x+4$ trên $[-1;5]$.
+
+- **Bước 1:** Vì hệ số $4>0$, hàm tăng trên cả đoạn. Đầu phải $x=5$ được lấy.
+- **Bước 2:** Thay đầu phải vào, được $f(5)=4\times 5+4=24$. Kết quả là $24$.
+
+**Ví dụ 3.** Tìm giá trị lớn nhất của $f(x)=13x+7$ trên $[-1;8]$. Có bạn ghi $113$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+
+- **Bước 1:** Vì hệ số $13>0$, hàm tăng trên cả đoạn. Đầu phải $x=8$ được lấy.
+- **Bước 2:** Thay đầu phải vào, được $f(8)=13\times 8+7=111$.
+- **Bước 3:** Đối chiếu với $113$. Số bạn ghi lớn hơn kết quả đúng $2$ đơn vị. Kết quả là $111$.
+
+**Tự làm lại**
+
+Tìm giá trị lớn nhất của $f(x)=3x+5$ trên $[-1;6]$.
+
+- Xét dấu hệ số của $x$.
+- Đọc đầu phải trong ngoặc vuông rồi thay vào hàm.
+
+Lời giải:
+
+**Bước 1:** Vì hệ số $3>0$, hàm tăng trên cả đoạn. Đầu phải $x=6$ được lấy.
+
+**Bước 2:** Thay đầu phải vào, được $f(6)=3\times 6+5=23$. Kết quả là $23$.
+
+**Luyện tập**
+
+Câu 1. [Rất dễ] Tìm giá trị lớn nhất của $f(x)=2x+1$ trên $[-1;2]$.
+Gợi ý 1: Xét dấu hệ số của $x$.
+Gợi ý 2: Đọc đầu phải trong ngoặc vuông rồi thay vào hàm.
+Đáp án: $5$
+Lời giải: Vì hệ số $2>0$, hàm tăng trên cả đoạn. Đầu phải $x=2$ được lấy. Thay đầu phải vào, được $f(2)=2\times 2+1=5$. Kết quả là $5$.
+Nếu sai: Đừng dừng ở giá trị của biến. Xem lại Bài 1.18, mục Cần nhớ.
+
+Câu 2. [Rất dễ] Tìm giá trị lớn nhất của $f(x)=3x+1$ trên $[-1;2]$.
+Gợi ý 1: Xét dấu hệ số của $x$.
+Gợi ý 2: Đọc đầu phải trong ngoặc vuông rồi thay vào hàm.
+Đáp án: $7$
+Lời giải: Vì hệ số $3>0$, hàm tăng trên cả đoạn. Đầu phải $x=2$ được lấy. Thay đầu phải vào, được $f(2)=3\times 2+1=7$. Kết quả là $7$.
+Nếu sai: Đừng dừng ở giá trị của biến. Xem lại Bài 1.18, mục Cần nhớ.
+
+Câu 3. [Rất dễ] Tìm giá trị lớn nhất của $f(x)=3x+3$ trên $[-1;4]$.
+Gợi ý 1: Xét dấu hệ số của $x$.
+Gợi ý 2: Đọc đầu phải trong ngoặc vuông rồi thay vào hàm.
+Đáp án: $15$
+Lời giải: Vì hệ số $3>0$, hàm tăng trên cả đoạn. Đầu phải $x=4$ được lấy. Thay đầu phải vào, được $f(4)=3\times 4+3=15$. Kết quả là $15$.
+Nếu sai: Đừng dừng ở giá trị của biến. Xem lại Bài 1.18, mục Cần nhớ.
+
+Câu 4. [Rất dễ] Tìm giá trị lớn nhất của $f(x)=4x+2$ trên $[-1;3]$.
+Gợi ý 1: Xét dấu hệ số của $x$.
+Gợi ý 2: Đọc đầu phải trong ngoặc vuông rồi thay vào hàm.
+Đáp án: $14$
+Lời giải: Vì hệ số $4>0$, hàm tăng trên cả đoạn. Đầu phải $x=3$ được lấy. Thay đầu phải vào, được $f(3)=4\times 3+2=14$. Kết quả là $14$.
+Nếu sai: Đừng dừng ở giá trị của biến. Xem lại Bài 1.18, mục Cần nhớ.
+
+Câu 5. [Dễ] Tìm giá trị lớn nhất của $f(x)=5x+3$ trên $[-1;4]$.
+Gợi ý 1: Xét dấu hệ số của $x$.
+Gợi ý 2: Đọc đầu phải trong ngoặc vuông rồi thay vào hàm.
+Đáp án: $23$
+Lời giải: Vì hệ số $5>0$, hàm tăng trên cả đoạn. Đầu phải $x=4$ được lấy. Thay đầu phải vào, được $f(4)=5\times 4+3=23$. Kết quả là $23$.
+Nếu sai: Đừng dừng ở giá trị của biến. Xem lại Bài 1.18, mục Cần nhớ.
+
+Câu 6. [Dễ] Tìm giá trị lớn nhất của $f(x)=4x+7$ trên $[-1;8]$.
+Gợi ý 1: Xét dấu hệ số của $x$.
+Gợi ý 2: Đọc đầu phải trong ngoặc vuông rồi thay vào hàm.
+Đáp án: $39$
+Lời giải: Vì hệ số $4>0$, hàm tăng trên cả đoạn. Đầu phải $x=8$ được lấy. Thay đầu phải vào, được $f(8)=4\times 8+7=39$. Kết quả là $39$.
+Nếu sai: Đừng dừng ở giá trị của biến. Xem lại Bài 1.18, mục Cần nhớ.
+
+Câu 7. [Dễ] Tìm giá trị lớn nhất của $f(x)=7x+5$ trên $[-1;6]$.
+Gợi ý 1: Xét dấu hệ số của $x$.
+Gợi ý 2: Đọc đầu phải trong ngoặc vuông rồi thay vào hàm.
+Đáp án: $47$
+Lời giải: Vì hệ số $7>0$, hàm tăng trên cả đoạn. Đầu phải $x=6$ được lấy. Thay đầu phải vào, được $f(6)=7\times 6+5=47$. Kết quả là $47$.
+Nếu sai: Đừng dừng ở giá trị của biến. Xem lại Bài 1.18, mục Cần nhớ.
+
+Câu 8. [Dễ] Tìm giá trị lớn nhất của $f(x)=6x+8$ trên $[-1;9]$.
+Gợi ý 1: Xét dấu hệ số của $x$.
+Gợi ý 2: Đọc đầu phải trong ngoặc vuông rồi thay vào hàm.
+Đáp án: $62$
+Lời giải: Vì hệ số $6>0$, hàm tăng trên cả đoạn. Đầu phải $x=9$ được lấy. Thay đầu phải vào, được $f(9)=6\times 9+8=62$. Kết quả là $62$.
+Nếu sai: Đừng dừng ở giá trị của biến. Xem lại Bài 1.18, mục Cần nhớ.
+
+Câu 9. [Vừa] Tìm giá trị lớn nhất của $f(x)=10x+11$ trên $[-1;12]$. Có bạn ghi $134$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+Gợi ý 1: Xét dấu hệ số của $x$.
+Gợi ý 2: Đọc đầu phải trong ngoặc vuông rồi thay vào hàm.
+Đáp án: $131$
+Lời giải: Vì hệ số $10>0$, hàm tăng trên cả đoạn. Đầu phải $x=12$ được lấy. Thay đầu phải vào, được $f(12)=10\times 12+11=131$. Đối chiếu với $134$. Số bạn ghi lớn hơn kết quả đúng $3$ đơn vị. Kết quả là $131$.
+Nếu sai: Đừng dừng ở giá trị của biến. Xem lại Bài 1.18, mục Cần nhớ.
+
+Câu 10. [Vừa] Tìm giá trị lớn nhất của $f(x)=14x+9$ trên $[-1;10]$. Có bạn ghi $145$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+Gợi ý 1: Xét dấu hệ số của $x$.
+Gợi ý 2: Đọc đầu phải trong ngoặc vuông rồi thay vào hàm.
+Đáp án: $149$
+Lời giải: Vì hệ số $14>0$, hàm tăng trên cả đoạn. Đầu phải $x=10$ được lấy. Thay đầu phải vào, được $f(10)=14\times 10+9=149$. Đối chiếu với $145$. Số bạn ghi nhỏ hơn kết quả đúng $4$ đơn vị. Kết quả là $149$.
+Nếu sai: Đừng dừng ở giá trị của biến. Xem lại Bài 1.18, mục Cần nhớ.
+
+**Từ khóa tìm video**
+
+- Giá trị lớn nhất của hàm tăng trên đoạn từ cơ bản
+- Bài tập giá trị lớn nhất của hàm tăng trên đoạn có lời giải
+
+### Bài 1.19. Giá trị nhỏ nhất ở trong đoạn
+
+**Cần nhớ**
+
+Giá trị nhỏ nhất là đầu ra thấp nhất đạt được trên cả miền xét. Với hàm có đạo hàm trên đoạn, cần xét cả hai đầu và các điểm trong đoạn có đạo hàm bằng không.
+
+**Vì sao**
+
+Ở đáy bên trong, nếu có đạo hàm thì tiếp tuyến nằm ngang. Còn ở đầu đoạn chỉ có một phía để so sánh nên vẫn phải thử riêng.
+
+**Ví dụ mẫu**
+
+**Ví dụ 1.** Tìm giá trị nhỏ nhất của $f(x)=(x-1)^2-2$ trên $[0;3]$.
+
+- **Bước 1:** Đạo hàm là $2(x-1)$, bằng không tại $1$ nằm trong đoạn. Giá trị ở đây là $-2$.
+- **Bước 2:** Hai đầu cho $1^2-2=-1$ và $2^2-2=2$. Chúng đều lớn hơn $-2$ nên lấy giá trị tại đáy. Kết quả là $-2$.
+
+**Ví dụ 2.** Tìm giá trị nhỏ nhất của $f(x)=(x-3)^2-4$ trên $[0;5]$.
+
+- **Bước 1:** Đạo hàm là $2(x-3)$, bằng không tại $3$ nằm trong đoạn. Giá trị ở đây là $-4$.
+- **Bước 2:** Hai đầu cho $3^2-4=5$ và $2^2-4=0$. Chúng đều lớn hơn $-4$ nên lấy giá trị tại đáy. Kết quả là $-4$.
+
+**Ví dụ 3.** Tìm giá trị nhỏ nhất của $f(x)=(x-12)^2-7$ trên $[0;14]$. Có bạn ghi $-5$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+
+- **Bước 1:** Đạo hàm là $2(x-12)$, bằng không tại $12$ nằm trong đoạn. Giá trị ở đây là $-7$.
+- **Bước 2:** Hai đầu cho $12^2-7=137$ và $2^2-7=-3$. Chúng đều lớn hơn $-7$ nên lấy giá trị tại đáy.
+- **Bước 3:** Đối chiếu với $-5$. Số bạn ghi lớn hơn kết quả đúng $2$ đơn vị. Kết quả là $-7$.
+
+**Tự làm lại**
+
+Tìm giá trị nhỏ nhất của $f(x)=(x-2)^2-5$ trên $[0;4]$.
+
+- Xét xem $x=2$ có nằm trong đoạn không.
+- So sánh giá trị tại hai đầu đoạn với giá trị tại đáy.
+
+Lời giải:
+
+**Bước 1:** Đạo hàm là $2(x-2)$, bằng không tại $2$ nằm trong đoạn. Giá trị ở đây là $-5$.
+
+**Bước 2:** Hai đầu cho $2^2-5=-1$ và $2^2-5=-1$. Chúng đều lớn hơn $-5$ nên lấy giá trị tại đáy. Kết quả là $-5$.
+
+**Luyện tập**
+
+Câu 1. [Rất dễ] Tìm giá trị nhỏ nhất của $f(x)=(x-1)^2-1$ trên $[0;3]$.
+Gợi ý 1: Xét xem $x=1$ có nằm trong đoạn không.
+Gợi ý 2: So sánh giá trị tại hai đầu đoạn với giá trị tại đáy.
+Đáp án: $-1$
+Lời giải: Đạo hàm là $2(x-1)$, bằng không tại $1$ nằm trong đoạn. Giá trị ở đây là $-1$. Hai đầu cho $1^2-1=0$ và $2^2-1=3$. Chúng đều lớn hơn $-1$ nên lấy giá trị tại đáy. Kết quả là $-1$.
+Nếu sai: Cần xét cả điểm ở giữa đoạn. Xem lại Bài 1.19, mục Cần nhớ.
+
+Câu 2. [Rất dễ] Tìm giá trị nhỏ nhất của $f(x)=(x-2)^2-1$ trên $[0;4]$.
+Gợi ý 1: Xét xem $x=2$ có nằm trong đoạn không.
+Gợi ý 2: So sánh giá trị tại hai đầu đoạn với giá trị tại đáy.
+Đáp án: $-1$
+Lời giải: Đạo hàm là $2(x-2)$, bằng không tại $2$ nằm trong đoạn. Giá trị ở đây là $-1$. Hai đầu cho $2^2-1=3$ và $2^2-1=3$. Chúng đều lớn hơn $-1$ nên lấy giá trị tại đáy. Kết quả là $-1$.
+Nếu sai: Cần xét cả điểm ở giữa đoạn. Xem lại Bài 1.19, mục Cần nhớ.
+
+Câu 3. [Rất dễ] Tìm giá trị nhỏ nhất của $f(x)=(x-2)^2-3$ trên $[0;4]$.
+Gợi ý 1: Xét xem $x=2$ có nằm trong đoạn không.
+Gợi ý 2: So sánh giá trị tại hai đầu đoạn với giá trị tại đáy.
+Đáp án: $-3$
+Lời giải: Đạo hàm là $2(x-2)$, bằng không tại $2$ nằm trong đoạn. Giá trị ở đây là $-3$. Hai đầu cho $2^2-3=1$ và $2^2-3=1$. Chúng đều lớn hơn $-3$ nên lấy giá trị tại đáy. Kết quả là $-3$.
+Nếu sai: Cần xét cả điểm ở giữa đoạn. Xem lại Bài 1.19, mục Cần nhớ.
+
+Câu 4. [Rất dễ] Tìm giá trị nhỏ nhất của $f(x)=(x-3)^2-2$ trên $[0;5]$.
+Gợi ý 1: Xét xem $x=3$ có nằm trong đoạn không.
+Gợi ý 2: So sánh giá trị tại hai đầu đoạn với giá trị tại đáy.
+Đáp án: $-2$
+Lời giải: Đạo hàm là $2(x-3)$, bằng không tại $3$ nằm trong đoạn. Giá trị ở đây là $-2$. Hai đầu cho $3^2-2=7$ và $2^2-2=2$. Chúng đều lớn hơn $-2$ nên lấy giá trị tại đáy. Kết quả là $-2$.
+Nếu sai: Cần xét cả điểm ở giữa đoạn. Xem lại Bài 1.19, mục Cần nhớ.
+
+Câu 5. [Dễ] Tìm giá trị nhỏ nhất của $f(x)=(x-4)^2-3$ trên $[0;6]$.
+Gợi ý 1: Xét xem $x=4$ có nằm trong đoạn không.
+Gợi ý 2: So sánh giá trị tại hai đầu đoạn với giá trị tại đáy.
+Đáp án: $-3$
+Lời giải: Đạo hàm là $2(x-4)$, bằng không tại $4$ nằm trong đoạn. Giá trị ở đây là $-3$. Hai đầu cho $4^2-3=13$ và $2^2-3=1$. Chúng đều lớn hơn $-3$ nên lấy giá trị tại đáy. Kết quả là $-3$.
+Nếu sai: Cần xét cả điểm ở giữa đoạn. Xem lại Bài 1.19, mục Cần nhớ.
+
+Câu 6. [Dễ] Tìm giá trị nhỏ nhất của $f(x)=(x-3)^2-7$ trên $[0;5]$.
+Gợi ý 1: Xét xem $x=3$ có nằm trong đoạn không.
+Gợi ý 2: So sánh giá trị tại hai đầu đoạn với giá trị tại đáy.
+Đáp án: $-7$
+Lời giải: Đạo hàm là $2(x-3)$, bằng không tại $3$ nằm trong đoạn. Giá trị ở đây là $-7$. Hai đầu cho $3^2-7=2$ và $2^2-7=-3$. Chúng đều lớn hơn $-7$ nên lấy giá trị tại đáy. Kết quả là $-7$.
+Nếu sai: Cần xét cả điểm ở giữa đoạn. Xem lại Bài 1.19, mục Cần nhớ.
+
+Câu 7. [Dễ] Tìm giá trị nhỏ nhất của $f(x)=(x-6)^2-5$ trên $[0;8]$.
+Gợi ý 1: Xét xem $x=6$ có nằm trong đoạn không.
+Gợi ý 2: So sánh giá trị tại hai đầu đoạn với giá trị tại đáy.
+Đáp án: $-5$
+Lời giải: Đạo hàm là $2(x-6)$, bằng không tại $6$ nằm trong đoạn. Giá trị ở đây là $-5$. Hai đầu cho $6^2-5=31$ và $2^2-5=-1$. Chúng đều lớn hơn $-5$ nên lấy giá trị tại đáy. Kết quả là $-5$.
+Nếu sai: Cần xét cả điểm ở giữa đoạn. Xem lại Bài 1.19, mục Cần nhớ.
+
+Câu 8. [Dễ] Tìm giá trị nhỏ nhất của $f(x)=(x-5)^2-8$ trên $[0;7]$.
+Gợi ý 1: Xét xem $x=5$ có nằm trong đoạn không.
+Gợi ý 2: So sánh giá trị tại hai đầu đoạn với giá trị tại đáy.
+Đáp án: $-8$
+Lời giải: Đạo hàm là $2(x-5)$, bằng không tại $5$ nằm trong đoạn. Giá trị ở đây là $-8$. Hai đầu cho $5^2-8=17$ và $2^2-8=-4$. Chúng đều lớn hơn $-8$ nên lấy giá trị tại đáy. Kết quả là $-8$.
+Nếu sai: Cần xét cả điểm ở giữa đoạn. Xem lại Bài 1.19, mục Cần nhớ.
+
+Câu 9. [Vừa] Tìm giá trị nhỏ nhất của $f(x)=(x-9)^2-11$ trên $[0;11]$. Có bạn ghi $-8$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+Gợi ý 1: Xét xem $x=9$ có nằm trong đoạn không.
+Gợi ý 2: So sánh giá trị tại hai đầu đoạn với giá trị tại đáy.
+Đáp án: $-11$
+Lời giải: Đạo hàm là $2(x-9)$, bằng không tại $9$ nằm trong đoạn. Giá trị ở đây là $-11$. Hai đầu cho $9^2-11=70$ và $2^2-11=-7$. Chúng đều lớn hơn $-11$ nên lấy giá trị tại đáy. Đối chiếu với $-8$. Số bạn ghi lớn hơn kết quả đúng $3$ đơn vị. Kết quả là $-11$.
+Nếu sai: Cần xét cả điểm ở giữa đoạn. Xem lại Bài 1.19, mục Cần nhớ.
+
+Câu 10. [Vừa] Tìm giá trị nhỏ nhất của $f(x)=(x-13)^2-9$ trên $[0;15]$. Có bạn ghi $-13$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+Gợi ý 1: Xét xem $x=13$ có nằm trong đoạn không.
+Gợi ý 2: So sánh giá trị tại hai đầu đoạn với giá trị tại đáy.
+Đáp án: $-9$
+Lời giải: Đạo hàm là $2(x-13)$, bằng không tại $13$ nằm trong đoạn. Giá trị ở đây là $-9$. Hai đầu cho $13^2-9=160$ và $2^2-9=-5$. Chúng đều lớn hơn $-9$ nên lấy giá trị tại đáy. Đối chiếu với $-13$. Số bạn ghi nhỏ hơn kết quả đúng $4$ đơn vị. Kết quả là $-9$.
+Nếu sai: Cần xét cả điểm ở giữa đoạn. Xem lại Bài 1.19, mục Cần nhớ.
+
+**Từ khóa tìm video**
+
+- Giá trị nhỏ nhất ở trong đoạn từ cơ bản
+- Bài tập giá trị nhỏ nhất ở trong đoạn có lời giải
+
+### Bài 1.20. So sánh hai đầu khi đỉnh nằm ngoài đoạn
+
+**Cần nhớ**
+
+Điểm ngoài miền xét không được chọn dù đó là đỉnh của đồ thị. Khoảng cách từ $x$ tới $a$ là độ dài đoạn nối hai số đó.
+
+**Vì sao**
+
+Bình phương khoảng cách tăng khi đi xa tâm. Trên một đoạn nằm hẳn bên phải tâm, điểm xa nhất là đầu phải.
+
+**Ví dụ mẫu**
+
+**Ví dụ 1.** Tìm giá trị lớn nhất của $f(x)=(x-1)^2+2$ trên $[2;5]$.
+
+- **Bước 1:** Vì $1<2$, khoảng cách tới $1$ tăng suốt đoạn. Đầu phải xa nhất, cách $5-1=4$.
+- **Bước 2:** Bình phương rồi cộng hằng số, được $4^2+2=16+2=18$. Kết quả là $18$.
+
+**Ví dụ 2.** Tìm giá trị lớn nhất của $f(x)=(x-3)^2+4$ trên $[4;9]$.
+
+- **Bước 1:** Vì $3<4$, khoảng cách tới $3$ tăng suốt đoạn. Đầu phải xa nhất, cách $9-3=6$.
+- **Bước 2:** Bình phương rồi cộng hằng số, được $6^2+4=36+4=40$. Kết quả là $40$.
+
+**Ví dụ 3.** Tìm giá trị lớn nhất của $f(x)=(x-12)^2+7$ trên $[13;21]$. Có bạn ghi $90$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+
+- **Bước 1:** Vì $12<13$, khoảng cách tới $12$ tăng suốt đoạn. Đầu phải xa nhất, cách $21-12=9$.
+- **Bước 2:** Bình phương rồi cộng hằng số, được $9^2+7=81+7=88$.
+- **Bước 3:** Đối chiếu với $90$. Số bạn ghi lớn hơn kết quả đúng $2$ đơn vị. Kết quả là $88$.
+
+**Tự làm lại**
+
+Tìm giá trị lớn nhất của $f(x)=(x-2)^2+5$ trên $[3;9]$.
+
+- So sánh vị trí $2$ với đầu trái.
+- Lấy đầu phải trừ $2$ rồi bình phương phần chênh.
+
+Lời giải:
+
+**Bước 1:** Vì $2<3$, khoảng cách tới $2$ tăng suốt đoạn. Đầu phải xa nhất, cách $9-2=7$.
+
+**Bước 2:** Bình phương rồi cộng hằng số, được $7^2+5=49+5=54$. Kết quả là $54$.
+
+**Luyện tập**
+
+Câu 1. [Rất dễ] Tìm giá trị lớn nhất của $f(x)=(x-1)^2+1$ trên $[2;4]$.
+Gợi ý 1: So sánh vị trí $1$ với đầu trái.
+Gợi ý 2: Lấy đầu phải trừ $1$ rồi bình phương phần chênh.
+Đáp án: $10$
+Lời giải: Vì $1<2$, khoảng cách tới $1$ tăng suốt đoạn. Đầu phải xa nhất, cách $4-1=3$. Bình phương rồi cộng hằng số, được $3^2+1=9+1=10$. Kết quả là $10$.
+Nếu sai: Không chọn đỉnh nằm ngoài đoạn. Xem lại Bài 1.20, mục Cần nhớ.
+
+Câu 2. [Rất dễ] Tìm giá trị lớn nhất của $f(x)=(x-2)^2+1$ trên $[3;5]$.
+Gợi ý 1: So sánh vị trí $2$ với đầu trái.
+Gợi ý 2: Lấy đầu phải trừ $2$ rồi bình phương phần chênh.
+Đáp án: $10$
+Lời giải: Vì $2<3$, khoảng cách tới $2$ tăng suốt đoạn. Đầu phải xa nhất, cách $5-2=3$. Bình phương rồi cộng hằng số, được $3^2+1=9+1=10$. Kết quả là $10$.
+Nếu sai: Không chọn đỉnh nằm ngoài đoạn. Xem lại Bài 1.20, mục Cần nhớ.
+
+Câu 3. [Rất dễ] Tìm giá trị lớn nhất của $f(x)=(x-2)^2+3$ trên $[3;7]$.
+Gợi ý 1: So sánh vị trí $2$ với đầu trái.
+Gợi ý 2: Lấy đầu phải trừ $2$ rồi bình phương phần chênh.
+Đáp án: $28$
+Lời giải: Vì $2<3$, khoảng cách tới $2$ tăng suốt đoạn. Đầu phải xa nhất, cách $7-2=5$. Bình phương rồi cộng hằng số, được $5^2+3=25+3=28$. Kết quả là $28$.
+Nếu sai: Không chọn đỉnh nằm ngoài đoạn. Xem lại Bài 1.20, mục Cần nhớ.
+
+Câu 4. [Rất dễ] Tìm giá trị lớn nhất của $f(x)=(x-3)^2+2$ trên $[4;7]$.
+Gợi ý 1: So sánh vị trí $3$ với đầu trái.
+Gợi ý 2: Lấy đầu phải trừ $3$ rồi bình phương phần chênh.
+Đáp án: $18$
+Lời giải: Vì $3<4$, khoảng cách tới $3$ tăng suốt đoạn. Đầu phải xa nhất, cách $7-3=4$. Bình phương rồi cộng hằng số, được $4^2+2=16+2=18$. Kết quả là $18$.
+Nếu sai: Không chọn đỉnh nằm ngoài đoạn. Xem lại Bài 1.20, mục Cần nhớ.
+
+Câu 5. [Dễ] Tìm giá trị lớn nhất của $f(x)=(x-4)^2+3$ trên $[5;9]$.
+Gợi ý 1: So sánh vị trí $4$ với đầu trái.
+Gợi ý 2: Lấy đầu phải trừ $4$ rồi bình phương phần chênh.
+Đáp án: $28$
+Lời giải: Vì $4<5$, khoảng cách tới $4$ tăng suốt đoạn. Đầu phải xa nhất, cách $9-4=5$. Bình phương rồi cộng hằng số, được $5^2+3=25+3=28$. Kết quả là $28$.
+Nếu sai: Không chọn đỉnh nằm ngoài đoạn. Xem lại Bài 1.20, mục Cần nhớ.
+
+Câu 6. [Dễ] Tìm giá trị lớn nhất của $f(x)=(x-3)^2+7$ trên $[4;12]$.
+Gợi ý 1: So sánh vị trí $3$ với đầu trái.
+Gợi ý 2: Lấy đầu phải trừ $3$ rồi bình phương phần chênh.
+Đáp án: $88$
+Lời giải: Vì $3<4$, khoảng cách tới $3$ tăng suốt đoạn. Đầu phải xa nhất, cách $12-3=9$. Bình phương rồi cộng hằng số, được $9^2+7=81+7=88$. Kết quả là $88$.
+Nếu sai: Không chọn đỉnh nằm ngoài đoạn. Xem lại Bài 1.20, mục Cần nhớ.
+
+Câu 7. [Dễ] Tìm giá trị lớn nhất của $f(x)=(x-6)^2+5$ trên $[7;13]$.
+Gợi ý 1: So sánh vị trí $6$ với đầu trái.
+Gợi ý 2: Lấy đầu phải trừ $6$ rồi bình phương phần chênh.
+Đáp án: $54$
+Lời giải: Vì $6<7$, khoảng cách tới $6$ tăng suốt đoạn. Đầu phải xa nhất, cách $13-6=7$. Bình phương rồi cộng hằng số, được $7^2+5=49+5=54$. Kết quả là $54$.
+Nếu sai: Không chọn đỉnh nằm ngoài đoạn. Xem lại Bài 1.20, mục Cần nhớ.
+
+Câu 8. [Dễ] Tìm giá trị lớn nhất của $f(x)=(x-5)^2+8$ trên $[6;15]$.
+Gợi ý 1: So sánh vị trí $5$ với đầu trái.
+Gợi ý 2: Lấy đầu phải trừ $5$ rồi bình phương phần chênh.
+Đáp án: $108$
+Lời giải: Vì $5<6$, khoảng cách tới $5$ tăng suốt đoạn. Đầu phải xa nhất, cách $15-5=10$. Bình phương rồi cộng hằng số, được $10^2+8=100+8=108$. Kết quả là $108$.
+Nếu sai: Không chọn đỉnh nằm ngoài đoạn. Xem lại Bài 1.20, mục Cần nhớ.
+
+Câu 9. [Vừa] Tìm giá trị lớn nhất của $f(x)=(x-9)^2+11$ trên $[10;22]$. Có bạn ghi $183$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+Gợi ý 1: So sánh vị trí $9$ với đầu trái.
+Gợi ý 2: Lấy đầu phải trừ $9$ rồi bình phương phần chênh.
+Đáp án: $180$
+Lời giải: Vì $9<10$, khoảng cách tới $9$ tăng suốt đoạn. Đầu phải xa nhất, cách $22-9=13$. Bình phương rồi cộng hằng số, được $13^2+11=169+11=180$. Đối chiếu với $183$. Số bạn ghi lớn hơn kết quả đúng $3$ đơn vị. Kết quả là $180$.
+Nếu sai: Không chọn đỉnh nằm ngoài đoạn. Xem lại Bài 1.20, mục Cần nhớ.
+
+Câu 10. [Vừa] Tìm giá trị lớn nhất của $f(x)=(x-13)^2+9$ trên $[14;24]$. Có bạn ghi $126$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+Gợi ý 1: So sánh vị trí $13$ với đầu trái.
+Gợi ý 2: Lấy đầu phải trừ $13$ rồi bình phương phần chênh.
+Đáp án: $130$
+Lời giải: Vì $13<14$, khoảng cách tới $13$ tăng suốt đoạn. Đầu phải xa nhất, cách $24-13=11$. Bình phương rồi cộng hằng số, được $11^2+9=121+9=130$. Đối chiếu với $126$. Số bạn ghi nhỏ hơn kết quả đúng $4$ đơn vị. Kết quả là $130$.
+Nếu sai: Không chọn đỉnh nằm ngoài đoạn. Xem lại Bài 1.20, mục Cần nhớ.
+
+**Từ khóa tìm video**
+
+- So sánh hai đầu khi đỉnh nằm ngoài đoạn từ cơ bản
+- Bài tập so sánh hai đầu khi đỉnh nằm ngoài đoạn có lời giải
+
+### Bài 1.21. Tìm tiệm cận đứng
+
+**Cần nhớ**
+
+Tiệm cận đứng $x=a$ là đường thẳng đứng mà đồ thị tiến sát khi giá trị hàm lớn lên không giới hạn về độ lớn ở ít nhất một phía của $a$.
+
+**Vì sao**
+
+Khi chia một số khác không cho số dương ngày càng nhỏ, độ lớn của thương tăng không bị chặn.
+
+**Ví dụ mẫu**
+
+**Ví dụ 1.** Tìm hoành độ tiệm cận đứng của $y=\frac{2}{3x-3}$.
+
+- **Bước 1:** Mẫu bằng không khi $3x=3$, tức $x=1$. Tử luôn bằng $2$ khác không.
+- **Bước 2:** Khi $x$ tiến đến $1$ từ phải, mẫu dương tiến tới không nên thương tăng không giới hạn. Tiệm cận đứng là $x=1$. Kết quả là $1$.
+
+**Ví dụ 2.** Tìm hoành độ tiệm cận đứng của $y=\frac{4}{5x-15}$.
+
+- **Bước 1:** Mẫu bằng không khi $5x=15$, tức $x=3$. Tử luôn bằng $4$ khác không.
+- **Bước 2:** Khi $x$ tiến đến $3$ từ phải, mẫu dương tiến tới không nên thương tăng không giới hạn. Tiệm cận đứng là $x=3$. Kết quả là $3$.
+
+**Ví dụ 3.** Tìm hoành độ tiệm cận đứng của $y=\frac{7}{8x-96}$. Có bạn ghi $14$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+
+- **Bước 1:** Mẫu bằng không khi $8x=96$, tức $x=12$. Tử luôn bằng $7$ khác không.
+- **Bước 2:** Khi $x$ tiến đến $12$ từ phải, mẫu dương tiến tới không nên thương tăng không giới hạn. Tiệm cận đứng là $x=12$.
+- **Bước 3:** Đối chiếu với $14$. Số bạn ghi lớn hơn kết quả đúng $2$ đơn vị. Kết quả là $12$.
+
+**Tự làm lại**
+
+Tìm hoành độ tiệm cận đứng của $y=\frac{5}{6x-12}$.
+
+- Giải phương trình mẫu bằng không.
+- Kiểm tra tử tại nghiệm của mẫu, rồi xét phía bên phải.
+
+Lời giải:
+
+**Bước 1:** Mẫu bằng không khi $6x=12$, tức $x=2$. Tử luôn bằng $5$ khác không.
+
+**Bước 2:** Khi $x$ tiến đến $2$ từ phải, mẫu dương tiến tới không nên thương tăng không giới hạn. Tiệm cận đứng là $x=2$. Kết quả là $2$.
+
+**Luyện tập**
+
+Câu 1. [Rất dễ] Tìm hoành độ tiệm cận đứng của $y=\frac{1}{2x-2}$.
+Gợi ý 1: Giải phương trình mẫu bằng không.
+Gợi ý 2: Kiểm tra tử tại nghiệm của mẫu, rồi xét phía bên phải.
+Đáp án: $1$
+Lời giải: Mẫu bằng không khi $2x=2$, tức $x=1$. Tử luôn bằng $1$ khác không. Khi $x$ tiến đến $1$ từ phải, mẫu dương tiến tới không nên thương tăng không giới hạn. Tiệm cận đứng là $x=1$. Kết quả là $1$.
+Nếu sai: Không kết luận ngay từ mẫu bằng không nếu tử cũng bằng không. Xem lại Bài 1.21, mục Cần nhớ.
+
+Câu 2. [Rất dễ] Tìm hoành độ tiệm cận đứng của $y=\frac{1}{2x-4}$.
+Gợi ý 1: Giải phương trình mẫu bằng không.
+Gợi ý 2: Kiểm tra tử tại nghiệm của mẫu, rồi xét phía bên phải.
+Đáp án: $2$
+Lời giải: Mẫu bằng không khi $2x=4$, tức $x=2$. Tử luôn bằng $1$ khác không. Khi $x$ tiến đến $2$ từ phải, mẫu dương tiến tới không nên thương tăng không giới hạn. Tiệm cận đứng là $x=2$. Kết quả là $2$.
+Nếu sai: Không kết luận ngay từ mẫu bằng không nếu tử cũng bằng không. Xem lại Bài 1.21, mục Cần nhớ.
+
+Câu 3. [Rất dễ] Tìm hoành độ tiệm cận đứng của $y=\frac{3}{4x-8}$.
+Gợi ý 1: Giải phương trình mẫu bằng không.
+Gợi ý 2: Kiểm tra tử tại nghiệm của mẫu, rồi xét phía bên phải.
+Đáp án: $2$
+Lời giải: Mẫu bằng không khi $4x=8$, tức $x=2$. Tử luôn bằng $3$ khác không. Khi $x$ tiến đến $2$ từ phải, mẫu dương tiến tới không nên thương tăng không giới hạn. Tiệm cận đứng là $x=2$. Kết quả là $2$.
+Nếu sai: Không kết luận ngay từ mẫu bằng không nếu tử cũng bằng không. Xem lại Bài 1.21, mục Cần nhớ.
+
+Câu 4. [Rất dễ] Tìm hoành độ tiệm cận đứng của $y=\frac{2}{3x-9}$.
+Gợi ý 1: Giải phương trình mẫu bằng không.
+Gợi ý 2: Kiểm tra tử tại nghiệm của mẫu, rồi xét phía bên phải.
+Đáp án: $3$
+Lời giải: Mẫu bằng không khi $3x=9$, tức $x=3$. Tử luôn bằng $2$ khác không. Khi $x$ tiến đến $3$ từ phải, mẫu dương tiến tới không nên thương tăng không giới hạn. Tiệm cận đứng là $x=3$. Kết quả là $3$.
+Nếu sai: Không kết luận ngay từ mẫu bằng không nếu tử cũng bằng không. Xem lại Bài 1.21, mục Cần nhớ.
+
+Câu 5. [Dễ] Tìm hoành độ tiệm cận đứng của $y=\frac{3}{4x-16}$.
+Gợi ý 1: Giải phương trình mẫu bằng không.
+Gợi ý 2: Kiểm tra tử tại nghiệm của mẫu, rồi xét phía bên phải.
+Đáp án: $4$
+Lời giải: Mẫu bằng không khi $4x=16$, tức $x=4$. Tử luôn bằng $3$ khác không. Khi $x$ tiến đến $4$ từ phải, mẫu dương tiến tới không nên thương tăng không giới hạn. Tiệm cận đứng là $x=4$. Kết quả là $4$.
+Nếu sai: Không kết luận ngay từ mẫu bằng không nếu tử cũng bằng không. Xem lại Bài 1.21, mục Cần nhớ.
+
+Câu 6. [Dễ] Tìm hoành độ tiệm cận đứng của $y=\frac{7}{8x-24}$.
+Gợi ý 1: Giải phương trình mẫu bằng không.
+Gợi ý 2: Kiểm tra tử tại nghiệm của mẫu, rồi xét phía bên phải.
+Đáp án: $3$
+Lời giải: Mẫu bằng không khi $8x=24$, tức $x=3$. Tử luôn bằng $7$ khác không. Khi $x$ tiến đến $3$ từ phải, mẫu dương tiến tới không nên thương tăng không giới hạn. Tiệm cận đứng là $x=3$. Kết quả là $3$.
+Nếu sai: Không kết luận ngay từ mẫu bằng không nếu tử cũng bằng không. Xem lại Bài 1.21, mục Cần nhớ.
+
+Câu 7. [Dễ] Tìm hoành độ tiệm cận đứng của $y=\frac{5}{6x-36}$.
+Gợi ý 1: Giải phương trình mẫu bằng không.
+Gợi ý 2: Kiểm tra tử tại nghiệm của mẫu, rồi xét phía bên phải.
+Đáp án: $6$
+Lời giải: Mẫu bằng không khi $6x=36$, tức $x=6$. Tử luôn bằng $5$ khác không. Khi $x$ tiến đến $6$ từ phải, mẫu dương tiến tới không nên thương tăng không giới hạn. Tiệm cận đứng là $x=6$. Kết quả là $6$.
+Nếu sai: Không kết luận ngay từ mẫu bằng không nếu tử cũng bằng không. Xem lại Bài 1.21, mục Cần nhớ.
+
+Câu 8. [Dễ] Tìm hoành độ tiệm cận đứng của $y=\frac{8}{9x-45}$.
+Gợi ý 1: Giải phương trình mẫu bằng không.
+Gợi ý 2: Kiểm tra tử tại nghiệm của mẫu, rồi xét phía bên phải.
+Đáp án: $5$
+Lời giải: Mẫu bằng không khi $9x=45$, tức $x=5$. Tử luôn bằng $8$ khác không. Khi $x$ tiến đến $5$ từ phải, mẫu dương tiến tới không nên thương tăng không giới hạn. Tiệm cận đứng là $x=5$. Kết quả là $5$.
+Nếu sai: Không kết luận ngay từ mẫu bằng không nếu tử cũng bằng không. Xem lại Bài 1.21, mục Cần nhớ.
+
+Câu 9. [Vừa] Tìm hoành độ tiệm cận đứng của $y=\frac{11}{12x-108}$. Có bạn ghi $12$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+Gợi ý 1: Giải phương trình mẫu bằng không.
+Gợi ý 2: Kiểm tra tử tại nghiệm của mẫu, rồi xét phía bên phải.
+Đáp án: $9$
+Lời giải: Mẫu bằng không khi $12x=108$, tức $x=9$. Tử luôn bằng $11$ khác không. Khi $x$ tiến đến $9$ từ phải, mẫu dương tiến tới không nên thương tăng không giới hạn. Tiệm cận đứng là $x=9$. Đối chiếu với $12$. Số bạn ghi lớn hơn kết quả đúng $3$ đơn vị. Kết quả là $9$.
+Nếu sai: Không kết luận ngay từ mẫu bằng không nếu tử cũng bằng không. Xem lại Bài 1.21, mục Cần nhớ.
+
+Câu 10. [Vừa] Tìm hoành độ tiệm cận đứng của $y=\frac{9}{10x-130}$. Có bạn ghi $9$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+Gợi ý 1: Giải phương trình mẫu bằng không.
+Gợi ý 2: Kiểm tra tử tại nghiệm của mẫu, rồi xét phía bên phải.
+Đáp án: $13$
+Lời giải: Mẫu bằng không khi $10x=130$, tức $x=13$. Tử luôn bằng $9$ khác không. Khi $x$ tiến đến $13$ từ phải, mẫu dương tiến tới không nên thương tăng không giới hạn. Tiệm cận đứng là $x=13$. Đối chiếu với $9$. Số bạn ghi nhỏ hơn kết quả đúng $4$ đơn vị. Kết quả là $13$.
+Nếu sai: Không kết luận ngay từ mẫu bằng không nếu tử cũng bằng không. Xem lại Bài 1.21, mục Cần nhớ.
+
+**Từ khóa tìm video**
+
+- Tìm tiệm cận đứng từ cơ bản
+- Bài tập tìm tiệm cận đứng có lời giải
+
+### Bài 1.22. Tìm tiệm cận ngang
+
+**Cần nhớ**
+
+Tiệm cận ngang $y=L$ là đường mà độ cao đồ thị tiến đến khi $x$ tăng hoặc giảm không giới hạn. Kí hiệu $+\infty$ đọc là dương vô cùng.
+
+**Vì sao**
+
+Chia tử và mẫu cho cùng $x$ khác không giữ nguyên thương. Khi $x$ tăng không giới hạn, một hằng số chia cho $x$ tiến về không.
+
+**Ví dụ mẫu**
+
+**Ví dụ 1.** Cho $y=\frac{3x+1}{3x+4}$. Tìm tung độ tiệm cận ngang khi $x\to+\infty$.
+
+- **Bước 1:** Sau phép chia ta có $\frac{3+1/x}{3+4/x}$.
+- **Bước 2:** Hai thương chứa $1/x$ tiến về không nên giới hạn bằng $3:3=1$. Đường cần tìm là $y=1$. Kết quả là $1$.
+
+**Ví dụ 2.** Cho $y=\frac{15x+1}{5x+6}$. Tìm tung độ tiệm cận ngang khi $x\to+\infty$.
+
+- **Bước 1:** Sau phép chia ta có $\frac{15+1/x}{5+6/x}$.
+- **Bước 2:** Hai thương chứa $1/x$ tiến về không nên giới hạn bằng $15:5=3$. Đường cần tìm là $y=3$. Kết quả là $3$.
+
+**Ví dụ 3.** Cho $y=\frac{96x+1}{8x+9}$. Tìm tung độ tiệm cận ngang khi $x\to+\infty$. Có bạn ghi $14$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+
+- **Bước 1:** Sau phép chia ta có $\frac{96+1/x}{8+9/x}$.
+- **Bước 2:** Hai thương chứa $1/x$ tiến về không nên giới hạn bằng $96:8=12$. Đường cần tìm là $y=12$.
+- **Bước 3:** Đối chiếu với $14$. Số bạn ghi lớn hơn kết quả đúng $2$ đơn vị. Kết quả là $12$.
+
+**Tự làm lại**
+
+Cho $y=\frac{12x+1}{6x+7}$. Tìm tung độ tiệm cận ngang khi $x\to+\infty$.
+
+- Chia tất cả số hạng của tử và mẫu cho $x$.
+- Bỏ các phần tiến về không sau khi lấy giới hạn.
+
+Lời giải:
+
+**Bước 1:** Sau phép chia ta có $\frac{12+1/x}{6+7/x}$.
+
+**Bước 2:** Hai thương chứa $1/x$ tiến về không nên giới hạn bằng $12:6=2$. Đường cần tìm là $y=2$. Kết quả là $2$.
+
+**Luyện tập**
+
+Câu 1. [Rất dễ] Cho $y=\frac{2x+1}{2x+3}$. Tìm tung độ tiệm cận ngang khi $x\to+\infty$.
+Gợi ý 1: Chia tất cả số hạng của tử và mẫu cho $x$.
+Gợi ý 2: Bỏ các phần tiến về không sau khi lấy giới hạn.
+Đáp án: $1$
+Lời giải: Sau phép chia ta có $\frac{2+1/x}{2+3/x}$. Hai thương chứa $1/x$ tiến về không nên giới hạn bằng $2:2=1$. Đường cần tìm là $y=1$. Kết quả là $1$.
+Nếu sai: Không đảo thứ tự hệ số tử và mẫu. Xem lại Bài 1.22, mục Cần nhớ.
+
+Câu 2. [Rất dễ] Cho $y=\frac{4x+1}{2x+3}$. Tìm tung độ tiệm cận ngang khi $x\to+\infty$.
+Gợi ý 1: Chia tất cả số hạng của tử và mẫu cho $x$.
+Gợi ý 2: Bỏ các phần tiến về không sau khi lấy giới hạn.
+Đáp án: $2$
+Lời giải: Sau phép chia ta có $\frac{4+1/x}{2+3/x}$. Hai thương chứa $1/x$ tiến về không nên giới hạn bằng $4:2=2$. Đường cần tìm là $y=2$. Kết quả là $2$.
+Nếu sai: Không đảo thứ tự hệ số tử và mẫu. Xem lại Bài 1.22, mục Cần nhớ.
+
+Câu 3. [Rất dễ] Cho $y=\frac{8x+1}{4x+5}$. Tìm tung độ tiệm cận ngang khi $x\to+\infty$.
+Gợi ý 1: Chia tất cả số hạng của tử và mẫu cho $x$.
+Gợi ý 2: Bỏ các phần tiến về không sau khi lấy giới hạn.
+Đáp án: $2$
+Lời giải: Sau phép chia ta có $\frac{8+1/x}{4+5/x}$. Hai thương chứa $1/x$ tiến về không nên giới hạn bằng $8:4=2$. Đường cần tìm là $y=2$. Kết quả là $2$.
+Nếu sai: Không đảo thứ tự hệ số tử và mẫu. Xem lại Bài 1.22, mục Cần nhớ.
+
+Câu 4. [Rất dễ] Cho $y=\frac{9x+1}{3x+4}$. Tìm tung độ tiệm cận ngang khi $x\to+\infty$.
+Gợi ý 1: Chia tất cả số hạng của tử và mẫu cho $x$.
+Gợi ý 2: Bỏ các phần tiến về không sau khi lấy giới hạn.
+Đáp án: $3$
+Lời giải: Sau phép chia ta có $\frac{9+1/x}{3+4/x}$. Hai thương chứa $1/x$ tiến về không nên giới hạn bằng $9:3=3$. Đường cần tìm là $y=3$. Kết quả là $3$.
+Nếu sai: Không đảo thứ tự hệ số tử và mẫu. Xem lại Bài 1.22, mục Cần nhớ.
+
+Câu 5. [Dễ] Cho $y=\frac{16x+1}{4x+5}$. Tìm tung độ tiệm cận ngang khi $x\to+\infty$.
+Gợi ý 1: Chia tất cả số hạng của tử và mẫu cho $x$.
+Gợi ý 2: Bỏ các phần tiến về không sau khi lấy giới hạn.
+Đáp án: $4$
+Lời giải: Sau phép chia ta có $\frac{16+1/x}{4+5/x}$. Hai thương chứa $1/x$ tiến về không nên giới hạn bằng $16:4=4$. Đường cần tìm là $y=4$. Kết quả là $4$.
+Nếu sai: Không đảo thứ tự hệ số tử và mẫu. Xem lại Bài 1.22, mục Cần nhớ.
+
+Câu 6. [Dễ] Cho $y=\frac{24x+1}{8x+9}$. Tìm tung độ tiệm cận ngang khi $x\to+\infty$.
+Gợi ý 1: Chia tất cả số hạng của tử và mẫu cho $x$.
+Gợi ý 2: Bỏ các phần tiến về không sau khi lấy giới hạn.
+Đáp án: $3$
+Lời giải: Sau phép chia ta có $\frac{24+1/x}{8+9/x}$. Hai thương chứa $1/x$ tiến về không nên giới hạn bằng $24:8=3$. Đường cần tìm là $y=3$. Kết quả là $3$.
+Nếu sai: Không đảo thứ tự hệ số tử và mẫu. Xem lại Bài 1.22, mục Cần nhớ.
+
+Câu 7. [Dễ] Cho $y=\frac{36x+1}{6x+7}$. Tìm tung độ tiệm cận ngang khi $x\to+\infty$.
+Gợi ý 1: Chia tất cả số hạng của tử và mẫu cho $x$.
+Gợi ý 2: Bỏ các phần tiến về không sau khi lấy giới hạn.
+Đáp án: $6$
+Lời giải: Sau phép chia ta có $\frac{36+1/x}{6+7/x}$. Hai thương chứa $1/x$ tiến về không nên giới hạn bằng $36:6=6$. Đường cần tìm là $y=6$. Kết quả là $6$.
+Nếu sai: Không đảo thứ tự hệ số tử và mẫu. Xem lại Bài 1.22, mục Cần nhớ.
+
+Câu 8. [Dễ] Cho $y=\frac{45x+1}{9x+10}$. Tìm tung độ tiệm cận ngang khi $x\to+\infty$.
+Gợi ý 1: Chia tất cả số hạng của tử và mẫu cho $x$.
+Gợi ý 2: Bỏ các phần tiến về không sau khi lấy giới hạn.
+Đáp án: $5$
+Lời giải: Sau phép chia ta có $\frac{45+1/x}{9+10/x}$. Hai thương chứa $1/x$ tiến về không nên giới hạn bằng $45:9=5$. Đường cần tìm là $y=5$. Kết quả là $5$.
+Nếu sai: Không đảo thứ tự hệ số tử và mẫu. Xem lại Bài 1.22, mục Cần nhớ.
+
+Câu 9. [Vừa] Cho $y=\frac{108x+1}{12x+13}$. Tìm tung độ tiệm cận ngang khi $x\to+\infty$. Có bạn ghi $12$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+Gợi ý 1: Chia tất cả số hạng của tử và mẫu cho $x$.
+Gợi ý 2: Bỏ các phần tiến về không sau khi lấy giới hạn.
+Đáp án: $9$
+Lời giải: Sau phép chia ta có $\frac{108+1/x}{12+13/x}$. Hai thương chứa $1/x$ tiến về không nên giới hạn bằng $108:12=9$. Đường cần tìm là $y=9$. Đối chiếu với $12$. Số bạn ghi lớn hơn kết quả đúng $3$ đơn vị. Kết quả là $9$.
+Nếu sai: Không đảo thứ tự hệ số tử và mẫu. Xem lại Bài 1.22, mục Cần nhớ.
+
+Câu 10. [Vừa] Cho $y=\frac{130x+1}{10x+11}$. Tìm tung độ tiệm cận ngang khi $x\to+\infty$. Có bạn ghi $9$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+Gợi ý 1: Chia tất cả số hạng của tử và mẫu cho $x$.
+Gợi ý 2: Bỏ các phần tiến về không sau khi lấy giới hạn.
+Đáp án: $13$
+Lời giải: Sau phép chia ta có $\frac{130+1/x}{10+11/x}$. Hai thương chứa $1/x$ tiến về không nên giới hạn bằng $130:10=13$. Đường cần tìm là $y=13$. Đối chiếu với $9$. Số bạn ghi nhỏ hơn kết quả đúng $4$ đơn vị. Kết quả là $13$.
+Nếu sai: Không đảo thứ tự hệ số tử và mẫu. Xem lại Bài 1.22, mục Cần nhớ.
+
+**Từ khóa tìm video**
+
+- Tìm tiệm cận ngang từ cơ bản
+- Bài tập tìm tiệm cận ngang có lời giải
+
+### Bài 1.23. Đọc tiệm cận xiên từ phép chia
+
+**Cần nhớ**
+
+Tiệm cận xiên là đường $y=mx+n$ có hệ số góc $m$ khác không, sao cho hiệu giữa hàm và đường thẳng tiến về không khi đi xa. $n$ là tung độ giao với trục đứng.
+
+**Vì sao**
+
+Khi chia đa thức, phần dư cố định chia cho $x$ càng lúc càng nhỏ. Phần thương bậc nhất cho đường cần tìm.
+
+**Ví dụ mẫu**
+
+**Ví dụ 1.** Tìm $n$ của tiệm cận xiên của $y=\frac{2x^2+3x+2}{x}$.
+
+- **Bước 1:** Chia cho $x$ khác không được $y=2x+3+\frac{2}{x}$.
+- **Bước 2:** Hạng cuối tiến về không khi $x$ tăng vô hạn. Đường xiên là $y=2x+3$ nên $n=3$. Kết quả là $3$.
+
+**Ví dụ 2.** Tìm $n$ của tiệm cận xiên của $y=\frac{4x^2+7x+4}{x}$.
+
+- **Bước 1:** Chia cho $x$ khác không được $y=4x+7+\frac{4}{x}$.
+- **Bước 2:** Hạng cuối tiến về không khi $x$ tăng vô hạn. Đường xiên là $y=4x+7$ nên $n=7$. Kết quả là $7$.
+
+**Ví dụ 3.** Tìm $n$ của tiệm cận xiên của $y=\frac{13x^2+19x+7}{x}$. Có bạn ghi $21$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+
+- **Bước 1:** Chia cho $x$ khác không được $y=13x+19+\frac{7}{x}$.
+- **Bước 2:** Hạng cuối tiến về không khi $x$ tăng vô hạn. Đường xiên là $y=13x+19$ nên $n=19$.
+- **Bước 3:** Đối chiếu với $21$. Số bạn ghi lớn hơn kết quả đúng $2$ đơn vị. Kết quả là $19$.
+
+**Tự làm lại**
+
+Tìm $n$ của tiệm cận xiên của $y=\frac{3x^2+7x+5}{x}$.
+
+- Chia từng hạng tử ở tử số cho $x$.
+- Nhận ra phần hằng sau khi tách phần dư.
+
+Lời giải:
+
+**Bước 1:** Chia cho $x$ khác không được $y=3x+7+\frac{5}{x}$.
+
+**Bước 2:** Hạng cuối tiến về không khi $x$ tăng vô hạn. Đường xiên là $y=3x+7$ nên $n=7$. Kết quả là $7$.
+
+**Luyện tập**
+
+Câu 1. [Rất dễ] Tìm $n$ của tiệm cận xiên của $y=\frac{2x^2+2x+1}{x}$.
+Gợi ý 1: Chia từng hạng tử ở tử số cho $x$.
+Gợi ý 2: Nhận ra phần hằng sau khi tách phần dư.
+Đáp án: $2$
+Lời giải: Chia cho $x$ khác không được $y=2x+2+\frac{1}{x}$. Hạng cuối tiến về không khi $x$ tăng vô hạn. Đường xiên là $y=2x+2$ nên $n=2$. Kết quả là $2$.
+Nếu sai: Hệ số đi cùng $x$ là độ dốc, không phải tung độ gốc. Xem lại Bài 1.23, mục Cần nhớ.
+
+Câu 2. [Rất dễ] Tìm $n$ của tiệm cận xiên của $y=\frac{3x^2+3x+1}{x}$.
+Gợi ý 1: Chia từng hạng tử ở tử số cho $x$.
+Gợi ý 2: Nhận ra phần hằng sau khi tách phần dư.
+Đáp án: $3$
+Lời giải: Chia cho $x$ khác không được $y=3x+3+\frac{1}{x}$. Hạng cuối tiến về không khi $x$ tăng vô hạn. Đường xiên là $y=3x+3$ nên $n=3$. Kết quả là $3$.
+Nếu sai: Hệ số đi cùng $x$ là độ dốc, không phải tung độ gốc. Xem lại Bài 1.23, mục Cần nhớ.
+
+Câu 3. [Rất dễ] Tìm $n$ của tiệm cận xiên của $y=\frac{3x^2+5x+3}{x}$.
+Gợi ý 1: Chia từng hạng tử ở tử số cho $x$.
+Gợi ý 2: Nhận ra phần hằng sau khi tách phần dư.
+Đáp án: $5$
+Lời giải: Chia cho $x$ khác không được $y=3x+5+\frac{3}{x}$. Hạng cuối tiến về không khi $x$ tăng vô hạn. Đường xiên là $y=3x+5$ nên $n=5$. Kết quả là $5$.
+Nếu sai: Hệ số đi cùng $x$ là độ dốc, không phải tung độ gốc. Xem lại Bài 1.23, mục Cần nhớ.
+
+Câu 4. [Rất dễ] Tìm $n$ của tiệm cận xiên của $y=\frac{4x^2+5x+2}{x}$.
+Gợi ý 1: Chia từng hạng tử ở tử số cho $x$.
+Gợi ý 2: Nhận ra phần hằng sau khi tách phần dư.
+Đáp án: $5$
+Lời giải: Chia cho $x$ khác không được $y=4x+5+\frac{2}{x}$. Hạng cuối tiến về không khi $x$ tăng vô hạn. Đường xiên là $y=4x+5$ nên $n=5$. Kết quả là $5$.
+Nếu sai: Hệ số đi cùng $x$ là độ dốc, không phải tung độ gốc. Xem lại Bài 1.23, mục Cần nhớ.
+
+Câu 5. [Dễ] Tìm $n$ của tiệm cận xiên của $y=\frac{5x^2+7x+3}{x}$.
+Gợi ý 1: Chia từng hạng tử ở tử số cho $x$.
+Gợi ý 2: Nhận ra phần hằng sau khi tách phần dư.
+Đáp án: $7$
+Lời giải: Chia cho $x$ khác không được $y=5x+7+\frac{3}{x}$. Hạng cuối tiến về không khi $x$ tăng vô hạn. Đường xiên là $y=5x+7$ nên $n=7$. Kết quả là $7$.
+Nếu sai: Hệ số đi cùng $x$ là độ dốc, không phải tung độ gốc. Xem lại Bài 1.23, mục Cần nhớ.
+
+Câu 6. [Dễ] Tìm $n$ của tiệm cận xiên của $y=\frac{4x^2+10x+7}{x}$.
+Gợi ý 1: Chia từng hạng tử ở tử số cho $x$.
+Gợi ý 2: Nhận ra phần hằng sau khi tách phần dư.
+Đáp án: $10$
+Lời giải: Chia cho $x$ khác không được $y=4x+10+\frac{7}{x}$. Hạng cuối tiến về không khi $x$ tăng vô hạn. Đường xiên là $y=4x+10$ nên $n=10$. Kết quả là $10$.
+Nếu sai: Hệ số đi cùng $x$ là độ dốc, không phải tung độ gốc. Xem lại Bài 1.23, mục Cần nhớ.
+
+Câu 7. [Dễ] Tìm $n$ của tiệm cận xiên của $y=\frac{7x^2+11x+5}{x}$.
+Gợi ý 1: Chia từng hạng tử ở tử số cho $x$.
+Gợi ý 2: Nhận ra phần hằng sau khi tách phần dư.
+Đáp án: $11$
+Lời giải: Chia cho $x$ khác không được $y=7x+11+\frac{5}{x}$. Hạng cuối tiến về không khi $x$ tăng vô hạn. Đường xiên là $y=7x+11$ nên $n=11$. Kết quả là $11$.
+Nếu sai: Hệ số đi cùng $x$ là độ dốc, không phải tung độ gốc. Xem lại Bài 1.23, mục Cần nhớ.
+
+Câu 8. [Dễ] Tìm $n$ của tiệm cận xiên của $y=\frac{6x^2+13x+8}{x}$.
+Gợi ý 1: Chia từng hạng tử ở tử số cho $x$.
+Gợi ý 2: Nhận ra phần hằng sau khi tách phần dư.
+Đáp án: $13$
+Lời giải: Chia cho $x$ khác không được $y=6x+13+\frac{8}{x}$. Hạng cuối tiến về không khi $x$ tăng vô hạn. Đường xiên là $y=6x+13$ nên $n=13$. Kết quả là $13$.
+Nếu sai: Hệ số đi cùng $x$ là độ dốc, không phải tung độ gốc. Xem lại Bài 1.23, mục Cần nhớ.
+
+Câu 9. [Vừa] Tìm $n$ của tiệm cận xiên của $y=\frac{10x^2+20x+11}{x}$. Có bạn ghi $23$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+Gợi ý 1: Chia từng hạng tử ở tử số cho $x$.
+Gợi ý 2: Nhận ra phần hằng sau khi tách phần dư.
+Đáp án: $20$
+Lời giải: Chia cho $x$ khác không được $y=10x+20+\frac{11}{x}$. Hạng cuối tiến về không khi $x$ tăng vô hạn. Đường xiên là $y=10x+20$ nên $n=20$. Đối chiếu với $23$. Số bạn ghi lớn hơn kết quả đúng $3$ đơn vị. Kết quả là $20$.
+Nếu sai: Hệ số đi cùng $x$ là độ dốc, không phải tung độ gốc. Xem lại Bài 1.23, mục Cần nhớ.
+
+Câu 10. [Vừa] Tìm $n$ của tiệm cận xiên của $y=\frac{14x^2+22x+9}{x}$. Có bạn ghi $18$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+Gợi ý 1: Chia từng hạng tử ở tử số cho $x$.
+Gợi ý 2: Nhận ra phần hằng sau khi tách phần dư.
+Đáp án: $22$
+Lời giải: Chia cho $x$ khác không được $y=14x+22+\frac{9}{x}$. Hạng cuối tiến về không khi $x$ tăng vô hạn. Đường xiên là $y=14x+22$ nên $n=22$. Đối chiếu với $18$. Số bạn ghi nhỏ hơn kết quả đúng $4$ đơn vị. Kết quả là $22$.
+Nếu sai: Hệ số đi cùng $x$ là độ dốc, không phải tung độ gốc. Xem lại Bài 1.23, mục Cần nhớ.
+
+**Từ khóa tìm video**
+
+- Đọc tiệm cận xiên từ phép chia từ cơ bản
+- Bài tập đọc tiệm cận xiên từ phép chia có lời giải
+
+### Bài 1.24. Tìm giao điểm với trục tung
+
+**Cần nhớ**
+
+Trục tung là đường thẳng đứng qua gốc tọa độ. Tất cả điểm trên đó đều có $x=0$. Lũy thừa $x^3$ nghĩa là tích của ba số $x$.
+
+**Vì sao**
+
+Ở bước phác họa đồ thị, một điểm đã biết giúp đặt đường cong đúng độ cao. Tại trục tung, mọi hạng chứa thừa số $x$ đều bằng không.
+
+**Ví dụ mẫu**
+
+**Ví dụ 1.** Đồ thị $y=(x-1)^3+2$ cắt trục tung tại điểm có tung độ bao nhiêu?
+
+- **Bước 1:** Tại trục tung, $y=(0-1)^3+2=(-1)^3+2$.
+- **Bước 2:** Nhân ba lần được $-1$. Cộng $2$ cho $1$, nên giao điểm là $(0;1)$. Kết quả là $1$.
+
+**Ví dụ 2.** Đồ thị $y=(x-3)^3+4$ cắt trục tung tại điểm có tung độ bao nhiêu?
+
+- **Bước 1:** Tại trục tung, $y=(0-3)^3+4=(-3)^3+4$.
+- **Bước 2:** Nhân ba lần được $-27$. Cộng $4$ cho $-23$, nên giao điểm là $(0;-23)$. Kết quả là $-23$.
+
+**Ví dụ 3.** Đồ thị $y=(x-12)^3+7$ cắt trục tung tại điểm có tung độ bao nhiêu? Có bạn ghi $-1719$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+
+- **Bước 1:** Tại trục tung, $y=(0-12)^3+7=(-12)^3+7$.
+- **Bước 2:** Nhân ba lần được $-1728$. Cộng $7$ cho $-1721$, nên giao điểm là $(0;-1721)$.
+- **Bước 3:** Đối chiếu với $-1719$. Số bạn ghi lớn hơn kết quả đúng $2$ đơn vị. Kết quả là $-1721$.
+
+**Tự làm lại**
+
+Đồ thị $y=(x-2)^3+5$ cắt trục tung tại điểm có tung độ bao nhiêu?
+
+- Thay $x=0$ vào cả ngoặc.
+- Giữ dấu âm khi nhân ba số âm.
+
+Lời giải:
+
+**Bước 1:** Tại trục tung, $y=(0-2)^3+5=(-2)^3+5$.
+
+**Bước 2:** Nhân ba lần được $-8$. Cộng $5$ cho $-3$, nên giao điểm là $(0;-3)$. Kết quả là $-3$.
+
+**Luyện tập**
+
+Câu 1. [Rất dễ] Đồ thị $y=(x-1)^3+1$ cắt trục tung tại điểm có tung độ bao nhiêu?
+Gợi ý 1: Thay $x=0$ vào cả ngoặc.
+Gợi ý 2: Giữ dấu âm khi nhân ba số âm.
+Đáp án: $0$
+Lời giải: Tại trục tung, $y=(0-1)^3+1=(-1)^3+1$. Nhân ba lần được $-1$. Cộng $1$ cho $0$, nên giao điểm là $(0;0)$. Kết quả là $0$.
+Nếu sai: Trục tung yêu cầu hoành độ bằng không. Xem lại Bài 1.24, mục Cần nhớ.
+
+Câu 2. [Rất dễ] Đồ thị $y=(x-2)^3+1$ cắt trục tung tại điểm có tung độ bao nhiêu?
+Gợi ý 1: Thay $x=0$ vào cả ngoặc.
+Gợi ý 2: Giữ dấu âm khi nhân ba số âm.
+Đáp án: $-7$
+Lời giải: Tại trục tung, $y=(0-2)^3+1=(-2)^3+1$. Nhân ba lần được $-8$. Cộng $1$ cho $-7$, nên giao điểm là $(0;-7)$. Kết quả là $-7$.
+Nếu sai: Trục tung yêu cầu hoành độ bằng không. Xem lại Bài 1.24, mục Cần nhớ.
+
+Câu 3. [Rất dễ] Đồ thị $y=(x-2)^3+3$ cắt trục tung tại điểm có tung độ bao nhiêu?
+Gợi ý 1: Thay $x=0$ vào cả ngoặc.
+Gợi ý 2: Giữ dấu âm khi nhân ba số âm.
+Đáp án: $-5$
+Lời giải: Tại trục tung, $y=(0-2)^3+3=(-2)^3+3$. Nhân ba lần được $-8$. Cộng $3$ cho $-5$, nên giao điểm là $(0;-5)$. Kết quả là $-5$.
+Nếu sai: Trục tung yêu cầu hoành độ bằng không. Xem lại Bài 1.24, mục Cần nhớ.
+
+Câu 4. [Rất dễ] Đồ thị $y=(x-3)^3+2$ cắt trục tung tại điểm có tung độ bao nhiêu?
+Gợi ý 1: Thay $x=0$ vào cả ngoặc.
+Gợi ý 2: Giữ dấu âm khi nhân ba số âm.
+Đáp án: $-25$
+Lời giải: Tại trục tung, $y=(0-3)^3+2=(-3)^3+2$. Nhân ba lần được $-27$. Cộng $2$ cho $-25$, nên giao điểm là $(0;-25)$. Kết quả là $-25$.
+Nếu sai: Trục tung yêu cầu hoành độ bằng không. Xem lại Bài 1.24, mục Cần nhớ.
+
+Câu 5. [Dễ] Đồ thị $y=(x-4)^3+3$ cắt trục tung tại điểm có tung độ bao nhiêu?
+Gợi ý 1: Thay $x=0$ vào cả ngoặc.
+Gợi ý 2: Giữ dấu âm khi nhân ba số âm.
+Đáp án: $-61$
+Lời giải: Tại trục tung, $y=(0-4)^3+3=(-4)^3+3$. Nhân ba lần được $-64$. Cộng $3$ cho $-61$, nên giao điểm là $(0;-61)$. Kết quả là $-61$.
+Nếu sai: Trục tung yêu cầu hoành độ bằng không. Xem lại Bài 1.24, mục Cần nhớ.
+
+Câu 6. [Dễ] Đồ thị $y=(x-3)^3+7$ cắt trục tung tại điểm có tung độ bao nhiêu?
+Gợi ý 1: Thay $x=0$ vào cả ngoặc.
+Gợi ý 2: Giữ dấu âm khi nhân ba số âm.
+Đáp án: $-20$
+Lời giải: Tại trục tung, $y=(0-3)^3+7=(-3)^3+7$. Nhân ba lần được $-27$. Cộng $7$ cho $-20$, nên giao điểm là $(0;-20)$. Kết quả là $-20$.
+Nếu sai: Trục tung yêu cầu hoành độ bằng không. Xem lại Bài 1.24, mục Cần nhớ.
+
+Câu 7. [Dễ] Đồ thị $y=(x-6)^3+5$ cắt trục tung tại điểm có tung độ bao nhiêu?
+Gợi ý 1: Thay $x=0$ vào cả ngoặc.
+Gợi ý 2: Giữ dấu âm khi nhân ba số âm.
+Đáp án: $-211$
+Lời giải: Tại trục tung, $y=(0-6)^3+5=(-6)^3+5$. Nhân ba lần được $-216$. Cộng $5$ cho $-211$, nên giao điểm là $(0;-211)$. Kết quả là $-211$.
+Nếu sai: Trục tung yêu cầu hoành độ bằng không. Xem lại Bài 1.24, mục Cần nhớ.
+
+Câu 8. [Dễ] Đồ thị $y=(x-5)^3+8$ cắt trục tung tại điểm có tung độ bao nhiêu?
+Gợi ý 1: Thay $x=0$ vào cả ngoặc.
+Gợi ý 2: Giữ dấu âm khi nhân ba số âm.
+Đáp án: $-117$
+Lời giải: Tại trục tung, $y=(0-5)^3+8=(-5)^3+8$. Nhân ba lần được $-125$. Cộng $8$ cho $-117$, nên giao điểm là $(0;-117)$. Kết quả là $-117$.
+Nếu sai: Trục tung yêu cầu hoành độ bằng không. Xem lại Bài 1.24, mục Cần nhớ.
+
+Câu 9. [Vừa] Đồ thị $y=(x-9)^3+11$ cắt trục tung tại điểm có tung độ bao nhiêu? Có bạn ghi $-715$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+Gợi ý 1: Thay $x=0$ vào cả ngoặc.
+Gợi ý 2: Giữ dấu âm khi nhân ba số âm.
+Đáp án: $-718$
+Lời giải: Tại trục tung, $y=(0-9)^3+11=(-9)^3+11$. Nhân ba lần được $-729$. Cộng $11$ cho $-718$, nên giao điểm là $(0;-718)$. Đối chiếu với $-715$. Số bạn ghi lớn hơn kết quả đúng $3$ đơn vị. Kết quả là $-718$.
+Nếu sai: Trục tung yêu cầu hoành độ bằng không. Xem lại Bài 1.24, mục Cần nhớ.
+
+Câu 10. [Vừa] Đồ thị $y=(x-13)^3+9$ cắt trục tung tại điểm có tung độ bao nhiêu? Có bạn ghi $-2192$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+Gợi ý 1: Thay $x=0$ vào cả ngoặc.
+Gợi ý 2: Giữ dấu âm khi nhân ba số âm.
+Đáp án: $-2188$
+Lời giải: Tại trục tung, $y=(0-13)^3+9=(-13)^3+9$. Nhân ba lần được $-2197$. Cộng $9$ cho $-2188$, nên giao điểm là $(0;-2188)$. Đối chiếu với $-2192$. Số bạn ghi nhỏ hơn kết quả đúng $4$ đơn vị. Kết quả là $-2188$.
+Nếu sai: Trục tung yêu cầu hoành độ bằng không. Xem lại Bài 1.24, mục Cần nhớ.
+
+**Từ khóa tìm video**
+
+- Tìm giao điểm với trục tung từ cơ bản
+- Bài tập tìm giao điểm với trục tung có lời giải
+
+### Bài 1.25. Đếm giao điểm qua phân tích nhân tử
+
+**Cần nhớ**
+
+Giao với trục hoành là điểm có tung độ bằng không. Mỗi nghiệm phân biệt của phương trình $f(x)=0$ ứng với một giao điểm.
+
+**Vì sao**
+
+Đồ thị có thể cắt hoặc chạm trục. Vì một hoành độ ứng với đúng một điểm trên trục, nghiệm lặp chỉ tính một lần.
+
+**Ví dụ mẫu**
+
+**Ví dụ 1.** Với $y=(x+1)(x-2)^2$, khoảng cách giữa hai giao điểm với trục hoành là bao nhiêu?
+
+- **Bước 1:** Từ $x+1=0$ có $x=-1$. Từ $(x-2)^2=0$ có $x=2$.
+- **Bước 2:** Hai điểm là $(-1;0)$ và $(2;0)$. Khoảng cách theo chiều ngang là $2-(-1)=3$. Kết quả là $3$.
+
+**Ví dụ 2.** Với $y=(x+3)(x-4)^2$, khoảng cách giữa hai giao điểm với trục hoành là bao nhiêu?
+
+- **Bước 1:** Từ $x+3=0$ có $x=-3$. Từ $(x-4)^2=0$ có $x=4$.
+- **Bước 2:** Hai điểm là $(-3;0)$ và $(4;0)$. Khoảng cách theo chiều ngang là $4-(-3)=7$. Kết quả là $7$.
+
+**Ví dụ 3.** Với $y=(x+12)(x-7)^2$, khoảng cách giữa hai giao điểm với trục hoành là bao nhiêu? Có bạn ghi $21$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+
+- **Bước 1:** Từ $x+12=0$ có $x=-12$. Từ $(x-7)^2=0$ có $x=7$.
+- **Bước 2:** Hai điểm là $(-12;0)$ và $(7;0)$. Khoảng cách theo chiều ngang là $7-(-12)=19$.
+- **Bước 3:** Đối chiếu với $21$. Số bạn ghi lớn hơn kết quả đúng $2$ đơn vị. Kết quả là $19$.
+
+**Tự làm lại**
+
+Với $y=(x+2)(x-5)^2$, khoảng cách giữa hai giao điểm với trục hoành là bao nhiêu?
+
+- Cho tích bằng không và tìm hai nghiệm khác nhau.
+- Lấy hoành độ bên phải trừ hoành độ bên trái.
+
+Lời giải:
+
+**Bước 1:** Từ $x+2=0$ có $x=-2$. Từ $(x-5)^2=0$ có $x=5$.
+
+**Bước 2:** Hai điểm là $(-2;0)$ và $(5;0)$. Khoảng cách theo chiều ngang là $5-(-2)=7$. Kết quả là $7$.
+
+**Luyện tập**
+
+Câu 1. [Rất dễ] Với $y=(x+1)(x-1)^2$, khoảng cách giữa hai giao điểm với trục hoành là bao nhiêu?
+Gợi ý 1: Cho tích bằng không và tìm hai nghiệm khác nhau.
+Gợi ý 2: Lấy hoành độ bên phải trừ hoành độ bên trái.
+Đáp án: $2$
+Lời giải: Từ $x+1=0$ có $x=-1$. Từ $(x-1)^2=0$ có $x=1$. Hai điểm là $(-1;0)$ và $(1;0)$. Khoảng cách theo chiều ngang là $1-(-1)=2$. Kết quả là $2$.
+Nếu sai: Không đếm nghiệm kép thành hai điểm. Xem lại Bài 1.25, mục Cần nhớ.
+
+Câu 2. [Rất dễ] Với $y=(x+2)(x-1)^2$, khoảng cách giữa hai giao điểm với trục hoành là bao nhiêu?
+Gợi ý 1: Cho tích bằng không và tìm hai nghiệm khác nhau.
+Gợi ý 2: Lấy hoành độ bên phải trừ hoành độ bên trái.
+Đáp án: $3$
+Lời giải: Từ $x+2=0$ có $x=-2$. Từ $(x-1)^2=0$ có $x=1$. Hai điểm là $(-2;0)$ và $(1;0)$. Khoảng cách theo chiều ngang là $1-(-2)=3$. Kết quả là $3$.
+Nếu sai: Không đếm nghiệm kép thành hai điểm. Xem lại Bài 1.25, mục Cần nhớ.
+
+Câu 3. [Rất dễ] Với $y=(x+2)(x-3)^2$, khoảng cách giữa hai giao điểm với trục hoành là bao nhiêu?
+Gợi ý 1: Cho tích bằng không và tìm hai nghiệm khác nhau.
+Gợi ý 2: Lấy hoành độ bên phải trừ hoành độ bên trái.
+Đáp án: $5$
+Lời giải: Từ $x+2=0$ có $x=-2$. Từ $(x-3)^2=0$ có $x=3$. Hai điểm là $(-2;0)$ và $(3;0)$. Khoảng cách theo chiều ngang là $3-(-2)=5$. Kết quả là $5$.
+Nếu sai: Không đếm nghiệm kép thành hai điểm. Xem lại Bài 1.25, mục Cần nhớ.
+
+Câu 4. [Rất dễ] Với $y=(x+3)(x-2)^2$, khoảng cách giữa hai giao điểm với trục hoành là bao nhiêu?
+Gợi ý 1: Cho tích bằng không và tìm hai nghiệm khác nhau.
+Gợi ý 2: Lấy hoành độ bên phải trừ hoành độ bên trái.
+Đáp án: $5$
+Lời giải: Từ $x+3=0$ có $x=-3$. Từ $(x-2)^2=0$ có $x=2$. Hai điểm là $(-3;0)$ và $(2;0)$. Khoảng cách theo chiều ngang là $2-(-3)=5$. Kết quả là $5$.
+Nếu sai: Không đếm nghiệm kép thành hai điểm. Xem lại Bài 1.25, mục Cần nhớ.
+
+Câu 5. [Dễ] Với $y=(x+4)(x-3)^2$, khoảng cách giữa hai giao điểm với trục hoành là bao nhiêu?
+Gợi ý 1: Cho tích bằng không và tìm hai nghiệm khác nhau.
+Gợi ý 2: Lấy hoành độ bên phải trừ hoành độ bên trái.
+Đáp án: $7$
+Lời giải: Từ $x+4=0$ có $x=-4$. Từ $(x-3)^2=0$ có $x=3$. Hai điểm là $(-4;0)$ và $(3;0)$. Khoảng cách theo chiều ngang là $3-(-4)=7$. Kết quả là $7$.
+Nếu sai: Không đếm nghiệm kép thành hai điểm. Xem lại Bài 1.25, mục Cần nhớ.
+
+Câu 6. [Dễ] Với $y=(x+3)(x-7)^2$, khoảng cách giữa hai giao điểm với trục hoành là bao nhiêu?
+Gợi ý 1: Cho tích bằng không và tìm hai nghiệm khác nhau.
+Gợi ý 2: Lấy hoành độ bên phải trừ hoành độ bên trái.
+Đáp án: $10$
+Lời giải: Từ $x+3=0$ có $x=-3$. Từ $(x-7)^2=0$ có $x=7$. Hai điểm là $(-3;0)$ và $(7;0)$. Khoảng cách theo chiều ngang là $7-(-3)=10$. Kết quả là $10$.
+Nếu sai: Không đếm nghiệm kép thành hai điểm. Xem lại Bài 1.25, mục Cần nhớ.
+
+Câu 7. [Dễ] Với $y=(x+6)(x-5)^2$, khoảng cách giữa hai giao điểm với trục hoành là bao nhiêu?
+Gợi ý 1: Cho tích bằng không và tìm hai nghiệm khác nhau.
+Gợi ý 2: Lấy hoành độ bên phải trừ hoành độ bên trái.
+Đáp án: $11$
+Lời giải: Từ $x+6=0$ có $x=-6$. Từ $(x-5)^2=0$ có $x=5$. Hai điểm là $(-6;0)$ và $(5;0)$. Khoảng cách theo chiều ngang là $5-(-6)=11$. Kết quả là $11$.
+Nếu sai: Không đếm nghiệm kép thành hai điểm. Xem lại Bài 1.25, mục Cần nhớ.
+
+Câu 8. [Dễ] Với $y=(x+5)(x-8)^2$, khoảng cách giữa hai giao điểm với trục hoành là bao nhiêu?
+Gợi ý 1: Cho tích bằng không và tìm hai nghiệm khác nhau.
+Gợi ý 2: Lấy hoành độ bên phải trừ hoành độ bên trái.
+Đáp án: $13$
+Lời giải: Từ $x+5=0$ có $x=-5$. Từ $(x-8)^2=0$ có $x=8$. Hai điểm là $(-5;0)$ và $(8;0)$. Khoảng cách theo chiều ngang là $8-(-5)=13$. Kết quả là $13$.
+Nếu sai: Không đếm nghiệm kép thành hai điểm. Xem lại Bài 1.25, mục Cần nhớ.
+
+Câu 9. [Vừa] Với $y=(x+9)(x-11)^2$, khoảng cách giữa hai giao điểm với trục hoành là bao nhiêu? Có bạn ghi $23$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+Gợi ý 1: Cho tích bằng không và tìm hai nghiệm khác nhau.
+Gợi ý 2: Lấy hoành độ bên phải trừ hoành độ bên trái.
+Đáp án: $20$
+Lời giải: Từ $x+9=0$ có $x=-9$. Từ $(x-11)^2=0$ có $x=11$. Hai điểm là $(-9;0)$ và $(11;0)$. Khoảng cách theo chiều ngang là $11-(-9)=20$. Đối chiếu với $23$. Số bạn ghi lớn hơn kết quả đúng $3$ đơn vị. Kết quả là $20$.
+Nếu sai: Không đếm nghiệm kép thành hai điểm. Xem lại Bài 1.25, mục Cần nhớ.
+
+Câu 10. [Vừa] Với $y=(x+13)(x-9)^2$, khoảng cách giữa hai giao điểm với trục hoành là bao nhiêu? Có bạn ghi $18$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+Gợi ý 1: Cho tích bằng không và tìm hai nghiệm khác nhau.
+Gợi ý 2: Lấy hoành độ bên phải trừ hoành độ bên trái.
+Đáp án: $22$
+Lời giải: Từ $x+13=0$ có $x=-13$. Từ $(x-9)^2=0$ có $x=9$. Hai điểm là $(-13;0)$ và $(9;0)$. Khoảng cách theo chiều ngang là $9-(-13)=22$. Đối chiếu với $18$. Số bạn ghi nhỏ hơn kết quả đúng $4$ đơn vị. Kết quả là $22$.
+Nếu sai: Không đếm nghiệm kép thành hai điểm. Xem lại Bài 1.25, mục Cần nhớ.
+
+**Từ khóa tìm video**
+
+- Đếm giao điểm qua phân tích nhân tử từ cơ bản
+- Bài tập đếm giao điểm qua phân tích nhân tử có lời giải
+
+### Bài 1.26. Đọc tâm của đồ thị phân thức
+
+**Cần nhớ**
+
+Tâm đối xứng là trung điểm chung của các cặp điểm đối xứng. Với đường cong $y=k+\frac{c}{x-h}$, trong đó $c$ khác không, tâm là $(h;k)$.
+
+**Vì sao**
+
+Hai hoành độ cách đều $h$ cho hai mẫu đối nhau. Hai phần phân số đối nhau nên trung bình của hai tung độ bằng $k$.
+
+**Ví dụ mẫu**
+
+**Ví dụ 1.** Đồ thị $y=1+\frac{2}{x-2}$ có tâm $(h;k)$. Tính $h+k$.
+
+- **Bước 1:** Mẫu $x-2$ bằng không tại $2$. Hai tiệm cận là $x=2$ và $y=1$.
+- **Bước 2:** Giao hai đường là tâm $(2;1)$. Vậy tổng là $2+1=3$. Kết quả là $3$.
+
+**Ví dụ 2.** Đồ thị $y=3+\frac{2}{x-4}$ có tâm $(h;k)$. Tính $h+k$.
+
+- **Bước 1:** Mẫu $x-4$ bằng không tại $4$. Hai tiệm cận là $x=4$ và $y=3$.
+- **Bước 2:** Giao hai đường là tâm $(4;3)$. Vậy tổng là $4+3=7$. Kết quả là $7$.
+
+**Ví dụ 3.** Đồ thị $y=12+\frac{2}{x-7}$ có tâm $(h;k)$. Tính $h+k$. Có bạn ghi $21$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+
+- **Bước 1:** Mẫu $x-7$ bằng không tại $7$. Hai tiệm cận là $x=7$ và $y=12$.
+- **Bước 2:** Giao hai đường là tâm $(7;12)$. Vậy tổng là $7+12=19$.
+- **Bước 3:** Đối chiếu với $21$. Số bạn ghi lớn hơn kết quả đúng $2$ đơn vị. Kết quả là $19$.
+
+**Tự làm lại**
+
+Đồ thị $y=2+\frac{2}{x-5}$ có tâm $(h;k)$. Tính $h+k$.
+
+- Mẫu bằng không ở đâu?
+- Khi đi xa, phân số tiến về không. Đường ngang nằm ở độ cao nào?
+
+Lời giải:
+
+**Bước 1:** Mẫu $x-5$ bằng không tại $5$. Hai tiệm cận là $x=5$ và $y=2$.
+
+**Bước 2:** Giao hai đường là tâm $(5;2)$. Vậy tổng là $5+2=7$. Kết quả là $7$.
+
+**Luyện tập**
+
+Câu 1. [Rất dễ] Đồ thị $y=1+\frac{2}{x-1}$ có tâm $(h;k)$. Tính $h+k$.
+Gợi ý 1: Mẫu bằng không ở đâu?
+Gợi ý 2: Khi đi xa, phân số tiến về không. Đường ngang nằm ở độ cao nào?
+Đáp án: $2$
+Lời giải: Mẫu $x-1$ bằng không tại $1$. Hai tiệm cận là $x=1$ và $y=1$. Giao hai đường là tâm $(1;1)$. Vậy tổng là $1+1=2$. Kết quả là $2$.
+Nếu sai: Đọc dấu trừ trong mẫu trước khi ghi hoành độ tâm. Xem lại Bài 1.26, mục Cần nhớ.
+
+Câu 2. [Rất dễ] Đồ thị $y=2+\frac{2}{x-1}$ có tâm $(h;k)$. Tính $h+k$.
+Gợi ý 1: Mẫu bằng không ở đâu?
+Gợi ý 2: Khi đi xa, phân số tiến về không. Đường ngang nằm ở độ cao nào?
+Đáp án: $3$
+Lời giải: Mẫu $x-1$ bằng không tại $1$. Hai tiệm cận là $x=1$ và $y=2$. Giao hai đường là tâm $(1;2)$. Vậy tổng là $1+2=3$. Kết quả là $3$.
+Nếu sai: Đọc dấu trừ trong mẫu trước khi ghi hoành độ tâm. Xem lại Bài 1.26, mục Cần nhớ.
+
+Câu 3. [Rất dễ] Đồ thị $y=2+\frac{2}{x-3}$ có tâm $(h;k)$. Tính $h+k$.
+Gợi ý 1: Mẫu bằng không ở đâu?
+Gợi ý 2: Khi đi xa, phân số tiến về không. Đường ngang nằm ở độ cao nào?
+Đáp án: $5$
+Lời giải: Mẫu $x-3$ bằng không tại $3$. Hai tiệm cận là $x=3$ và $y=2$. Giao hai đường là tâm $(3;2)$. Vậy tổng là $3+2=5$. Kết quả là $5$.
+Nếu sai: Đọc dấu trừ trong mẫu trước khi ghi hoành độ tâm. Xem lại Bài 1.26, mục Cần nhớ.
+
+Câu 4. [Rất dễ] Đồ thị $y=3+\frac{2}{x-2}$ có tâm $(h;k)$. Tính $h+k$.
+Gợi ý 1: Mẫu bằng không ở đâu?
+Gợi ý 2: Khi đi xa, phân số tiến về không. Đường ngang nằm ở độ cao nào?
+Đáp án: $5$
+Lời giải: Mẫu $x-2$ bằng không tại $2$. Hai tiệm cận là $x=2$ và $y=3$. Giao hai đường là tâm $(2;3)$. Vậy tổng là $2+3=5$. Kết quả là $5$.
+Nếu sai: Đọc dấu trừ trong mẫu trước khi ghi hoành độ tâm. Xem lại Bài 1.26, mục Cần nhớ.
+
+Câu 5. [Dễ] Đồ thị $y=4+\frac{2}{x-3}$ có tâm $(h;k)$. Tính $h+k$.
+Gợi ý 1: Mẫu bằng không ở đâu?
+Gợi ý 2: Khi đi xa, phân số tiến về không. Đường ngang nằm ở độ cao nào?
+Đáp án: $7$
+Lời giải: Mẫu $x-3$ bằng không tại $3$. Hai tiệm cận là $x=3$ và $y=4$. Giao hai đường là tâm $(3;4)$. Vậy tổng là $3+4=7$. Kết quả là $7$.
+Nếu sai: Đọc dấu trừ trong mẫu trước khi ghi hoành độ tâm. Xem lại Bài 1.26, mục Cần nhớ.
+
+Câu 6. [Dễ] Đồ thị $y=3+\frac{2}{x-7}$ có tâm $(h;k)$. Tính $h+k$.
+Gợi ý 1: Mẫu bằng không ở đâu?
+Gợi ý 2: Khi đi xa, phân số tiến về không. Đường ngang nằm ở độ cao nào?
+Đáp án: $10$
+Lời giải: Mẫu $x-7$ bằng không tại $7$. Hai tiệm cận là $x=7$ và $y=3$. Giao hai đường là tâm $(7;3)$. Vậy tổng là $7+3=10$. Kết quả là $10$.
+Nếu sai: Đọc dấu trừ trong mẫu trước khi ghi hoành độ tâm. Xem lại Bài 1.26, mục Cần nhớ.
+
+Câu 7. [Dễ] Đồ thị $y=6+\frac{2}{x-5}$ có tâm $(h;k)$. Tính $h+k$.
+Gợi ý 1: Mẫu bằng không ở đâu?
+Gợi ý 2: Khi đi xa, phân số tiến về không. Đường ngang nằm ở độ cao nào?
+Đáp án: $11$
+Lời giải: Mẫu $x-5$ bằng không tại $5$. Hai tiệm cận là $x=5$ và $y=6$. Giao hai đường là tâm $(5;6)$. Vậy tổng là $5+6=11$. Kết quả là $11$.
+Nếu sai: Đọc dấu trừ trong mẫu trước khi ghi hoành độ tâm. Xem lại Bài 1.26, mục Cần nhớ.
+
+Câu 8. [Dễ] Đồ thị $y=5+\frac{2}{x-8}$ có tâm $(h;k)$. Tính $h+k$.
+Gợi ý 1: Mẫu bằng không ở đâu?
+Gợi ý 2: Khi đi xa, phân số tiến về không. Đường ngang nằm ở độ cao nào?
+Đáp án: $13$
+Lời giải: Mẫu $x-8$ bằng không tại $8$. Hai tiệm cận là $x=8$ và $y=5$. Giao hai đường là tâm $(8;5)$. Vậy tổng là $8+5=13$. Kết quả là $13$.
+Nếu sai: Đọc dấu trừ trong mẫu trước khi ghi hoành độ tâm. Xem lại Bài 1.26, mục Cần nhớ.
+
+Câu 9. [Vừa] Đồ thị $y=9+\frac{2}{x-11}$ có tâm $(h;k)$. Tính $h+k$. Có bạn ghi $23$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+Gợi ý 1: Mẫu bằng không ở đâu?
+Gợi ý 2: Khi đi xa, phân số tiến về không. Đường ngang nằm ở độ cao nào?
+Đáp án: $20$
+Lời giải: Mẫu $x-11$ bằng không tại $11$. Hai tiệm cận là $x=11$ và $y=9$. Giao hai đường là tâm $(11;9)$. Vậy tổng là $11+9=20$. Đối chiếu với $23$. Số bạn ghi lớn hơn kết quả đúng $3$ đơn vị. Kết quả là $20$.
+Nếu sai: Đọc dấu trừ trong mẫu trước khi ghi hoành độ tâm. Xem lại Bài 1.26, mục Cần nhớ.
+
+Câu 10. [Vừa] Đồ thị $y=13+\frac{2}{x-9}$ có tâm $(h;k)$. Tính $h+k$. Có bạn ghi $18$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+Gợi ý 1: Mẫu bằng không ở đâu?
+Gợi ý 2: Khi đi xa, phân số tiến về không. Đường ngang nằm ở độ cao nào?
+Đáp án: $22$
+Lời giải: Mẫu $x-9$ bằng không tại $9$. Hai tiệm cận là $x=9$ và $y=13$. Giao hai đường là tâm $(9;13)$. Vậy tổng là $9+13=22$. Đối chiếu với $18$. Số bạn ghi nhỏ hơn kết quả đúng $4$ đơn vị. Kết quả là $22$.
+Nếu sai: Đọc dấu trừ trong mẫu trước khi ghi hoành độ tâm. Xem lại Bài 1.26, mục Cần nhớ.
+
+**Từ khóa tìm video**
+
+- Đọc tâm của đồ thị phân thức từ cơ bản
+- Bài tập đọc tâm của đồ thị phân thức có lời giải
+
+### Bài 1.27. Đọc bảng biến thiên của hàm bậc ba
+
+**Cần nhớ**
+
+Bảng biến thiên tóm tắt chiều tăng giảm theo $x$. Mũi tên hướng lên chỉ hàm tăng, hướng xuống chỉ hàm giảm.
+
+**Vì sao**
+
+Nếu bảng đi lên, xuống rồi lại lên, hai lần đổi hướng cho một đỉnh và một đáy. Hiệu hai độ cao là mức giảm giữa chúng.
+
+**Ví dụ mẫu**
+
+**Ví dụ 1.** Một hàm bậc ba tăng tới giá trị $1$ tại $x=-1$, giảm tới $-2$ tại $x=1$, rồi tăng. Tính mức giảm từ đỉnh đến đáy.
+
+- **Bước 1:** Từ tăng sang giảm cho cực đại $1$. Từ giảm sang tăng cho cực tiểu $-2$.
+- **Bước 2:** Độ giảm là $1-(-2)=1+2=3$. Kết quả là $3$.
+
+**Ví dụ 2.** Một hàm bậc ba tăng tới giá trị $3$ tại $x=-1$, giảm tới $-4$ tại $x=1$, rồi tăng. Tính mức giảm từ đỉnh đến đáy.
+
+- **Bước 1:** Từ tăng sang giảm cho cực đại $3$. Từ giảm sang tăng cho cực tiểu $-4$.
+- **Bước 2:** Độ giảm là $3-(-4)=3+4=7$. Kết quả là $7$.
+
+**Ví dụ 3.** Một hàm bậc ba tăng tới giá trị $12$ tại $x=-1$, giảm tới $-7$ tại $x=1$, rồi tăng. Tính mức giảm từ đỉnh đến đáy. Có bạn ghi $21$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+
+- **Bước 1:** Từ tăng sang giảm cho cực đại $12$. Từ giảm sang tăng cho cực tiểu $-7$.
+- **Bước 2:** Độ giảm là $12-(-7)=12+7=19$.
+- **Bước 3:** Đối chiếu với $21$. Số bạn ghi lớn hơn kết quả đúng $2$ đơn vị. Kết quả là $19$.
+
+**Tự làm lại**
+
+Một hàm bậc ba tăng tới giá trị $2$ tại $x=-1$, giảm tới $-5$ tại $x=1$, rồi tăng. Tính mức giảm từ đỉnh đến đáy.
+
+- Đọc hai giá trị hàm ở chỗ đổi hướng.
+- Lấy giá trị tại đỉnh trừ giá trị tại đáy.
+
+Lời giải:
+
+**Bước 1:** Từ tăng sang giảm cho cực đại $2$. Từ giảm sang tăng cho cực tiểu $-5$.
+
+**Bước 2:** Độ giảm là $2-(-5)=2+5=7$. Kết quả là $7$.
+
+**Luyện tập**
+
+Câu 1. [Rất dễ] Một hàm bậc ba tăng tới giá trị $1$ tại $x=-1$, giảm tới $-1$ tại $x=1$, rồi tăng. Tính mức giảm từ đỉnh đến đáy.
+Gợi ý 1: Đọc hai giá trị hàm ở chỗ đổi hướng.
+Gợi ý 2: Lấy giá trị tại đỉnh trừ giá trị tại đáy.
+Đáp án: $2$
+Lời giải: Từ tăng sang giảm cho cực đại $1$. Từ giảm sang tăng cho cực tiểu $-1$. Độ giảm là $1-(-1)=1+1=2$. Kết quả là $2$.
+Nếu sai: Phân biệt hàng hoành độ với hàng giá trị hàm. Xem lại Bài 1.27, mục Cần nhớ.
+
+Câu 2. [Rất dễ] Một hàm bậc ba tăng tới giá trị $2$ tại $x=-1$, giảm tới $-1$ tại $x=1$, rồi tăng. Tính mức giảm từ đỉnh đến đáy.
+Gợi ý 1: Đọc hai giá trị hàm ở chỗ đổi hướng.
+Gợi ý 2: Lấy giá trị tại đỉnh trừ giá trị tại đáy.
+Đáp án: $3$
+Lời giải: Từ tăng sang giảm cho cực đại $2$. Từ giảm sang tăng cho cực tiểu $-1$. Độ giảm là $2-(-1)=2+1=3$. Kết quả là $3$.
+Nếu sai: Phân biệt hàng hoành độ với hàng giá trị hàm. Xem lại Bài 1.27, mục Cần nhớ.
+
+Câu 3. [Rất dễ] Một hàm bậc ba tăng tới giá trị $2$ tại $x=-1$, giảm tới $-3$ tại $x=1$, rồi tăng. Tính mức giảm từ đỉnh đến đáy.
+Gợi ý 1: Đọc hai giá trị hàm ở chỗ đổi hướng.
+Gợi ý 2: Lấy giá trị tại đỉnh trừ giá trị tại đáy.
+Đáp án: $5$
+Lời giải: Từ tăng sang giảm cho cực đại $2$. Từ giảm sang tăng cho cực tiểu $-3$. Độ giảm là $2-(-3)=2+3=5$. Kết quả là $5$.
+Nếu sai: Phân biệt hàng hoành độ với hàng giá trị hàm. Xem lại Bài 1.27, mục Cần nhớ.
+
+Câu 4. [Rất dễ] Một hàm bậc ba tăng tới giá trị $3$ tại $x=-1$, giảm tới $-2$ tại $x=1$, rồi tăng. Tính mức giảm từ đỉnh đến đáy.
+Gợi ý 1: Đọc hai giá trị hàm ở chỗ đổi hướng.
+Gợi ý 2: Lấy giá trị tại đỉnh trừ giá trị tại đáy.
+Đáp án: $5$
+Lời giải: Từ tăng sang giảm cho cực đại $3$. Từ giảm sang tăng cho cực tiểu $-2$. Độ giảm là $3-(-2)=3+2=5$. Kết quả là $5$.
+Nếu sai: Phân biệt hàng hoành độ với hàng giá trị hàm. Xem lại Bài 1.27, mục Cần nhớ.
+
+Câu 5. [Dễ] Một hàm bậc ba tăng tới giá trị $4$ tại $x=-1$, giảm tới $-3$ tại $x=1$, rồi tăng. Tính mức giảm từ đỉnh đến đáy.
+Gợi ý 1: Đọc hai giá trị hàm ở chỗ đổi hướng.
+Gợi ý 2: Lấy giá trị tại đỉnh trừ giá trị tại đáy.
+Đáp án: $7$
+Lời giải: Từ tăng sang giảm cho cực đại $4$. Từ giảm sang tăng cho cực tiểu $-3$. Độ giảm là $4-(-3)=4+3=7$. Kết quả là $7$.
+Nếu sai: Phân biệt hàng hoành độ với hàng giá trị hàm. Xem lại Bài 1.27, mục Cần nhớ.
+
+Câu 6. [Dễ] Một hàm bậc ba tăng tới giá trị $3$ tại $x=-1$, giảm tới $-7$ tại $x=1$, rồi tăng. Tính mức giảm từ đỉnh đến đáy.
+Gợi ý 1: Đọc hai giá trị hàm ở chỗ đổi hướng.
+Gợi ý 2: Lấy giá trị tại đỉnh trừ giá trị tại đáy.
+Đáp án: $10$
+Lời giải: Từ tăng sang giảm cho cực đại $3$. Từ giảm sang tăng cho cực tiểu $-7$. Độ giảm là $3-(-7)=3+7=10$. Kết quả là $10$.
+Nếu sai: Phân biệt hàng hoành độ với hàng giá trị hàm. Xem lại Bài 1.27, mục Cần nhớ.
+
+Câu 7. [Dễ] Một hàm bậc ba tăng tới giá trị $6$ tại $x=-1$, giảm tới $-5$ tại $x=1$, rồi tăng. Tính mức giảm từ đỉnh đến đáy.
+Gợi ý 1: Đọc hai giá trị hàm ở chỗ đổi hướng.
+Gợi ý 2: Lấy giá trị tại đỉnh trừ giá trị tại đáy.
+Đáp án: $11$
+Lời giải: Từ tăng sang giảm cho cực đại $6$. Từ giảm sang tăng cho cực tiểu $-5$. Độ giảm là $6-(-5)=6+5=11$. Kết quả là $11$.
+Nếu sai: Phân biệt hàng hoành độ với hàng giá trị hàm. Xem lại Bài 1.27, mục Cần nhớ.
+
+Câu 8. [Dễ] Một hàm bậc ba tăng tới giá trị $5$ tại $x=-1$, giảm tới $-8$ tại $x=1$, rồi tăng. Tính mức giảm từ đỉnh đến đáy.
+Gợi ý 1: Đọc hai giá trị hàm ở chỗ đổi hướng.
+Gợi ý 2: Lấy giá trị tại đỉnh trừ giá trị tại đáy.
+Đáp án: $13$
+Lời giải: Từ tăng sang giảm cho cực đại $5$. Từ giảm sang tăng cho cực tiểu $-8$. Độ giảm là $5-(-8)=5+8=13$. Kết quả là $13$.
+Nếu sai: Phân biệt hàng hoành độ với hàng giá trị hàm. Xem lại Bài 1.27, mục Cần nhớ.
+
+Câu 9. [Vừa] Một hàm bậc ba tăng tới giá trị $9$ tại $x=-1$, giảm tới $-11$ tại $x=1$, rồi tăng. Tính mức giảm từ đỉnh đến đáy. Có bạn ghi $23$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+Gợi ý 1: Đọc hai giá trị hàm ở chỗ đổi hướng.
+Gợi ý 2: Lấy giá trị tại đỉnh trừ giá trị tại đáy.
+Đáp án: $20$
+Lời giải: Từ tăng sang giảm cho cực đại $9$. Từ giảm sang tăng cho cực tiểu $-11$. Độ giảm là $9-(-11)=9+11=20$. Đối chiếu với $23$. Số bạn ghi lớn hơn kết quả đúng $3$ đơn vị. Kết quả là $20$.
+Nếu sai: Phân biệt hàng hoành độ với hàng giá trị hàm. Xem lại Bài 1.27, mục Cần nhớ.
+
+Câu 10. [Vừa] Một hàm bậc ba tăng tới giá trị $13$ tại $x=-1$, giảm tới $-9$ tại $x=1$, rồi tăng. Tính mức giảm từ đỉnh đến đáy. Có bạn ghi $18$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+Gợi ý 1: Đọc hai giá trị hàm ở chỗ đổi hướng.
+Gợi ý 2: Lấy giá trị tại đỉnh trừ giá trị tại đáy.
+Đáp án: $22$
+Lời giải: Từ tăng sang giảm cho cực đại $13$. Từ giảm sang tăng cho cực tiểu $-9$. Độ giảm là $13-(-9)=13+9=22$. Đối chiếu với $18$. Số bạn ghi nhỏ hơn kết quả đúng $4$ đơn vị. Kết quả là $22$.
+Nếu sai: Phân biệt hàng hoành độ với hàng giá trị hàm. Xem lại Bài 1.27, mục Cần nhớ.
+
+**Từ khóa tìm video**
+
+- Đọc bảng biến thiên của hàm bậc ba từ cơ bản
+- Bài tập đọc bảng biến thiên của hàm bậc ba có lời giải
+
+### Bài 1.28. Tối đa diện tích với hàng rào cố định
+
+**Cần nhớ**
+
+Chu vi hình chữ nhật là hai lần tổng chiều dài và chiều rộng. Diện tích bằng tích hai cạnh, đo bằng mét vuông, viết là $\mathrm{m}^2$.
+
+**Vì sao**
+
+Giữ tổng hai cạnh cố định, tăng một cạnh thì cạnh kia phải giảm. Hoàn thành bình phương cho biết lúc nào tích lớn nhất.
+
+**Ví dụ mẫu**
+
+**Ví dụ 1.** Dùng hết $28$ mét rào bốn cạnh một hình chữ nhật. Diện tích lớn nhất là bao nhiêu mét vuông?
+
+- **Bước 1:** Nửa chu vi là $14$ mét nên cạnh kia dài $14-x$ mét. Diện tích $x(14-x)=14x-x^2$.
+- **Bước 2:** Thêm bớt $49$ cho $49-(x-7)^2$. Bình phương nhỏ nhất bằng không khi $x=7$ nằm trong miền cho phép, nên diện tích lớn nhất là $49$ mét vuông. Kết quả là $49$.
+
+**Ví dụ 2.** Dùng hết $60$ mét rào bốn cạnh một hình chữ nhật. Diện tích lớn nhất là bao nhiêu mét vuông?
+
+- **Bước 1:** Nửa chu vi là $30$ mét nên cạnh kia dài $30-x$ mét. Diện tích $x(30-x)=30x-x^2$.
+- **Bước 2:** Thêm bớt $225$ cho $225-(x-15)^2$. Bình phương nhỏ nhất bằng không khi $x=15$ nằm trong miền cho phép, nên diện tích lớn nhất là $225$ mét vuông. Kết quả là $225$.
+
+**Ví dụ 3.** Dùng hết $132$ mét rào bốn cạnh một hình chữ nhật. Diện tích lớn nhất là bao nhiêu mét vuông? Có bạn ghi $1091$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+
+- **Bước 1:** Nửa chu vi là $66$ mét nên cạnh kia dài $66-x$ mét. Diện tích $x(66-x)=66x-x^2$.
+- **Bước 2:** Thêm bớt $1089$ cho $1089-(x-33)^2$. Bình phương nhỏ nhất bằng không khi $x=33$ nằm trong miền cho phép, nên diện tích lớn nhất là $1089$ mét vuông.
+- **Bước 3:** Đối chiếu với $1091$. Số bạn ghi lớn hơn kết quả đúng $2$ đơn vị. Kết quả là $1089$.
+
+**Tự làm lại**
+
+Dùng hết $68$ mét rào bốn cạnh một hình chữ nhật. Diện tích lớn nhất là bao nhiêu mét vuông?
+
+- Chia chu vi cho hai để có tổng hai cạnh.
+- Gọi một cạnh là $x$ mét. Viết diện tích dưới dạng một số trừ bình phương.
+
+Lời giải:
+
+**Bước 1:** Nửa chu vi là $34$ mét nên cạnh kia dài $34-x$ mét. Diện tích $x(34-x)=34x-x^2$.
+
+**Bước 2:** Thêm bớt $289$ cho $289-(x-17)^2$. Bình phương nhỏ nhất bằng không khi $x=17$ nằm trong miền cho phép, nên diện tích lớn nhất là $289$ mét vuông. Kết quả là $289$.
+
+**Luyện tập**
+
+Câu 1. [Rất dễ] Dùng hết $16$ mét rào bốn cạnh một hình chữ nhật. Diện tích lớn nhất là bao nhiêu mét vuông?
+Gợi ý 1: Chia chu vi cho hai để có tổng hai cạnh.
+Gợi ý 2: Gọi một cạnh là $x$ mét. Viết diện tích dưới dạng một số trừ bình phương.
+Đáp án: $16$
+Lời giải: Nửa chu vi là $8$ mét nên cạnh kia dài $8-x$ mét. Diện tích $x(8-x)=8x-x^2$. Thêm bớt $16$ cho $16-(x-4)^2$. Bình phương nhỏ nhất bằng không khi $x=4$ nằm trong miền cho phép, nên diện tích lớn nhất là $16$ mét vuông. Kết quả là $16$.
+Nếu sai: Chu vi là tổng bốn cạnh. Xem lại Bài 1.28, mục Cần nhớ.
+
+Câu 2. [Rất dễ] Dùng hết $20$ mét rào bốn cạnh một hình chữ nhật. Diện tích lớn nhất là bao nhiêu mét vuông?
+Gợi ý 1: Chia chu vi cho hai để có tổng hai cạnh.
+Gợi ý 2: Gọi một cạnh là $x$ mét. Viết diện tích dưới dạng một số trừ bình phương.
+Đáp án: $25$
+Lời giải: Nửa chu vi là $10$ mét nên cạnh kia dài $10-x$ mét. Diện tích $x(10-x)=10x-x^2$. Thêm bớt $25$ cho $25-(x-5)^2$. Bình phương nhỏ nhất bằng không khi $x=5$ nằm trong miền cho phép, nên diện tích lớn nhất là $25$ mét vuông. Kết quả là $25$.
+Nếu sai: Chu vi là tổng bốn cạnh. Xem lại Bài 1.28, mục Cần nhớ.
+
+Câu 3. [Rất dễ] Dùng hết $44$ mét rào bốn cạnh một hình chữ nhật. Diện tích lớn nhất là bao nhiêu mét vuông?
+Gợi ý 1: Chia chu vi cho hai để có tổng hai cạnh.
+Gợi ý 2: Gọi một cạnh là $x$ mét. Viết diện tích dưới dạng một số trừ bình phương.
+Đáp án: $121$
+Lời giải: Nửa chu vi là $22$ mét nên cạnh kia dài $22-x$ mét. Diện tích $x(22-x)=22x-x^2$. Thêm bớt $121$ cho $121-(x-11)^2$. Bình phương nhỏ nhất bằng không khi $x=11$ nằm trong miền cho phép, nên diện tích lớn nhất là $121$ mét vuông. Kết quả là $121$.
+Nếu sai: Chu vi là tổng bốn cạnh. Xem lại Bài 1.28, mục Cần nhớ.
+
+Câu 4. [Rất dễ] Dùng hết $36$ mét rào bốn cạnh một hình chữ nhật. Diện tích lớn nhất là bao nhiêu mét vuông?
+Gợi ý 1: Chia chu vi cho hai để có tổng hai cạnh.
+Gợi ý 2: Gọi một cạnh là $x$ mét. Viết diện tích dưới dạng một số trừ bình phương.
+Đáp án: $81$
+Lời giải: Nửa chu vi là $18$ mét nên cạnh kia dài $18-x$ mét. Diện tích $x(18-x)=18x-x^2$. Thêm bớt $81$ cho $81-(x-9)^2$. Bình phương nhỏ nhất bằng không khi $x=9$ nằm trong miền cho phép, nên diện tích lớn nhất là $81$ mét vuông. Kết quả là $81$.
+Nếu sai: Chu vi là tổng bốn cạnh. Xem lại Bài 1.28, mục Cần nhớ.
+
+Câu 5. [Dễ] Dùng hết $52$ mét rào bốn cạnh một hình chữ nhật. Diện tích lớn nhất là bao nhiêu mét vuông?
+Gợi ý 1: Chia chu vi cho hai để có tổng hai cạnh.
+Gợi ý 2: Gọi một cạnh là $x$ mét. Viết diện tích dưới dạng một số trừ bình phương.
+Đáp án: $169$
+Lời giải: Nửa chu vi là $26$ mét nên cạnh kia dài $26-x$ mét. Diện tích $x(26-x)=26x-x^2$. Thêm bớt $169$ cho $169-(x-13)^2$. Bình phương nhỏ nhất bằng không khi $x=13$ nằm trong miền cho phép, nên diện tích lớn nhất là $169$ mét vuông. Kết quả là $169$.
+Nếu sai: Chu vi là tổng bốn cạnh. Xem lại Bài 1.28, mục Cần nhớ.
+
+Câu 6. [Dễ] Dùng hết $96$ mét rào bốn cạnh một hình chữ nhật. Diện tích lớn nhất là bao nhiêu mét vuông?
+Gợi ý 1: Chia chu vi cho hai để có tổng hai cạnh.
+Gợi ý 2: Gọi một cạnh là $x$ mét. Viết diện tích dưới dạng một số trừ bình phương.
+Đáp án: $576$
+Lời giải: Nửa chu vi là $48$ mét nên cạnh kia dài $48-x$ mét. Diện tích $x(48-x)=48x-x^2$. Thêm bớt $576$ cho $576-(x-24)^2$. Bình phương nhỏ nhất bằng không khi $x=24$ nằm trong miền cho phép, nên diện tích lớn nhất là $576$ mét vuông. Kết quả là $576$.
+Nếu sai: Chu vi là tổng bốn cạnh. Xem lại Bài 1.28, mục Cần nhớ.
+
+Câu 7. [Dễ] Dùng hết $84$ mét rào bốn cạnh một hình chữ nhật. Diện tích lớn nhất là bao nhiêu mét vuông?
+Gợi ý 1: Chia chu vi cho hai để có tổng hai cạnh.
+Gợi ý 2: Gọi một cạnh là $x$ mét. Viết diện tích dưới dạng một số trừ bình phương.
+Đáp án: $441$
+Lời giải: Nửa chu vi là $42$ mét nên cạnh kia dài $42-x$ mét. Diện tích $x(42-x)=42x-x^2$. Thêm bớt $441$ cho $441-(x-21)^2$. Bình phương nhỏ nhất bằng không khi $x=21$ nằm trong miền cho phép, nên diện tích lớn nhất là $441$ mét vuông. Kết quả là $441$.
+Nếu sai: Chu vi là tổng bốn cạnh. Xem lại Bài 1.28, mục Cần nhớ.
+
+Câu 8. [Dễ] Dùng hết $116$ mét rào bốn cạnh một hình chữ nhật. Diện tích lớn nhất là bao nhiêu mét vuông?
+Gợi ý 1: Chia chu vi cho hai để có tổng hai cạnh.
+Gợi ý 2: Gọi một cạnh là $x$ mét. Viết diện tích dưới dạng một số trừ bình phương.
+Đáp án: $841$
+Lời giải: Nửa chu vi là $58$ mét nên cạnh kia dài $58-x$ mét. Diện tích $x(58-x)=58x-x^2$. Thêm bớt $841$ cho $841-(x-29)^2$. Bình phương nhỏ nhất bằng không khi $x=29$ nằm trong miền cho phép, nên diện tích lớn nhất là $841$ mét vuông. Kết quả là $841$.
+Nếu sai: Chu vi là tổng bốn cạnh. Xem lại Bài 1.28, mục Cần nhớ.
+
+Câu 9. [Vừa] Dùng hết $168$ mét rào bốn cạnh một hình chữ nhật. Diện tích lớn nhất là bao nhiêu mét vuông? Có bạn ghi $1767$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+Gợi ý 1: Chia chu vi cho hai để có tổng hai cạnh.
+Gợi ý 2: Gọi một cạnh là $x$ mét. Viết diện tích dưới dạng một số trừ bình phương.
+Đáp án: $1764$
+Lời giải: Nửa chu vi là $84$ mét nên cạnh kia dài $84-x$ mét. Diện tích $x(84-x)=84x-x^2$. Thêm bớt $1764$ cho $1764-(x-42)^2$. Bình phương nhỏ nhất bằng không khi $x=42$ nằm trong miền cho phép, nên diện tích lớn nhất là $1764$ mét vuông. Đối chiếu với $1767$. Số bạn ghi lớn hơn kết quả đúng $3$ đơn vị. Kết quả là $1764$.
+Nếu sai: Chu vi là tổng bốn cạnh. Xem lại Bài 1.28, mục Cần nhớ.
+
+Câu 10. [Vừa] Dùng hết $160$ mét rào bốn cạnh một hình chữ nhật. Diện tích lớn nhất là bao nhiêu mét vuông? Có bạn ghi $1596$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+Gợi ý 1: Chia chu vi cho hai để có tổng hai cạnh.
+Gợi ý 2: Gọi một cạnh là $x$ mét. Viết diện tích dưới dạng một số trừ bình phương.
+Đáp án: $1600$
+Lời giải: Nửa chu vi là $80$ mét nên cạnh kia dài $80-x$ mét. Diện tích $x(80-x)=80x-x^2$. Thêm bớt $1600$ cho $1600-(x-40)^2$. Bình phương nhỏ nhất bằng không khi $x=40$ nằm trong miền cho phép, nên diện tích lớn nhất là $1600$ mét vuông. Đối chiếu với $1596$. Số bạn ghi nhỏ hơn kết quả đúng $4$ đơn vị. Kết quả là $1600$.
+Nếu sai: Chu vi là tổng bốn cạnh. Xem lại Bài 1.28, mục Cần nhớ.
+
+**Từ khóa tìm video**
+
+- Tối đa diện tích với hàng rào cố định từ cơ bản
+- Bài tập tối đa diện tích với hàng rào cố định có lời giải
+
+### Bài 1.29. Chọn sản lượng để lợi nhuận lớn nhất
+
+**Cần nhớ**
+
+Doanh thu là số tiền bán được. Lợi nhuận bằng doanh thu trừ chi phí. Sản lượng $x$ ở đây là số sản phẩm nguyên không âm.
+
+**Vì sao**
+
+Mỗi sản phẩm làm tăng doanh thu nhưng chi phí có thể tăng nhanh hơn. Đỉnh của đồ thị lợi nhuận cho lượng cần xét nếu lượng đó sản xuất được.
+
+**Ví dụ mẫu**
+
+**Ví dụ 1.** Doanh thu $4x$, chi phí $x^2+2x$, cùng tính bằng nghìn đồng. Xưởng làm tối đa $5$ sản phẩm. Nên làm bao nhiêu sản phẩm để lãi cao nhất?
+
+- **Bước 1:** Lãi bằng $4x-(x^2+2x)=2x-x^2$.
+- **Bước 2:** Viết lại thành $1-(x-1)^2$. Lãi lớn nhất khi $x=1$ vì bình phương bằng không. Đây là số nguyên trong khả năng của xưởng. Kết quả là $1$.
+
+**Ví dụ 2.** Doanh thu $10x$, chi phí $x^2+4x$, cùng tính bằng nghìn đồng. Xưởng làm tối đa $7$ sản phẩm. Nên làm bao nhiêu sản phẩm để lãi cao nhất?
+
+- **Bước 1:** Lãi bằng $10x-(x^2+4x)=6x-x^2$.
+- **Bước 2:** Viết lại thành $9-(x-3)^2$. Lãi lớn nhất khi $x=3$ vì bình phương bằng không. Đây là số nguyên trong khả năng của xưởng. Kết quả là $3$.
+
+**Ví dụ 3.** Doanh thu $31x$, chi phí $x^2+7x$, cùng tính bằng nghìn đồng. Xưởng làm tối đa $16$ sản phẩm. Nên làm bao nhiêu sản phẩm để lãi cao nhất? Có bạn ghi $14$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+
+- **Bước 1:** Lãi bằng $31x-(x^2+7x)=24x-x^2$.
+- **Bước 2:** Viết lại thành $144-(x-12)^2$. Lãi lớn nhất khi $x=12$ vì bình phương bằng không. Đây là số nguyên trong khả năng của xưởng.
+- **Bước 3:** Đối chiếu với $14$. Số bạn ghi lớn hơn kết quả đúng $2$ đơn vị. Kết quả là $12$.
+
+**Tự làm lại**
+
+Doanh thu $9x$, chi phí $x^2+5x$, cùng tính bằng nghìn đồng. Xưởng làm tối đa $6$ sản phẩm. Nên làm bao nhiêu sản phẩm để lãi cao nhất?
+
+- Trừ toàn bộ chi phí khỏi doanh thu.
+- Ghép phần bậc hai thành một bình phương có dấu trừ phía trước.
+
+Lời giải:
+
+**Bước 1:** Lãi bằng $9x-(x^2+5x)=4x-x^2$.
+
+**Bước 2:** Viết lại thành $4-(x-2)^2$. Lãi lớn nhất khi $x=2$ vì bình phương bằng không. Đây là số nguyên trong khả năng của xưởng. Kết quả là $2$.
+
+**Luyện tập**
+
+Câu 1. [Rất dễ] Doanh thu $3x$, chi phí $x^2+1x$, cùng tính bằng nghìn đồng. Xưởng làm tối đa $5$ sản phẩm. Nên làm bao nhiêu sản phẩm để lãi cao nhất?
+Gợi ý 1: Trừ toàn bộ chi phí khỏi doanh thu.
+Gợi ý 2: Ghép phần bậc hai thành một bình phương có dấu trừ phía trước.
+Đáp án: $1$
+Lời giải: Lãi bằng $3x-(x^2+1x)=2x-x^2$. Viết lại thành $1-(x-1)^2$. Lãi lớn nhất khi $x=1$ vì bình phương bằng không. Đây là số nguyên trong khả năng của xưởng. Kết quả là $1$.
+Nếu sai: Câu hỏi yêu cầu sản lượng, không phải số tiền. Xem lại Bài 1.29, mục Cần nhớ.
+
+Câu 2. [Rất dễ] Doanh thu $5x$, chi phí $x^2+1x$, cùng tính bằng nghìn đồng. Xưởng làm tối đa $6$ sản phẩm. Nên làm bao nhiêu sản phẩm để lãi cao nhất?
+Gợi ý 1: Trừ toàn bộ chi phí khỏi doanh thu.
+Gợi ý 2: Ghép phần bậc hai thành một bình phương có dấu trừ phía trước.
+Đáp án: $2$
+Lời giải: Lãi bằng $5x-(x^2+1x)=4x-x^2$. Viết lại thành $4-(x-2)^2$. Lãi lớn nhất khi $x=2$ vì bình phương bằng không. Đây là số nguyên trong khả năng của xưởng. Kết quả là $2$.
+Nếu sai: Câu hỏi yêu cầu sản lượng, không phải số tiền. Xem lại Bài 1.29, mục Cần nhớ.
+
+Câu 3. [Rất dễ] Doanh thu $7x$, chi phí $x^2+3x$, cùng tính bằng nghìn đồng. Xưởng làm tối đa $6$ sản phẩm. Nên làm bao nhiêu sản phẩm để lãi cao nhất?
+Gợi ý 1: Trừ toàn bộ chi phí khỏi doanh thu.
+Gợi ý 2: Ghép phần bậc hai thành một bình phương có dấu trừ phía trước.
+Đáp án: $2$
+Lời giải: Lãi bằng $7x-(x^2+3x)=4x-x^2$. Viết lại thành $4-(x-2)^2$. Lãi lớn nhất khi $x=2$ vì bình phương bằng không. Đây là số nguyên trong khả năng của xưởng. Kết quả là $2$.
+Nếu sai: Câu hỏi yêu cầu sản lượng, không phải số tiền. Xem lại Bài 1.29, mục Cần nhớ.
+
+Câu 4. [Rất dễ] Doanh thu $8x$, chi phí $x^2+2x$, cùng tính bằng nghìn đồng. Xưởng làm tối đa $7$ sản phẩm. Nên làm bao nhiêu sản phẩm để lãi cao nhất?
+Gợi ý 1: Trừ toàn bộ chi phí khỏi doanh thu.
+Gợi ý 2: Ghép phần bậc hai thành một bình phương có dấu trừ phía trước.
+Đáp án: $3$
+Lời giải: Lãi bằng $8x-(x^2+2x)=6x-x^2$. Viết lại thành $9-(x-3)^2$. Lãi lớn nhất khi $x=3$ vì bình phương bằng không. Đây là số nguyên trong khả năng của xưởng. Kết quả là $3$.
+Nếu sai: Câu hỏi yêu cầu sản lượng, không phải số tiền. Xem lại Bài 1.29, mục Cần nhớ.
+
+Câu 5. [Dễ] Doanh thu $11x$, chi phí $x^2+3x$, cùng tính bằng nghìn đồng. Xưởng làm tối đa $8$ sản phẩm. Nên làm bao nhiêu sản phẩm để lãi cao nhất?
+Gợi ý 1: Trừ toàn bộ chi phí khỏi doanh thu.
+Gợi ý 2: Ghép phần bậc hai thành một bình phương có dấu trừ phía trước.
+Đáp án: $4$
+Lời giải: Lãi bằng $11x-(x^2+3x)=8x-x^2$. Viết lại thành $16-(x-4)^2$. Lãi lớn nhất khi $x=4$ vì bình phương bằng không. Đây là số nguyên trong khả năng của xưởng. Kết quả là $4$.
+Nếu sai: Câu hỏi yêu cầu sản lượng, không phải số tiền. Xem lại Bài 1.29, mục Cần nhớ.
+
+Câu 6. [Dễ] Doanh thu $13x$, chi phí $x^2+7x$, cùng tính bằng nghìn đồng. Xưởng làm tối đa $7$ sản phẩm. Nên làm bao nhiêu sản phẩm để lãi cao nhất?
+Gợi ý 1: Trừ toàn bộ chi phí khỏi doanh thu.
+Gợi ý 2: Ghép phần bậc hai thành một bình phương có dấu trừ phía trước.
+Đáp án: $3$
+Lời giải: Lãi bằng $13x-(x^2+7x)=6x-x^2$. Viết lại thành $9-(x-3)^2$. Lãi lớn nhất khi $x=3$ vì bình phương bằng không. Đây là số nguyên trong khả năng của xưởng. Kết quả là $3$.
+Nếu sai: Câu hỏi yêu cầu sản lượng, không phải số tiền. Xem lại Bài 1.29, mục Cần nhớ.
+
+Câu 7. [Dễ] Doanh thu $17x$, chi phí $x^2+5x$, cùng tính bằng nghìn đồng. Xưởng làm tối đa $10$ sản phẩm. Nên làm bao nhiêu sản phẩm để lãi cao nhất?
+Gợi ý 1: Trừ toàn bộ chi phí khỏi doanh thu.
+Gợi ý 2: Ghép phần bậc hai thành một bình phương có dấu trừ phía trước.
+Đáp án: $6$
+Lời giải: Lãi bằng $17x-(x^2+5x)=12x-x^2$. Viết lại thành $36-(x-6)^2$. Lãi lớn nhất khi $x=6$ vì bình phương bằng không. Đây là số nguyên trong khả năng của xưởng. Kết quả là $6$.
+Nếu sai: Câu hỏi yêu cầu sản lượng, không phải số tiền. Xem lại Bài 1.29, mục Cần nhớ.
+
+Câu 8. [Dễ] Doanh thu $18x$, chi phí $x^2+8x$, cùng tính bằng nghìn đồng. Xưởng làm tối đa $9$ sản phẩm. Nên làm bao nhiêu sản phẩm để lãi cao nhất?
+Gợi ý 1: Trừ toàn bộ chi phí khỏi doanh thu.
+Gợi ý 2: Ghép phần bậc hai thành một bình phương có dấu trừ phía trước.
+Đáp án: $5$
+Lời giải: Lãi bằng $18x-(x^2+8x)=10x-x^2$. Viết lại thành $25-(x-5)^2$. Lãi lớn nhất khi $x=5$ vì bình phương bằng không. Đây là số nguyên trong khả năng của xưởng. Kết quả là $5$.
+Nếu sai: Câu hỏi yêu cầu sản lượng, không phải số tiền. Xem lại Bài 1.29, mục Cần nhớ.
+
+Câu 9. [Vừa] Doanh thu $29x$, chi phí $x^2+11x$, cùng tính bằng nghìn đồng. Xưởng làm tối đa $13$ sản phẩm. Nên làm bao nhiêu sản phẩm để lãi cao nhất? Có bạn ghi $12$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+Gợi ý 1: Trừ toàn bộ chi phí khỏi doanh thu.
+Gợi ý 2: Ghép phần bậc hai thành một bình phương có dấu trừ phía trước.
+Đáp án: $9$
+Lời giải: Lãi bằng $29x-(x^2+11x)=18x-x^2$. Viết lại thành $81-(x-9)^2$. Lãi lớn nhất khi $x=9$ vì bình phương bằng không. Đây là số nguyên trong khả năng của xưởng. Đối chiếu với $12$. Số bạn ghi lớn hơn kết quả đúng $3$ đơn vị. Kết quả là $9$.
+Nếu sai: Câu hỏi yêu cầu sản lượng, không phải số tiền. Xem lại Bài 1.29, mục Cần nhớ.
+
+Câu 10. [Vừa] Doanh thu $35x$, chi phí $x^2+9x$, cùng tính bằng nghìn đồng. Xưởng làm tối đa $17$ sản phẩm. Nên làm bao nhiêu sản phẩm để lãi cao nhất? Có bạn ghi $9$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+Gợi ý 1: Trừ toàn bộ chi phí khỏi doanh thu.
+Gợi ý 2: Ghép phần bậc hai thành một bình phương có dấu trừ phía trước.
+Đáp án: $13$
+Lời giải: Lãi bằng $35x-(x^2+9x)=26x-x^2$. Viết lại thành $169-(x-13)^2$. Lãi lớn nhất khi $x=13$ vì bình phương bằng không. Đây là số nguyên trong khả năng của xưởng. Đối chiếu với $9$. Số bạn ghi nhỏ hơn kết quả đúng $4$ đơn vị. Kết quả là $13$.
+Nếu sai: Câu hỏi yêu cầu sản lượng, không phải số tiền. Xem lại Bài 1.29, mục Cần nhớ.
+
+**Từ khóa tìm video**
+
+- Chọn sản lượng để lợi nhuận lớn nhất từ cơ bản
+- Bài tập chọn sản lượng để lợi nhuận lớn nhất có lời giải
+
+### Bài 1.30. Đọc vận tốc từ hàm vị trí
+
+**Cần nhớ**
+
+Thời gian $t$ đo bằng giây. Vị trí $s(t)$ đo bằng mét trên trục chuyển động. Vận tốc tức thời $s'(t)$ có đơn vị mét mỗi giây.
+
+**Vì sao**
+
+Vận tốc trung bình bằng độ thay đổi vị trí chia cho khoảng thời gian. Thu nhỏ khoảng thời gian cho ta đạo hàm của vị trí.
+
+**Ví dụ mẫu**
+
+**Ví dụ 1.** Vị trí của xe trên đường thẳng là $s(t)=1t^2+2t$ mét. Sau 2 giây vận tốc là bao nhiêu mét mỗi giây?
+
+- **Bước 1:** Lấy đạo hàm từng hạng, được $s'(t)=2t+2$.
+- **Bước 2:** Tại $t=2$, vận tốc là $2\times 2+2=6$ mét mỗi giây. Kết quả là $6$.
+
+**Ví dụ 2.** Vị trí của xe trên đường thẳng là $s(t)=3t^2+4t$ mét. Sau 2 giây vận tốc là bao nhiêu mét mỗi giây?
+
+- **Bước 1:** Lấy đạo hàm từng hạng, được $s'(t)=6t+4$.
+- **Bước 2:** Tại $t=2$, vận tốc là $6\times 2+4=16$ mét mỗi giây. Kết quả là $16$.
+
+**Ví dụ 3.** Vị trí của xe trên đường thẳng là $s(t)=12t^2+7t$ mét. Sau 2 giây vận tốc là bao nhiêu mét mỗi giây? Có bạn ghi $57$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+
+- **Bước 1:** Lấy đạo hàm từng hạng, được $s'(t)=24t+7$.
+- **Bước 2:** Tại $t=2$, vận tốc là $24\times 2+7=55$ mét mỗi giây.
+- **Bước 3:** Đối chiếu với $57$. Số bạn ghi lớn hơn kết quả đúng $2$ đơn vị. Kết quả là $55$.
+
+**Tự làm lại**
+
+Vị trí của xe trên đường thẳng là $s(t)=2t^2+5t$ mét. Sau 2 giây vận tốc là bao nhiêu mét mỗi giây?
+
+- Đạo hàm của $t^2$ là $2t$. Giữ hệ số nhân phía trước.
+- Thay thời gian sau khi đã lấy đạo hàm.
+
+Lời giải:
+
+**Bước 1:** Lấy đạo hàm từng hạng, được $s'(t)=4t+5$.
+
+**Bước 2:** Tại $t=2$, vận tốc là $4\times 2+5=13$ mét mỗi giây. Kết quả là $13$.
+
+**Luyện tập**
+
+Câu 1. [Rất dễ] Vị trí của xe trên đường thẳng là $s(t)=1t^2+1t$ mét. Sau 2 giây vận tốc là bao nhiêu mét mỗi giây?
+Gợi ý 1: Đạo hàm của $t^2$ là $2t$. Giữ hệ số nhân phía trước.
+Gợi ý 2: Thay thời gian sau khi đã lấy đạo hàm.
+Đáp án: $5$
+Lời giải: Lấy đạo hàm từng hạng, được $s'(t)=2t+1$. Tại $t=2$, vận tốc là $2\times 2+1=5$ mét mỗi giây. Kết quả là $5$.
+Nếu sai: Thay trực tiếp vào vị trí sẽ cho đơn vị mét. Xem lại Bài 1.30, mục Cần nhớ.
+
+Câu 2. [Rất dễ] Vị trí của xe trên đường thẳng là $s(t)=2t^2+1t$ mét. Sau 2 giây vận tốc là bao nhiêu mét mỗi giây?
+Gợi ý 1: Đạo hàm của $t^2$ là $2t$. Giữ hệ số nhân phía trước.
+Gợi ý 2: Thay thời gian sau khi đã lấy đạo hàm.
+Đáp án: $9$
+Lời giải: Lấy đạo hàm từng hạng, được $s'(t)=4t+1$. Tại $t=2$, vận tốc là $4\times 2+1=9$ mét mỗi giây. Kết quả là $9$.
+Nếu sai: Thay trực tiếp vào vị trí sẽ cho đơn vị mét. Xem lại Bài 1.30, mục Cần nhớ.
+
+Câu 3. [Rất dễ] Vị trí của xe trên đường thẳng là $s(t)=2t^2+3t$ mét. Sau 2 giây vận tốc là bao nhiêu mét mỗi giây?
+Gợi ý 1: Đạo hàm của $t^2$ là $2t$. Giữ hệ số nhân phía trước.
+Gợi ý 2: Thay thời gian sau khi đã lấy đạo hàm.
+Đáp án: $11$
+Lời giải: Lấy đạo hàm từng hạng, được $s'(t)=4t+3$. Tại $t=2$, vận tốc là $4\times 2+3=11$ mét mỗi giây. Kết quả là $11$.
+Nếu sai: Thay trực tiếp vào vị trí sẽ cho đơn vị mét. Xem lại Bài 1.30, mục Cần nhớ.
+
+Câu 4. [Rất dễ] Vị trí của xe trên đường thẳng là $s(t)=3t^2+2t$ mét. Sau 2 giây vận tốc là bao nhiêu mét mỗi giây?
+Gợi ý 1: Đạo hàm của $t^2$ là $2t$. Giữ hệ số nhân phía trước.
+Gợi ý 2: Thay thời gian sau khi đã lấy đạo hàm.
+Đáp án: $14$
+Lời giải: Lấy đạo hàm từng hạng, được $s'(t)=6t+2$. Tại $t=2$, vận tốc là $6\times 2+2=14$ mét mỗi giây. Kết quả là $14$.
+Nếu sai: Thay trực tiếp vào vị trí sẽ cho đơn vị mét. Xem lại Bài 1.30, mục Cần nhớ.
+
+Câu 5. [Dễ] Vị trí của xe trên đường thẳng là $s(t)=4t^2+3t$ mét. Sau 2 giây vận tốc là bao nhiêu mét mỗi giây?
+Gợi ý 1: Đạo hàm của $t^2$ là $2t$. Giữ hệ số nhân phía trước.
+Gợi ý 2: Thay thời gian sau khi đã lấy đạo hàm.
+Đáp án: $19$
+Lời giải: Lấy đạo hàm từng hạng, được $s'(t)=8t+3$. Tại $t=2$, vận tốc là $8\times 2+3=19$ mét mỗi giây. Kết quả là $19$.
+Nếu sai: Thay trực tiếp vào vị trí sẽ cho đơn vị mét. Xem lại Bài 1.30, mục Cần nhớ.
+
+Câu 6. [Dễ] Vị trí của xe trên đường thẳng là $s(t)=3t^2+7t$ mét. Sau 2 giây vận tốc là bao nhiêu mét mỗi giây?
+Gợi ý 1: Đạo hàm của $t^2$ là $2t$. Giữ hệ số nhân phía trước.
+Gợi ý 2: Thay thời gian sau khi đã lấy đạo hàm.
+Đáp án: $19$
+Lời giải: Lấy đạo hàm từng hạng, được $s'(t)=6t+7$. Tại $t=2$, vận tốc là $6\times 2+7=19$ mét mỗi giây. Kết quả là $19$.
+Nếu sai: Thay trực tiếp vào vị trí sẽ cho đơn vị mét. Xem lại Bài 1.30, mục Cần nhớ.
+
+Câu 7. [Dễ] Vị trí của xe trên đường thẳng là $s(t)=6t^2+5t$ mét. Sau 2 giây vận tốc là bao nhiêu mét mỗi giây?
+Gợi ý 1: Đạo hàm của $t^2$ là $2t$. Giữ hệ số nhân phía trước.
+Gợi ý 2: Thay thời gian sau khi đã lấy đạo hàm.
+Đáp án: $29$
+Lời giải: Lấy đạo hàm từng hạng, được $s'(t)=12t+5$. Tại $t=2$, vận tốc là $12\times 2+5=29$ mét mỗi giây. Kết quả là $29$.
+Nếu sai: Thay trực tiếp vào vị trí sẽ cho đơn vị mét. Xem lại Bài 1.30, mục Cần nhớ.
+
+Câu 8. [Dễ] Vị trí của xe trên đường thẳng là $s(t)=5t^2+8t$ mét. Sau 2 giây vận tốc là bao nhiêu mét mỗi giây?
+Gợi ý 1: Đạo hàm của $t^2$ là $2t$. Giữ hệ số nhân phía trước.
+Gợi ý 2: Thay thời gian sau khi đã lấy đạo hàm.
+Đáp án: $28$
+Lời giải: Lấy đạo hàm từng hạng, được $s'(t)=10t+8$. Tại $t=2$, vận tốc là $10\times 2+8=28$ mét mỗi giây. Kết quả là $28$.
+Nếu sai: Thay trực tiếp vào vị trí sẽ cho đơn vị mét. Xem lại Bài 1.30, mục Cần nhớ.
+
+Câu 9. [Vừa] Vị trí của xe trên đường thẳng là $s(t)=9t^2+11t$ mét. Sau 2 giây vận tốc là bao nhiêu mét mỗi giây? Có bạn ghi $50$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+Gợi ý 1: Đạo hàm của $t^2$ là $2t$. Giữ hệ số nhân phía trước.
+Gợi ý 2: Thay thời gian sau khi đã lấy đạo hàm.
+Đáp án: $47$
+Lời giải: Lấy đạo hàm từng hạng, được $s'(t)=18t+11$. Tại $t=2$, vận tốc là $18\times 2+11=47$ mét mỗi giây. Đối chiếu với $50$. Số bạn ghi lớn hơn kết quả đúng $3$ đơn vị. Kết quả là $47$.
+Nếu sai: Thay trực tiếp vào vị trí sẽ cho đơn vị mét. Xem lại Bài 1.30, mục Cần nhớ.
+
+Câu 10. [Vừa] Vị trí của xe trên đường thẳng là $s(t)=13t^2+9t$ mét. Sau 2 giây vận tốc là bao nhiêu mét mỗi giây? Có bạn ghi $57$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+Gợi ý 1: Đạo hàm của $t^2$ là $2t$. Giữ hệ số nhân phía trước.
+Gợi ý 2: Thay thời gian sau khi đã lấy đạo hàm.
+Đáp án: $61$
+Lời giải: Lấy đạo hàm từng hạng, được $s'(t)=26t+9$. Tại $t=2$, vận tốc là $26\times 2+9=61$ mét mỗi giây. Đối chiếu với $57$. Số bạn ghi nhỏ hơn kết quả đúng $4$ đơn vị. Kết quả là $61$.
+Nếu sai: Thay trực tiếp vào vị trí sẽ cho đơn vị mét. Xem lại Bài 1.30, mục Cần nhớ.
+
+**Từ khóa tìm video**
+
+- Đọc vận tốc từ hàm vị trí từ cơ bản
+- Bài tập đọc vận tốc từ hàm vị trí có lời giải
+
+### Bài 1.31. Ôn xét dấu và xác định vị trí cực tiểu
+
+**Cần nhớ**
+
+Khi khảo sát hàm, ghi miền xác định trước, tiếp đó tìm các mốc mà đạo hàm bằng không và xét dấu hai bên.
+
+**Vì sao**
+
+Dấu của hệ số nhân bên ngoài cũng ảnh hưởng đến chiều biến thiên. Nhân với một số âm đảo mọi dấu của tích.
+
+**Ví dụ mẫu**
+
+**Ví dụ 1.** Một hàm có đạo hàm $f'(x)=-(x+1)(x-2)$ trên toàn trục số. Tìm hoành độ cực tiểu.
+
+- **Bước 1:** Hai nghiệm là $-1$ và $2$. Trước $-1$ tích trong hai ngoặc dương, giữa hai nghiệm tích âm, sau $2$ tích dương.
+- **Bước 2:** Đổi dấu toàn bộ được âm, dương, âm. Hàm giảm rồi tăng tại $-1$ nên đây là hoành độ cực tiểu. Kết quả là $-1$.
+
+**Ví dụ 2.** Một hàm có đạo hàm $f'(x)=-(x+3)(x-4)$ trên toàn trục số. Tìm hoành độ cực tiểu.
+
+- **Bước 1:** Hai nghiệm là $-3$ và $4$. Trước $-3$ tích trong hai ngoặc dương, giữa hai nghiệm tích âm, sau $4$ tích dương.
+- **Bước 2:** Đổi dấu toàn bộ được âm, dương, âm. Hàm giảm rồi tăng tại $-3$ nên đây là hoành độ cực tiểu. Kết quả là $-3$.
+
+**Ví dụ 3.** Một hàm có đạo hàm $f'(x)=-(x+12)(x-7)$ trên toàn trục số. Tìm hoành độ cực tiểu. Có bạn ghi $-10$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+
+- **Bước 1:** Hai nghiệm là $-12$ và $7$. Trước $-12$ tích trong hai ngoặc dương, giữa hai nghiệm tích âm, sau $7$ tích dương.
+- **Bước 2:** Đổi dấu toàn bộ được âm, dương, âm. Hàm giảm rồi tăng tại $-12$ nên đây là hoành độ cực tiểu.
+- **Bước 3:** Đối chiếu với $-10$. Số bạn ghi lớn hơn kết quả đúng $2$ đơn vị. Kết quả là $-12$.
+
+**Tự làm lại**
+
+Một hàm có đạo hàm $f'(x)=-(x+2)(x-5)$ trên toàn trục số. Tìm hoành độ cực tiểu.
+
+- Sắp xếp hai nghiệm của đạo hàm. Đừng bỏ dấu âm ngoài ngoặc.
+- Tìm mốc chuyển từ giảm sang tăng.
+
+Lời giải:
+
+**Bước 1:** Hai nghiệm là $-2$ và $5$. Trước $-2$ tích trong hai ngoặc dương, giữa hai nghiệm tích âm, sau $5$ tích dương.
+
+**Bước 2:** Đổi dấu toàn bộ được âm, dương, âm. Hàm giảm rồi tăng tại $-2$ nên đây là hoành độ cực tiểu. Kết quả là $-2$.
+
+**Luyện tập**
+
+Câu 1. [Rất dễ] Một hàm có đạo hàm $f'(x)=-(x+1)(x-1)$ trên toàn trục số. Tìm hoành độ cực tiểu.
+Gợi ý 1: Sắp xếp hai nghiệm của đạo hàm. Đừng bỏ dấu âm ngoài ngoặc.
+Gợi ý 2: Tìm mốc chuyển từ giảm sang tăng.
+Đáp án: $-1$
+Lời giải: Hai nghiệm là $-1$ và $1$. Trước $-1$ tích trong hai ngoặc dương, giữa hai nghiệm tích âm, sau $1$ tích dương. Đổi dấu toàn bộ được âm, dương, âm. Hàm giảm rồi tăng tại $-1$ nên đây là hoành độ cực tiểu. Kết quả là $-1$.
+Nếu sai: Hãy viết riêng một hàng dấu cho hệ số âm. Xem lại Bài 1.31, mục Cần nhớ.
+
+Câu 2. [Rất dễ] Một hàm có đạo hàm $f'(x)=-(x+2)(x-1)$ trên toàn trục số. Tìm hoành độ cực tiểu.
+Gợi ý 1: Sắp xếp hai nghiệm của đạo hàm. Đừng bỏ dấu âm ngoài ngoặc.
+Gợi ý 2: Tìm mốc chuyển từ giảm sang tăng.
+Đáp án: $-2$
+Lời giải: Hai nghiệm là $-2$ và $1$. Trước $-2$ tích trong hai ngoặc dương, giữa hai nghiệm tích âm, sau $1$ tích dương. Đổi dấu toàn bộ được âm, dương, âm. Hàm giảm rồi tăng tại $-2$ nên đây là hoành độ cực tiểu. Kết quả là $-2$.
+Nếu sai: Hãy viết riêng một hàng dấu cho hệ số âm. Xem lại Bài 1.31, mục Cần nhớ.
+
+Câu 3. [Rất dễ] Một hàm có đạo hàm $f'(x)=-(x+2)(x-3)$ trên toàn trục số. Tìm hoành độ cực tiểu.
+Gợi ý 1: Sắp xếp hai nghiệm của đạo hàm. Đừng bỏ dấu âm ngoài ngoặc.
+Gợi ý 2: Tìm mốc chuyển từ giảm sang tăng.
+Đáp án: $-2$
+Lời giải: Hai nghiệm là $-2$ và $3$. Trước $-2$ tích trong hai ngoặc dương, giữa hai nghiệm tích âm, sau $3$ tích dương. Đổi dấu toàn bộ được âm, dương, âm. Hàm giảm rồi tăng tại $-2$ nên đây là hoành độ cực tiểu. Kết quả là $-2$.
+Nếu sai: Hãy viết riêng một hàng dấu cho hệ số âm. Xem lại Bài 1.31, mục Cần nhớ.
+
+Câu 4. [Rất dễ] Một hàm có đạo hàm $f'(x)=-(x+3)(x-2)$ trên toàn trục số. Tìm hoành độ cực tiểu.
+Gợi ý 1: Sắp xếp hai nghiệm của đạo hàm. Đừng bỏ dấu âm ngoài ngoặc.
+Gợi ý 2: Tìm mốc chuyển từ giảm sang tăng.
+Đáp án: $-3$
+Lời giải: Hai nghiệm là $-3$ và $2$. Trước $-3$ tích trong hai ngoặc dương, giữa hai nghiệm tích âm, sau $2$ tích dương. Đổi dấu toàn bộ được âm, dương, âm. Hàm giảm rồi tăng tại $-3$ nên đây là hoành độ cực tiểu. Kết quả là $-3$.
+Nếu sai: Hãy viết riêng một hàng dấu cho hệ số âm. Xem lại Bài 1.31, mục Cần nhớ.
+
+Câu 5. [Dễ] Một hàm có đạo hàm $f'(x)=-(x+4)(x-3)$ trên toàn trục số. Tìm hoành độ cực tiểu.
+Gợi ý 1: Sắp xếp hai nghiệm của đạo hàm. Đừng bỏ dấu âm ngoài ngoặc.
+Gợi ý 2: Tìm mốc chuyển từ giảm sang tăng.
+Đáp án: $-4$
+Lời giải: Hai nghiệm là $-4$ và $3$. Trước $-4$ tích trong hai ngoặc dương, giữa hai nghiệm tích âm, sau $3$ tích dương. Đổi dấu toàn bộ được âm, dương, âm. Hàm giảm rồi tăng tại $-4$ nên đây là hoành độ cực tiểu. Kết quả là $-4$.
+Nếu sai: Hãy viết riêng một hàng dấu cho hệ số âm. Xem lại Bài 1.31, mục Cần nhớ.
+
+Câu 6. [Dễ] Một hàm có đạo hàm $f'(x)=-(x+3)(x-7)$ trên toàn trục số. Tìm hoành độ cực tiểu.
+Gợi ý 1: Sắp xếp hai nghiệm của đạo hàm. Đừng bỏ dấu âm ngoài ngoặc.
+Gợi ý 2: Tìm mốc chuyển từ giảm sang tăng.
+Đáp án: $-3$
+Lời giải: Hai nghiệm là $-3$ và $7$. Trước $-3$ tích trong hai ngoặc dương, giữa hai nghiệm tích âm, sau $7$ tích dương. Đổi dấu toàn bộ được âm, dương, âm. Hàm giảm rồi tăng tại $-3$ nên đây là hoành độ cực tiểu. Kết quả là $-3$.
+Nếu sai: Hãy viết riêng một hàng dấu cho hệ số âm. Xem lại Bài 1.31, mục Cần nhớ.
+
+Câu 7. [Dễ] Một hàm có đạo hàm $f'(x)=-(x+6)(x-5)$ trên toàn trục số. Tìm hoành độ cực tiểu.
+Gợi ý 1: Sắp xếp hai nghiệm của đạo hàm. Đừng bỏ dấu âm ngoài ngoặc.
+Gợi ý 2: Tìm mốc chuyển từ giảm sang tăng.
+Đáp án: $-6$
+Lời giải: Hai nghiệm là $-6$ và $5$. Trước $-6$ tích trong hai ngoặc dương, giữa hai nghiệm tích âm, sau $5$ tích dương. Đổi dấu toàn bộ được âm, dương, âm. Hàm giảm rồi tăng tại $-6$ nên đây là hoành độ cực tiểu. Kết quả là $-6$.
+Nếu sai: Hãy viết riêng một hàng dấu cho hệ số âm. Xem lại Bài 1.31, mục Cần nhớ.
+
+Câu 8. [Dễ] Một hàm có đạo hàm $f'(x)=-(x+5)(x-8)$ trên toàn trục số. Tìm hoành độ cực tiểu.
+Gợi ý 1: Sắp xếp hai nghiệm của đạo hàm. Đừng bỏ dấu âm ngoài ngoặc.
+Gợi ý 2: Tìm mốc chuyển từ giảm sang tăng.
+Đáp án: $-5$
+Lời giải: Hai nghiệm là $-5$ và $8$. Trước $-5$ tích trong hai ngoặc dương, giữa hai nghiệm tích âm, sau $8$ tích dương. Đổi dấu toàn bộ được âm, dương, âm. Hàm giảm rồi tăng tại $-5$ nên đây là hoành độ cực tiểu. Kết quả là $-5$.
+Nếu sai: Hãy viết riêng một hàng dấu cho hệ số âm. Xem lại Bài 1.31, mục Cần nhớ.
+
+Câu 9. [Vừa] Một hàm có đạo hàm $f'(x)=-(x+9)(x-11)$ trên toàn trục số. Tìm hoành độ cực tiểu. Có bạn ghi $-6$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+Gợi ý 1: Sắp xếp hai nghiệm của đạo hàm. Đừng bỏ dấu âm ngoài ngoặc.
+Gợi ý 2: Tìm mốc chuyển từ giảm sang tăng.
+Đáp án: $-9$
+Lời giải: Hai nghiệm là $-9$ và $11$. Trước $-9$ tích trong hai ngoặc dương, giữa hai nghiệm tích âm, sau $11$ tích dương. Đổi dấu toàn bộ được âm, dương, âm. Hàm giảm rồi tăng tại $-9$ nên đây là hoành độ cực tiểu. Đối chiếu với $-6$. Số bạn ghi lớn hơn kết quả đúng $3$ đơn vị. Kết quả là $-9$.
+Nếu sai: Hãy viết riêng một hàng dấu cho hệ số âm. Xem lại Bài 1.31, mục Cần nhớ.
+
+Câu 10. [Vừa] Một hàm có đạo hàm $f'(x)=-(x+13)(x-9)$ trên toàn trục số. Tìm hoành độ cực tiểu. Có bạn ghi $-17$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+Gợi ý 1: Sắp xếp hai nghiệm của đạo hàm. Đừng bỏ dấu âm ngoài ngoặc.
+Gợi ý 2: Tìm mốc chuyển từ giảm sang tăng.
+Đáp án: $-13$
+Lời giải: Hai nghiệm là $-13$ và $9$. Trước $-13$ tích trong hai ngoặc dương, giữa hai nghiệm tích âm, sau $9$ tích dương. Đổi dấu toàn bộ được âm, dương, âm. Hàm giảm rồi tăng tại $-13$ nên đây là hoành độ cực tiểu. Đối chiếu với $-17$. Số bạn ghi nhỏ hơn kết quả đúng $4$ đơn vị. Kết quả là $-13$.
+Nếu sai: Hãy viết riêng một hàng dấu cho hệ số âm. Xem lại Bài 1.31, mục Cần nhớ.
+
+**Từ khóa tìm video**
+
+- Ôn xét dấu và xác định vị trí cực tiểu từ cơ bản
+- Bài tập ôn xét dấu và xác định vị trí cực tiểu có lời giải
+
+### Bài 1.32. Ôn phân thức trên đoạn kín
+
+**Cần nhớ**
+
+Khi tìm giá trị lớn nhất của phân thức, trước tiên kiểm tra mẫu khác không trên cả đoạn. Tiệm cận đứng chia miền xác định thành các phần riêng.
+
+**Vì sao**
+
+Nghịch đảo của số dương giảm khi số đó tăng. Cộng một hằng số vào mọi giá trị vẫn giữ nguyên thứ tự.
+
+**Ví dụ mẫu**
+
+**Ví dụ 1.** Tìm giá trị lớn nhất của $f(x)=1+\frac{4}{x-1}$ trên $[3;5]$.
+
+- **Bước 1:** Trên đoạn, mẫu $x-1$ luôn dương và tăng từ $2$. Tử $4$ dương nên thương giảm khi mẫu tăng.
+- **Bước 2:** Hàm giảm nên lớn nhất ở đầu trái. Thay $x=3$ được $1+4:2=1+2=3$. Kết quả là $3$.
+
+**Ví dụ 2.** Tìm giá trị lớn nhất của $f(x)=3+\frac{8}{x-1}$ trên $[3;7]$.
+
+- **Bước 1:** Trên đoạn, mẫu $x-1$ luôn dương và tăng từ $2$. Tử $8$ dương nên thương giảm khi mẫu tăng.
+- **Bước 2:** Hàm giảm nên lớn nhất ở đầu trái. Thay $x=3$ được $3+8:2=3+4=7$. Kết quả là $7$.
+
+**Ví dụ 3.** Tìm giá trị lớn nhất của $f(x)=12+\frac{14}{x-1}$ trên $[3;16]$. Có bạn ghi $21$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+
+- **Bước 1:** Trên đoạn, mẫu $x-1$ luôn dương và tăng từ $2$. Tử $14$ dương nên thương giảm khi mẫu tăng.
+- **Bước 2:** Hàm giảm nên lớn nhất ở đầu trái. Thay $x=3$ được $12+14:2=12+7=19$.
+- **Bước 3:** Đối chiếu với $21$. Số bạn ghi lớn hơn kết quả đúng $2$ đơn vị. Kết quả là $19$.
+
+**Tự làm lại**
+
+Tìm giá trị lớn nhất của $f(x)=2+\frac{10}{x-1}$ trên $[3;6]$.
+
+- So sánh hai đầu của đoạn với điểm làm mẫu bằng không.
+- Mẫu nhỏ nhất ở đâu và tử có dấu gì?
+
+Lời giải:
+
+**Bước 1:** Trên đoạn, mẫu $x-1$ luôn dương và tăng từ $2$. Tử $10$ dương nên thương giảm khi mẫu tăng.
+
+**Bước 2:** Hàm giảm nên lớn nhất ở đầu trái. Thay $x=3$ được $2+10:2=2+5=7$. Kết quả là $7$.
+
+**Luyện tập**
+
+Câu 1. [Rất dễ] Tìm giá trị lớn nhất của $f(x)=1+\frac{2}{x-1}$ trên $[3;5]$.
+Gợi ý 1: So sánh hai đầu của đoạn với điểm làm mẫu bằng không.
+Gợi ý 2: Mẫu nhỏ nhất ở đâu và tử có dấu gì?
+Đáp án: $2$
+Lời giải: Trên đoạn, mẫu $x-1$ luôn dương và tăng từ $2$. Tử $2$ dương nên thương giảm khi mẫu tăng. Hàm giảm nên lớn nhất ở đầu trái. Thay $x=3$ được $1+2:2=1+1=2$. Kết quả là $2$.
+Nếu sai: Chỉ so sánh đầu mút sau khi biết chiều biến thiên. Xem lại Bài 1.32, mục Cần nhớ.
+
+Câu 2. [Rất dễ] Tìm giá trị lớn nhất của $f(x)=2+\frac{2}{x-1}$ trên $[3;6]$.
+Gợi ý 1: So sánh hai đầu của đoạn với điểm làm mẫu bằng không.
+Gợi ý 2: Mẫu nhỏ nhất ở đâu và tử có dấu gì?
+Đáp án: $3$
+Lời giải: Trên đoạn, mẫu $x-1$ luôn dương và tăng từ $2$. Tử $2$ dương nên thương giảm khi mẫu tăng. Hàm giảm nên lớn nhất ở đầu trái. Thay $x=3$ được $2+2:2=2+1=3$. Kết quả là $3$.
+Nếu sai: Chỉ so sánh đầu mút sau khi biết chiều biến thiên. Xem lại Bài 1.32, mục Cần nhớ.
+
+Câu 3. [Rất dễ] Tìm giá trị lớn nhất của $f(x)=2+\frac{6}{x-1}$ trên $[3;6]$.
+Gợi ý 1: So sánh hai đầu của đoạn với điểm làm mẫu bằng không.
+Gợi ý 2: Mẫu nhỏ nhất ở đâu và tử có dấu gì?
+Đáp án: $5$
+Lời giải: Trên đoạn, mẫu $x-1$ luôn dương và tăng từ $2$. Tử $6$ dương nên thương giảm khi mẫu tăng. Hàm giảm nên lớn nhất ở đầu trái. Thay $x=3$ được $2+6:2=2+3=5$. Kết quả là $5$.
+Nếu sai: Chỉ so sánh đầu mút sau khi biết chiều biến thiên. Xem lại Bài 1.32, mục Cần nhớ.
+
+Câu 4. [Rất dễ] Tìm giá trị lớn nhất của $f(x)=3+\frac{4}{x-1}$ trên $[3;7]$.
+Gợi ý 1: So sánh hai đầu của đoạn với điểm làm mẫu bằng không.
+Gợi ý 2: Mẫu nhỏ nhất ở đâu và tử có dấu gì?
+Đáp án: $5$
+Lời giải: Trên đoạn, mẫu $x-1$ luôn dương và tăng từ $2$. Tử $4$ dương nên thương giảm khi mẫu tăng. Hàm giảm nên lớn nhất ở đầu trái. Thay $x=3$ được $3+4:2=3+2=5$. Kết quả là $5$.
+Nếu sai: Chỉ so sánh đầu mút sau khi biết chiều biến thiên. Xem lại Bài 1.32, mục Cần nhớ.
+
+Câu 5. [Dễ] Tìm giá trị lớn nhất của $f(x)=4+\frac{6}{x-1}$ trên $[3;8]$.
+Gợi ý 1: So sánh hai đầu của đoạn với điểm làm mẫu bằng không.
+Gợi ý 2: Mẫu nhỏ nhất ở đâu và tử có dấu gì?
+Đáp án: $7$
+Lời giải: Trên đoạn, mẫu $x-1$ luôn dương và tăng từ $2$. Tử $6$ dương nên thương giảm khi mẫu tăng. Hàm giảm nên lớn nhất ở đầu trái. Thay $x=3$ được $4+6:2=4+3=7$. Kết quả là $7$.
+Nếu sai: Chỉ so sánh đầu mút sau khi biết chiều biến thiên. Xem lại Bài 1.32, mục Cần nhớ.
+
+Câu 6. [Dễ] Tìm giá trị lớn nhất của $f(x)=3+\frac{14}{x-1}$ trên $[3;7]$.
+Gợi ý 1: So sánh hai đầu của đoạn với điểm làm mẫu bằng không.
+Gợi ý 2: Mẫu nhỏ nhất ở đâu và tử có dấu gì?
+Đáp án: $10$
+Lời giải: Trên đoạn, mẫu $x-1$ luôn dương và tăng từ $2$. Tử $14$ dương nên thương giảm khi mẫu tăng. Hàm giảm nên lớn nhất ở đầu trái. Thay $x=3$ được $3+14:2=3+7=10$. Kết quả là $10$.
+Nếu sai: Chỉ so sánh đầu mút sau khi biết chiều biến thiên. Xem lại Bài 1.32, mục Cần nhớ.
+
+Câu 7. [Dễ] Tìm giá trị lớn nhất của $f(x)=6+\frac{10}{x-1}$ trên $[3;10]$.
+Gợi ý 1: So sánh hai đầu của đoạn với điểm làm mẫu bằng không.
+Gợi ý 2: Mẫu nhỏ nhất ở đâu và tử có dấu gì?
+Đáp án: $11$
+Lời giải: Trên đoạn, mẫu $x-1$ luôn dương và tăng từ $2$. Tử $10$ dương nên thương giảm khi mẫu tăng. Hàm giảm nên lớn nhất ở đầu trái. Thay $x=3$ được $6+10:2=6+5=11$. Kết quả là $11$.
+Nếu sai: Chỉ so sánh đầu mút sau khi biết chiều biến thiên. Xem lại Bài 1.32, mục Cần nhớ.
+
+Câu 8. [Dễ] Tìm giá trị lớn nhất của $f(x)=5+\frac{16}{x-1}$ trên $[3;9]$.
+Gợi ý 1: So sánh hai đầu của đoạn với điểm làm mẫu bằng không.
+Gợi ý 2: Mẫu nhỏ nhất ở đâu và tử có dấu gì?
+Đáp án: $13$
+Lời giải: Trên đoạn, mẫu $x-1$ luôn dương và tăng từ $2$. Tử $16$ dương nên thương giảm khi mẫu tăng. Hàm giảm nên lớn nhất ở đầu trái. Thay $x=3$ được $5+16:2=5+8=13$. Kết quả là $13$.
+Nếu sai: Chỉ so sánh đầu mút sau khi biết chiều biến thiên. Xem lại Bài 1.32, mục Cần nhớ.
+
+Câu 9. [Vừa] Tìm giá trị lớn nhất của $f(x)=9+\frac{22}{x-1}$ trên $[3;13]$. Có bạn ghi $23$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+Gợi ý 1: So sánh hai đầu của đoạn với điểm làm mẫu bằng không.
+Gợi ý 2: Mẫu nhỏ nhất ở đâu và tử có dấu gì?
+Đáp án: $20$
+Lời giải: Trên đoạn, mẫu $x-1$ luôn dương và tăng từ $2$. Tử $22$ dương nên thương giảm khi mẫu tăng. Hàm giảm nên lớn nhất ở đầu trái. Thay $x=3$ được $9+22:2=9+11=20$. Đối chiếu với $23$. Số bạn ghi lớn hơn kết quả đúng $3$ đơn vị. Kết quả là $20$.
+Nếu sai: Chỉ so sánh đầu mút sau khi biết chiều biến thiên. Xem lại Bài 1.32, mục Cần nhớ.
+
+Câu 10. [Vừa] Tìm giá trị lớn nhất của $f(x)=13+\frac{18}{x-1}$ trên $[3;17]$. Có bạn ghi $18$. Hãy chỉ ra chỗ lệch và điền kết quả đúng.
+Gợi ý 1: So sánh hai đầu của đoạn với điểm làm mẫu bằng không.
+Gợi ý 2: Mẫu nhỏ nhất ở đâu và tử có dấu gì?
+Đáp án: $22$
+Lời giải: Trên đoạn, mẫu $x-1$ luôn dương và tăng từ $2$. Tử $18$ dương nên thương giảm khi mẫu tăng. Hàm giảm nên lớn nhất ở đầu trái. Thay $x=3$ được $13+18:2=13+9=22$. Đối chiếu với $18$. Số bạn ghi nhỏ hơn kết quả đúng $4$ đơn vị. Kết quả là $22$.
+Nếu sai: Chỉ so sánh đầu mút sau khi biết chiều biến thiên. Xem lại Bài 1.32, mục Cần nhớ.
+
+**Từ khóa tìm video**
+
+- Ôn phân thức trên đoạn kín từ cơ bản
+- Bài tập ôn phân thức trên đoạn kín có lời giải

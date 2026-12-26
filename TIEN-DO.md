@@ -101,3 +101,7 @@ Từ thứ Hai đến nay, tổng bài từng môn, bốn bài gần nhất và 
 ### A4.4 · Cài trên điện thoại và học ngoại tuyến
 
 Manifest, biểu tượng và kho riêng theo thư mục. Tải chủ động để tiết kiệm dữ liệu, ưu tiên bản mạng khi mở lại. `test_18_cai` kiểm 132 tệp, hình, chế độ mất mạng rồi thay bản cũ. Kiểm thêm đề Vật lí dưới /ALLIN10/ ngoại tuyến. Đã thử Chrome theo chiều rộng điện thoại, chưa cài trực tiếp trên thiết bị iOS hay Android. Đạt bộ cũ và ca mới ở 390/1440 px (71,3 giây cho Chrome). Không còn vướng ở ô này.
+
+### B1 · Toán nền 1.3 đến 1.32 và bộ kiểm chứng
+
+Đã đồng bộ main `4409c30` trước B1. 30 bài, tính lại đủ 420 kết quả gồm 90 ví dụ, 30 tự làm và 300 câu luyện. Không còn đáp án số chưa kiểm. `test_19_ban_soan` chấm từng câu trong trang nạp, mở gợi ý và lời giải. Dùng dạng luyện lặp thay dữ kiện và thêm nhận diện sai lệch ở mức vừa. Đã bắt và sửa trùng chu vi ở 1.28. Mã kiểm số không thay cho duyệt lập luận. Đạt bộ cũ và ca mới ở 390/1440 px (100,7 giây cho Chrome). Không còn vướng ở ô này.

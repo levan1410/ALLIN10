@@ -70,7 +70,7 @@ Công việc chỉ được coi là xong khi MỌI ô trong mục 5 và mục 6 
 Bắt đầu phần này sau khi xong phần A. Viết vào thư mục mới `ban-soan/`, KHÔNG đặt vào `du-lieu/`, vì cần người xem lại trước khi đăng. Sửa `cong-cu/kiem-tra.js` để nhận thêm tham số thư mục, ví dụ `node cong-cu/kiem-tra.js ban-soan`.
 
 Thứ tự:
-- [ ] **Toán nền, Chương I, từ Bài 1.3 tới Bài 1.32.** Bài 1.1 (cộng trừ số âm, bỏ ngoặc) và 1.2 (nhân chia số âm, lũy thừa, thứ tự phép tính) đã có. Các bài còn lại: phân số; biến đổi biểu thức và hằng đẳng thức; phương trình bậc nhất; phương trình bậc hai; tập xác định và cách đọc khoảng, đoạn; xét dấu; đọc đồ thị; giới hạn; đạo hàm; quy tắc đạo hàm; đơn điệu (3 bài); cực trị (2 bài); giá trị lớn nhất, nhỏ nhất (3 bài); tiệm cận (3 bài); khảo sát và đọc đồ thị (4 bài); ứng dụng thực tế (3 bài); ôn tập (2 bài)
+- [x] **Toán nền, Chương I, từ Bài 1.3 tới Bài 1.32.** Bài 1.1 (cộng trừ số âm, bỏ ngoặc) và 1.2 (nhân chia số âm, lũy thừa, thứ tự phép tính) đã có. Các bài còn lại: phân số; biến đổi biểu thức và hằng đẳng thức; phương trình bậc nhất; phương trình bậc hai; tập xác định và cách đọc khoảng, đoạn; xét dấu; đọc đồ thị; giới hạn; đạo hàm; quy tắc đạo hàm; đơn điệu (3 bài); cực trị (2 bài); giá trị lớn nhất, nhỏ nhất (3 bài); tiệm cận (3 bài); khảo sát và đọc đồ thị (4 bài); ứng dụng thực tế (3 bài); ôn tập (2 bài)
 - [ ] **Toán nền, Chương II tới VI:** vectơ và hệ tọa độ trong không gian; số đặc trưng đo mức độ phân tán; nguyên hàm và tích phân; phương pháp tọa độ trong không gian; xác suất có điều kiện. Mỗi chương mở đầu bằng phần lấy lại gốc lớp dưới
 - [ ] **Câu hỏi nhanh** cho mọi bài Toán, Vật lí, Tin học đang có, để ở `ban-soan/cau-hoi-nhanh/`
 

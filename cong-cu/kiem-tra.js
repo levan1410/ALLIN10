@@ -7,7 +7,7 @@ const katex = require('../engine/katex/katex.min.js');
 global.katex = katex;
 // mhchem (công thức hóa học \ce) đòi gói "katex" cài sẵn, nên đưa luôn bản nằm trong kho cho nó
 new Function('module', 'exports', 'require', fs.readFileSync(path.join(__dirname, '../engine/katex/mhchem.min.js'), 'utf8'))({ exports: {} }, {}, () => katex);
-const GOC = path.join(__dirname, '..', 'du-lieu');
+const GOC = path.resolve(__dirname, '..', process.argv[2] || 'du-lieu');
 let soLoi = 0, soDe = 0;
 
 const doc = (f) => D.giaiMa(fs.readFileSync(f));
@@ -35,6 +35,22 @@ function kiemHinh(mon, ten) {
   return ten.filter((t) => !fs.existsSync(path.join(GOC, mon, 'hinh', t))).map((t) => ({ chu: 'thiếu hình hinh/' + t }));
 }
 
+if (!fs.existsSync(path.join(GOC,'trang-web.txt'))) {
+  const thuMuc = path.join(GOC,'toan-12');
+  const cac = fs.readdirSync(thuMuc).filter(f=>/^nen-\d+\.txt$/.test(f)).sort();
+  const bai = [];
+  for (const ten of cac) {
+    const f = path.join(thuMuc,ten), chu = doc(f), kq = N.doc(chu);
+    kq.loi.push(...soatTex(N.chuanMd(chu).join('\n')), ...kiemHinh('toan-12', kq.lt.bai.flatMap(N.hinh)));
+    bao(f,kq);
+    bai.push(...kq.lt.bai);
+    console.log(ten, kq.lt.bai.length, 'bài');
+  }
+  require('../ban-soan/kiem-chung/kiem.js')(bai);
+  if (soLoi) process.exitCode=1;
+  else console.log('Bản soạn đạt, 0 lỗi.');
+  return;
+}
 const web = D.docTrangWeb(doc(path.join(GOC, 'trang-web.txt')));
 bao(path.join(GOC, 'trang-web.txt'), web);
 const fLich = path.join(GOC, 'lich-thi.txt');
