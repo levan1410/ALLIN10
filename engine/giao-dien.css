@@ -1203,9 +1203,9 @@ code.ma { font-family: var(--mono); font-size: 0.9em; background: var(--card-sub
 td code.ma, th code.ma { overflow-wrap: break-word; }
 @media (min-width: 1120px) {
   .topbar-inner { flex-wrap: nowrap; }
-  .brand { flex: 0 1 auto; min-width: 0; }
+  #dauTrai { flex: 0 1 auto; min-width: 0; }
   .brand-title, .brand-sub { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .topbar-inner > :not(.brand) { flex: none; }
+  .nav-tabs, .top-actions { flex: none; }
 }
 .tex-khoi { display: block; overflow-x: auto; margin: 6px 0; }
 .opt-btn > span:last-child, .tf-row > div:first-child { min-width: 0; overflow-wrap: break-word; }
