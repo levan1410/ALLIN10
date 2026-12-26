@@ -35,6 +35,12 @@ function kiemHinh(mon, ten) {
 
 const web = D.docTrangWeb(doc(path.join(GOC, 'trang-web.txt')));
 bao(path.join(GOC, 'trang-web.txt'), web);
+const fLich = path.join(GOC, 'lich-thi.txt');
+if (fs.existsSync(fLich)) {
+  const lich = require('../engine/lich-thi.js').doc(doc(fLich));
+  lich.ki.forEach((k) => k.mon.forEach((m) => { if (!web.web.mon.includes(m.ma)) lich.loi.push({ dong: 1, chu: 'Kì thi "' + k.ten + '" nhắc môn ' + m.ma + ' chưa có trong trang-web.txt.' }); }));
+  bao(fLich, lich);
+}
 web.web.mon.forEach((mon) => {
   const fMon = path.join(GOC, mon, 'mon.txt');
   if (!fs.existsSync(fMon)) { soLoi++; console.log('LỖI   Không thấy ' + path.join('du-lieu', mon, 'mon.txt')); return; }

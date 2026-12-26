@@ -54,6 +54,18 @@ Viết trong file `cam-nang.txt`, theo mẫu `mau/cam-nang-mau.txt`. Kiểm tra 
 - `[VÍ DỤ]`: đề bài hiện sẵn, phần sau dòng `Lời giải:` bấm mới mở.
 - `[CHƯƠNG]`: tài liệu dài thì đặt một mục này trước mỗi chương, web gom các bài phía sau thành một chặng trong lộ trình. Xem `du-lieu/toan-12/cam-nang.txt`.
 
+### Lịch thi
+
+File `du-lieu/lich-thi.txt`. Khi có thông báo mới thì sửa dòng `Mốc`, ví dụ:
+
+```
+Mốc: 11/06/2027 - 12/06/2027 | Thi tốt nghiệp THPT | dự kiến
+```
+
+- Phần cuối chỉ nhận **chính thức**, **dự kiến** hoặc **chưa công bố**.
+- Chưa có ngày thì ghi `chưa có` ở phần đầu, web sẽ không đếm ngược mốc đó.
+- Mỗi kì thi phải có dòng `Nguồn` kèm ngày kiểm tra.
+
 ## 5. Cách viết một đề
 
 Xem đủ các kiểu câu trong `mau/de-mau.txt`. Phần chính:

@@ -80,6 +80,14 @@
     }
   }
 
+  // Lịch thi: du-lieu/lich-thi.txt, có thể không có
+  let nhoLich = null;
+  function layLich() {
+    nhoLich = nhoLich || layChu('du-lieu/lich-thi.txt').then((chu) => (chu === null ? null : root.LichThi.doc(chu)));
+    nhoLich.catch(() => { nhoLich = null; });
+    return nhoLich;
+  }
+
   // Hình: SVG chèn thẳng, ảnh khác dùng thẻ img
   async function layHinh(ma, ten, kho) {
     await Promise.all(ten.filter((t) => !kho.has(t)).map(async (t) => {
@@ -101,5 +109,5 @@
   }, true);
 
   const moBangFile = () => root.location.protocol === 'file:';
-  root.Kho = { goc, tenDe, layChu, layWeb, layMon, layCamNang, layCacDe, demDe, layHinh, moBangFile };
+  root.Kho = { goc, tenDe, layChu, layWeb, layMon, layCamNang, layCacDe, demDe, layLich, layHinh, moBangFile };
 })(typeof window !== 'undefined' ? window : globalThis);

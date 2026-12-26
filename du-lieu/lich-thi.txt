@@ -1,0 +1,161 @@
+# LỊCH THI VÀ ĐỊNH HƯỚNG. Sửa file này là trang Lịch thi đổi theo.
+# Mốc: ngày (hoặc ngày - ngày, hoặc "chưa có") | nội dung | chính thức / dự kiến / chưa công bố
+# Chỉ mốc có ngày mới được đếm ngược. Không ghi ngày đoán vào đây.
+# Việc: một việc cần làm, người dùng tích được, lưu trên trình duyệt.
+# Môn: mã môn trên web | giúp được gì.   Thiếu: tên môn | vì sao cần.
+# Nguồn: tên | địa chỉ https | ngày kiểm tra.   [PHẦN] là một khối nội dung.
+
+[TRANG]
+Nhãn: Lịch thi 2027
+Tiêu đề: Thi gì, //ngày nào//, cần chuẩn bị gì.
+Giới thiệu: Sơ tuyển quân sự, hai kì thi đánh giá năng lực và kì thi tốt nghiệp THPT, xếp chung một dòng thời gian. Mỗi ngày đều ghi rõ là chính thức, dự kiến hay chưa công bố.
+Cập nhật: 26/12/2026
+
+[KÌ THI]
+Mã: so-tuyen
+Kí hiệu: ★
+Tên: Sơ tuyển quân sự 2027
+Tóm tắt: Vòng bắt buộc nếu muốn xét tuyển vào trường quân đội. Không qua sơ tuyển thì điểm thi cao cũng không được xét.
+Mốc: 15/01/2027 | Mở sơ tuyển và khám sức khỏe | chính thức
+Mốc: 31/03/2027 | Hết hạn sơ tuyển và khám sức khỏe | chính thức
+Mốc: 07/04/2027 - 09/04/2027 | Địa phương bàn giao hồ sơ về các trường (phía Bắc 07/4, phía Nam 09/4) | chính thức
+Việc: Chọn một trường quân đội duy nhất làm nguyện vọng 1 và xem trường đó thuộc nhóm sức khỏe nào
+Việc: Hỏi Ban Tuyển sinh quân sự xã, phường nơi thường trú về ngày nhận hồ sơ và ngày khám
+Việc: Tự đo trước chiều cao, cân nặng và thị lực
+Việc: Chụp 4 ảnh 4x6 cm nền trắng, kiểu căn cước, không chỉnh sửa bằng phần mềm
+Việc: Mua bộ hồ sơ, tự viết tay bằng một loại mực, dán ảnh và nộp trực tiếp
+Việc: Mang căn cước công dân khi nộp, thêm 1 giấy chứng nhận ưu tiên nếu thuộc diện
+Việc: Đi khám sức khỏe sơ tuyển trước 31/3/2027
+Việc: Đăng ký ít nhất một kì thi lấy điểm xét tuyển (tốt nghiệp THPT hoặc đánh giá năng lực)
+Nguồn: Hướng dẫn 8550/HD-TSQS ngày 25/12/2026 của Ban Tuyển sinh quân sự Bộ Quốc phòng, đã đọc trọn 11 trang bản quét đăng trên Tuyển sinh 247 | https://thi.tuyensinh247.com/huong-dan-so-tuyen-vao-dao-tao-dai-hoc-cao-dang-trung-cap-quan-su-nam-2027-c24a91882.html | 26/12/2026
+Nguồn: Cổng Thông tin Chính phủ: thủ tục tuyển sinh đại học, cao đẳng quân sự hệ chính quy | https://xaydungchinhsach.chinhphu.vn/thu-tuc-tuyen-sinh-dao-tao-trinh-do-dai-hoc-cao-dang-quan-su-he-chinh-quy-119251103101109416.htm | 26/12/2026
+
+[PHẦN]
+Tiêu đề: Bốn điều dễ bị loại nhất
+1. **Chỉ một hồ sơ, một trường.** Thí sinh chỉ được nộp hồ sơ sơ tuyển và đăng ký nguyện vọng 1 (nguyện vọng cao nhất) vào **một** trường quân đội. Nộp từ 2 hồ sơ trở lên là bị loại.
+2. **Không sơ tuyển hai khối.** Đã sơ tuyển vào trường công an thì không được sơ tuyển vào trường quân đội.
+3. **Không hình xăm, chữ xăm** trên cơ thể.
+4. **Phải có điểm xét tuyển.** Đạt sơ tuyển rồi vẫn phải tự đăng ký và dự kì thi lấy điểm.
+
+[PHẦN]
+Tiêu đề: Nộp ở đâu, hồ sơ gồm gì
+- **Nơi nộp:** Ban Tuyển sinh quân sự cấp xã (xã, phường, đặc khu) nơi đăng ký thường trú. Quân nhân tại ngũ nộp ở đơn vị cấp trung đoàn.
+- **Hồ sơ:** bộ hồ sơ do Ban Tuyển sinh quân sự Bộ Quốc phòng phát hành, mua khi đăng ký. Phải tự viết bằng một loại mực (xanh hoặc đen) và nộp trực tiếp.
+- **Ảnh:** 4 ảnh 4x6 cm, chụp trong 6 tháng gần nhất. Hai ảnh dán phiếu 1A và 1B, một ảnh dán phiếu sức khỏe, một ảnh dán bản xác minh lý lịch.
+- **Mang theo:** căn cước công dân. **Không cần** bản sao học bạ THPT.
+- **Lệ phí:** 50.000 đồng một hồ sơ.
+
+[PHẦN]
+Tiêu đề: Tuổi, học lực và lý lịch
+- **Tuổi:** thanh niên ngoài Quân đội từ 17 đến 21 tuổi, tính theo năm 2027 và không tính tháng sinh, tức là sinh từ năm 2006 đến 2010. Quân nhân, người đã xuất ngũ và người hoàn thành nghĩa vụ công an từ 18 đến 23 tuổi.
+- **Học vấn:** đã tốt nghiệp THPT tính đến thời điểm xét tuyển.
+- **Lý lịch chính trị:** tự nguyện vào trường quân đội, chấp hành phân công, có đạo đức tốt, là đoàn viên hoặc đảng viên. Ban Tuyển sinh quân sự cấp xã xác minh, cấp tỉnh kết luận.
+- **Nữ:** chỉ tuyển vào các ngành được Bộ Quốc phòng giao chỉ tiêu.
+- **Tính điểm theo khu vực phía Nam** (từ Quảng Trị trở vào): thường trú liên tục đủ 3 năm tính đến tháng 9/2027, học lớp 12 và thi tốt nghiệp tại phía Nam.
+
+[PHẦN]
+Tiêu đề: Sức khỏe: chiều cao, cân nặng và mắt
+Phải đạt sức khỏe **loại 1 hoặc loại 2**, chỉ số BMI không quá 30. Mức tối thiểu năm 2027:
+
+| Nhóm | Nam | Nữ | Mắt |
+|---|---|---|---|
+| **Chỉ huy, chính trị, hậu cần** | 1,65 m · 50 kg | 1,54 m · 48 kg | **Không** tuyển người cận thị |
+| **Chuyên môn kĩ thuật và cao đẳng** | 1,63 m · 50 kg | 1,54 m · 48 kg | Cận không quá 3 đi-ốp, hoặc cận 3 đến 6 đi-ốp đã phẫu thuật ổn định |
+| Thường trú từ 3 năm ở khu vực 1, hải đảo; người dân tộc thiểu số | 1,60 m · 48 kg | 1,52 m · 46 kg | Theo nhóm trường |
+| 16 dân tộc rất ít người | 1,58 m · 46 kg | 1,52 m · 44 kg | Theo nhóm trường |
+
+Người cận thuộc diện được tuyển phải có thị lực sau chỉnh kính hoặc sau phẫu thuật đạt 10/10, tổng hai mắt từ 19/10.
+
+- **Nhóm chỉ huy, chính trị, hậu cần:** các học viện Hậu cần, Hải quân, Biên phòng, Phòng không - Không quân (ngành Chỉ huy tham mưu); các trường sĩ quan Lục quân 1, Lục quân 2, Chính trị, Pháo binh, Công binh, Tăng thiết giáp, Thông tin, Đặc công, Phòng hóa, Không quân (chuyên ngành Thiết bị bay không người lái).
+- **Nhóm chuyên môn kĩ thuật:** các học viện Kỹ thuật quân sự, Quân y, Khoa học quân sự, và hệ cao đẳng quân sự.
+- **Phi công quân sự:** do Quân chủng Phòng không - Không quân khám tuyển riêng.
+
+[KÌ THI]
+Mã: qda
+Kí hiệu: Q
+Tên: Đánh giá năng lực Bộ Quốc phòng (QDA)
+Tóm tắt: Kì thi riêng của khối trường quân đội, làm trên máy tính. Phải qua sơ tuyển trước. Lịch 2027 chưa có, dưới đây là khung của năm 2026 để tham khảo.
+Mốc: chưa có | Mở đăng ký QDA 2027 (năm 2026: 11/5 đến 20/5) | chưa công bố
+Mốc: chưa có | Ngày thi QDA 2027 (năm 2026: 19/6 đến 21/6, sau kì thi tốt nghiệp) | chưa công bố
+Việc: Hoàn thành sơ tuyển quân sự trước 31/3/2027
+Việc: Chọn mã bài thi theo tổ hợp của trường muốn vào (QĐ01 là Vật lí và Hóa học ở phần 3)
+Việc: Làm thử đề tham khảo 2026 trên máy tính để quen giao diện và nhịp thời gian
+Việc: Từ tháng 4/2027, xem thông báo lịch thi mỗi tuần
+Môn: toan-12 | Phần 1, 50 câu trong 80 phút. Web có trọn Toán 12 và phần cầu nối lớp 10, 11.
+Môn: vat-li-12 | Phần 3 của mã QĐ01, 25 câu. Web có trọn Vật lí 12, đề còn hỏi cả cơ học, dao động, sóng, điện của lớp 10 và 11.
+Thiếu: Hóa học | Phần 3 của mã QĐ01, 25 câu
+Thiếu: Ngữ văn | Phần 2, 50 câu trong 55 phút
+Nguồn: Báo Công Luận, có ảnh bảng cấu trúc bài thi của Bộ Quốc phòng (04/02/2026) | https://congluan.vn/bo-quoc-phong-cong-bo-cau-truc-bai-thi-danh-gia-nang-luc-qda-post332028.html | 26/12/2026
+Nguồn: Trường Sĩ quan Công binh: đề tham khảo 2026, mã QĐ01 và nơi thi thử trực tuyến | https://www.tsqcb.edu.vn/tin-tuc/ban-tuyen-sinh-quan-su-bo-quoc-phong-cong-bo-de-thi-tham-khao-nam-2026-1118.html | 26/12/2026
+Nguồn: Tuyển sinh 247: lịch đăng ký, lịch thi và lệ phí năm 2026 | https://diemthi.tuyensinh247.com/cac-ky-thi/qda.html | 26/12/2026
+
+[PHẦN]
+Tiêu đề: Cấu trúc bài thi mã QĐ01, theo đề năm 2026
+Bài thi **150 câu, 195 phút, 150 điểm**, làm trên máy tính và biết điểm ngay khi nộp bài.
+
+| Phần | Nội dung | Số câu | Thời gian | Điểm |
+|---|---|---|---|---|
+| 1 | Toán học và xử lí số liệu | 50 (35 câu chọn đáp án, 15 câu điền đáp án) | 80 phút | 50 |
+| 2 | Văn học - Ngôn ngữ | 50 (25 câu đơn, 5 chùm 5 câu) | 55 phút | 50 |
+| 3 | Khoa học: Vật lí và Hóa học | 25 + 25 | 60 phút | 50 |
+
+Phần 3 còn các lựa chọn khác: Hóa - Sinh, Lí - Sinh, Sử - Địa, hoặc 50 câu Tiếng Anh. Tin học không nằm trong bài thi này.
+
+[PHẦN]
+Tiêu đề: Năm 2026 đã diễn ra thế nào
+- **Đăng ký:** trực tuyến từ 11/5 đến 20/5/2026, lệ phí 140.000 đồng.
+- **Ngày thi:** 19/6 đến 21/6/2026, chỉ một đợt trong năm.
+- **Nơi thi:** Học viện Kỹ thuật quân sự (Hà Nội), Trường Sĩ quan Thông tin (Khánh Hòa), Trường Sĩ quan Lục quân 2 (Đồng Nai).
+
+Đây là số liệu năm 2026. Khi có thông báo 2027 thì phải đối chiếu lại.
+
+[KÌ THI]
+Mã: v-act
+Kí hiệu: V
+Tên: Đánh giá năng lực ĐHQG-HCM (V-ACT) 2027
+Tóm tắt: Hai đợt thi trên giấy, dùng xét tuyển vào ĐHQG-HCM, nhiều trường phía Nam và cả khối trường quân đội.
+Mốc: 22/01/2027 - 12/02/2027 | Đăng ký V-ACT đợt 1 | dự kiến
+Mốc: 28/03/2027 | Thi V-ACT đợt 1 | dự kiến
+Mốc: 10/04/2027 | Kết quả V-ACT đợt 1 | dự kiến
+Mốc: 12/04/2027 - 22/04/2027 | Đăng ký V-ACT đợt 2 | dự kiến
+Mốc: 23/05/2027 | Thi V-ACT đợt 2 | dự kiến
+Mốc: 05/06/2027 | Kết quả V-ACT đợt 2 | dự kiến
+Việc: Đăng ký đợt 1 sớm, vì hạn cuối 12/02/2027 rơi vào ngay sau Tết
+Việc: Làm một đề mẫu đủ 120 câu để biết phần nào yếu
+Việc: Quyết định có thi thêm đợt 2 sau khi biết điểm đợt 1
+Môn: toan-12 | Phần Toán học. Đề hỏi cả lớp 10 và 11.
+Môn: vat-li-12 | Một phần của Tư duy khoa học.
+Thiếu: Ngữ văn | Phần Tiếng Việt
+Thiếu: Tiếng Anh | Phần Tiếng Anh
+Nguồn: Thông tấn xã Việt Nam (27/11/2026) | https://chinhsachcuocsong.vnanet.vn/dai-hoc-quoc-gia-thanh-pho-ho-chi-minh-giu-on-dinh-cau-truc-de-thi-danh-gia-nang-luc-nam-2027/102913.html | 26/12/2026
+Nguồn: Sinh viên Việt Nam, báo Tiền Phong (28/11/2026) | https://svvn.tienphong.vn/ky-thi-danh-gia-nang-luc-dhqg-tp-hcm-nam-2027-co-gi-moi-post1898171.tpo | 26/12/2026
+
+[PHẦN]
+Tiêu đề: Cấu trúc bài thi
+Bài thi trắc nghiệm trên giấy, **120 câu**, gồm ba mảng: **Sử dụng ngôn ngữ** (Tiếng Việt và Tiếng Anh), **Toán học**, và **Tư duy khoa học** (logic, phân tích số liệu, suy luận khoa học). ĐHQG-HCM cho biết giữ ổn định cấu trúc như các năm trước, khi đó bài làm trong 150 phút với thang 1.200 điểm.
+
+Địa điểm dự kiến ở 15 tỉnh, thành từ Huế vào Cà Mau, cụm thi cụ thể công bố sau.
+
+[KÌ THI]
+Mã: tot-nghiep
+Kí hiệu: 12
+Tên: Thi tốt nghiệp THPT 2027
+Tóm tắt: Kì thi bắt buộc với học sinh lớp 12, điểm dùng xét tốt nghiệp và xét tuyển đại học.
+Mốc: chưa có | Đăng ký dự thi tốt nghiệp THPT 2027 | chưa công bố
+Mốc: 11/06/2027 - 12/06/2027 | Thi tốt nghiệp THPT | dự kiến
+Việc: Chọn 2 môn tự chọn khớp với tổ hợp xét tuyển của trường muốn vào
+Việc: Hỏi trường THPT lịch thu hồ sơ và kiểm tra thông tin cá nhân
+Việc: Học hết lộ trình các môn thi trên web, đánh dấu từng bài
+Việc: Từ tháng 5, làm đề đủ thời gian như thi thật
+Môn: toan-12 | Môn bắt buộc, 90 phút, 22 câu.
+Môn: vat-li-12 | Môn tự chọn, 50 phút, 28 câu.
+Môn: tin-hoc-12 | Môn tự chọn, 50 phút.
+Thiếu: Ngữ văn | Môn bắt buộc, thi tự luận
+Nguồn: Cổng thông tin tỉnh Hà Tĩnh đăng khung kế hoạch năm học của Bộ GD&ĐT (07/8/2026) | https://hatinh.gov.vn/vi/bai-viet/bo-gddt-ban-hanh-khung-ke-hoach-thoi-gian-nam-hoc-ap-dung-tu-nam-2026-2027 | 26/12/2026
+Nguồn: Báo Tiền Phong (08/8/2026) | https://tienphong.vn/bo-gddt-cong-bo-thoi-gian-du-kien-thi-tot-nghiep-thpt-nam-2027-post1866130.tpo | 26/12/2026
+
+[PHẦN]
+Tiêu đề: Thi những môn nào
+Mỗi thí sinh thi **4 môn**: hai môn bắt buộc là **Toán** và **Ngữ văn**, cùng **hai môn tự chọn** trong các môn đã học ở lớp 12. Đây là cách thi áp dụng từ năm 2025.
+
+Bộ GD&ĐT ghi kì thi **dự kiến** vào ngày 11 và 12/6 hằng năm. Lịch từng buổi và thời gian đăng ký năm 2027 chờ hướng dẫn riêng.
