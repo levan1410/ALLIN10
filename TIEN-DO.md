@@ -1,0 +1,25 @@
+# Tiến độ ALLIN10
+
+Nhánh làm việc `codex-nang-cap`. Mốc ban đầu `4409c30` trên main, 26/12/2026. Đã đọc trọn mục tiêu ở gốc (trùng tệp đính kèm), README, hướng dẫn, toàn bộ mẫu, mã máy, giao diện, hai trang HTML và bộ soát. Đã fetch và merge main trước A1, cùng phiên bản.
+
+## Mốc đối chiếu trước khi sửa
+
+`node cong-cu/kiem-tra.js` đạt, không lỗi. Vật lí có 10 đề, 280 câu. Toán có 1 đề, 20 câu và 2 bài nền, 20 câu luyện. Bốn môn khác chưa có đề. Đã duyệt bằng Chrome 159 qua HTTP cục bộ ở 390 × 844 và 1440 × 960, 249 bài của 7 lộ trình (45 Vật lí, 34 Toán, 2 Toán nền, 35 Tin, 34 Hóa, 33 Văn, 66 V-ACT), các trang đề và 4 kì thi, 4 mẫu trang nạp. Bản gốc có hai chỗ tràn trên điện thoại (mẹo Vật lí rộng 412 px, V-ACT bài 8 rộng 657 px), lỗi tải phông khi mất mạng và lỗi console 404 do dò file chưa xuất bản. Không có hình hỏng.
+
+| Mã | Tính năng cần giữ | Đối chiếu cuối |
+|---|---|---|
+| C1 | Trang chủ, đổi môn, tiến độ, tiếp tục bài đang học, lộ trình và từng chặng, địa chỉ cũ | Chờ |
+| C2 | Mục lục, bài trước và sau, đánh dấu và bỏ dấu, ví dụ mở lời giải, công thức, hình, mã và bảng | Chờ |
+| C3 | Toán nền, đi tới từng mục, mở từng bước, bàn phím kí hiệu, hai gợi ý, chấm, sửa sai và làm lại | Chờ |
+| C4 | Che công thức bằng nút hoặc H, lật từng ô, che lại, cẩm nang và bảng so sánh | Chờ |
+| C5 | Tự tìm đề, chuyển đề, bản đồ câu, luyện tức thì, chọn bằng phím, gạch và bỏ gạch, Đúng/Sai, đáp số và tự luận | Chờ |
+| C6 | Thi thử, đặt lại giờ, nộp, kết quả từng phần, điểm cao, làm lại, in đề | Chờ |
+| C7 | Sổ sai, lọc, mở lại, xóa, luyện lại ngay hoặc chấm cuối, tùy chọn gỡ và ôn tiếp | Chờ |
+| C8 | Lịch thi, đếm ngược, chi tiết, nguồn, liên kết môn, danh sách việc và dấu tích | Chờ |
+| C9 | Sáng/tối, giữ tiến độ cũ, sao lưu, gộp, thay hẳn, từ chối file hỏng | Chờ |
+| C10 | Nạp nội dung, mẫu, dán/đọc file, chỉ lỗi, xem trước, ẩn đáp án, tải xuống, thêm môn, đường dẫn GitHub | Chờ |
+
+## Cách đọc nhật ký
+
+Mỗi dòng “đạt bộ cũ” ghi nhận đã chạy lại `node cong-cu/kiem-tra.js`, `python cong-cu/kiem-thu/chay.py` (Chrome thật ở cả hai cỡ, múi giờ Việt Nam, mọi bài đang đăng, mọi đề, lịch, mẫu, kiểm tra console, hình, chiều rộng, thao tác cũ và toàn bộ ca đã thêm). Từ phần B chạy thêm bộ soát bản soạn và mã tính độc lập. Dữ liệu thử nằm trong hồ sơ trình duyệt tạm, không dùng dữ liệu cá nhân.
+
