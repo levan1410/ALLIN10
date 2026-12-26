@@ -1814,9 +1814,11 @@ mark[data-ghi] { background:var(--amber-soft); color:var(--ink); font-weight:700
   .ban-hoc .cong-cu-hoc .btn { padding:10px 5px; }
   .phien-hoc { display:grid; grid-template-columns:1fr 1fr; align-items:center; padding:14px; }
   .phien-hoc .tuan { grid-column:1/-1; margin-top:10px; }
-  .phien-hoc .btn { width:100%; }
+  .phien-hoc .btn { width:100%; justify-content:center; }
   .vong { width:125px; margin:0 auto; padding:6px; }
   .vong strong { font-size:28px; }
   .viec-rieng { padding:16px; }
   .loc-viec { justify-content:space-between; gap:4px; }
+  /* Chữ dưới 16px thì iPhone tự phóng to trang khi chạm vào ô nhập. */
+  .viec-rieng input[name],.truong :is(input,select,textarea) { font-size:16px; }
 }
