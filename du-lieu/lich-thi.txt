@@ -57,17 +57,17 @@ Tiêu đề: Tuổi, học lực và lý lịch
 Tiêu đề: Sức khỏe: chiều cao, cân nặng và mắt
 Phải đạt sức khỏe **loại 1 hoặc loại 2**, chỉ số BMI không quá 30. Mức tối thiểu năm 2027:
 
-| Nhóm | Nam | Nữ | Mắt |
-|---|---|---|---|
-| **Chỉ huy, chính trị, hậu cần** | 1,65 m<br>50 kg | 1,54 m<br>48 kg | **Không** tuyển người cận thị |
-| **Chuyên môn kĩ thuật và cao đẳng** | 1,63 m<br>50 kg | 1,54 m<br>48 kg | Cận không quá 3 đi-ốp, hoặc cận 3 đến 6 đi-ốp đã phẫu thuật ổn định |
-| Thường trú từ 3 năm ở khu vực 1, hải đảo; người dân tộc thiểu số | 1,60 m<br>48 kg | 1,52 m<br>46 kg | Theo nhóm trường |
-| 16 dân tộc rất ít người | 1,58 m<br>46 kg | 1,52 m<br>44 kg | Theo nhóm trường |
+| Nhóm | Nam | Nữ |
+|---|---|---|
+| **Chỉ huy, chính trị, hậu cần** | 1,65 m<br>50 kg | 1,54 m<br>48 kg |
+| **Chuyên môn kĩ thuật và cao đẳng** | 1,63 m<br>50 kg | 1,54 m<br>48 kg |
+| Thường trú từ 3 năm ở khu vực 1, hải đảo; người dân tộc thiểu số | 1,60 m<br>48 kg | 1,52 m<br>46 kg |
+| 16 dân tộc rất ít người | 1,58 m<br>46 kg | 1,52 m<br>44 kg |
 
 Người cận thuộc diện được tuyển phải có thị lực sau chỉnh kính hoặc sau phẫu thuật đạt 10/10, tổng hai mắt từ 19/10.
 
-- **Nhóm chỉ huy, chính trị, hậu cần:** các học viện Hậu cần, Hải quân, Biên phòng, Phòng không - Không quân (ngành Chỉ huy tham mưu); các trường sĩ quan Lục quân 1, Lục quân 2, Chính trị, Pháo binh, Công binh, Tăng thiết giáp, Thông tin, Đặc công, Phòng hóa, Không quân (chuyên ngành Thiết bị bay không người lái).
-- **Nhóm chuyên môn kĩ thuật:** các học viện Kỹ thuật quân sự, Quân y, Khoa học quân sự, và hệ cao đẳng quân sự.
+- **Mắt, nhóm chỉ huy, chính trị, hậu cần:** **không tuyển người cận thị**. Nhóm này gồm các học viện Hậu cần, Hải quân, Biên phòng, Phòng không - Không quân (ngành Chỉ huy tham mưu); các trường sĩ quan Lục quân 1, Lục quân 2, Chính trị, Pháo binh, Công binh, Tăng thiết giáp, Thông tin, Đặc công, Phòng hóa, Không quân (chuyên ngành Thiết bị bay không người lái).
+- **Mắt, nhóm chuyên môn kĩ thuật:** cận không quá 3 đi-ốp, hoặc cận 3 đến 6 đi-ốp đã phẫu thuật ổn định. Nhóm này gồm các học viện Kỹ thuật quân sự, Quân y, Khoa học quân sự, và hệ cao đẳng quân sự.
 - **Phi công quân sự:** do Quân chủng Phòng không - Không quân khám tuyển riêng.
 
 [KÌ THI]
