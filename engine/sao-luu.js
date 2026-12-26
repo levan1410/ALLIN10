@@ -148,6 +148,8 @@
   }
   const boa = {
     'ontap.video': locVideo,
+    'ontap.lop': x => tenHopLe(x.ten) && https(x.url) && so(x.thuTu) !== null
+      ? { ten:x.ten, url:x.url, thuTu:x.thuTu } : null,
     'ontap.ngay-hoc': x => ({ hoc: true }),
     'ontap.dong-ho': x => so(x.con) !== null && x.con >= 0 && x.con <= 1500000 && so(x.den) !== null
       ? { nghi: !!x.nghi, den: x.den, con: x.con } : null,
@@ -182,6 +184,13 @@
       localStorage.setItem(k, JSON.stringify(ds));
       return true;
     } catch { return false; }
+  }
+  function sapXep(k, ids) {
+    const ds = docBang(k);
+    if (ids.length !== Object.keys(ds).length || !ids.every(id => Object.hasOwn(ds,id))) return false;
+    ids.forEach((id,i) => { ds[id].thuTu = i; ds[id].luc = Date.now(); });
+    try { localStorage.setItem(k,JSON.stringify(loc(k,ds))); return true; }
+    catch { return false; }
   }
   function boSung(nguon) {
     return Object.fromEntries(Object.keys(boa).filter(k => nguon(k) != null).map(k => [k, loc(k, nguon(k))]));
@@ -246,5 +255,5 @@
     try { moi.forEach((v, k) => dat(k, v)); } catch (e) { cu.forEach(([k]) => kho.removeItem(k)); cu.forEach(([k, v]) => dat(k, v)); throw e; }
   }
 
-  return { MON, LICH, NEN, CHE, docBang, ghiBang, https, video, chuanMon, gopMon, goi, dem, trong, doc, nap };
+  return { MON, LICH, NEN, CHE, docBang, ghiBang, sapXep, https, video, chuanMon, gopMon, goi, dem, trong, doc, nap };
 });

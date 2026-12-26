@@ -149,6 +149,7 @@
       '<div class="hang"><button class="btn btn-primary">Lưu video</button><button type="button" class="btn" data-huy>Hủy</button><span role="alert"></span></div></form>' +
       '<div class="ds-video"></div>';
     vung.prepend(o);
+    LopHoc.gan(o.querySelector('.thanh-bai'));
     const f = o.querySelector('form'), bao = f.querySelector('[role=alert]'), ds = o.querySelector('.ds-video');
     function ve(moId) {
       ds.innerHTML = Object.entries(S.docBang(K)).filter(([,v]) => v.bai === bai).map(([id,v]) =>

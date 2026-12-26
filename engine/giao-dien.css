@@ -1669,3 +1669,8 @@ body a.viec:hover { border-color:var(--terracotta); background:var(--card-hover)
 .doan form { align-items:end; }
 .doan form .truong:first-child,.doan [data-khoang] .truong { flex:0 1 125px; }
 .dong-ghi span { overflow-wrap:anywhere; flex:1; }
+.lop-ds { margin-top:16px; list-style:none; display:grid; gap:12px; overflow-wrap:anywhere; }
+.lop-ds .hang, .trang-hoc form > p + .hang { margin-top:12px; }
+.lop-nhanh { max-width:100%; }
+.lop-nhanh select { background:var(--card); color:var(--ink); font:inherit; font-size:14px; padding:6px; border:1px solid var(--line-strong); border-radius:8px; max-width:min(100%,240px); }
+.btn:disabled { cursor:default; opacity:.65; }

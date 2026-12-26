@@ -57,3 +57,7 @@ Chọn một môn ưu tiên và thời lượng, lịch nghỉ, mốc thi có ng
 ### A2.3 · Học theo đoạn và ghi chú theo phút
 
 Dùng mốc phút:giây cho hai loại video, tua và đổi tốc độ trực tiếp trên YouTube. Drive có ghi chú và mốc để tự kéo. `test_07_doan` kiểm đầu/cuối, 3 tốc độ, ghi chú dạng chữ và JSON. Thử thêm video YouTube Developers thật trên Chrome, tua 42 giây chạy tới 45,58 ở 1,5×, đoạn 12–19 giây dừng ở 19,004 giây. Đạt bộ cũ và ca mới ở 390/1440 px (39,2 giây cho Chrome). Không còn vướng ở ô này.
+
+### A2.4 · Lớp học online
+
+Mọi trang lớp học đều mở riêng với `noopener,noreferrer`, không nhúng hay nhận mật khẩu. `test_08_lop` xác nhận thêm, đổi thứ tự, sửa, tải lại, xóa, khôi phục `ontap.lop` và mở cửa sổ thật bằng link thử, không có `opener`. Trình duyệt quyết định vị trí cuối cùng của cửa sổ. Đạt bộ cũ và ca mới ở 390/1440 px (37,8 giây cho Chrome). Không còn vướng ở ô này.
