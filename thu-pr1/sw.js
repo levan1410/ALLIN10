@@ -33,3 +33,4 @@ self.addEventListener('fetch', e => {
     return res;
   })());
 });
+// bản thử số 2
