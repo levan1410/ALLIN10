@@ -13,3 +13,5 @@ Kho GitHub: levan1410/ALLIN10
 # Thêm môn mới thì thêm một dòng. Thứ tự ở đây là thứ tự trên trang chủ.
 Các môn:
 vat-li-12
+toan-12
+tin-hoc-12

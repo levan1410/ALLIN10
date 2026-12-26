@@ -13,7 +13,7 @@
   // Trả về chữ trong file, null nếu không có file. Lỗi mạng thì ném lỗi.
   async function layChu(url) {
     const r = await fetch(url, { cache: 'no-cache' });
-    if (r.status === 404 || r.status === 403) return null;
+    if (r.status >= 400 && r.status < 500) return null;
     if (!r.ok) throw new Error('Máy chủ trả lỗi ' + r.status + ' khi tải ' + url);
     const chu = D.giaiMa(await r.arrayBuffer());
     return /^\s*<(!doctype|html)/i.test(chu) ? null : chu;
@@ -40,16 +40,20 @@
     const ds = new Map();
     for (let tu = 1; ; tu += NHOM) {
       const so = Array.from({ length: NHOM }, (_, k) => tu + k);
+      let hongMang = null;
       const kq = await Promise.all(so.map(async (n) => {
         try {
           const chu = await layChu(goc(ma) + 'de/' + tenDe(n));
           return chu === null ? null : { so: n, ...D.docDe(chu) };
         } catch (e) {
           if (e.sai === 'ma-hoa') return { so: n, de: null, loi: [{ chu: e.message }], canhBao: [] };
-          throw e;
+          hongMang = e;
+          return null;
         }
       }));
       const co = kq.filter(Boolean);
+      // Có nơi chặn hẳn file không tồn tại thay vì báo 404, nên chỉ coi là mất mạng khi chưa tải được đề nào
+      if (hongMang && !co.length && !ds.size) throw hongMang;
       co.forEach((x) => ds.set(x.so, x));
       if (co.length && khiCo) khiCo(ds);
       if (!co.length) break;
@@ -68,7 +72,7 @@
     } catch (e) { /* bỏ qua */ }
     let n = 0;
     for (let tu = 1; ; tu += NHOM) {
-      const kq = await Promise.all(Array.from({ length: NHOM }, (_, k) => fetch(goc(ma) + 'de/' + tenDe(tu + k), { method: 'HEAD', cache: 'no-cache' }).then((r) => r.ok && !/html/.test(r.headers.get('content-type') || ''))));
+      const kq = await Promise.all(Array.from({ length: NHOM }, (_, k) => fetch(goc(ma) + 'de/' + tenDe(tu + k), { method: 'HEAD', cache: 'no-cache' }).then((r) => r.ok && !/html/.test(r.headers.get('content-type') || ''), () => false)));
       const co = kq.filter(Boolean).length;
       if (!co) break;
       n += co;

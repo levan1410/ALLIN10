@@ -1,0 +1,11 @@
+Tên môn: Tin học 12
+Tên ngắn: Tin học 12
+Kí hiệu: T
+Dòng phụ: 24 câu nhiều lựa chọn · 4 câu Đúng/Sai · 50 phút
+Giới thiệu: Chưa có nội dung. Đề và cẩm nang sẽ hiện ở đây khi được nạp lên.
+Tên cẩm nang: Cẩm nang
+Đơn vị ra đề: Năm học 2026 – 2027
+Tên đề: Đề ôn tập Tin học 12
+Thời gian: 50
+Lưu ý đề: Đề luyện tập, không phải đề thi chính thức.
+Dòng cuối đề: HẾT
