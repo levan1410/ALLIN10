@@ -1,148 +1,866 @@
-[CẢNH BÁO]
-Nhãn: 20/80
-Tiêu đề: Cảnh báo chiến lược Pareto 20/80 — Bám sát Ma trận Cuối Kì I Vật Lí 12
-Phạm vi kiểm tra Cuối Kì I **CHỈ gói gọn trong Chương I (Vật lí nhiệt) và Chương II (Khí lí tưởng)**. **TUYỆT ĐỐI KHÔNG ôn Chương III (Từ trường, lực Lorentz, cảm ứng điện từ, máy biến thế)** trước giờ thi. Làm chủ 10 tuyệt chiêu giải nhanh bên dưới giúp bạn cân sạch mọi bài đánh đố 9,5–10,0 điểm!
+# GIÁO TRÌNH VẬT LÍ 12 CẢ NĂM. Mỗi [CHƯƠNG] là một chặng, mỗi [BÀI HỌC] là một bài trong lộ trình.
 
 [MỞ ĐẦU]
-Nhãn: Cẩm nang cốt lõi 20/80 · Vật Lí 12 Cuối Kì I
-Tiêu đề: Làm chủ //Bản chất Nhiệt – Khí// & //10 Tuyệt chiêu giải nhanh// để khóa sổ 10,0 điểm.
-Không học vẹt công thức rời rạc: chỉ cần nắm chắc 3 trụ cột cốt lõi (Cân bằng nhiệt & Chuyển thể, Phương trình Clapeyron & Đồ thị đẳng quá trình, Hệ đơn vị chuẩn SI) kết hợp 10 mẹo giải tắt là bạn vượt trội hoàn toàn về tốc độ và độ chính xác.
+Nhãn: Giáo trình tự học Vật lí 12 cả năm · GDPT 2018
+Tiêu đề: Chinh phục //điểm 10//, từ gốc bản chất tới vận dụng.
+Đây là giáo trình tự học trọn bộ toàn năm học lớp 12 môn Vật lí theo Chương trình Giáo dục Phổ thông 2018 (Thông tư 32/2018/TT-BGDĐT), được biên soạn theo cấu trúc **học từ gốc bản chất đến vận dụng đỉnh cao** thay vì tóm lược sơ sài để ôn thi. Nội dung tích hợp đầy đủ, liền mạch và đối chiếu rõ những khác biệt về thí nghiệm, kí hiệu cũng như cách tiếp cận giữa cả ba bộ sách giáo khoa hiện hành gồm Kết nối tri thức với cuộc sống (KNTT), Chân trời sáng tạo (CTST) và Cánh Diều (CD), đồng thời bổ sung trọn vẹn ba Chuyên đề học tập Vật lí 12.
 
 [MA TRẬN]
-Tiêu đề: Ma trận chuẩn 45 phút (10,0đ)
-- Phần I (18 câu 4 lựa chọn) | 4,50đ (45%)
-- Phần II (4 câu Đúng/Sai) | 4,00đ (40%)
-- Phần III (6 câu Trả lời ngắn) | 1,50đ (15%)
-- Phạm vi: Chương I & II | 50% / 50%
+Tiêu đề: Đề thi 50 phút (10 điểm)
+- Phần I · 18 câu nhiều lựa chọn | 4,5đ
+- Phần II · 4 câu Đúng/Sai | 4,0đ
+- Phần III · 6 câu trả lời ngắn | 1,5đ
+- Tổng: 28 câu, 40 lệnh hỏi | 10,0đ
 
-[THẺ]
-Nhãn: CHƯƠNG I · VẬT LÍ NHIỆT (50%)
-Tiêu đề: Nội năng, Nhiệt độ & Chuyển thể
-- **Mô hình động học:** Rắn (dao động quanh VTCB cố định, lực hút lớn); Lỏng (dao động quanh VTCB không cố định); Khí (hỗn loạn, lực tương tác rất nhỏ, không có hình dạng/thể tích riêng).
-- **Nội năng & Nguyên lí I:** `ΔU = A + Q`. Quy ước vàng: **Nhận > 0, Truyền/Sinh < 0**. Khí lí tưởng chỉ có động năng phân tử (`U` chỉ phụ thuộc `T`).
-- **Thang nhiệt độ:** `T(K) = t(°C) + 273`; `t(°F) = 1,8·t(°C) + 32`. Lưu ý: **Độ chênh lệch `ΔT(K) = Δt(°C)`** (không cộng 273!).
-- **3 Công thức nhiệt lượng:** Tăng/giảm nhiệt `Q = m·c·ΔT`; Nóng chảy/Đông đặc `Q = λ·m`; Hóa hơi/Ngưng tụ `Q = L·m`. Khi chuyển thể ở áp suất không đổi, **nhiệt độ không đổi** nhưng nội năng vẫn thay đổi.
+[CHƯƠNG]
+Nhãn: MỞ ĐẦU
+Tiêu đề: Bản đồ chiến lược mục tiêu 10 điểm và nền tảng thực nghiệm bắt buộc
 
-[THẺ]
-Nhãn: CHƯƠNG II · KHÍ LÍ TƯỞNG (50%)
-Tiêu đề: Đẳng quá trình & Thuyết Động học
-- **3 Đẳng quá trình:** Đẳng nhiệt (Boyle): `p₁V₁ = p₂V₂`; Đẳng áp (Charles): `V₁/T₁ = V₂/T₂`; Đẳng tích: `p₁/T₁ = p₂/T₂`.
-- **Phương trình Clapeyron:** `pV = nRT = (m/M)RT`. Suy ra khối lượng riêng: `ρ = pM/(RT)` ⇒ `ρ/ρ₀ = (p/p₀)·(T₀/T)`.
-- **Áp suất & Động năng vi mô:** `p = \frac{1}{3}μm\overline{v²} = \frac{2}{3}μE_{đ} = μkT`. Động năng tịnh tiến trung bình: `E_{đ} = \frac{3}{2}kT` (chỉ phụ thuộc `T`!).
-- **Công của khí:** Quá trình đẳng áp `A' = p·ΔV` (dãn nở thì khí sinh công `A < 0`; nén thì khí nhận công `A > 0`). Đẳng tích luôn có `A = 0`.
 
-[THẺ]
-Nhãn: HỆ ĐƠN VỊ CỨU MẠNG & HẰNG SỐ
-Tiêu đề: Bộ Đổi Đơn Vị Chuẩn SI 100%
-- **Hằng số khí R:** Dùng `R = 8,31 J/(mol·K)` khi `p(Pa), V(m³)`; Dùng `R = 0,082 (atm·lít)/(mol·K)` khi `p(atm), V(lít)`.
-- **Hằng số Boltzmann & eV:** `k = 1,38×10^{-23} J/K`; `N_{A} = 6,02×10^{23} mol^{-1}`; `1 eV = 1,6×10^{-19} J`.
-- **Áp suất:** `1 atm = 1,013×10^{5} Pa ≈ 760 mmHg`; `1 bar = 10^{5} Pa`; `1 kPa = 10^{3} Pa`.
-- **Thể tích & Khối lượng riêng:** `1 lít = 1 dm³ = 10^{-3} m³`; `1 cm³ = 10^{-6} m³`; `1 kg/m³ = 1 g/lít`. Với nước: `1 lít ↔ 1 kg`.
+[BÀI HỌC]
+Nhãn: CÁCH DÙNG
+Tiêu đề: Giáo trình này có gì, đối chiếu ba bộ sách
+Để đạt được mốc **10 điểm tuyệt đối**, lối học thuộc công thức rời rạc và luyện mẹo giải nhanh của giai đoạn trước không còn đủ sức cạnh tranh.
 
-[DANH SÁCH MẸO]
-Nhãn: Vũ khí bí mật 9,5 – 10,0 điểm
-Tiêu đề: 10 Tuyệt Chiêu Giải Nhanh Vượt Trội (Cân Mọi Đề Đánh Đố)
+Thống kê chính thức của Bộ Giáo dục và Đào tạo từ hai kỳ thi tốt nghiệp THPT đầu tiên theo chương trình mới cho thấy bước ngoặt phân hóa rất rõ rệt: năm 2025, môn Vật lí có 347.599 thí sinh dự thi, điểm trung bình đạt 6,99 (trung vị 7,0) với 3.929 bài thi đạt điểm 10; sang năm 2026, trên tổng số 385.930 thí sinh dự thi, điểm trung bình giảm mạnh 1,43 điểm xuống còn 5,56 (39,369% bài thi dưới 5 điểm) và cả nước **chỉ còn 189 thí sinh đạt điểm 10** — giảm hơn 20 lần so với năm 2025.
 
-[MẸO]
-Tiêu đề: Rót nước qua lại 2 nhiệt lượng kế (1 dòng)
-Công thức: m_{A}·(t_{A} − t_{A,sau}) = m_{B}·(t_{1} − t_{B})
-Nội dung: **Bản chất:** Sau khi rót qua rồi rót lại về đúng thể tích ban đầu, tổng nhiệt lượng A mất đúng bằng tổng nhiệt lượng B nhận! Không cần đặt ẩn Δm nước rót. //VD:// 1·(60 − 56,8) = 0,4·(t₁ − 20) ⇒ t₁ = 28°C trong 3 giây!
+Nhận định từ đội ngũ giáo viên chuyên môn sau đề thi năm 2026 chỉ ra rằng đề thi không đánh đố bằng kỹ thuật giải toán cồng kềnh, mà phân loại sắc bén thông qua bản chất hiện tượng vật lí, tư duy thiết kế và đánh giá sai số thí nghiệm, khả năng xử lí ngữ cảnh thực tế dạng bài toán chùm, và kỉ luật tính toán – đổi đơn vị – làm tròn số ở Phần II và Phần III.
 
-[MẸO]
-Tiêu đề: Pha trộn nước nóng–lạnh (Đường chéo 3 giây)
-Công thức: \frac{m_{nóng}}{m_{lạnh}} = \frac{t_{cb} − t_{lạnh}}{t_{nóng} − t_{cb}}
-Nội dung: **Mẹo:** Chia tỉ lệ ngược khoảng cách nhiệt độ đến t_{cb}. //VD:// Pha 20°C và 100°C được 120g ở 50°C ⇒ m_{nóng}/m_{lạnh} = (50−20)/(100−50) = 3/5 ⇒ m_{nóng} = 120×3/8 = 45 g.
+Toàn bộ tài liệu được thiết kế theo trình tự sư phạm khép kín cho từng chủ đề: xây dựng nền tảng lí thuyết vi mô – vĩ mô, thiết lập công thức kèm giới hạn áp dụng, giải phẫu chi tiết các bài thực hành thí nghiệm của cả ba bộ sách, hướng dẫn giải từng bước các bài mẫu phân hóa 9–10 điểm (gồm cả những tình huống thực tế từ Đề thi chính thức tốt nghiệp THPT năm 2026) và vạch rõ từng bẫy tư duy chí mạng.
 
-[MẸO]
-Tiêu đề: Kiểm tra nước đá tan hết hay còn dư
-Công thức: So sánh Q_{tỏa max} = m_{n}c(t_{n} − 0) với Q_{tan hết} = m_{đá}λ
-Nội dung: **Quy tắc 2 bước:** Nếu Q_{tỏa max} < Q_{tan hết} ⇒ Đá **tan một phần**, nhiệt độ cuối = 0°C, đá tan m_{tan} = Q_{tỏa max}/λ. Nếu Q_{tỏa max} > Q_{tan hết} ⇒ Đá tan hết, viết cân bằng nhiệt tìm t_{cb} > 0°C.
+Phạm vi thi tốt nghiệp THPT tập trung chủ yếu vào 4 chủ đề cốt lõi lớp 12 (theo nhiều phân tích đề năm 2025–2026 là bao phủ gần như toàn bộ hoặc trọn vẹn chương trình lớp 12, có lồng ghép một số công cụ và kiến thức nền tảng lớp 10–11 như tính sai số, cơ học và mạch điện một chiều).
 
-[MẸO]
-Tiêu đề: Đọc đồ thị chuyển thể t − τ không cần P, m
-Công thức: \frac{c_{l}}{c_{r}} = \frac{Δt_{r} / Δτ_{r}}{Δt_{l} / Δτ_{l}}  và  λ = c_{r}·Δt_{r}·\frac{Δτ_{nc}}{Δτ_{r}}
-Nội dung: **Mẹo:** Công suất không đổi ⇒ **Độ dốc càng lớn thì nhiệt dung riêng c càng NHỎ**! Đoạn nằm ngang dài Δτ_{nc} cho trực tiếp nhiệt nóng chảy riêng λ.
+Riêng ba Chuyên đề học tập được trình bày thành một phần mở rộng riêng biệt để hỗ trợ tối đa cho điểm học bạ lớp 12, kỳ thi Đánh giá năng lực và nền tảng đại học.
 
-[MẸO]
-Tiêu đề: Đoạn thẳng (p, V) tìm T_{max} & T_{max}/T_{min}
-Công thức: Nếu p₁V₁ = p₂V₂ ⇒ \frac{T_{max}}{T_{min}} = \frac{(p₁ + p₂)(V₁ + V₂)}{4·p₁V₁}
-Nội dung: **Mẹo 5 giây:** Khi p₁V₁ = p₂V₂, T_{max} luôn nằm tại **TRUNG ĐIỂM**: V_{0} = (V₁+V₂)/2, p_{0} = (p₁+p₂)/2. Tổng quát p = aV + b ⇒ đỉnh parabol tại V_{0} = −b/(2a).
-
-[MẸO]
-Tiêu đề: Pit-tông ngăn 2 khí đẩy ra chính giữa
-Công thức: Cùng m, V₁' = V₂', p₁' = p₂' ⇒ T₁' = \frac{M₁}{M₂} · T₂'
-Nội dung: **Bản chất:** Từ pV = (m/M)RT, khi p, V, m như nhau thì T/M = const! //VD:// He (M=4) và H₂ (M=2, giữ 300 K) đẩy ra giữa ⇒ T_{He}' = (4/2)·300 = 600 K = 327°C trong 1 phép tính!
-
-[MẸO]
-Tiêu đề: Phòng hở thoát khí & Bóng thám không
-Công thức: Δm_{thoát} = m₁(1 − \frac{T₁}{T₂})  |  R₁ = R₂·∛(\frac{p₂T₁}{p₁T₂})
-Nội dung: **Mẹo:** Phòng hở có p, V không đổi nên m tỉ lệ nghịch với T(K). Bóng thám không hình cầu V ∝ R³ nên luôn nhớ lấy **căn bậc 3**!
-
-[MẸO]
-Tiêu đề: Bơm hút, Bơm nén n lần & Chiết bóng bay
-Công thức: Hút: p_{n} = (\frac{V₀}{V₀+V})^{n}p₀  |  Chiết: N = ⌊\frac{(p₁/p₂ − 1)V₁}{V_{b}}⌋
-Nội dung: **Cẩn thận:** Chiết khí sang bóng bay luôn **phải trừ lại phần khí còn trong bình** (khi áp suất bình giảm xuống bằng p_{bóng} thì ngừng cấp khí).
-
-[MẸO]
-Tiêu đề: Khinh khí cầu hở đáy & Lực mở nắp bình
-Công thức: m_{vỏ,max} = ρ₀T₀V(\frac{1}{T_{ng}} − \frac{1}{T_{tr}})  |  F_{min} = mg + (p₀ − p₂)S
-Nội dung: **Mẹo:** Khinh khí cầu bay lên khi F_{A} ≥ P_{vỏ} + P_{khí nóng}. Mở nắp bình khi làm lạnh: khí ngoài ép xuống mạnh hơn khí trong nên cộng thêm (p₀ − p₂)πR².
-
-[MẸO]
-Tiêu đề: Kẻ 1 đường thẳng đọc mọi đồ thị đẳng quá trình
-Công thức: (p,V): xa O ⇒ T lớn | (V,T): dốc ⇒ p nhỏ | (p,T): dốc ⇒ V nhỏ
-Nội dung: **Cách nhớ không bao giờ sai:** Muốn so sánh 2 đường, cứ kẻ 1 đường thẳng đứng (cố định trục hoành) cắt 2 đường rồi dùng `pV/T = const` suy ra ngay trong 2 giây!
-
-[DANH SÁCH BẪY]
-Nhãn: QUY TẮC LỖI SAI · NÉ MẤT ĐIỂM NGU
-Tiêu đề: Checklist 10 Bẫy Kinh Điển Hay Chết
-- **1. Quên đổi °C sang K:** Tăng từ 20°C lên 40°C KHÔNG phải nhiệt độ tăng gấp đôi! Phải tính 313/293 = 1,0683 (tăng 6,83%).
-- **2. Nhầm ΔT và T:** Độ chênh lệch 100°C − 0°C = 100 K (KHÔNG cộng thêm 273 thành 373 K).
-- **3. Nội năng vs Nhiệt lượng:** Vật lúc nào cũng có nội năng, nhưng //KHÔNG phải lúc nào cũng có nhiệt lượng// (nhiệt lượng chỉ tồn tại khi có truyền nhiệt).
-- **4. Chiều truyền nhiệt:** Nhiệt tự truyền từ vật có //nhiệt độ cao hơn// sang thấp hơn, KHÔNG phụ thuộc vật nào có nội năng lớn hơn hay nặng hơn.
-- **5. Đang chuyển thể thì ΔU vẫn đổi:** Nước đá đang tan có t = 0°C không đổi nhưng vẫn nhận nhiệt nên //nội năng TĂNG// (thế năng phân tử tăng).
-- **6. Bay hơi vs Sôi:** Bay hơi xảy ra ở //mọi nhiệt độ// và chỉ trên mặt thoáng; Sôi xảy ra ở nhiệt độ xác định, cả trong lòng và mặt thoáng.
-- **7. Lực ấn bơm xe đạp:** Phải dùng độ chênh lệch áp suất `Δp = p₂ − p₀` (vì khí quyển p₀ bên ngoài đã hỗ trợ đẩy sẵn!), KHÔNG lấy p₂·S.
-- **8. Nhầm R = 8,31 và R = 0,082:** Đề cho atm và lít thì dùng 0,082 (hoặc đổi hết sang Pa và m³ rồi dùng 8,31).
-- **9. Quên đơn vị g ↔ kg, phút ↔ giây:** Công suất W = J/s nên thời gian phút PHẢI nhân 60; khối lượng g PHẢI chia 1000.
-- **10. Đọc sót chữ "còn lại" hay "đã hóa hơi":** Đề hỏi khối lượng nước //còn lại trong ấm// thì nhớ lấy m₀ − m_{bay hơi}!
-
-[DANH SÁCH BẢNG]
-Nhãn: BỘ LỌC SO SÁNH 20/80
-Tiêu đề: So Sánh Nhanh Đồ Thị, Thể Chất & Công Thức
-Bấm chuyển đổi giữa 4 bảng đối chiếu cốt lõi hay xuất hiện nhất trong Phần I, II và III:
-
-[BẢNG]
-Tiêu đề: 3 Đẳng quá trình & Đồ thị
-| Quá trình | Định luật & Hệ thức | Đồ thị (p, V) | Đồ thị (V, T) | Đồ thị (p, T) |
+| Chủ đề / Chuyên đề | Phạm vi thi Tốt nghiệp THPT | Kết nối tri thức với cuộc sống (KNTT) | Chân trời sáng tạo (CTST) | Cánh Diều (CD) |
 |---|---|---|---|---|
-| **Đẳng nhiệt**<br>(T = const) | **Boyle**<br>`p₁V₁ = p₂V₂` | Đường **hypebol** (xa O ⇒ T lớn) | Thẳng vuông góc OT | Thẳng vuông góc OT |
-| **Đẳng áp**<br>(p = const) | **Charles**<br>`V₁/T₁ = V₂/T₂` | Thẳng vuông góc Op | Xiên **qua gốc O** (dốc ⇒ p nhỏ) | Thẳng vuông góc Op |
-| **Đẳng tích**<br>(V = const) | `p₁/T₁ = p₂/T₂` | Thẳng vuông góc OV | Thẳng vuông góc OV | Xiên **qua gốc O** (dốc ⇒ V nhỏ) |
+| **Chủ đề 1: Vật lí nhiệt** | Bắt buộc (trọng tâm cốt lõi) | Chương I (Bài 1 – Bài 7) | Chương 1 (Bài 1 – Bài 4) | Chủ đề 1 (Bài 1 – Bài 4) |
+| **Chủ đề 2: Khí lí tưởng** | Bắt buộc (trọng tâm cốt lõi) | Chương II (Bài 8 – Bài 13) | Chương 2 (Bài 5 – Bài 8) | Chủ đề 2 (Bài 1 – Bài 3) |
+| **Chủ đề 3: Từ trường** | Bắt buộc (trọng tâm cốt lõi) | Chương III (Bài 14 – Bài 20) | Chương 3 (Bài 9 – Bài 13) | Chủ đề 3 (Bài 1 – Bài 4) |
+| **Chủ đề 4: Vật lí hạt nhân** | Bắt buộc (trọng tâm cốt lõi) | Chương IV (Bài 21 – Bài 25) | Chương 4 (Bài 14 – Bài 18) | Chủ đề 4 (Bài 1 – Bài 3) |
+| **3 Chuyên đề học tập 12** | Tự chọn (Học bạ, ĐGNL, HSG) | CĐ1: Dòng điện xoay chiều; CĐ2: Chẩn đoán y học; CĐ3: Vật lí lượng tử | CĐ1: Dòng điện xoay chiều; CĐ2: Chẩn đoán y học; CĐ3: Vật lí lượng tử | CĐ1: Dòng điện xoay chiều; CĐ2: Chẩn đoán hình ảnh; CĐ3: Vật lí lượng tử |
 
-[BẢNG]
-Tiêu đề: Rắn / Lỏng / Khí
-| Thể | Khoảng cách & Lực tương tác | Chuyển động phân tử | Hình dạng & Thể tích |
+[BÀI HỌC]
+Nhãn: 0.1
+Tiêu đề: Cấu trúc đề thi 28 câu và bài học từ phổ điểm 2025, 2026
+Cấu trúc đề thi tốt nghiệp THPT môn Vật lí áp dụng từ năm 2025 và duy trì ổn định trong năm 2026 gồm 28 câu hỏi với tổng cộng 40 lệnh hỏi, làm bài trong 50 phút. Tỉ lệ câu hỏi theo cấp độ tư duy phân bổ khoảng 40% Biết, 30% Hiểu và 30% Vận dụng, nhằm đo lường đồng thời ba thành tố của năng lực vật lí: Nhận thức vật lí, Tìm hiểu thế giới tự nhiên dưới góc độ vật lí và Vận dụng kiến thức, kĩ năng đã học.
+
+Nắm rõ sự thay đổi khắc nghiệt của phổ điểm cùng quy luật tính điểm phi tuyến của bài thi là điều kiện tiên quyết trước khi bước vào từng chương kiến thức.
+
+| Môn Vật lí | Năm 2025 | Năm 2026 |
+|---|---|---|
+| Thí sinh dự thi | 347.599 | 385.930 |
+| Điểm trung bình | 6,99 | 5,56 |
+| Bài thi đạt điểm 10 | 3.929 | 189 |
+
+| Số ý đúng trong một câu Phần II | 1 ý | 2 ý | 3 ý | 4 ý |
+|---|---|---|---|---|
+| Điểm | 0,1 | 0,25 | 0,5 | 1,0 |
+
+Các con số trên làm lộ rõ hai quy luật cốt tử của kỳ thi hiện hành. Thứ nhất, **Phần II (4 câu Đúng/Sai, 16 ý, chiếm 4,0 điểm)** là khu vực quyết định lớn nhất giữa ngưỡng 8,5 và 10 điểm: mỗi câu có thang điểm lũy tiến cực gắt (đúng 1 ý được 0,1 điểm; 2 ý được 0,25 điểm; 3 ý được 0,5 điểm; chỉ khi đúng trọn cả 4 ý mới đạt 1,0 điểm).
+
+Điều đó có nghĩa là chỉ một sơ suất đọc hiểu bản chất thí nghiệm hoặc bỏ sót một từ khóa như "luôn", "tất cả", "không đổi" sẽ lấy đi ngay 0,50 điểm — gấp đôi trọng số của một câu trả lời ngắn ở Phần III (0,25 điểm/câu).
+
+Thứ hai, **Phần III (6 câu trả lời ngắn, chiếm 1,5 điểm)** thường tổ chức thành 3 chùm bài toán gắn với bối cảnh thực tế (mỗi chùm 2 câu liên hoàn), triệt tiêu hoàn toàn khả năng chọn đáp án may rủi. Chỉ cần làm tròn nhầm ở bước trung gian hoặc quên quy đổi đơn vị (mV, µT, kJ, kg), đáp số điền vào phiếu 4 kí tự sẽ mất trắng điểm.
+
+[BÀI HỌC]
+Nhãn: 0.2
+Tiêu đề: Bộ công cụ sai số và hệ số góc của đồ thị
+Trước khi đi vào 4 chương kiến thức lớp 12, người học mục tiêu 10 bắt buộc phải làm chủ **bộ công cụ thực nghiệm và xử lí sai số** (kiến thức nền lớp 10 được tích hợp xuyên suốt vào mọi bài thực hành lớp 12). Trong mọi phép đo trực tiếp lặp lại $n$ lần thu được các giá trị $A_1, A_2, \dots, A_n$, các đại lượng đặc trưng của phép đo được xác định chặt chẽ theo bảng chuẩn sau:
+
+| Đại lượng xử lí số liệu | Công thức chuẩn | Ý nghĩa vật lí và Quy tắc ghi kết quả |
+|---|---|---|
+| Giá trị trung bình | $\bar{A} = \frac{A_1 + A_2 + \dots + A_n}{n}$ | Giá trị ước lượng gần nhất với giá trị thực của đại lượng đo. |
+| Sai số tuyệt đối lần đo thứ $i$ | $\Delta A_i = |\bar{A} - A_i|$ | Độ lệch của từng lần đo so với giá trị trung bình. |
+| Sai số ngẫu nhiên trung bình | $\overline{\Delta A} = \frac{\Delta A_1 + \Delta A_2 + \dots + \Delta A_n}{n}$ | Phản ánh sai số do hạn chế giác quan, thao tác, biến động môi trường. |
+| Sai số tuyệt đối của phép đo | $\Delta A = \overline{\Delta A} + \Delta A_{\text{dc}}$ | Tổng sai số ngẫu nhiên và sai số dụng cụ ($\Delta A_{\text{dc}}$ thường lấy bằng 1 hoặc 1/2 độ chia nhỏ nhất). Lưu ý: ngay cả khi các lần đo cho cùng một giá trị ($\overline{\Delta A} = 0$), phép đo vẫn còn $\Delta A_{\text{dc}}$. |
+| Sai số tỉ đối (tương đối) | $\delta A = \frac{\Delta A}{\bar{A}} \cdot 100\%$ | Cho biết mức độ chính xác của phép đo ($\delta A$ càng nhỏ thì phép đo càng chính xác). |
+| Sai số phép đo gián tiếp dạng tổng/hiệu | Nếu $F = X \pm Y \implies \Delta F = \Delta X + \Delta Y$ | Sai số tuyệt đối của tổng hay hiệu bằng **tổng** các sai số tuyệt đối thành phần (luôn cộng, kể cả với phép trừ). |
+| Sai số phép đo gián tiếp dạng tích/thương | Nếu $F = \frac{X^a \cdot Y^b}{Z^c} \implies \delta F = a\delta X + b\delta Y + c\delta Z$ | Sai số tỉ đối của tích hay thương bằng **tổng** các sai số tỉ đối (nhân với độ lớn số mũ), từ đó suy ra $\Delta F = \bar{F}\cdot \delta F$. |
+| Cách ghi kết quả đo | $A = \bar{A} \pm \Delta A$ | Sai số tuyệt đối $\Delta A$ thường giữ tối đa 1 hoặc 2 chữ số có nghĩa; chữ số cuối cùng của $\bar{A}$ phải viết cùng hàng thập phân với chữ số cuối của $\Delta A$. |
+
+Một kĩ năng phân hóa đặc biệt quan trọng nữa là **phương pháp hệ số góc (độ dốc) của đồ thị thực nghiệm**. Khi hai đại lượng vật lí liên hệ tuyến tính theo dạng $y = k x + b$, việc vẽ đường thẳng khớp thực nghiệm trên hệ trục $(x, y)$ rồi tính độ dốc $k = \frac{y_2 - y_1}{x_2 - x_1}$ giúp loại bỏ sai số hệ thống không đổi ở điểm gốc và giảm mạnh sai số ngẫu nhiên.
+
+Tư duy này xuất hiện lặp lại xuyên suốt cả ba chương đầu của Vật lí 12: đồ thị nhiệt độ theo thời gian $t(\tau)$ khi đo nhiệt dung riêng, đồ thị $p(1/V)$ hoặc $V(T)$ của chất khí, và đồ thị $F(I)$ của cân dòng điện khi xác định cảm ứng từ $B$.
+
+[CHƯƠNG]
+Nhãn: CHƯƠNG 1
+Tiêu đề: Vật lí nhiệt: bản chất chuyển thể, Định luật I và thực nghiệm nhiệt lượng
+
+
+[BÀI HỌC]
+Nhãn: 1.1
+Tiêu đề: Cấu trúc của chất và cơ chế vi mô của sự chuyển thể
+Mọi vật chất trong tự nhiên đều cấu tạo từ các hạt riêng biệt (nguyên tử, phân tử) chuyển động hỗn loạn không ngừng; nhiệt độ của vật càng cao thì các phân tử chuyển động càng nhanh. Giữa các phân tử luôn tồn tại đồng thời cả **lực hút** và **lực đẩy**, gọi chung là lực tương tác phân tử.
+
+Độ lớn của hai lực này phụ thuộc rất mạnh vào khoảng cách giữa các phân tử: khi khoảng cách nhỏ hơn vị trí cân bằng, lực đẩy thắng thế (chống lại sự nén); khi khoảng cách lớn hơn vị trí cân bằng, lực hút thắng thế (giữ vật chất liên kết); khi khoảng cách quá lớn, cả hai lực đều giảm nhanh về không.
+
+Chính sự cạnh tranh giữa năng lượng tương tác (thế năng phân tử) và năng lượng chuyển động nhiệt (động năng phân tử) quyết định vật chất tồn tại ở thể rắn, thể lỏng hay thể khí.
+
+| Đặc điểm cấu trúc | Thể rắn | Thể lỏng | Thể khí |
 |---|---|---|---|
-| **Rắn** | Rất gần nhau; lực tương tác rất mạnh. | Dao động quanh VTCB **cố định**. | Có hình dạng & thể tích riêng xác định. |
-| **Lỏng** | Xa hơn rắn; lực tương tác trung bình. | Dao động quanh VTCB **không cố định**. | Có thể tích riêng, không có hình dạng riêng. |
-| **Khí** | Rất xa nhau; lực tương tác rất nhỏ (bỏ qua). | Chuyển động **hỗn loạn không ngừng**. | Không có hình dạng & thể tích riêng; dễ nén. |
+| Khoảng cách phân tử | Rất nhỏ (cỡ kích thước phân tử) | Nhỏ hơn chất khí, lớn hơn chất rắn một chút | Rất lớn so với kích thước phân tử |
+| Lực tương tác phân tử | Rất mạnh, giữ phân tử ở trật tự xác định | Trung bình (yếu hơn rắn, mạnh hơn khí) | Rất yếu (coi bằng 0 với khí lí tưởng) |
+| Chuyển động phân tử | Chỉ dao động xung quanh vị trí cân bằng cố định | Dao động quanh vị trí cân bằng có thể di chuyển (trượt lên nhau) | Chuyển động hỗn loạn hoàn toàn tự do về mọi phía |
+| Hình dạng và Thể tích | Hình dạng xác định, thể tích xác định | Thể tích xác định, hình dạng theo phần bình chứa | Không có hình dạng riêng, không có thể tích riêng, chiếm toàn bộ bình chứa |
 
-[BẢNG]
-Tiêu đề: Công thức & Đơn vị SI
-| Đại lượng / Quy luật | Công thức chuẩn | Đơn vị SI & Lưu ý vàng |
-|---|---|---|
-| **Nguyên lí I NĐLH** | `ΔU = A + Q` | Joule (J). Nhận > 0, Truyền/Sinh < 0. |
-| **Nhiệt lượng** | `Q = mcΔT \| λm \| Lm` | c: J/(kg·K); λ, L: J/kg; m: kg. |
-| **Clapeyron & ρ** | `pV = nRT \| ρ = pM/(RT)` | Pa·m³ dùng R=8,31; atm·lít dùng R=0,082. |
-| **Động học phân tử** | `p = μkT \| E_{đ} = 1,5kT` | μ: phân tử/m³; k = 1,38×10^{-23} J/K. |
+Để không mắc bẫy ở Phần II khi xét về chất rắn, cần phân biệt rạch ròi giữa **chất rắn kết tinh** và **chất rắn vô định hình**. Chất rắn kết tinh (kim loại như đồng, sắt, vonfram; muối ăn; nước đá; thạch anh) có các hạt sắp xếp theo mạng tinh thể trật tự tuần hoàn trong không gian nên sở hữu một **nhiệt độ nóng chảy xác định** ở mỗi áp suất nhất định.
 
-[BẢNG]
-Tiêu đề: 8 Dạng Phân Loại 9–10đ
-| Dạng bài 9–10đ | Chìa khóa 1 dòng | Bẫy hay mất điểm |
+Ngược lại, chất rắn vô định hình (thủy tinh, nhựa đường, sáp, nhựa dẻo, thanh sôcôla) không có cấu trúc tinh thể tuần hoàn, do đó **không có nhiệt độ nóng chảy xác định** mà mềm dần rồi hóa lỏng liên tục trên một dải nhiệt độ rộng khi bị đun nóng.
+
+Các quá trình chuyển thể xảy ra theo từng cặp thuận nghịch đi kèm sự thu hoặc tỏa nhiệt lượng: nóng chảy (rắn → lỏng, thu nhiệt) ngược với đông đặc (lỏng → rắn, tỏa nhiệt); hóa hơi (lỏng → khí, thu nhiệt) ngược với ngưng tụ (khí → lỏng, tỏa nhiệt); và thăng hoa (rắn → khí trực tiếp, thu nhiệt) ngược với ngưng kết (khí → rắn, tỏa nhiệt).
+
+**Điểm bản chất thường được dùng làm bẫy lí thuyết** nằm ở giai đoạn nhiệt độ giữ nguyên không đổi trong quá trình nóng chảy của chất rắn kết tinh và quá trình sôi của chất lỏng.
+
+Dù bếp vẫn liên tục cung cấp nhiệt lượng cho khối nước đá ở 0 °C hoặc nồi nước đang sôi ở 100 °C, số chỉ nhiệt kế không hề tăng; nguyên nhân là nhiệt độ chỉ gắn với **động năng trung bình** của chuyển động nhiệt phân tử, còn toàn bộ nhiệt lượng nhận vào trong giai đoạn chuyển thể đẳng nhiệt được dùng để **phá vỡ các liên kết giữa các phân tử**, tức là làm **tăng thế năng tương tác phân tử**, kéo theo tổng **nội năng của chất vẫn tăng lên**.
+
+Trong quá trình hóa hơi, cần phân biệt sâu hai cơ chế là **sự bay hơi** và **sự sôi**.
+
+Sự bay hơi diễn ra ngay tại //bề mặt thoáng// của chất lỏng ở //mọi nhiệt độ//, do một số phân tử gần mặt thoáng có động năng tức thời đủ lớn thắng lực hút của các phân tử lân cận để thoát ra ngoài; vì những phân tử giàu năng lượng nhất đã bay đi, động năng trung bình của phần chất lỏng còn lại giảm xuống, giải thích vì sao sự bay hơi làm lạnh chất lỏng (cơ chế toát mồ hôi điều hòa thân nhiệt hay rau xanh bị héo nhanh khi phơi ngoài nắng gió).
+
+Tốc độ bay hơi tăng khi nhiệt độ tăng, diện tích mặt thoáng lớn, có gió thổi qua bề mặt và độ ẩm không khí thấp.
+
+Trái lại, **sự sôi** xảy ra đồng thời cả //trong lòng// và trên mặt thoáng chất lỏng ở một **nhiệt độ sôi xác định** phụ thuộc vào bản chất chất lỏng và **áp suất khí trên mặt thoáng**: áp suất giảm thì nhiệt độ sôi giảm (trên núi cao áp suất khí quyển thấp, nước sôi dưới 100 °C nên không thể luộc chín trứng bằng nồi thường); áp suất tăng thì nhiệt độ sôi tăng (nguyên lí của nồi áp suất và nồi hấp khử trùng dụng cụ y tế).
+
+[BÀI HỌC]
+Nhãn: 1.2
+Tiêu đề: Nhiệt độ và các thang đo nhiệt độ
+Nhiệt độ là đại lượng vật lí đặc trưng cho trạng thái cân bằng nhiệt và phản ánh mức độ chuyển động nhiệt của các phân tử. Khi hai vật tiếp xúc nhiệt mà không có sự truyền nhiệt lượng ròng giữa chúng thì hai vật đang ở trạng thái **cân bằng nhiệt** và có cùng nhiệt độ; nếu có chênh lệch nhiệt độ, năng lượng nhiệt luôn tự truyền từ vật có nhiệt độ cao hơn sang vật có nhiệt độ thấp hơn. Ba thang nhiệt độ được học trong chương trình Vật lí 12 liên hệ chặt chẽ qua các mốc chuẩn sau:
+
+| Thang nhiệt độ | Mốc chuẩn dưới và Mốc chuẩn trên (áp suất 1 atm) | Công thức quy đổi từ thang Celsius $t$ (°C) | Đặc điểm nổi bật và Lưu ý thi cử |
+|---|---|---|---|
+| **Celsius (°C)** | Nước đá đang tan: 0 °C; Nước đang sôi: 100 °C | Chuẩn trung gian | Chia 100 khoảng đều nhau; có thể nhận giá trị âm. |
+| **Kelvin (K)** — Hệ SI | Không độ tuyệt đối: 0 K (−273,15 °C); Điểm ba của nước: 273,16 K (0,01 °C) | Chính xác: $T(\text{K}) = t(^\circ\text{C}) + 273,15$ <br> Thực hành đề thi: $T(\text{K}) = t(^\circ\text{C}) + 273$ | Nhiệt độ tuyệt đối không bao giờ âm (tại 0 K, động năng chuyển động nhiệt phân tử đạt cực tiểu). 1 K bằng 1/273,16 nhiệt độ điểm ba của nước. **Độ biến thiên $\Delta T$ (K) đúng bằng $\Delta t$ (°C)**. |
+| **Fahrenheit (°F)** | Nước đá đang tan: 32 °F; Nước đang sôi: 212 °F | $t(^\circ\text{F}) = 1,8 \cdot t(^\circ\text{C}) + 32$ | Chia 180 khoảng giữa hai điểm chuẩn, nên mỗi độ biến thiên thỏa mãn $\Delta t(^\circ\text{F}) = 1,8 \cdot \Delta t(^\circ\text{C})$. |
+
+[BÀI HỌC]
+Nhãn: 1.3
+Tiêu đề: Nội năng và Định luật I nhiệt động lực học
+**Nội năng ($U$)** của một vật là tổng động năng và thế năng của toàn bộ các phân tử cấu tạo nên vật, đơn vị là Jun (J). Nội năng phụ thuộc vào **nhiệt độ** (gắn với động năng phân tử) và **thể tích** (gắn với khoảng cách và thế năng tương tác phân tử).
+
+Có đúng hai cách làm thay đổi nội năng của một hệ: **thực hiện công** (chuyển hóa từ cơ năng hoặc điện năng sang nội năng gắn với dịch chuyển vĩ mô dưới tác dụng lực, như nén khí trong xilanh hay cọ xát) và **truyền nhiệt** (truyền trực tiếp nội năng từ vật nóng sang vật lạnh mà không thực hiện công; phần nội năng trao đổi trong quá trình truyền nhiệt gọi là **nhiệt lượng $Q$**).
+
+Định luật bảo toàn năng lượng áp dụng cho các quá trình nhiệt được viết gọn trong **Định luật I của Nhiệt động lực học** — phương trình xương sống cho cả Chương 1 và Chương 2:
+
+$$\Delta U = A + Q$$
+
+Trong đó $\Delta U = U_{\text{sau}} - U_{\text{đầu}}$ là độ biến thiên nội năng của hệ (J), $A$ là công mà hệ trao đổi (J) và $Q$ là nhiệt lượng mà hệ trao đổi (J). Cả ba bộ sách giáo khoa GDPT 2018 đều thống nhất **quy ước dấu lấy hệ làm trung tâm**:
+
+- $Q > 0$: Hệ **nhận** nhiệt lượng từ môi trường ngoài; $Q < 0$: Hệ **truyền (tỏa)** nhiệt lượng ra môi trường ngoài.
+- $A > 0$: Hệ **nhận** công (ngoại lực thực hiện công lên hệ, ví dụ khí bị nén); $A < 0$: Hệ **thực hiện** công lên môi trường ngoài (ví dụ khí dãn nở đẩy pit-tông dịch chuyển).
+- $\Delta U > 0$: Nội năng hệ tăng; $\Delta U < 0$: Nội năng hệ giảm.
+
+**Phân tích bẫy thực tế từ Đề chính thức tốt nghiệp THPT năm 2026 (Mã đề 0230, Phần II, Câu 4 và Mã đề 0233, Phần II, Câu 2):** Xét một xilanh cách nhiệt nằm ngang chia thành hai ngăn kín bởi pit-tông cách nhiệt trượt không ma sát.
+
+Nếu ngoại lực đẩy pit-tông nén khí ở ngăn 1: cả hai ngăn đều cách nhiệt nên $Q_1 = Q_2 = 0$; ngăn 1 bị nén nên nhận công ($A_1 > 0 \implies \Delta U_1 = A_1 > 0$, nội năng và nhiệt độ ngăn 1 tăng — phát biểu "nội năng ngăn 1 không đổi vì ngăn được cách nhiệt" là **SAI**), còn ngăn 2 bị dãn nở nên //thực hiện công// ($A_2 < 0 \implies \Delta U_2 = A_2 < 0$, nhiệt độ ngăn 2 **giảm**).
+
+Ngược lại, trong tình huống Mã đề 0233 khi đun nóng ngăn 1 làm pit-tông đẩy sang nén ngăn 2: ngăn 1 nhận nhiệt $Q_1 > 0$ và đẩy pit-tông (sinh công $A_1 < 0$), nên theo $\Delta U_1 = Q_1 + A_1 = Q_1 - |A_1|$, độ tăng nội năng của ngăn 1 **nhỏ hơn** nhiệt lượng nó nhận được (phát biểu "$Q_1 < \Delta U_1$" là **SAI**), còn ngăn 2 cách nhiệt ($Q_2 = 0$) bị nén nên nhận công ($A_2 > 0 \implies \Delta U_2 > 0$, nhiệt độ ngăn 2 **tăng**).
+
+Xác định chắc dấu của $A$ và $Q$ là chìa khóa mở trọn 1,0 điểm những câu hỏi loại này.
+
+[BÀI HỌC]
+Nhãn: 1.4
+Tiêu đề: Hệ thống công thức nhiệt lượng và giá trị hằng số đặc trưng
+Ba đại lượng đặc trưng cho tính chất nhiệt của vật chất là nhiệt dung riêng $c$, nhiệt nóng chảy riêng $\lambda$ và nhiệt hóa hơi riêng $L$. Điểm bản chất cần khắc sâu: cả ba đại lượng này chỉ phụ thuộc vào **bản chất của chất** (cùng điều kiện áp suất, nhiệt độ đối với $\lambda, L$), hoàn toàn **không phụ thuộc vào khối lượng $m$** hay thời gian đun $t$ — đây chính là giả thuyết sai bị bác bỏ trong Câu 3 Phần II Đề chính thức năm 2026.
+
+| Quá trình nhiệt | Công thức | Giải thích đại lượng & Đơn vị SI | Điều kiện áp dụng và Lưu ý quan trọng |
+|---|---|---|---|
+| Làm nóng hoặc làm lạnh (không chuyển thể) | $Q = m \cdot c \cdot \Delta T = m \cdot c \cdot (T_2 - T_1)$ | $m$ (kg); $c$ (J/(kg·K)); $\Delta T = \Delta t$ (K hoặc °C) | Dùng khi vật giữ nguyên thể (rắn, lỏng hoặc khí). Với cùng $Q$ và $m$, chất có $c$ càng nhỏ thì độ biến thiên nhiệt độ càng lớn (đồng nóng nhanh hơn nước). |
+| Nóng chảy hoàn toàn (hoặc đông đặc) | $Q = \lambda \cdot m$ | $\lambda$: nhiệt nóng chảy riêng (J/kg); $m$: khối lượng phần **đã nóng chảy** (kg) | Chỉ xảy ra tại **nhiệt độ nóng chảy** (với chất rắn kết tinh). Nếu chỉ nóng chảy một phần thì $m$ là khối lượng phần đã tan, không phải tổng khối lượng ban đầu. |
+| Hóa hơi hoàn toàn (hoặc ngưng tụ) | $Q = L \cdot m$ | $L$: nhiệt hóa hơi riêng (J/kg); $m$: khối lượng phần **đã hóa hơi** (kg) | Xảy ra tại nhiệt độ sôi xác định (nhiệt hóa hơi riêng phụ thuộc vào nhiệt độ sôi/áp suất). |
+| Cân bằng nhiệt (hệ cô lập) | $Q_{\text{tỏa}} = Q_{\text{thu}}$ | Viết theo độ lớn dương ở cả hai vế | Nếu có hao phí ra môi trường với hiệu suất $H$: $Q_{\text{thu}} = H \cdot Q_{\text{tỏa}}$ hoặc $Q_{\text{tỏa}} = Q_{\text{thu}} + Q_{\text{hao phí}}$. |
+| Nhiệt lượng từ nguồn điện | $Q_{\text{điện}} = P \cdot t = U \cdot I \cdot t$ | $P$ (W), $U$ (V), $I$ (A), $t$ (s) | Nếu hiệu suất bếp là $H$, nhiệt lượng có ích truyền cho vật là $Q_{\text{ích}} = H \cdot P \cdot t$. |
+
+Bảng dưới đây tổng hợp các giá trị tiêu chuẩn xuất hiện phổ biến trong các bộ sách giáo khoa và bài tập Vật lí 12 để tạo cảm nhận vật lí về bậc độ lớn (trong đề thi, giá trị cụ thể của từng chất luôn được đề bài cung cấp trực tiếp; ô đánh dấu "—" là giá trị không nằm trong trích dẫn bảng chuẩn thông dụng):
+
+| Chất | Nhiệt dung riêng $c$ (J/(kg·K)) | Nhiệt độ nóng chảy (°C) | Nhiệt nóng chảy riêng $\lambda$ (J/kg) | Nhiệt hóa hơi riêng $L$ ở 100 °C (J/kg) |
+|---|---|---|---|---|
+| Nước lỏng | 4200 | — | — | 2,3 × 10⁶ |
+| Nước biển | 3950 | — | — | — |
+| Nước đá | 1800 – 2100 | 0 | 3,34 × 10⁵ | — |
+| Nhôm | 880 | — | — | — |
+| Đồng | 380 – 387 | 1084 | 1,8 × 10⁵ | — |
+| Sắt | — | 1535 | — | — |
+| Chì | 126 | 327 | — | — |
+| Rượu etylic | 2400 – 2500 | — | — | — |
+| Thủy ngân | 140 | — | — | — |
+
+[BÀI HỌC]
+Nhãn: THỰC HÀNH 1 · 1.5
+Tiêu đề: Đo nhiệt dung riêng của nước
+Các câu hỏi thực nghiệm là khu vực phân hóa mạnh nhất của Chương 1. Người học cần nắm vững trọn bộ ba thí nghiệm chuẩn cùng điểm khác biệt kĩ thuật giữa ba bộ sách.
+
+**Thí nghiệm 1: Đo nhiệt dung riêng của nước ($c$).** Nguyên lí chung là cấp một nhiệt lượng điện đã biết cho khối lượng nước $m_0$ trong bình nhiệt lượng kế vỏ cách nhiệt có que khuấy, đo độ tăng nhiệt độ $\Delta T = T_2 - T_1$ rồi suy ra $c = \frac{Q}{m_0 \Delta T}$.
+
+Bộ sách CTST dùng biến thế nguồn 6 V kết hợp vôn kế và ampe kế đo trực tiếp $U, I$ cùng đồng hồ bấm giờ ($c = \frac{U I t}{m_0 (T_2 - T_1)}$); bộ sách KNTT và CD dùng oát kế (bộ đo công suất có tích hợp đồng hồ đo thời gian) để đo công suất $P$ và thời gian $\tau$, sau đó vẽ đồ thị đường thẳng $t(\tau)$ rồi xác định nhiệt dung riêng từ độ dốc $k = \frac{\Delta t}{\Delta \tau}$ theo hệ thức $c = \frac{\bar{P}}{m_0 \cdot k}$.
+
+Trong suốt thí nghiệm, phải dùng que khuấy //khuấy nhẹ nhàng và liên tục// để nhiệt độ phân bố đồng đều khắp khối nước mà không sinh thêm công cơ học đáng kể.
+
+Một quy luật phân tích sai số **bắt buộc phải thuộc bản chất** cho Phần II: trong thực tế, không phải toàn bộ nhiệt lượng $UIt$ (hoặc $Pt$) tỏa ra từ dây nung đều làm tăng nhiệt độ của nước.
+
+Một phần nhiệt lượng bị làm nóng bình nhiệt lượng kế, que khuấy, đầu nhiệt kế và thất thoát ra môi trường xung quanh — đặc biệt khi nhiệt độ nước $T_2$ càng cao hơn nhiệt độ phòng thì tốc độ thất thoát nhiệt ra môi trường càng **lớn**, không phải càng nhỏ.
+
+Do nhiệt lượng thực tế nước nhận được $Q_{\text{nước}} < UIt$, độ tăng nhiệt độ đo được $\Delta T_{\text{đo}}$ luôn **nhỏ hơn** giá trị lí thuyết ứng với cùng thời gian đun $t$, kéo theo giá trị nhiệt dung riêng tính bằng công thức gần đúng $c_{\text{đo}} = \frac{UIt}{m_0 \Delta T_{\text{đo}}}$ **luôn lớn hơn giá trị lí thuyết** (4200 J/(kg·K)).
+
+Bảng dưới đây minh họa trực tiếp hiệu ứng này trên bộ số liệu báo cáo thực hành chuẩn của bộ sách CTST.
+
+| Lần đo | $\Delta T$ | $c$ đo được (J/(kg·K)) | So với lí thuyết 4200 J/(kg·K) |
+|---|---|---|---|
+| 1 | 1 K | 4560 | lớn hơn khoảng 8,6% |
+| 3 | 3 K | 4693 | lớn hơn khoảng 11,7% |
+
+Chi tiết đắt giá ngay trên bảng số liệu nằm ở xu hướng tăng dần giữa ba lần đo: ở lần đo 1 ($\Delta T = 1\ \text{K}$), $c_1 = 4560$ J/(kg·K), nhưng đến lần đo 3 ($\Delta T = 3\ \text{K}$), $c_3$ tăng lên 4693 J/(kg·K). Nguyên nhân chính xác là khi nhiệt độ nước càng chênh cao so với nhiệt độ phòng, công suất tỏa nhiệt hao phí ra môi trường càng lớn — ăn khớp trực tiếp với ý c) Câu 3 Phần II của Đề thi chính thức năm 2026.
+
+[BÀI HỌC]
+Nhãn: THỰC HÀNH 2 · 1.6
+Tiêu đề: Đo nhiệt nóng chảy riêng của nước đá
+Do đề thi tốt nghiệp THPT dùng chung cho mọi bộ sách, người học mục tiêu 10 bắt buộc nắm vững cả hai phương án thí nghiệm khác biệt về công thức tính:
+
+1. **Phương án nhiệt lượng kế và đồ thị (KNTT):** Cho các viên nước đá (đã biết khối lượng $m$) vào bình nhiệt lượng kế ngập dây điện trở, cắm đầu đo nhiệt kế, nối oát kế với nhiệt lượng kế và nguồn điện, bật nguồn, khuấy liên tục nước đá và ghi số chỉ oát kế, nhiệt kế theo các khoảng thời gian đều (ví dụ 2 phút/lần). Trên đồ thị nhiệt độ theo thời gian $t(\tau)$, đoạn nằm ngang ở 0 °C kéo dài trong khoảng thời gian $\tau_M$ là giai đoạn nước đá tan hoàn toàn; từ công suất trung bình $\bar{P}$ trên oát kế, ta xác định $\lambda = \frac{\bar{P} \cdot \tau_M}{m}$.
+2. **Phương án phễu hứng nước tan khử ảnh hưởng môi trường (Cánh Diều — rất hay ra câu phân hóa):** Cho nước đá đang tan (0 °C) vào nhiệt lượng kế có ống xả chảy xuống cốc đặt trên cân điện tử. Ở **Giai đoạn 1 (chưa bật nguồn điện)**, chờ nước chảy đều rồi hứng nước đá tan //do nhận nhiệt từ môi trường// trong thời gian $t$ giây, xác định được khối lượng $m$. Ở **Giai đoạn 2 (bật nguồn điện công suất $P$, giữ nguyên nước $m$ trong cốc không đổ đi)**, tiếp tục hứng nước chảy thêm vào cốc trong đúng khoảng thời gian $t$ giây như giai đoạn 1, đo được tổng khối lượng nước trong cốc lúc này là $M$. Vì trong thời gian $t$ của Giai đoạn 2, nước đá //vẫn tiếp tục nhận cùng lượng nhiệt từ môi trường// làm tan thêm khối lượng $m$ nữa, nên tổng khối lượng nước trong cốc gồm ba phần: $M = m_{\text{(giai đoạn 1)}} + m_{\text{(môi trường giai đoạn 2)}} + m_{\text{(dây điện trở)}} = 2m + m_{\text{điện}}$. Suy ra khối lượng nước đá tan riêng nhờ dây điện trở là $M - 2m$, dẫn tới công thức chuẩn xác:
+
+$$\lambda = \frac{P \cdot t}{M - 2m}$$
+
+[BÀI HỌC]
+Nhãn: THỰC HÀNH 3 · 1.7
+Tiêu đề: Đo nhiệt hóa hơi riêng của nước
+Đổ nước vào ấm đun siêu tốc (hoặc bình nhiệt lượng kế) đặt trực tiếp trên cân điện tử và nối qua oát kế. Bật nguồn đun cho đến khi nước **sôi mạnh và ổn định** (100 °C), lúc này **mở nắp ấm** để hơi nước thoát tự do ra ngoài mà không ngưng tụ rơi ngược lại vào ấm. Đọc số chỉ khối lượng trên cân $m_P$ ở thời điểm $\tau_P$ và $m_Q$ ở thời điểm $\tau_Q$, cùng công suất $P$ trên oát kế. Độ hụt khối lượng nước đã hóa hơi là $\Delta m = m_P - m_Q$, từ đó suy ra:
+
+$$L = \frac{P \cdot (\tau_Q - \tau_P)}{m_P - m_Q}$$
+
+[BÀI HỌC]
+Nhãn: DẠNG 1 · 1.8
+Tiêu đề: Cân bằng nhiệt nhiều giai đoạn chuyển thể, có xét hao phí
+Nguyên tắc vàng khi trộn nước đá (ở nhiệt độ ≤ 0 °C) với nước nóng (ở nhiệt độ > 0 °C) là **không bao giờ viết ngay phương trình cân bằng cuối cùng khi chưa kiểm tra trạng thái cuối** (đá tan hết hay tan một phần, hay nước nóng đông đặc lại).
+
+Quy trình 3 bước chuẩn gồm: tính tổng nhiệt lượng tối đa bên lạnh cần thu để đạt 0 °C và tan hoàn toàn thành nước 0 °C; tính tổng nhiệt lượng tối đa bên nóng tỏa ra khi hạ về 0 °C (nhân thêm hiệu suất $H$ nếu có hao phí ra môi trường); rồi so sánh hai mốc năng lượng để kết luận chính xác trạng thái cân bằng.
+
+[VÍ DỤ]
+Nhãn: BÀI MẪU 1A
+Tiêu đề: Cân bằng nhiệt có xét hao phí
+Thả một cục nước đá khối lượng 0,25 kg ở −10 °C vào một nhiệt lượng kế bằng nhôm khối lượng 0,20 kg đang chứa 0,60 kg nước ở 45 °C. Biết $c_{\text{đá}} = 2100$ J/(kg·K), $c_{\text{nước}} = 4200$ J/(kg·K), $c_{\text{Al}} = 880$ J/(kg·K) và $\lambda = 3,34 \times 10^5$ J/kg. Tính nhiệt độ cân bằng của hệ trong hai trường hợp: (a) Hệ cô lập hoàn toàn; (b) 15% nhiệt lượng do nước nóng và nhiệt lượng kế tỏa ra bị thất thoát ra môi trường.
+Lời giải:
+1. Kiểm tra mốc năng lượng tại 0 °C: Nhiệt lượng để 0,25 kg nước đá tăng từ −10 °C lên 0 °C là $Q_1 = m_1 c_{\text{đá}}(0 - (-10)) = 0,25 \times 2100 \times 10 = 5250$ J. Nhiệt lượng để làm tan hoàn toàn cục nước đá ở 0 °C là $Q_2 = m_1 \lambda = 0,25 \times 3,34 \times 10^5 = 83.500$ J. Tổng nhiệt lượng bên lạnh cần để thành nước 0 °C là $Q_{\text{cần}} = 5250 + 83.500 = 88.750$ J. Trong khi đó, nhiệt lượng tối đa nước nóng và bình nhôm tỏa ra khi hạ về 0 °C là $Q_{\text{tỏa max}} = (m_2 c_{\text{nước}} + m_{\text{Al}} c_{\text{Al}})(45 - 0) = (0,60 \times 4200 + 0,20 \times 880) \times 45 = 2696 \times 45 = 121.320$ J.
+2. Trường hợp (a) — Hệ cô lập: Vì 121.320 J > 88.750 J nên nước đá tan hết và nhiệt độ cân bằng $t_{\text{cb}} > 0$ °C. Phương trình cân bằng nhiệt là $Q_{\text{cần}} + m_1 c_{\text{nước}}(t_{\text{cb}} - 0) = (m_2 c_{\text{nước}} + m_{\text{Al}} c_{\text{Al}})(45 - t_{\text{cb}})$, suy ra $t_{\text{cb}} = \frac{121.320 - 88.750}{0,25 \times 4200 + 2696} = \frac{32.570}{3746} \approx 8,69$ °C.
+3. Trường hợp (b) — Hao phí 15% ($Q_{\text{thu}} = 0,85 \cdot Q_{\text{tỏa}}$): Kiểm tra lại mốc 0 °C cho thấy $0,85 \times 121.320 = 103.122$ J > 88.750 J nên đá vẫn tan hết. Từ $88.750 + 1050 t_{\text{cb}} = 0,85 \times 2696 \times (45 - t_{\text{cb}})$, giải ra $t_{\text{cb}} = \frac{103.122 - 88.750}{1050 + 2291,6} = \frac{14.372}{3341,6} \approx 4,30$ °C.
+
+[VÍ DỤ]
+Nhãn: MỞ RỘNG 1A
+Tiêu đề: Nước đá chỉ tan một phần
+Thả 0,40 kg nước đá ở −10 °C vào 0,50 kg nước ở 40 °C (bỏ qua bình chứa), các hằng số như bài mẫu 1A. Tìm nhiệt độ cân bằng và khối lượng nước đá chưa tan.
+Lời giải:
+Nếu thả 0,40 kg nước đá ở −10 °C vào 0,50 kg nước ở 40 °C (bỏ qua bình chứa), nhiệt lượng tối đa nước nóng tỏa ra khi hạ về 0 °C là 84.000 J — đủ làm nóng đá lên 0 °C (8400 J) nhưng nhỏ hơn tổng nhiệt cần để tan hết (8400 + 133.600 = 142.000 J). Do đó hệ dừng cân bằng tại đúng 0 °C, khối lượng nước đá đã tan là $m_{\text{tan}} = \frac{84.000 - 8400}{3,34 \times 10^5} \approx 0,2263$ kg, và trong cốc vẫn còn nổi 0,40 − 0,2263 = 0,1737 kg (tức 173,7 g) nước đá chưa tan.
+
+[BÀI HỌC]
+Nhãn: DẠNG 2 · 1.9
+Tiêu đề: Dòng chảy liên tục và xử lí số liệu thí nghiệm, sai số gián tiếp
+Hai nhóm bài hay đi cùng câu thực tế và câu thí nghiệm: **bình nóng lạnh trực tiếp** (nước chảy liên tục nhận nhiệt) và **tính sai số của phép đo gián tiếp**. Tự làm trước rồi mới mở lời giải.
+
+[VÍ DỤ]
+Nhãn: BÀI MẪU 1B
+Tiêu đề: Bình nóng lạnh trực tiếp
+Một bình nóng lạnh trực tiếp có công suất 4500 W, hiệu suất làm nóng 92%. Nước lạnh đi vào ở 22 °C và chảy ra vòi sen ở 42 °C. Lấy $c = 4200$ J/(kg·K) và khối lượng riêng của nước là 1 kg/lít. Tính lưu lượng nước chảy qua bình theo đơn vị lít/phút.
+Lời giải:
+Xét trong khoảng thời gian $\Delta t$, khối lượng nước $\Delta m$ chảy qua bình nhận nhiệt lượng $Q_{\text{ích}} = H \cdot P \cdot \Delta t = \Delta m \cdot c \cdot (t_2 - t_1)$. Từ đó tốc độ dòng khối lượng là $\frac{\Delta m}{\Delta t} = \frac{H \cdot P}{c \cdot (t_2 - t_1)} = \frac{0,92 \times 4500}{4200 \times 20} \approx 0,04929$ kg/s; nhân 60 để đổi sang lít/phút thu được khoảng 2,96 lít/phút.
+
+[VÍ DỤ]
+Nhãn: BÀI MẪU 1C
+Tiêu đề: Thí nghiệm Cánh Diều và tính sai số gián tiếp
+1. Trong thí nghiệm đo $\lambda$ của nước đá theo SGK Cánh Diều: $P = 24$ W, $t = 180$ s, $m = 2,0 \times 10^{-3}$ kg (chưa bật nguồn), $M = 17,5 \times 10^{-3}$ kg (đã bật nguồn). Tính $\lambda$.
+2. Đo $c = \frac{P \cdot t}{m \cdot \Delta T}$ với $P = 15,0 \pm 0,2$ W, $t = 300,0 \pm 1,0$ s, $m = 0,150 \pm 0,001$ kg, $T_1 = 25,0 \pm 0,1$ °C, $T_2 = 32,2 \pm 0,1$ °C. Tính giá trị trung bình, sai số tỉ đối và sai số tuyệt đối của $c$.
+Lời giải:
+Trong thí nghiệm đo $\lambda$ của nước đá theo SGK Cánh Diều với số liệu $P = 24$ W, $t = 180$ s, $m = 2,0 \times 10^{-3}$ kg (chưa bật nguồn) và $M = 17,5 \times 10^{-3}$ kg (đã bật nguồn), ta tính ngay $\lambda = \frac{24 \times 180}{(17,5 - 2 \times 2,0) \times 10^{-3}} = \frac{4320}{13,5 \times 10^{-3}} = 3,20 \times 10^5$ J/kg.
+
+Ở bài toán sai số gián tiếp cho phép đo $c = \frac{P \cdot t}{m \cdot \Delta T}$ với $P = 15,0 \pm 0,2$ W, $t = 300,0 \pm 1,0$ s, $m = 0,150 \pm 0,001$ kg, nhiệt độ đầu $T_1 = 25,0 \pm 0,1$ °C và nhiệt độ sau $T_2 = 32,2 \pm 0,1$ °C, cần đặc biệt tránh bẫy sai số của phép trừ: $\Delta(\Delta T) = \Delta T_1 + \Delta T_2 = 0,1 + 0,1 = 0,2$ K (với $\overline{\Delta T} = 7,2$ K).
+
+Giá trị trung bình $\bar{c} = \frac{15,0 \times 300,0}{0,150 \times 7,2} \approx 4166,7$ J/(kg·K); sai số tỉ đối $\delta c = \frac{0,2}{15,0} + \frac{1,0}{300,0} + \frac{0,001}{0,150} + \frac{0,2}{7,2} \approx 5,11\%$; sai số tuyệt đối $\Delta c = 4166,7 \times 0,0511 \approx 213$ J/(kg·K) (nếu làm tròn sai số tới 2 chữ số có nghĩa sẽ ghi là 4170 ± 210 J/(kg·K)).
+
+[CHƯƠNG]
+Nhãn: CHƯƠNG 2
+Tiêu đề: Khí lí tưởng: thuyết động học phân tử và nhiệt động lực học chất khí
+
+
+[BÀI HỌC]
+Nhãn: 2.1
+Tiêu đề: Mô hình động học phân tử chất khí và khái niệm khí lí tưởng
+Chất khí khác căn bản với chất rắn và chất lỏng ở chỗ các phân tử nằm rất xa nhau, lực tương tác phân tử cực yếu và chúng chuyển động hỗn loạn không ngừng về mọi phía — bằng chứng thực nghiệm kinh điển là **chuyển động Brown** của các hạt phấn hoa lơ lửng trong chất lỏng hoặc hạt khói trong không khí do bị các phân tử môi trường va chạm không cân bằng từ mọi hướng. Trong quá trình chuyển động nhiệt, vô số phân tử khí va chạm liên tục lên thành bình chứa, truyền xung lượng cho thành bình và gây ra **áp suất chất khí**.
+
+Để xây dựng các định luật định lượng chính xác, Vật lí học đưa ra mô hình **khí lí tưởng** dựa trên ba giả thuyết nền tảng: các phân tử khí được xem như chất điểm (tổng thể tích riêng của chúng không đáng kể so với thể tích bình chứa); các phân tử chỉ tương tác với nhau khi va chạm (bỏ qua lực hút – đẩy ở xa, suy ra **thế năng tương tác phân tử bằng 0**); và mọi va chạm giữa các phân tử với nhau cũng như với thành bình đều hoàn toàn đàn hồi (bảo toàn động năng).
+
+Các khí thực trong tự nhiên (không khí, O₂, N₂, He) tuân theo rất sát mô hình khí lí tưởng trong điều kiện **áp suất thấp và nhiệt độ cao** (xa điều kiện hóa lỏng), khi khoảng cách trung bình giữa các phân tử đủ lớn.
+
+[BÀI HỌC]
+Nhãn: 2.2
+Tiêu đề: Các đẳng quá trình, phương trình trạng thái và phương trình Clapeyron
+Trạng thái của một khối lượng khí xác định được mô tả trọn vẹn bởi ba **thông số trạng thái**: áp suất $p$, thể tích $V$ và nhiệt độ tuyệt đối $T$ (bắt buộc đổi sang thang Kelvin). Quá trình biến đổi trong đó một thông số được giữ không đổi gọi là **đẳng quá trình**.
+
+| Quá trình / Định luật | Thông số không đổi | Biểu thức toán học | Hình dạng đồ thị đặc trưng | Lưu ý thực nghiệm & Cách so sánh đường đẳng bằng độ dốc |
+|---|---|---|---|---|
+| **Đẳng nhiệt** (Định luật Boyle) | $T = \text{const}$ (và $m$ không đổi) | $p_1 V_1 = p_2 V_2$ hay $pV = \text{const}$ | Trong $(p, V)$: đường **hypebol**; trong $(p, 1/V)$: đường thẳng qua gốc tọa độ $O$ | Trong $(p, V)$, đường đẳng nhiệt nằm **phía trên** ứng với nhiệt độ $T$ **cao hơn**. Khi làm thí nghiệm Boyle, phải đẩy/kéo pit-tông **rất chậm** để nhiệt độ khí kịp cân bằng với môi trường. |
+| **Đẳng áp** (Định luật Charles) | $p = \text{const}$ (và $m$ không đổi) | $\frac{V_1}{T_1} = \frac{V_2}{T_2}$ hay $\frac{V}{T} = \text{const}$ | Trong $(V, T)$: đường thẳng kéo dài đi qua gốc $O$ (0 K); trong $(V, t)$: cắt trục hoành tại −273 °C | Vì $V = \frac{nR}{p}T$, trong hệ $(V, T)$ đường đẳng áp có **độ dốc lớn hơn** ứng với áp suất $p$ **nhỏ hơn**. Lưu ý: quả bóng bàn bẹp nhúng nước nóng phồng lên KHÔNG phải quá trình đẳng áp thuần túy vì cả $p, V, T$ đều thay đổi. |
+| **Đẳng tích** | $V = \text{const}$ (và $m$ không đổi) | $\frac{p_1}{T_1} = \frac{p_2}{T_2}$ hay $\frac{p}{T} = \text{const}$ | Trong $(p, T)$: đường thẳng kéo dài đi qua gốc $O$ (0 K) | Vì $p = \frac{nR}{V}T$, trong hệ $(p, T)$ đường đẳng tích có **độ dốc lớn hơn** ứng với thể tích $V$ **nhỏ hơn**. Công khối khí trao đổi bằng 0 ($A = 0$). |
+| **Phương trình trạng thái tổng quát** | Khối lượng khí $m$ không đổi | $\frac{p_1 V_1}{T_1} = \frac{p_2 V_2}{T_2}$ | Biến đổi bất kì giữa hai trạng thái | $p_1, p_2$ chỉ cần cùng đơn vị; $V_1, V_2$ chỉ cần cùng đơn vị; riêng $T_1, T_2$ **bắt buộc dùng Kelvin**. |
+| **Phương trình Clapeyron** | Áp dụng cả khi khối lượng khí $m$ thay đổi | $p \cdot V = n \cdot R \cdot T = \frac{m}{M} \cdot R \cdot T$ | Liên hệ trạng thái với số mol $n$ | **Chuẩn SI:** $p$ (Pa), $V$ (m³), $T$ (K), $R \approx 8,31$ J/(mol·K). Chú ý sự đồng bộ của $\frac{m}{M}$: nếu $m$ là g thì $M$ là g/mol; nếu $m$ là kg thì $M$ là kg/mol. |
+
+Để không mắc sai số quy đổi ở Phần III, cần thuộc chắc bộ quy đổi đơn vị và lưu ý giao thoa Hóa học sau:
+
+- **Áp suất:** 1 atm = 1,013 × 10⁵ Pa = 760 mmHg = 76 cmHg; 1 bar = 10⁵ Pa; 1 mmHg ≈ 133,3 Pa.
+- **Thể tích:** 1 m³ = 10³ lít (dm³) = 10⁶ cm³ (mL).
+- **Bẫy giao thoa với môn Hóa học:** Trong điều kiện thường, phần lớn chất khí tồn tại ở dạng phân tử hai nguyên tử (H₂: 2 g/mol; N₂: 28 g/mol; O₂: 32 g/mol; Cl₂: 71 g/mol); chỉ các khí trơ (He: 4 g/mol; Ne: 20 g/mol; Ar: 40 g/mol) mới tồn tại dạng **đơn nguyên tử**. Không khí khô có khối lượng mol trung bình khoảng 29 g/mol (0,029 kg/mol).
+
+[BÀI HỌC]
+Nhãn: 2.3
+Tiêu đề: Áp suất động học phân tử và động năng phân tử
+Cầu nối trực tiếp giữa thế giới vi mô (chuyển động từng phân tử) và thế giới vĩ mô (áp suất, nhiệt độ đo bằng áp kế và nhiệt kế) được thể hiện qua **phương trình cơ bản của thuyết động học phân tử chất khí**:
+
+$$p = \frac{1}{3} \mu m \overline{v^2} = \frac{1}{3} \frac{N}{V} m \overline{v^2} = \frac{2}{3} \mu \overline{W_{\text{đ}}} = \frac{1}{3} \rho \overline{v^2}$$
+
+Trong đó $\mu = \frac{N}{V}$ là mật độ phân tử (phân tử/m³), $m$ là khối lượng **một phân tử** (kg), $\rho = \mu m$ là khối lượng riêng của khí (kg/m³), $\overline{v^2}$ là trung bình của bình phương tốc độ các phân tử (m²/s²) và $\overline{W_{\text{đ}}} = \frac{1}{2} m \overline{v^2}$ là **động năng tịnh tiến trung bình** của một phân tử khí (J).
+
+Kết hợp biểu thức này với phương trình Clapeyron $pV = \frac{N}{N_A} R T = N k T$ — với **hằng số Boltzmann** $k = \frac{R}{N_A} \approx 1,38 \times 10^{-23}$ J/K và số Avogadro $N_A \approx 6,02 \times 10^{23}$ mol⁻¹ — ta thu được hai kết quả nền tảng cực kì sâu sắc:
+
+$$\overline{W_{\text{đ}}} = \frac{3}{2} k T \qquad \text{và} \qquad v_{\text{rms}} = \sqrt{\overline{v^2}} = \sqrt{\frac{3kT}{m}} = \sqrt{\frac{3RT}{M}}$$
+
+Hai hệ quả thường xuyên xuất hiện làm bẫy lí thuyết: thứ nhất, **động năng tịnh tiến trung bình $\overline{W_{\text{đ}}}$ của mọi chất khí lí tưởng ở cùng một nhiệt độ tuyệt đối $T$ đều hoàn toàn bằng nhau**, không phụ thuộc vào loại khí hay khối lượng phân tử; thứ hai, ở cùng nhiệt độ $T$, phân tử khí nào nhẹ hơn ($M$ nhỏ hơn) sẽ có **tốc độ căn quân phương $v_{\text{rms}}$ lớn hơn** (ví dụ phân tử H₂ có tốc độ căn quân phương gấp 4 lần phân tử O₂ ở cùng nhiệt độ).
+
+Đặc biệt tránh lỗi chí mạng: trong công thức $v_{\text{rms}} = \sqrt{\frac{3RT}{M}}$, khối lượng mol $M$ **bắt buộc quy đổi sang kg/mol** (ví dụ O₂ thay 0,032 kg/mol, không thay 32).
+
+[BÀI HỌC]
+Nhãn: 2.4
+Tiêu đề: Nội năng khí lí tưởng, công và chu trình
+Với **khí lí tưởng đơn nguyên tử** (như He, Ne, Ar), do thế năng tương tác phân tử bằng 0 và phân tử chỉ có chuyển động tịnh tiến, tổng nội năng $U$ của $n$ mol khí chỉ phụ thuộc duy nhất vào nhiệt độ tuyệt đối $T$:
+
+$$U = N \cdot \overline{W_{\text{đ}}} = \frac{3}{2} N k T = \frac{3}{2} n R T = \frac{3}{2} p V \implies \Delta U = \frac{3}{2} n R \Delta T$$
+
+(Mở rộng nâng cao mục tiêu 10: với khí lí tưởng có bậc tự do $i$, tổng nội năng là $U = \frac{i}{2} n R T$, trong đó khí đơn nguyên tử có $i = 3$, khí lưỡng nguyên tử như O₂, N₂ ở nhiệt độ phòng có $i = 5$) Khi khối khí biến đổi **đẳng áp** từ thể tích $V_1$ sang $V_2$, lực đẩy của khí lên pit-tông là $F = pS$ không đổi, nên công mà khối khí **thực hiện** là $A' = p(V_2 - V_1) = p\Delta V$ (đúng bằng diện tích hình chữ nhật dưới đoạn đẳng áp trên đồ thị $(p, V)$); còn theo quy ước dấu Định luật I của chương trình mới, công mà khối khí **nhận được** là $A = -A' = -p\Delta V$.
+
+Tổng quát cho một chu trình kín chạy thuận chiều kim đồng hồ trên hệ tọa độ $(p, V)$, tổng độ biến thiên nội năng cả chu trình bằng 0 ($\Delta U_{\text{chu trình}} = 0$), công ròng khí thực hiện trong cả chu trình $A'_{\text{chu trình}}$ đúng bằng **diện tích miền kín bao bởi chu trình**, và hiệu suất chu trình động cơ nhiệt được tính bằng $H = \frac{A'_{\text{chu trình}}}{Q_{\text{nhận}}} \cdot 100\%$ (lưu ý chỉ cộng các quá trình khí //nhận nhiệt// $Q > 0$ ở mẫu số).
+
+Hình: chu-trinh-pv.svg | Chu trình 1-2-3-4 trên hệ (p, V): 1→2 đẳng tích nhận 2250 J, 2→3 đẳng áp nhận 8750 J và sinh công 3500 J, 3→4 đẳng tích, 4→1 đẳng áp nhận công 1400 J, công ròng 2100 J
+
+Trên hình minh họa chu trình vừa nêu, hãy để ý sự khác biệt giữa hai đoạn nhận nhiệt: ở đoạn đẳng tích 1→2, toàn bộ 2250 J nhiệt lượng nhận vào đều chuyển thành nội năng ($\Delta U_{12} = Q_{12}$); nhưng ở đoạn đẳng áp 2→3, khí vừa tăng nhiệt độ vừa đẩy pit-tông dãn nở nên phần lớn nhiệt lượng nhận vào (8750 J) phải chi cho cả nội năng (+5250 J) lẫn công thực hiện (3500 J). Chính phần công mất lại khi nén đẳng áp 4→1 (1400 J) làm công ròng của cả chu trình còn 2100 J, ứng với hiệu suất 19,09%.
+
+[BÀI HỌC]
+Nhãn: DẠNG 1 · 2.5
+Tiêu đề: Khối lượng khí thay đổi: xả khí lốp xe và bơm khí
+Khi khí bị xả ra hoặc bơm thêm, khối lượng khí **thay đổi** nên không dùng được phương trình trạng thái của một khối lượng khí xác định. Phải viết **phương trình Clapeyron** cho từng trạng thái, hoặc bảo toàn số mol.
+
+[VÍ DỤ]
+Nhãn: BÀI MẪU 2A
+Tiêu đề: Đề chính thức tốt nghiệp THPT 2026, mã đề 0230, Phần III, câu 3 và câu 4
+Trước khi khởi hành, người lái xe điều chỉnh áp suất khí trong lốp ô tô về giá trị khuyến nghị $p_1$, khi đó nhiệt độ khí trong lốp là 14,5 °C. Sau khi chạy một quãng đường, cảm biến báo nhiệt độ khí trong lốp là 48,5 °C. Coi khí là lí tưởng, thể tích lốp $V$ không đổi, lấy $T(\text{K}) = t(^\circ\text{C}) + 273$.
+
+Câu 3 yêu cầu tính phần trăm áp suất khí tăng thêm so với giá trị khuyến nghị (làm tròn hàng phần mười); Câu 4 cho biết người lái xe xả bớt khí qua van để giảm áp suất về lại giá trị khuyến nghị $p_1$ ở nguyên nhiệt độ 48,5 °C, hỏi khối lượng khí đã xả ra bằng bao nhiêu phần trăm khối lượng khí trong lốp trước khi xả (làm tròn hàng phần mười).
+Lời giải:
+1. **Đổi nhiệt độ sang Kelvin (Bẫy #1 — quên đổi sẽ cho kết quả vô lí):** $T_1 = 14,5 + 273 = 287,5$ K; $T_2 = 48,5 + 273 = 321,5$ K.
+2. **Giải Câu 3 (Quá trình đẳng tích, khối lượng $m_1$ chưa đổi):** Từ $\frac{p_2}{p_1} = \frac{T_2}{T_1}$, phần trăm áp suất **tăng thêm** là $\frac{p_2 - p_1}{p_1} \cdot 100\% = \frac{T_2 - T_1}{T_1} \cdot 100\% = \frac{321,5 - 287,5}{287,5} \cdot 100\% = \frac{34}{287,5} \cdot 100\% \approx 11,826\%$, làm tròn thành **11,8%** (điền phiếu ``11,8``, không ghi kí hiệu ``%``).
+3. **Giải Câu 4 (Quá trình xả khí — khối lượng thay đổi, bắt buộc dùng Phương trình Clapeyron):** Trước khi xả, khí trong lốp ở trạng thái $(p_2, V, T_2)$ với khối lượng $m_1$ thỏa $p_2 V = \frac{m_1}{M} R T_2$. Sau khi xả về áp suất $p_1$ ở cùng thể tích $V$ và nhiệt độ $T_2$, khối lượng khí còn lại $m_2$ thỏa $p_1 V = \frac{m_2}{M} R T_2$. Chia vế theo vế thu được $\frac{m_2}{m_1} = \frac{p_1}{p_2} = \frac{T_1}{T_2}$. Do đó tỉ lệ phần trăm khối lượng khí **đã xả ra** so với ban đầu là $\frac{\Delta m}{m_1} \cdot 100\% = \left(1 - \frac{m_2}{m_1}\right) \cdot 100\% = \left(1 - \frac{287,5}{321,5}\right) \cdot 100\% = \frac{34}{321,5} \cdot 100\% \approx 10,575\%$, làm tròn thành **10,6%**. (Bẫy #2: rất nhiều thí sinh tưởng áp suất tăng 11,8% thì xả đi 11,8% khí — sai hoàn toàn vì mẫu số của phép tính xả khí là $T_2 = 321,5$ K chứ không phải $T_1 = 287,5$ K.)
+
+[VÍ DỤ]
+Nhãn: BÀI MẪU 2B
+Tiêu đề: Bơm khí có biến đổi nhiệt độ
+Một lốp xe đạp thể tích cố định 2,5 lít ban đầu chứa không khí ở áp suất khí quyển 1,0 atm và nhiệt độ 300 K. Người ta dùng bơm tay mỗi lần hút 0,125 lít không khí ngoài trời (1,0 atm; 300 K) đẩy vào lốp. Sau 40 lần bơm, nhiệt độ khí trong lốp tăng lên 315 K. Tính áp suất khí trong lốp khi đó.
+Lời giải:
+Áp dụng bảo toàn số mol $n_{\text{cuối}} = n_{\text{đầu}} + N \cdot n_{\text{mỗi lần bơm}}$, ta viết $\frac{p_1 V_0}{R T_1} = \frac{p_0 V_0}{R T_0} + N \frac{p_0 \Delta V}{R T_0} \implies p_1 = p_0 \frac{T_1}{T_0} \left(1 + \frac{N \Delta V}{V_0}\right) = 1,0 \times \frac{315}{300} \times \left(1 + \frac{40 \times 0,125}{2,5}\right) = 1,05 \times 3 = 3,15$ atm.
+
+[BÀI HỌC]
+Nhãn: DẠNG 2 · 2.6
+Tiêu đề: Cột thủy ngân bị tràn khi lật ngược ống
+Điểm mấu chốt là **kiểm tra điều kiện tràn**: giả sử thủy ngân không tràn, tính chiều dài cột khí theo định luật Boyle rồi so tổng chiều dài với chiều dài ống. Chỉ khi tổng vượt quá chiều dài ống mới đặt ẩn cho phần thủy ngân còn lại.
+
+[VÍ DỤ]
+Nhãn: BÀI MẪU 2C
+Tiêu đề: Lật ngược ống có cột thủy ngân dài 20 cm
+Một ống thủy tinh thẳng dài 100 cm tiết diện đều, một đầu kín một đầu hở, đặt thẳng đứng đầu hở hướng lên trên. Một cột thủy ngân dài 20 cm giam cột không khí dài 50 cm ở nhiệt độ không đổi, áp suất khí quyển là 76 cmHg. Xoay chậm ống thẳng đứng để đầu hở hướng xuống dưới; tính chiều dài cột thủy ngân bị tràn ra ngoài.
+Lời giải:
+Khi đầu hở hướng lên, áp suất khí là $p_1 = 76 + 20 = 96$ cmHg. Ở bước **kiểm tra điều kiện tràn**, giả sử thủy ngân không tràn thì khi úp ngược $p_2 = 76 - 20 = 56$ cmHg, theo định luật Boyle chiều dài cột khí sẽ là $l_2 = 50 \times \frac{96}{56} \approx 85,71$ cm; vì $85,71 + 20 = 105,71$ cm > 100 cm nên **thủy ngân chắc chắn bị tràn ra ngoài**.
+
+Gọi chiều dài cột thủy ngân còn lại trong ống là $x$ (cm, $0 < x < 20$); lúc này cột thủy ngân nằm sát miệng ống nên cột khí dài $100 - x$ và áp suất là $76 - x$. Áp dụng định luật Boyle: $(76 - x)(100 - x) = 96 \times 50 = 4800 \iff x^2 - 176x + 2800 = 0$. Nghiệm thỏa $x < 20$ là $x = \frac{176 - \sqrt{176^2 - 4 \times 2800}}{2} \approx 17,69$ cm, suy ra đoạn thủy ngân tràn ra ngoài dài 20 − 17,69 = 2,31 cm.
+
+[BÀI HỌC]
+Nhãn: DẠNG 3 · 2.7
+Tiêu đề: Kết hợp cơ học lớp 10 và khí lí tưởng: khinh khí cầu
+Khí cầu hở đáy có áp suất trong bằng áp suất khí quyển, nên từ phương trình Clapeyron **khối lượng riêng của khí tỉ lệ nghịch với nhiệt độ tuyệt đối**. Ghép với điều kiện lực đẩy Archimedes cân bằng tổng trọng lượng là ra nhiệt độ cần đun.
+
+[VÍ DỤ]
+Nhãn: BÀI MẪU 2D
+Tiêu đề: Nhiệt độ tối thiểu để khinh khí cầu rời mặt đất
+Một khinh khí cầu có tổng khối lượng vỏ, giỏ và hành khách là 420 kg, thể tích khoang khí hở đáy không đổi 2000 m³. Không khí bên ngoài ở 20 °C (293 K), áp suất 1,013 × 10⁵ Pa, khối lượng mol 0,029 kg/mol, $R = 8,31$ J/(mol·K). Tính nhiệt độ tối thiểu cần đốt nóng không khí bên trong để khinh khí cầu bắt đầu rời mặt đất.
+Lời giải:
+Vì đáy khinh khí cầu để hở, áp suất khí nóng bên trong luôn cân bằng áp suất khí quyển $p_0$. Từ phương trình Clapeyron, khối lượng riêng khí ở nhiệt độ $T$ là $\rho = \frac{p_0 M}{R T}$, cho ta $\rho_{\text{ngoài}} = \frac{1,013 \times 10^5 \times 0,029}{8,31 \times 293} \approx 1,2065$ kg/m³.
+
+Điều kiện để lực đẩy Archimedes thắng tổng trọng lượng vỏ và khí bên trong là $\rho_{\text{ngoài}} V g = (m_0 + \rho_{\text{trong}} V) g \implies \rho_{\text{trong}} = \rho_{\text{ngoài}} - \frac{m_0}{V} = 1,2065 - \frac{420}{2000} = 0,9965$ kg/m³.
+
+Vì $\rho$ tỉ lệ nghịch với $T$ khi áp suất không đổi, ta có $T_2 = T_1 \frac{\rho_{\text{ngoài}}}{\rho_{\text{trong}}} = 293 \times \frac{1,2065}{0,9965} \approx 354,74$ K, ứng với nhiệt độ tối thiểu 354,74 − 273 ≈ 81,7 °C.
+
+[CHƯƠNG]
+Nhãn: CHƯƠNG 3
+Tiêu đề: Từ trường: lực từ, cảm ứng điện từ, dòng điện xoay chiều và sóng điện từ
+
+
+[BÀI HỌC]
+Nhãn: 3.1
+Tiêu đề: Từ trường, đường sức từ và cảm ứng từ của các dòng điện đặc biệt
+Từ trường là dạng vật chất đặc biệt tồn tại xung quanh **nam châm**, **dòng điện** hoặc **điện tích chuyển động**, biểu hiện qua việc tác dụng lực từ lên nam châm hay dòng điện khác đặt trong nó.
+
+Một điểm lí thuyết dễ mắc bẫy đã xuất hiện ngay tại Câu 15 Phần I Đề thi 2026: **điện tích đứng yên chỉ tạo ra điện trường, hoàn toàn không tạo ra từ trường**; chỉ khi điện tích chuyển động có hướng (tạo thành dòng điện) mới sinh ra từ trường. Hai cực cùng tên của nam châm đẩy nhau, hai cực khác tên hút nhau; hai dây dẫn song song mang dòng điện cùng chiều hút nhau, ngược chiều đẩy nhau.
+
+Hình ảnh trực quan của từ trường được biểu diễn bằng **đường sức từ** — các đường cong vẽ trong từ trường sao cho tiếp tuyến tại mỗi điểm trùng với phương của kim nam châm nhỏ nằm cân bằng tại điểm đó (chiều đi từ cực Nam sang cực Bắc của kim nam châm).
+
+Đường sức từ mang bốn đặc trưng bất biến: qua mỗi điểm trong không gian chỉ vẽ được duy nhất một đường sức (không bao giờ cắt nhau); mọi đường sức từ đều là **đường cong khép kín** (bên ngoài nam châm đi ra từ cực Bắc N và đi vào ở cực Nam S, bên trong đi tiếp từ S sang N — khác căn bản với đường sức điện trường tĩnh vốn hở); nơi từ trường mạnh vẽ đường sức dày (mau), nơi yếu vẽ thưa; và **từ trường đều** có các đường sức thẳng, song song và cách đều nhau (như vùng giữa hai bản cực nam châm chữ U).
+
+Chiều đường sức từ của dòng điện xác định theo **quy tắc nắm tay phải**: với dây thẳng dài, ngón cái chỉ chiều dòng điện $I$ thì bốn ngón tay khum lại chỉ chiều đường sức tròn đồng tâm; với vòng dây tròn hoặc ống dây, bốn ngón tay khum theo chiều dòng điện thì ngón cái choãi ra chỉ chiều đường sức xuyên trong lòng ống dây (hướng về cực Bắc).
+
+Để đáp ứng trọn vẹn nội dung mở rộng (đặc biệt theo SGK Cánh Diều và các bài toán vận dụng cao), cần nắm vững ba công thức độ lớn cảm ứng từ của các dòng điện có hình dạng đặc biệt trong không khí/chân không:
+
+- **Dây dẫn thẳng dài vô hạn**, tại điểm cách dây khoảng $r$ (m): $B = 2 \times 10^{-7} \frac{I}{r}$.
+- **Tâm vòng dây tròn** bán kính $R$ (m) gồm $N$ vòng: $B = 2\pi \times 10^{-7} \frac{N I}{R}$.
+- **Trong lòng ống dây hình trụ dài** $l$ (m) gồm $N$ vòng (mật độ vòng $n = N/l$): $B = 4\pi \times 10^{-7} \frac{N}{l} I = 4\pi \times 10^{-7} n I$.
+- **Nguyên lí chồng chất từ trường:** $\vec{B} = \vec{B}_1 + \vec{B}_2 + \dots$ (cộng theo quy tắc vectơ).
+
+[BÀI HỌC]
+Nhãn: 3.2
+Tiêu đề: Lực từ và lực Lorentz
+Một đoạn dây dẫn thẳng chiều dài $l$ mang dòng điện $I$ đặt trong từ trường đều $\vec{B}$ chịu tác dụng của **lực từ** $\vec{F}$ đặt tại trung điểm đoạn dây, có phương **vuông góc với cả đoạn dây và đường sức từ** (vuông góc với mặt phẳng chứa dây dẫn và $\vec{B}$), chiều xác định theo **quy tắc bàn tay trái** (đặt bàn tay trái hứng đường sức từ đâm vào lòng bàn tay, chiều từ cổ tay đến ngón giữa chỉ chiều dòng điện $I$, ngón cái choãi 90° chỉ chiều lực từ $\vec{F}$) và độ lớn:
+
+$$F = B \cdot I \cdot l \cdot \sin\theta$$
+
+Trong đó $\theta$ là góc hợp bởi vectơ chiều dòng điện và vectơ cảm ứng từ $\vec{B}$.
+
+Hệ quả bẫy cực hay xuất hiện ngay trong **Đề chính thức năm 2026 (Mã đề 0230, Phần II, Câu 1)**: khi đoạn dây quay trong một mặt phẳng nằm ngang cố định chứa đường sức từ nằm ngang để thay đổi góc $\theta$, độ lớn lực từ biến thiên theo $\sin\theta$ (cực đại khi $\theta = 90^\circ$ và bằng 0 khi dây song song đường sức từ, $\theta = 0^\circ$ hoặc 180°), nhưng **phương của lực từ luôn thẳng đứng vuông góc với mặt phẳng cố định đó nên phương không hề thay đổi**.
+
+Từ biểu thức lực từ, ta định nghĩa độ lớn **cảm ứng từ $B$** (đơn vị Tesla, 1 T = 1 N/(A·m)) qua tỉ số $B = \frac{F}{I l \sin\theta}$; $B$ đặc trưng cho bản thân từ trường tại điểm xét và không phụ thuộc vào $I$ hay $l$ của đoạn dây thăm dò.
+
+**Mở rộng quan trọng cho mục tiêu 10 — Lực Lorentz tác dụng lên hạt mang điện chuyển động:** Vì dòng điện bản chất là dòng chuyển dời có hướng của các điện tích, một hạt mang điện tích $q$ chuyển động với vận tốc $\vec{v}$ hợp với $\vec{B}$ một góc $\theta$ chịu tác dụng của lực từ (lực Lorentz) vuông góc với cả $\vec{v}$ và $\vec{B}$ (chiều theo quy tắc bàn tay trái cho $q > 0$, ngược lại cho $q < 0$) với độ lớn $f_L = |q| v B \sin\theta$.
+
+Do $\vec{f}_L$ luôn vuông góc với $\vec{v}$, **lực từ không bao giờ sinh công** lên hạt mang điện, không làm thay đổi độ lớn vận tốc và động năng mà chỉ đóng vai trò lực hướng tâm làm đổi hướng chuyển động.
+
+Khi hạt bay vuông góc với từ trường đều ($\theta = 90^\circ$), nó chuyển động **tròn đều** với bán kính quỹ đạo $R = \frac{m v}{|q| B}$ — kiến thức cốt lõi giải quyết ngay Câu 13 Phần I Đề 2026 về electron chuyển động trong từ trường đều và giải thích hướng lệch của các tia $\alpha, \beta$ ở Chương 4.
+
+[BÀI HỌC]
+Nhãn: THỰC HÀNH · 3.3
+Tiêu đề: Đo độ lớn cảm ứng từ bằng cân dòng điện
+Bộ dụng cụ chuẩn gồm nam châm điện chữ U tạo từ trường đều giữa hai cực, khung dây hình chữ nhật gồm $N$ vòng (cạnh đáy dài $l$), lực kế (hoặc cân đòn/cân điện tử), nguồn điện một chiều, biến trở, ampe kế và công tắc đảo chiều.
+
+Hình: can-dong-dien.svg | Cân dòng điện: khung dây N vòng treo dưới lực kế, cạnh đáy dài l nằm giữa hai cực nam châm chữ U, lực từ kéo cạnh đáy theo phương thẳng đứng
+
+Quy trình đo chuẩn: trước khi đóng mạch điện khung dây, hiệu chỉnh lực kế về 0 để loại trừ trọng lượng khung; đặt cạnh đáy khung vuông góc với đường sức từ ($\theta = 90^\circ$), thay đổi cường độ dòng điện $I$ bằng biến trở và ghi số chỉ lực từ $F$ tương ứng.
+
+Vì cạnh đáy gồm $N$ đoạn dây song song cùng chịu lực từ theo một chiều, tổng lực từ là $F = N B I l \sin\theta$, suy ra độ lớn cảm ứng từ $B = \frac{F}{N I l \sin\theta}$ (hoặc lấy hệ số góc $k = \frac{\Delta F}{\Delta I}$ của đồ thị tuyến tính $F(I)$ để tính $B = \frac{k}{N l \sin\theta}$). //Biến thể đề thi rất phổ biến:// đặt nam châm chữ U lên **cân điện tử** và cố định một thanh dẫn điện nằm ngang giữa hai cực nam châm.
+
+Theo Định luật III Newton, nếu từ trường nam châm đẩy thanh dây dẫn đi //lên// một lực $F$, thanh dây sẽ đẩy ngược nam châm đi //xuống// một lực cùng độ lớn $F$, làm số chỉ khối lượng trên cân điện tử **tăng thêm** $\Delta m = \frac{F}{g} = \frac{B I l}{g}$ (và giảm đi $\Delta m$ nếu thanh dây bị kéo xuống). Đảo chiều dòng điện hoặc đảo cực nam châm thì lực từ lập tức đổi chiều trong khi độ lớn giữ nguyên.
+
+[BÀI HỌC]
+Nhãn: 3.4
+Tiêu đề: Từ thông, cảm ứng điện từ và định luật Faraday, Lenz
+Xét khung dây phẳng gồm $N$ vòng, mỗi vòng diện tích $S$ (m²) đặt trong từ trường đều $\vec{B}$. **Từ thông** $\Phi$ qua khung dây đặc trưng cho lượng đường sức từ xuyên qua diện tích khung, đơn vị là Weber (Wb, với 1 Wb = 1 T·m²):
+
+$$\Phi = N \cdot B \cdot S \cdot \cos\alpha$$
+
+**Cảnh báo bẫy góc $\alpha$ chí mạng:** Góc $\alpha$ là góc hợp bởi vectơ cảm ứng từ $\vec{B}$ và **vectơ pháp tuyến $\vec{n}$** vuông góc với mặt phẳng khung dây. Nếu đề cho góc $\beta$ hợp bởi $\vec{B}$ và //mặt phẳng khung// thì $\alpha = 90^\circ - \beta \implies \cos\alpha = \sin\beta$. Khi $\vec{B}$ vuông góc mặt khung ($\alpha = 0^\circ$), từ thông đạt cực đại $\Phi_{\max} = N B S$; khi $\vec{B}$ song song mặt khung ($\alpha = 90^\circ$), $\Phi = 0$.
+
+Mỗi khi từ thông qua mạch kín biến thiên (do đổi $B$, đổi $S$, hoặc xoay khung đổi góc $\alpha$), trong mạch xuất hiện **dòng điện cảm ứng** (còn ngay cả khi mạch hở, vẫn xuất hiện **suất điện động cảm ứng** $e_c$). Hai định luật chi phối trọn vẹn hiện tượng này gồm:
+
+1. **Định luật Lenz (xác định chiều dòng điện cảm ứng):** Dòng điện cảm ứng xuất hiện trong mạch kín có chiều sao cho từ trường cảm ứng $\vec{B}_c$ do nó sinh ra có tác dụng **chống lại sự biến thiên của từ thông ban đầu** qua mạch. Để không bao giờ xác định ngược chiều $i_c$, hãy đi đúng 4 bước: xác định chiều $\vec{B}$ ban đầu xuyên qua khung; kiểm tra từ thông $\Phi$ đang tăng hay giảm; chọn $\vec{B}_c$ **ngược chiều** $\vec{B}$ nếu $\Phi$ tăng hoặc **cùng chiều** $\vec{B}$ nếu $\Phi$ giảm; rồi dùng quy tắc nắm tay phải đặt ngón cái theo $\vec{B}_c$ để bốn ngón khum lại chỉ chính xác chiều $i_c$.
+2. **Định luật Faraday (xác định độ lớn suất điện động cảm ứng):** Suất điện động cảm ứng tỉ lệ thuận với **tốc độ biến thiên từ thông** qua mạch, không phụ thuộc vào độ lớn tức thời của từ thông:
+
+$$e_c = -\frac{\Delta\Phi}{\Delta t} \qquad \text{(tức thời: } e_c = -\Phi'(t)\text{)}, \qquad I_c = \frac{|e_c|}{R_{\text{toàn mạch}}}$$
+
+**Trường hợp đặc biệt trọng tâm của đề thi 2026 — Thanh dẫn điện chuyển động cắt đường sức từ:** Khi một thanh kim loại dài $l$ chuyển động tịnh tiến với tốc độ $v$ trong từ trường đều $\vec{B}$ sao cho $\vec{v}$ và $\vec{B}$ đều vuông góc với thanh, $\vec{v}$ hợp với $\vec{B}$ một góc $\theta$ (khi $\vec{B}$ vuông góc mặt phẳng quét của thanh thì $\theta = 90^\circ$), diện tích quét trong thời gian $\Delta t$ là $\Delta S = l \cdot v \cdot \Delta t$, tạo ra suất điện động cảm ứng giữa hai đầu thanh có độ lớn:
+
+$$|e_c| = B \cdot l \cdot v \cdot \sin\theta$$
+
+Nếu thanh trượt trên hai thanh ray nối kín qua điện trở $R$, chiều dòng điện cảm ứng xác định nhanh bằng **quy tắc bàn tay phải** (hứng $\vec{B}$ vào lòng bàn tay phải, ngón cái chỉ chiều chuyển động $\vec{v}$ của thanh, bốn ngón tay chỉ chiều dòng điện cảm ứng chạy qua thanh — đồng thời đi từ cực âm sang cực dương bên trong thanh).
+
+Lực từ $\vec{F}_t$ tác dụng lên thanh mang dòng cảm ứng luôn hướng **ngược lại để cản trở chuyển động** của thanh, phù hợp với định luật Lenz và định luật bảo toàn năng lượng (công cơ học thắng lực từ cản chuyển hóa hoàn toàn thành nhiệt năng tỏa ra trên điện trở $R$).
+
+[BÀI HỌC]
+Nhãn: 3.5
+Tiêu đề: Dòng điện xoay chiều và máy phát điện xoay chiều
+**Nguyên tắc tạo ra dòng điện xoay chiều và Máy phát điện xoay chiều:** Cho một khung dây phẳng gồm $N$ vòng, diện tích $S$ quay đều với tốc độ góc $\omega = 2\pi f = \frac{2\pi}{T}$ quanh một trục cố định nằm trong mặt phẳng khung và vuông góc với đường sức của từ trường đều $\vec{B}$. Tại thời điểm $t$, từ thông qua khung biến thiên điều hòa $\Phi(t) = N B S \cos(\omega t + \varphi_0) = \Phi_0 \cos(\omega t + \varphi_0)$, dẫn tới suất điện động cảm ứng xoay chiều hình sin:
+
+$$e(t) = -\Phi'(t) = \omega N B S \sin(\omega t + \varphi_0) = E_0 \cos\left(\omega t + \varphi_0 - \frac{\pi}{2}\right)$$
+
+Với suất điện động cực đại $E_0 = \omega \Phi_0 = \omega N B S$. Một quan hệ pha nền tảng cần nhớ: **suất điện động $e(t)$ luôn dao động cùng tần số và trễ pha $\pi/2$ so với từ thông $\Phi(t)$** (khi từ thông đạt cực đại thì $e = 0$; khi từ thông qua 0 thì $|e|$ đạt cực đại $E_0$). Khi nối hai đầu khung với mạch tiêu thụ điện, điện áp tức thời $u = U_0\cos(\omega t + \varphi_u)$ và cường độ dòng điện tức thời $i = I_0\cos(\omega t + \varphi_i)$, với độ lệch pha $\varphi = \varphi_u - \varphi_i$.
+
+**Ý nghĩa vật lí của các giá trị hiệu dụng:** Cường độ hiệu dụng $I$ của dòng điện xoay chiều bằng cường độ của một dòng điện không đổi sao cho khi lần lượt đi qua cùng một điện trở $R$ trong cùng khoảng thời gian đủ dài thì chúng **tỏa ra nhiệt lượng bằng nhau**. Từ định nghĩa nhiệt năng đó, rút ra các liên hệ chuẩn với giá trị cực đại:
+
+$$I = \frac{I_0}{\sqrt{2}}, \qquad U = \frac{U_0}{\sqrt{2}}, \qquad E = \frac{E_0}{\sqrt{2}}$$
+
+Mọi thông số định mức ghi trên thiết bị điện gia dụng (như mạng điện dân dụng Việt Nam 220 V – 50 Hz, ứng với điện áp cực đại $220\sqrt{2} \approx 311$ V và đổi chiều 100 lần mỗi giây) cùng số chỉ vôn kế, ampe kế xoay chiều đều là **giá trị hiệu dụng**.
+
+Cấu tạo máy phát điện xoay chiều gồm hai bộ phận chính: **phần cảm** (nam châm vĩnh cửu hoặc nam châm điện tạo từ trường) và **phần ứng** (các cuộn dây dẫn nơi sinh ra suất điện động cảm ứng); bộ phận đứng yên gọi là **stato**, bộ phận quay gọi là **rôto**.
+
+Trong máy phát công suất lớn, phần cảm có $p$ cặp cực thường quay làm rôto với tốc độ $n$ vòng/giây để lấy dòng điện lớn trực tiếp từ phần ứng đứng yên, cho tần số phát $f = n \cdot p$ (nếu $n$ tính theo vòng/phút thì $f = \frac{n \cdot p}{60}$).
+
+Các quy tắc an toàn điện bắt buộc nhớ cho phần lí thuyết gồm: lắp thiết bị đóng ngắt đúng vị trí, chọn thiết bị chất lượng phù hợp, không chạm vào dụng cụ điện khi tay ướt hoặc vào dây hở chưa ngắt nguồn, tránh dùng thiết bị khi đang sạc, ngắt nguồn điện khi có giông sét, và kiểm tra bảo trì định kì.
+
+[BÀI HỌC]
+Nhãn: 3.6
+Tiêu đề: Máy biến áp, truyền tải điện năng và đàn ghi ta điện
+**Máy biến áp và Truyền tải điện năng đi xa (KNTT Bài 18 & CTST Bài 13):** Máy biến áp gồm hai cuộn dây đồng phủ lớp cách điện có số vòng khác nhau ($N_1$ là cuộn sơ cấp nối nguồn xoay chiều, $N_2$ là cuộn thứ cấp nối tải) quấn chung trên một **lõi kín ghép từ nhiều lá sắt hoặc thép pha silicon cách điện với nhau** đặt song song với đường sức từ nhằm dẫn từ thông tốt và hạn chế hao phí do dòng Foucault.
+
+Máy biến áp **chỉ hoạt động với dòng điện xoay chiều** (vì dòng một chiều không đổi tạo từ thông không biến thiên nên không cảm ứng sang cuộn thứ cấp). Với máy biến áp lí tưởng, điện áp và cường độ hiệu dụng thỏa mãn $\frac{U_1}{U_2} = \frac{N_1}{N_2} = \frac{I_2}{I_1}$ (máy biến áp làm thay đổi điện áp và dòng điện nhưng **giữ nguyên tần số $f$**; $N_2 > N_1$ là máy tăng áp, $N_2 < N_1$ là máy hạ áp).
+
+Khi truyền công suất điện $P$ đi xa trên đường dây có điện trở tổng $R$ dưới điện áp phát $U$ và hệ số công suất $\cos\varphi$, công suất hao phí tỏa nhiệt là $\Delta P = I^2 R = \frac{P^2 R}{U^2 \cos^2\varphi}$. Dùng máy tăng áp nâng điện áp $U$ lên $k$ lần trước khi truyền tải giúp giảm công suất hao phí đi $k^2$ lần — biện pháp hiệu quả nhất trong lưới điện quốc gia.
+
+**Đàn ghi ta điện (KNTT Bài 18):** Khác với đàn ghi ta thùng, đàn ghi ta điện có thân đặc (không cần hộp cộng hưởng âm học), gồm 6 dây đàn làm bằng **thép** và 6 cuộn dây cảm ứng đặt sát dưới từng sợi dây đàn, mỗi cuộn có lõi là nam châm vĩnh cửu nối với âm li và loa.
+
+Nam châm vĩnh cửu làm đoạn dây đàn bằng thép ngay phía trên nó bị **nhiễm từ**; khi gảy đàn, dây thép dao động làm **từ thông xuyên qua cuộn dây biến thiên** với đúng tần số dao động của dây đàn, tạo ra dòng điện cảm ứng cùng tần số đưa tới bộ khuếch đại và phát ra loa. Nếu thay dây thép bằng dây nylon thì đàn ghi ta điện sẽ không phát ra tiếng vì nylon không bị nhiễm từ.
+
+[BÀI HỌC]
+Nhãn: 3.7
+Tiêu đề: Điện từ trường và mô hình sóng điện từ
+**Điện từ trường và Mô hình sóng điện từ (KNTT Bài 19):** Theo lí thuyết điện từ Maxwell, một **từ trường biến thiên** theo thời gian sinh ra trong không gian xung quanh một **điện trường xoáy** (có các đường sức khép kín); ngược lại, một **điện trường biến thiên** theo thời gian sinh ra **từ trường** (có các đường sức khép kín).
+
+Hai trường gắn kết thống nhất thành **điện từ trường** và lan truyền trong không gian dưới dạng **sóng điện từ**.
+
+Sóng điện từ có năm đặc trưng cốt lõi: truyền được trong các môi trường vật chất và cả chân không (với tốc độ cực đại $c \approx 3 \times 10^8$ m/s, bước sóng $\lambda = \frac{c}{f} = c T$); là **sóng ngang** trong đó các vectơ $\vec{E}$, $\vec{B}$ và vận tốc truyền sóng $\vec{v}$ đôi một vuông góc ($\vec{E} \perp \vec{B} \perp \vec{v}$) và lập thành một **tam diện thuận**; tại mỗi điểm, $\vec{E}$ và $\vec{B}$ luôn dao động **cùng tần số và cùng pha** ($\frac{E}{E_0} = \frac{B}{B_0}$ — tránh nhầm chúng vuông pha do vuông góc về phương!); mang năng lượng và tuân theo phản xạ, khúc xạ, giao thoa, nhiễu xạ; và trải rộng theo thang sóng điện từ (bước sóng giảm dần, tần số tăng dần): Sóng vô tuyến → Tia hồng ngoại → Ánh sáng nhìn thấy → Tia tử ngoại → Tia X → Tia gamma.
+
+[BÀI HỌC]
+Nhãn: DẠNG 1 · 3.8
+Tiêu đề: Thanh kim loại trên hai thanh ray trong từ trường đều
+Ba cấp độ dưới đây đi từ câu cơ bản đến mức 10 điểm: thanh **chuyển động đều** trên ray ngang, thanh **nằm cân bằng** trên ray nghiêng, và thanh trượt đạt **vận tốc giới hạn**. Việc đầu tiên luôn là vẽ hình, xác định góc giữa $\vec{v}$, $\vec{B}$ và thanh.
+
+[VÍ DỤ]
+Nhãn: CẤP ĐỘ 1
+Tiêu đề: Tình huống đề chính thức 2026, mã đề 0230, Phần III, câu 5 và 6
+Thanh kim loại dài 12 cm (0,12 m), điện trở 0,45 Ω, chuyển động đều với tốc độ 0,10 m/s dọc theo hai ray ngang không điện trở nối kín một đầu trong từ trường đều vuông góc mặt phẳng ray có độ lớn 0,10 T. Tính suất điện động cảm ứng, cường độ dòng điện và công suất tỏa nhiệt trên thanh.
+Lời giải:
+Suất điện động cảm ứng là $|e_c| = B l v = 0,10 \times 0,12 \times 0,10 = 1,2 \times 10^{-3}$ V = 1,2 mV. Cường độ dòng điện trong thanh là $I = \frac{|e_c|}{R} = \frac{1,2 \times 10^{-3}}{0,45} \approx 2,67 \times 10^{-3}$ A = 2,67 mA. Công suất tỏa nhiệt trên thanh là $P = I^2 R = \frac{e_c^2}{R} = \frac{(1,2 \times 10^{-3})^2}{0,45} = 3,20 \times 10^{-6}$ W = 3,20 µW (tức 0,0032 mW).
+
+(Lưu ý quan trọng: với bộ thông số chép lại trên các trang luyện thi cho Mã đề 0230, công suất tính đúng ra 3,20 µW — bản chép mạng ghi đơn vị mW có thể do lỗi in ấn tiền tố; trong phòng thi thật, thí sinh bắt buộc kiểm tra thật kĩ tiền tố µW hay mW trên đề gốc để tránh sai lệch bậc 10³.)
+
+[VÍ DỤ]
+Nhãn: CẤP ĐỘ 2
+Tiêu đề: Cân bằng tĩnh trên ray nghiêng, đề chính thức 2026 đợt 2, mã đề 0233, Phần II, câu 1
+Thanh khối lượng $m$, chiều dài $l$, mang dòng không đổi $I$ đặt nằm ngang trên hai ray không ma sát nghiêng góc $\theta$ so với mặt phẳng ngang, trong từ trường đều $\vec{B}$ hướng **thẳng đứng lên trên**. Tìm phương, độ lớn của lực từ và điều kiện cân bằng. Nếu tăng $I$ thì thanh chuyển động thế nào?
+Lời giải:
+Vì thanh nằm ngang còn $\vec{B}$ thẳng đứng nên góc giữa $\vec{I}$ và $\vec{B}$ là đúng 90° (không phải $\theta$), do đó lực từ có độ lớn $F_t = I l B$ (phát biểu $F_t = I l B \cos\theta$ là **SAI**) và có **phương nằm ngang** hướng vào dốc để giữ thanh cân bằng. Chiếu các lực lên phương song song mặt ray nghiêng thu được $F_t \cos\theta = m g \sin\theta \implies I l B = m g \tan\theta$. Nếu tăng cường độ $I$, lực từ $F_t$ tăng lên đẩy thanh trượt //lên trên// dốc chứ không trượt xuống.
+
+[VÍ DỤ]
+Nhãn: CẤP ĐỘ 3
+Tiêu đề: Vận tốc giới hạn trên ray nghiêng, mức 10 điểm
+Cho hai thanh ray dẫn điện không ma sát nối kín một đầu, nghiêng góc 30° so với mặt phẳng ngang, cách nhau 0,50 m, đặt trong từ trường đều 0,80 T hướng **thẳng đứng lên trên**. Thả nhẹ thanh kim loại khối lượng 50 g (0,050 kg), điện trở 0,40 Ω (lấy $g = 9,8$ m/s²) trượt xuống dọc theo ray; tìm vận tốc cực đại $v_{\max}$, cường độ dòng điện cực đại và kiểm chứng bảo toàn công suất.
+Lời giải:
+Khi thanh trượt xuống dọc ray với tốc độ $v$, thành phần vận tốc vuông góc với $\vec{B}$ thẳng đứng là $v_{\perp} = v\cos\theta$, nên $|e_c| = B l v \cos\theta$ và $I = \frac{B l v \cos\theta}{R}$. Lực từ $\vec{F}_t$ hướng nằm ngang độ lớn $F_t = B I l = \frac{B^2 l^2 v \cos\theta}{R}$, có hình chiếu cản chuyển động dọc mặt ray là $F_{\text{cản}} = F_t \cos\theta = \frac{B^2 l^2 v \cos^2\theta}{R}$. Thanh đạt vận tốc đều cực đại khi $m g \sin\theta = F_{\text{cản}}$:
+
+$$v_{\max} = \frac{m g R \sin\theta}{B^2 l^2 \cos^2\theta} = \frac{0,050 \times 9,8 \times 0,40 \times 0,5}{(0,80)^2 \times (0,50)^2 \times (\sqrt{3}/2)^2} = \frac{0,098}{0,12} \approx 0,82\ \text{m/s}$$
+
+Khi đó dòng điện cực đại đạt $I_{\max} = \frac{0,80 \times 0,50 \times 0,8167 \times \cos 30^\circ}{0,40} \approx 0,71$ A; công suất tỏa nhiệt $P_{\text{nhiệt}} = I_{\max}^2 R \approx 0,20$ W khớp hoàn toàn với công suất trọng lực $P_{\text{trọng lực}} = m g v_{\max} \sin 30^\circ \approx 0,20$ W.
+
+[BÀI HỌC]
+Nhãn: DẠNG 2 · 3.9
+Tiêu đề: Khung dây quay đo từ trường Trái Đất
+Khi khung quay quanh trục thẳng đứng, chỉ **thành phần nằm ngang** của cảm ứng từ Trái Đất sinh ra từ thông biến thiên. Thành phần thẳng đứng luôn song song với mặt khung nên không đóng góp.
+
+[VÍ DỤ]
+Nhãn: ĐỀ CHÍNH THỨC 2026
+Tiêu đề: Đợt 2, mã đề 0233, Phần III, câu 1 và 2
+Một khung dây phẳng hình vuông gồm 102 vòng, diện tích mỗi vòng 250 cm² (0,025 m²), quay đều với tốc độ góc 120 rad/s quanh **trục thẳng đứng** nằm trong mặt phẳng khung, tạo suất điện động hiệu dụng 12 mV (0,012 V). Biết đường sức từ trường Trái Đất hướng chếch xuống hợp với phương ngang góc 60°; tính độ lớn cảm ứng từ Trái Đất $B$ (µT, làm tròn hàng phần mười) và từ thông cực đại qua khung $\Phi_0$ (mWb, làm tròn hàng phần trăm).
+Lời giải:
+Phân tích vectơ cảm ứng từ Trái Đất $\vec{B}$ thành thành phần thẳng đứng $B_v = B\sin 60^\circ$ (luôn song song với mặt phẳng khung dây nên không gây từ thông) và **thành phần nằm ngang** $B_h = B\cos 60^\circ$ vuông góc trục quay — thành phần duy nhất sinh từ thông biến thiên.
+
+Suất điện động cực đại $E_0 = E\sqrt{2} = 12\sqrt{2} \approx 16,9706$ mV. Từ $E_0 = \omega \Phi_0$, ta tính được từ thông cực đại (Câu 2): $\Phi_0 = \frac{16,9706\ \text{mV}}{120\ \text{rad/s}} \approx 0,1414$ mWb → làm tròn thành **0,14 mWb**. Mặt khác $\Phi_0 = N B_h S = N (B\cos 60^\circ) S$; giữ nguyên giá trị chưa làm tròn ở bước trung gian để tính độ lớn cảm ứng từ Trái Đất (Câu 1):
+
+$$B = \frac{\Phi_0}{N S \cos 60^\circ} = \frac{0,141421 \times 10^{-3}}{102 \times 0,025 \times 0,5} \approx 110,919 \times 10^{-6}\ \text{T} \implies \mathbf{110,9\ \mu\text{T}}$$
+
+[BÀI HỌC]
+Nhãn: DẠNG 3 · 3.10
+Tiêu đề: Máy phát điện xoay chiều và hiệu quả truyền tải điện năng
+Hai phép tính lặp lại trong đề: $E_0 = \omega N B S$ với $\omega$ tính theo rad/s, và $\Delta P = \frac{P^2 R}{U^2 \cos^2\varphi}$ khi truyền tải. Nâng $U$ lên $k$ lần thì hao phí giảm $k^2$ lần.
+
+[VÍ DỤ]
+Nhãn: BÀI MẪU 3
+Tiêu đề: Suất điện động của máy phát và hao phí đường dây
+1. Máy phát điện có khung vuông 100 vòng, cạnh 20 cm, quay với tốc độ 1500 vòng/phút trong từ trường đều 0,25 T. Tính $\Phi_0$, $E_0$ và suất điện động hiệu dụng.
+2. Truyền tải công suất 100 MW trên đường dây tổng điện trở 20 Ω ($\cos\varphi = 1$). Tính hao phí và hiệu suất khi điện áp phát là 110 kV, rồi khi nâng lên 500 kV.
+Lời giải:
+Xét máy phát điện có khung vuông 100 vòng, cạnh 20 cm ($S = 0,04$ m²), quay với tốc độ 1500 vòng/phút (tức 25 vòng/giây, suy ra $f = 25$ Hz và $\omega = 50\pi$ rad/s) trong từ trường đều 0,25 T: ta tính ngay $\Phi_0 = N B S = 1,00$ Wb, $E_0 = \omega \Phi_0 = 50\pi \approx 157,08$ V, và suất điện động hiệu dụng $E = E_0/\sqrt{2} \approx 111,07$ V.
+
+Đối với bài toán truyền tải công suất 100 MW đi xa trên đường dây tổng điện trở 20 Ω ($\cos\varphi = 1$): tại điện áp phát 110 kV, công suất hao phí lên tới $\Delta P_1 = \frac{(10^8)^2 \times 20}{(1,1 \times 10^5)^2} \approx 16,53$ MW (hiệu suất chỉ đạt 83,47%); khi dùng máy tăng áp nâng điện áp lên 500 kV, công suất hao phí giảm vọt xuống còn $\Delta P_2 = \frac{(10^8)^2 \times 20}{(5 \times 10^5)^2} = 0,80$ MW, đưa hiệu suất truyền tải lên mức 99,20%.
+
+[CHƯƠNG]
+Nhãn: CHƯƠNG 4
+Tiêu đề: Vật lí hạt nhân: cấu trúc, năng lượng liên kết, phóng xạ và công nghiệp hạt nhân
+
+
+[BÀI HỌC]
+Nhãn: 4.1
+Tiêu đề: Thí nghiệm tán xạ alpha của Rutherford và cấu trúc hạt nhân
+Trước năm 1911, mô hình phổ biến của J. J. Thomson coi nguyên tử là một khối cầu đặc tích điện dương phân bố đều có các electron nằm rải rác bên trong. Để kiểm chứng mô hình đó, Ernest Rutherford cùng cộng sự đã bắn chùm hạt alpha (hạt nhân helium mang điện $+2e$) xuyên qua một lá vàng dát cực mỏng trong chân không.
+
+Kết quả thí nghiệm bác bỏ hoàn toàn mô hình Thomson: phần lớn hạt alpha đi thẳng gần như không lệch hướng chứng tỏ phần lớn không gian bên trong nguyên tử là **trống rỗng**; một tỉ lệ rất nhỏ hạt alpha bị tán xạ với góc lệch lớn, thậm chí bật ngược trở lại chứng tỏ toàn bộ điện tích dương và hầu hết khối lượng nguyên tử tập trung tại vùng không gian siêu nhỏ ở tâm gọi là **hạt nhân**.
+
+**Giải phẫu bẫy Đề chính thức năm 2026 (Mã đề 0230, Phần II, Câu 2):** Hai phát biểu bẫy kinh điển cần loại trừ ngay là "hạt alpha bị tán xạ góc lớn do tương tác điện với electron" — **SAI** vì khối lượng hạt alpha lớn gấp hơn 7000 lần electron nên sự tán xạ góc lớn phải do lực đẩy tĩnh điện Coulomb với **hạt nhân vàng** mang điện tích dương rất lớn; và "thí nghiệm Rutherford chứng minh electron chuyển động theo quỹ đạo dừng quanh hạt nhân" — **SAI** vì mô hình quỹ đạo dừng lượng tử là phát minh sau này của Niels Bohr, còn thí nghiệm Rutherford chỉ chứng minh sự tồn tại của hạt nhân nhỏ tích điện dương ở tâm.
+
+Một hạt nhân nguyên tử bất kì được kí hiệu là $_Z^A\text{X}$, gồm tổng cộng $A$ hạt **nuclôn** (số khối), trong đó có $Z$ hạt **prôtôn** mang điện $+e$ (số hiệu nguyên tử) và $N = A - Z$ hạt **nơtron** không mang điện.
+
+Các hạt nhân có cùng số $Z$ nhưng khác số $N$ (khác $A$) gọi là các **đồng vị** (tính chất hóa học giống nhau nhưng tính chất hạt nhân khác nhau, như $^1_1\text{H}, ^2_1\text{H}, ^3_1\text{H}$ hay $^{12}_6\text{C}, ^{14}_6\text{C}$). Đơn vị khối lượng nguyên tử kí hiệu là u (hoặc amu trong SGK CTST), định nghĩa bằng 1/12 khối lượng một nguyên tử đồng vị $^{12}_6\text{C}$:
+
+$$1\ \text{u} = 1\ \text{amu} \approx 1,66054 \times 10^{-27}\ \text{kg} \approx 931,5\ \text{MeV}/c^2$$
+
+Bán kính hạt nhân gần đúng được ước lượng bởi $R \approx 1,2 \times 10^{-15} \cdot A^{1/3}$ (m). Vì thể tích hạt nhân $V = \frac{4}{3}\pi R^3 \propto A$ tỉ lệ thuận với số khối $A$, **khối lượng riêng của mọi hạt nhân gần như giống nhau** và đặc cực độ (cỡ 2 × 10¹⁷ kg/m³).
+
+[BÀI HỌC]
+Nhãn: 4.2
+Tiêu đề: Lực hạt nhân, độ hụt khối và năng lượng liên kết
+Các prôtôn mang điện dương nằm sát nhau trong hạt nhân không bị lực đẩy tĩnh điện xé vỡ là nhờ **lực hạt nhân** (thuộc loại tương tác mạnh). Lực hạt nhân là lực hút mạnh hơn rất nhiều so với lực đẩy tĩnh điện ở khoảng cách hạt nhân, **không phụ thuộc vào điện tích** (hút như nhau giữa $p\text{–}p$, $n\text{–}n$ và $p\text{–}n$) và chỉ tác dụng trong **phạm vi cực ngắn** cỡ kích thước hạt nhân (khoảng 10⁻¹⁵ m).
+
+Khối lượng thực $m_X$ của một hạt nhân bền luôn **nhỏ hơn** tổng khối lượng các nuclôn riêng rẽ tạo nên nó; độ chênh lệch đó gọi là **độ hụt khối** $\Delta m$. Theo hệ thức tương đương khối lượng – năng lượng Einstein $E = m c^2$, năng lượng tương ứng với độ hụt khối chính là **năng lượng liên kết** $W_{\text{lk}}$ (năng lượng tối thiểu cần cung cấp để tách rời hoàn toàn hạt nhân thành các nuclôn riêng rẽ, cũng bằng năng lượng tỏa ra khi các nuclôn ghép thành hạt nhân):
+
+$$\Delta m = Z m_p + (A - Z) m_n - m_X, \qquad W_{\text{lk}} = \Delta m \cdot c^2 \approx \Delta m\ (\text{u}) \times 931,5\ (\text{MeV}), \qquad W_{\text{lkr}} = \frac{W_{\text{lk}}}{A}$$
+
+**Bẫy độ bền vững hạt nhân (đã ra trực tiếp Câu 8 Phần I Đề 2026):** Mức độ bền vững của hạt nhân KHÔNG phụ thuộc vào $W_{\text{lk}}$, mà đặc trưng bởi **năng lượng liên kết riêng** $W_{\text{lkr}}$ (MeV/nuclôn). Nếu hai hạt nhân có cùng $W_{\text{lk}}$, hạt nhân nào có số khối $A$ nhỏ hơn sẽ có $W_{\text{lkr}}$ lớn hơn nên bền vững hơn.
+
+Các hạt nhân bền vững nhất trong tự nhiên đạt mức 7–9 MeV/nuclôn, đứng đỉnh ở nhóm hạt nhân có số khối trung bình (khoảng 50 < $A$ < 80, tiêu biểu là sắt $^{56}_{26}\text{Fe}$ xấp xỉ 8,8 MeV/nuclôn), còn các hạt nhân rất nhẹ và rất nặng đều có $W_{\text{lkr}}$ nhỏ hơn.
+
+Đây chính là lí do cốt lõi khiến **cả phản ứng tổng hợp hạt nhân nhẹ lẫn phản ứng phân hạch hạt nhân nặng đều tỏa năng lượng khổng lồ** — vì cả hai đều đưa hệ về trạng thái hạt nhân bền vững hơn có $W_{\text{lkr}}$ lớn hơn.
+
+[BÀI HỌC]
+Nhãn: 4.3
+Tiêu đề: Phản ứng hạt nhân, năng lượng phản ứng và bẫy khối lượng nguyên tử
+Xét phản ứng hạt nhân tổng quát $_{Z_1}^{A_1}\text{A} + _{Z_2}^{A_2}\text{B} \to _{Z_3}^{A_3}\text{C} + _{Z_4}^{A_4}\text{D}$. Trong mọi phản ứng hạt nhân, có đúng **4 định luật bảo toàn** luôn nghiệm đúng:
+
+1. Bảo toàn số nuclôn (số khối): $A_1 + A_2 = A_3 + A_4$.
+2. Bảo toàn điện tích: $Z_1 + Z_2 = Z_3 + Z_4$.
+3. Bảo toàn năng lượng toàn phần (năng lượng nghỉ cộng động năng): $(m_{\text{trước}} - m_{\text{sau}}) c^2 = K_{\text{sau}} - K_{\text{trước}}$.
+4. Bảo toàn vectơ động lượng: $\vec{p}_A + \vec{p}_B = \vec{p}_C + \vec{p}_D$ (kết hợp liên hệ phi tương đối tính $p^2 = 2 m K$).
+
+(Cảnh báo lí thuyết: Phản ứng hạt nhân **KHÔNG** bảo toàn khối lượng nghỉ, **KHÔNG** bảo toàn động năng, và **KHÔNG** bảo toàn riêng số prôtôn hay số nơtron — ví dụ trong phóng xạ $\beta^-$, một nơtron biến đổi thành một prôtôn.)
+
+**Năng lượng phản ứng hạt nhân $\Delta E$** (tỏa năng lượng nếu $\Delta E > 0$; thu năng lượng nếu $\Delta E < 0$) có 4 biểu thức hoàn toàn tương đương:
+
+$$\Delta E = (m_{\text{trước}} - m_{\text{sau}}) c^2 = (\Delta m_{\text{sau}} - \Delta m_{\text{trước}}) c^2 = W_{\text{lk sau}} - W_{\text{lk trước}} = K_{\text{sau}} - K_{\text{trước}}$$
+
+(Mẹo nhớ tránh ngược dấu: duy nhất **khối lượng $m$** lấy "Trước trừ Sau", còn cả **độ hụt khối $\Delta m$, năng lượng liên kết $W_{\text{lk}}$ và động năng $K$** đều lấy "**Sau trừ Trước**".)
+
+**Cảnh báo Bẫy 10 điểm — Khối lượng nguyên tử ($M_{\text{nguyên tử}}$) với Khối lượng hạt nhân ($m_{\text{hạt nhân}}$):** Nhiều bảng số liệu cung cấp khối lượng **nguyên tử trung hòa** $M_X = m_X + Z m_e$ (với $m_e \approx 0,0005486$ u). Khi thay khối lượng nguyên tử vào tính năng lượng tỏa ra của ba loại phóng xạ:
+
+- **Phóng xạ $\alpha$** ($^A_Z\text{X} \to ^{A-4}_{Z-2}\text{Y} + ^4_2\text{He}$): $Z$ electron vế trái cân bằng đúng $(Z - 2) + 2$ electron vế phải $\implies \Delta E = [M(X) - M(Y) - M(\text{He})] c^2$ (tự triệt tiêu $m_e$).
+- **Phóng xạ $\beta^-$** ($^A_Z\text{X} \to ^A_{Z+1}\text{Y} + ^0_{-1}e + \bar{\nu}$): $m_X - m_Y - m_e = [M(X) - Z m_e] - [M(Y) - (Z + 1) m_e] - m_e = M(X) - M(Y) \implies \Delta E = [M(X) - M(Y)] c^2$ (vẫn tự triệt tiêu $m_e$).
+- **Phóng xạ $\beta^+$** ($^A_Z\text{X} \to ^A_{Z-1}\text{Y} + ^0_{+1}e + \nu$): $m_X - m_Y - m_e = [M(X) - Z m_e] - [M(Y) - (Z - 1) m_e] - m_e = M(X) - M(Y) - 2 m_e$. Do đó **bắt buộc phải trừ thêm $2 m_e$** khi dùng bảng khối lượng nguyên tử cho phân rã $\beta^+$: $\Delta E = [M(X) - M(Y) - 2 m_e] c^2$. Quên số hạng $2 m_e c^2 \approx 1,022$ MeV sẽ làm sai hoàn toàn kết quả.
+
+[BÀI HỌC]
+Nhãn: 4.4
+Tiêu đề: Phân hạch và tổng hợp hạt nhân (nhiệt hạch)
+Cả hai loại phản ứng đều **tỏa năng lượng** vì đưa hệ về các hạt nhân bền vững hơn. Bảng dưới đây so sánh bốn tiêu chí hay được hỏi.
+
+| Tiêu chí so sánh | Phản ứng phân hạch (Fission) | Phản ứng tổng hợp hạt nhân / Nhiệt hạch (Fusion) |
 |---|---|---|
-| Rót nước qua lại 2 bình | `m_{A}Δt_{A} = m_{B}Δt_{B}` | Đặt ẩn Δm giải dài dễ nhầm dấu. |
-| Đoạn thẳng (p, V) | Trung điểm khi `p₁V₁ = p₂V₂` | Quên đổi atm·lít sang Joule khi tìm T_{max}(K). |
-| Pit-tông ngăn 2 khí | `T₁' = (M₁/M₂)·T₂'` | Quên trừ 273 để đổi về °C. |
-| Bơm hút / Chiết bóng | `p_{n} = (V₀/(V₀+V))^{n}p₀` | Chiết bóng quên trừ phần khí còn trong bình. |
-| Khinh khí cầu hở đáy | `m_{vỏ} = ρ₀T₀V(1/T_{ng} − 1/T_{tr})` | Nhầm đơn vị kg sang gam. |
+| **Bản chất** | Một hạt nhân rất nặng ($^{235}\text{U}, ^{239}\text{Pu}$) hấp thụ nơtron chậm rồi vỡ thành hai hạt nhân trung bình kèm 2–3 nơtron mới. | Hai hạt nhân rất nhẹ ($^2\text{H}, ^3\text{H}$) kết hợp tạo thành hạt nhân nặng hơn (như $^4\text{He}$). |
+| **Điều kiện xảy ra** | Nơtron chậm; duy trì dây chuyền cần khối lượng tới hạn và hệ số nhân nơtron $k \ge 1$ (trong lò điện hạt nhân giữ ổn định $k = 1$). | Nhiệt độ cực kì cao (hàng chục đến hàng trăm triệu K) và mật độ đủ lớn để hạt nhân thắng lực đẩy tĩnh điện Coulomb. |
+| **Năng lượng tỏa ra** | Khoảng 200 MeV mỗi phân hạch (xấp xỉ 0,85 MeV/nuclôn). | Khoảng 17,6 MeV mỗi phản ứng D–T (xấp xỉ 3,5 MeV/nuclôn — cao gấp nhiều lần phân hạch trên cùng một khối lượng nhiên liệu). |
+| **Ứng dụng thực tiễn** | **Đã thương mại hóa** trong lò phản ứng của các nhà máy điện hạt nhân hiện nay (dùng chất làm chậm nơtron và thanh điều khiển bằng Bo/Cadmi hấp thụ bớt nơtron). | Là **nguồn năng lượng của Mặt Trời và các ngôi sao**. Trên Trái Đất đang nghiên cứu phát triển, **chưa được sử dụng trong lò phản ứng nhà máy điện hạt nhân thương mại** (Bẫy ý b Câu 4 Mã đề 0233 năm 2026). |
+
+[BÀI HỌC]
+Nhãn: 4.5
+Tiêu đề: Hiện tượng phóng xạ và các loại tia
+**Phóng xạ** là quá trình hạt nhân không bền tự phát phân rã thành hạt nhân khác đồng thời phát ra các tia phóng xạ. Phóng xạ mang hai đặc tính tuyệt đối: có bản chất **tự phát và ngẫu nhiên** (không thể dự đoán thời điểm phân rã của từng hạt nhân riêng lẻ, chỉ mô tả được quy luật thống kê trên số lượng lớn hạt nhân) và **không chịu tác động của các yếu tố bên ngoài** như nhiệt độ, áp suất, điện trường, từ trường hay liên kết hóa học.
+
+| Loại tia phóng xạ | Bản chất và Kí hiệu | Phương trình biến đổi hạt nhân | Khả năng ion hóa & Đâm xuyên | Lệch trong điện / từ trường | Tác hại sinh học cần nhớ |
+|---|---|---|---|---|---|
+| **Tia $\alpha$** | Dòng hạt nhân $^4_2\text{He}$ (tốc độ cỡ 2 × 10⁷ m/s) | $^A_Z\text{X} \to ^{A-4}_{Z-2}\text{Y} + ^4_2\text{He}$ | Ion hóa **mạnh nhất**; đâm xuyên **yếu nhất** (bị chặn bởi tờ giấy hoặc lớp da ngoài) | Lệch về bản âm; lệch ít hơn tia $\beta$ | Ít nguy hiểm khi ở ngoài cơ thể, nhưng **cực kì nguy hiểm nếu xâm nhập vào bên trong** qua ăn uống, hít thở. |
+| **Tia $\beta^-$** | Dòng electron $^0_{-1}e$ kèm phản neutrino $\bar{\nu}$ ($n \to p + e^- + \bar{\nu}$) | $^A_Z\text{X} \to ^A_{Z+1}\text{Y} + ^0_{-1}e + \bar{\nu}$ | Ion hóa trung bình; đâm xuyên mạnh hơn $\alpha$ (chặn bởi tấm nhôm dày vài mm) | Lệch mạnh về bản dương | Chùm cường độ lớn có thể gây bỏng da và tổn thương mô nông. |
+| **Tia $\beta^+$** | Dòng pôzitron $^0_{+1}e$ kèm neutrino $\nu$ ($p \to n + e^+ + \nu$) | $^A_Z\text{X} \to ^A_{Z-1}\text{Y} + ^0_{+1}e + \nu$ | Tương tự $\beta^-$ (nhanh chóng hủy cặp với electron tạo bức xạ $\gamma$ — ứng dụng chụp PET) | Lệch mạnh về bản âm | Tương tự $\beta^-$ và đi kèm bức xạ $\gamma$ thứ cấp. |
+| **Tia $\gamma$** | Sóng điện từ bước sóng cực ngắn (< 10⁻¹¹ m), không mang điện | $^A_Z\text{X}^* \to ^A_Z\text{X} + \gamma$ ($A, Z$ không đổi) | Ion hóa yếu nhất; đâm xuyên **mạnh nhất** (cần tường bê tông dày hoặc cửa chì) | **Đi thẳng**, không bị lệch trong điện trường và từ trường | Gây tổn hại nghiêm trọng cho mọi mô cơ thể ngay cả ở khoảng cách tương đối xa nguồn. |
+
+(Ghi chú nâng cao: Hạt neutrino $\nu$ và phản neutrino $\bar{\nu}$ không mang điện, có khối lượng nghỉ cực kì nhỏ gần như bằng 0 và khả năng xuyên thấu rất mạnh; do chúng mang đi một phần động năng nên phổ năng lượng của hạt $\beta$ là phổ liên tục)
+
+[BÀI HỌC]
+Nhãn: 4.6
+Tiêu đề: Định luật phóng xạ
+**Định luật phóng xạ:** Sau mỗi **chu kì bán rã $T$**, đúng một nửa số hạt nhân phóng xạ ban đầu bị phân rã. Hệ công thức định lượng trung tâm của hiện tượng phóng xạ gắn kết chặt chẽ như sau:
+
+$$N(t) = N_0 \cdot 2^{-\frac{t}{T}} = N_0 \cdot e^{-\lambda t}, \qquad m(t) = m_0 \cdot 2^{-\frac{t}{T}}, \qquad H(t) = \lambda N(t) = H_0 \cdot 2^{-\frac{t}{T}}$$
+
+$$\lambda = \frac{\ln 2}{T} \approx \frac{0,693}{T}, \qquad \Delta N = N_0 - N(t) = N_0 \left(1 - 2^{-\frac{t}{T}}\right), \qquad N = \frac{m}{M} N_A$$
+
+Ba lưu ý sống còn cho Phần III gồm:
+
+1. Đơn vị SI của **độ phóng xạ $H$** là Becquerel (1 Bq = 1 phân rã/giây), đơn vị cũ là Curi (1 Ci = 3,7 × 10¹⁰ Bq); khi áp dụng $H = \lambda N$ để ra Bq, chu kì bán rã $T$ **bắt buộc phải đổi ra giây** để $\lambda$ có đơn vị s⁻¹.
+2. Trong khoảng thời gian đo cực ngắn $\Delta t \ll T$, số hạt nhân phân rã xấp xỉ cực tốt bằng $\Delta N = N_0 (1 - e^{-\lambda \Delta t}) \approx \lambda N_0 \Delta t = H_0 \Delta t$.
+3. Nếu hạt nhân con bền và không thoát khỏi mẫu, số hạt nhân con tạo thành bằng $\Delta N$ nên **tỉ số số hạt con trên mẹ** là $\frac{N_{\text{con}}}{N_{\text{mẹ}}} = 2^{\frac{t}{T}} - 1$, nhưng **tỉ số khối lượng con trên mẹ** bắt buộc nhân thêm tỉ số số khối:
+
+$$\frac{m_{\text{con}}}{m_{\text{mẹ}}} = \frac{A_{\text{con}}}{A_{\text{mẹ}}} \left(2^{\frac{t}{T}} - 1\right)$$
+
+Hình: phong-xa.svg | Số hạt nhân mẹ giảm còn 1/2, 1/4, 1/8 sau 1, 2, 3 chu kì bán rã, số hạt nhân con tăng tương ứng, hai đường cắt nhau tại t = T
+
+[BÀI HỌC]
+Nhãn: 4.7
+Tiêu đề: Công nghiệp hạt nhân và quy tắc an toàn phóng xạ
+**Công nghiệp hạt nhân và Quy tắc An toàn phóng xạ:** Năng lượng hạt nhân và đồng vị phóng xạ được ứng dụng sâu rộng trong ba lĩnh vực trụ cột kèm bộ quy tắc an toàn nghiêm ngặt.
+
+Trong **nhà máy điện hạt nhân**, lò phản ứng hạt nhân tạo nhiệt từ phản ứng phân hạch dây chuyền có kiểm soát; chất tải nhiệt sơ cấp chạy qua vùng tâm lò rồi đi tới bộ trao đổi nhiệt làm sôi nước ở mạch thứ cấp thành hơi nước áp suất cao làm quay tua-bin phát điện — cấu trúc hai vòng tuần hoàn kín tách biệt nhằm ngăn chất phóng xạ rò rỉ ra môi trường.
+
+Trong **y học hạt nhân**, chẩn đoán hình ảnh cắt lớp phóng xạ (phương pháp theo dõi vết phóng xạ) đưa dược chất phóng xạ vào cơ thể nên bắt buộc chọn đồng vị có **chu kì bán rã ngắn** (vài giờ đến vài ngày) và ưu tiên phát tia $\gamma$ để nhanh đào thải, giảm thời gian tồn lưu phóng xạ trong cơ thể bệnh nhân (ý cốt lõi của Câu 17 Phần I Đề thi 2026); còn trong xạ trị điều trị ung thư, người ta chiếu chùm tia ngoài hoặc dẫn dược chất phóng xạ theo mạch máu tới tiêu diệt tế bào khối u.
+
+Trong **nông nghiệp, công nghệ sinh học và bảo quản thực phẩm**, tia phóng xạ được dùng để khử khuẩn kéo dài thời hạn bảo quản nông sản mà không làm thực phẩm bị nhiễm phóng xạ, gây đột biến chọn giống và dùng phương pháp đánh dấu phóng xạ nghiên cứu sinh lí thực vật.
+
+Để bảo vệ con người trước bức xạ ion hóa, SGK CTST (Bài 18) nhấn mạnh **ba quy tắc vàng về an toàn phóng xạ**: giảm tối đa **thời gian phơi nhiễm** qua việc bố trí thời lượng thao tác hợp lí; tăng **khoảng cách** tới nguồn phóng xạ bằng kẹp dài, dụng cụ điều khiển từ xa hay cánh tay robot; và **che chắn phóng xạ** bằng tường bê tông, cửa chì có độ dày phù hợp cùng trang phục bảo hộ pha chì (kính, găng tay, áo chì).
+
+[BÀI HỌC]
+Nhãn: DẠNG 1 · 4.8
+Tiêu đề: Pin hạt nhân đồng vị phóng xạ
+Chuỗi tính gồm ba bước: **độ phóng xạ** $H = \lambda N$, **năng lượng phân rã** trong thời gian xét, rồi nhân **hiệu suất** chuyển thành điện. Đọc kĩ đơn vị J hay kJ và mốc thời gian.
+
+[VÍ DỤ]
+Nhãn: ĐỀ CHÍNH THỨC 2026
+Tiêu đề: Mã đề 0230, Phần III, câu 1 và 2
+Một pin hạt nhân sử dụng đồng vị $^{238}\text{Pu}$ có hằng số phóng xạ $\lambda = 2,50 \times 10^{-10}$ s⁻¹, chứa ban đầu $N_0 = 1,28 \times 10^{23}$ hạt nhân. Mỗi phân rã tỏa ra 5,50 MeV (8,80 × 10⁻¹³ J), toàn bộ chuyển thành nhiệt và 6,20% nhiệt năng chuyển thành điện năng; lấy 1 năm = 365 ngày, 1 ngày = 86.400 s.
+
+1. Tính năng lượng điện pin cung cấp trong giây đầu tiên.
+2. Sau 10,0 năm số hạt nhân còn lại là $k \times 10^{22}$. Tìm $k$.
+Lời giải:
+1. **Năng lượng điện cung cấp trong giây đầu tiên:** Độ phóng xạ ban đầu là $H_0 = \lambda N_0 = 2,50 \times 10^{-10} \times 1,28 \times 10^{23} = 3,20 \times 10^{13}$ Bq, tức trong 1 giây đầu có $\Delta N \approx 3,20 \times 10^{13}$ hạt phân rã. Năng lượng điện phát ra trong giây đầu tiên là $E_{\text{điện}} = \Delta N \cdot E_{\text{phân rã}} \cdot \eta = 3,20 \times 10^{13} \times 8,80 \times 10^{-13} \times 0,0620 \approx 1,7459$ J (làm tròn thành **1,75 J**, tức 0,00175 kJ). (Cảnh báo thực chiến: tương tự câu công suất ở Chương 3, một số bản chép lại đề trên mạng ghi đơn vị kJ thay vì J dù giữ nguyên số mũ của $N_0$; khi vào phòng thi, cần đọc kĩ từng đơn vị J hay kJ và mốc thời gian 1 giây, 1 phút hay 1 giờ để chuyển đổi chính xác.)
+2. **Tìm $k$ biết ở thời điểm 10,0 năm số hạt còn lại là $N_t = k \times 10^{22}$:** Đổi $t = 10,0 \times 365 \times 86.400 = 3,1536 \times 10^8$ s, tích $\lambda t = 2,50 \times 10^{-10} \times 3,1536 \times 10^8 = 0,07884$. Theo định luật phóng xạ: $N_t = N_0 e^{-\lambda t} = 1,28 \times 10^{23} \times e^{-0,07884} \approx 1,18296 \times 10^{23} = 11,83 \times 10^{22} \implies k = \mathbf{11,83}$.
+
+[BÀI HỌC]
+Nhãn: DẠNG 2 · 4.9
+Tiêu đề: Động học phóng xạ và phản ứng hạt nhân có góc bay
+Hai công cụ đi cùng nhau: **bảo toàn năng lượng** toàn phần và **bảo toàn vectơ động lượng**, nối bằng $p^2 = 2mK$. Hạt mẹ đứng yên thì hai hạt con bay ngược chiều với cùng độ lớn động lượng.
+
+[VÍ DỤ]
+Nhãn: BÀI MẪU 4A
+Tiêu đề: Phân rã alpha của pôlôni 210 đứng yên
+Hạt nhân $^{210}\text{Po}$ đứng yên phân rã $\alpha$ thành $^{206}\text{Pb}$. Cho $m_{\text{Po}} = 209,98287$ u, $m_{\text{Pb}} = 205,97446$ u, $m_{\text{He}} = 4,00260$ u, 1 u = 931,5 MeV/c², chu kì bán rã 138 ngày. Tính năng lượng tỏa ra, động năng của mỗi hạt, và tỉ số khối lượng chì trên pôlôni sau 276 ngày.
+Lời giải:
+Năng lượng tỏa ra của một phân rã là $\Delta E = (209,98287 - 205,97446 - 4,00260) \times 931,5 = 5,412$ MeV. Do hạt nhân mẹ đứng yên ($\vec{p}_{\text{Po}} = \vec{0}$), hai hạt con bay ngược chiều với cùng độ lớn động lượng $p_\alpha = p_{\text{Pb}} \implies 2 m_\alpha K_\alpha = 2 m_{\text{Pb}} K_{\text{Pb}} \implies \frac{K_\alpha}{K_{\text{Pb}}} = \frac{m_{\text{Pb}}}{m_\alpha} \approx \frac{206}{4}$.
+
+Kết hợp $K_\alpha + K_{\text{Pb}} = \Delta E$ cho $K_\alpha = \frac{206}{210} \times 5,412 \approx 5,31$ MeV và $K_{\text{Pb}} = \frac{4}{210} \times 5,412 \approx 0,10$ MeV (hạt nhẹ luôn mang phần lớn động năng). Sau 276 ngày (đúng 2 chu kì $T$), tỉ số số hạt là $\frac{N_{\text{Pb}}}{N_{\text{Po}}} = 2^2 - 1 = 3$, nhưng tỉ số khối lượng phải là $\frac{m_{\text{Pb}}}{m_{\text{Po}}} = \frac{206}{210} \times 3 \approx 2,94$.
+
+[VÍ DỤ]
+Nhãn: BÀI MẪU 4B
+Tiêu đề: Phản ứng có hạt bay vuông góc
+Hạt $\alpha$ có động năng 4,0 MeV bắn vào hạt nhân $^{14}_7\text{N}$ đứng yên gây phản ứng $^4_2\text{He} + ^{14}_7\text{N} \to ^{17}_8\text{O} + ^1_1\text{p}$ ($m_\alpha = 4,0015$ u, $m_{\text{N}} = 13,9992$ u, $m_{\text{O}} = 16,9947$ u, $m_p = 1,0073$ u). Biết prôtôn bay ra vuông góc với phương tới của hạt $\alpha$, tính $K_p$ và $K_{\text{O}}$.
+Lời giải:
+Năng lượng phản ứng là $\Delta E = (4,0015 + 13,9992 - 16,9947 - 1,0073) \times 931,5 = -1,2109$ MeV (phản ứng **thu năng lượng**). Bảo toàn năng lượng cho $K_p + K_{\text{O}} = K_\alpha + \Delta E = 2,7891$ MeV. Bảo toàn động lượng $\vec{p}_\alpha = \vec{p}_p + \vec{p}_{\text{O}}$ kết hợp $\vec{p}_p \perp \vec{p}_\alpha$ cho $p_{\text{O}}^2 = p_\alpha^2 + p_p^2 \iff m_{\text{O}} K_{\text{O}} = m_\alpha K_\alpha + m_p K_p$.
+
+Thế $K_{\text{O}} = 2,7891 - K_p$ với khối lượng chính xác theo u thu được $K_p \approx 1,74$ MeV và $K_{\text{O}} \approx 1,05$ MeV (nếu đề quy ước lấy gần đúng khối lượng bằng số khối $A$, kết quả là $K_p \approx 1,75$ MeV và $K_{\text{O}} \approx 1,04$ MeV — luôn đọc kĩ quy ước của đề).
+
+[BÀI HỌC]
+Nhãn: DẠNG 3 · 4.10
+Tiêu đề: Bẫy phân rã β⁺ và bộ bài toán thực tế
+Bốn tình huống thực tế hay ra ở Phần III: phân rã $\beta^+$ dùng khối lượng nguyên tử, nhiên liệu nhà máy điện hạt nhân, định tuổi bằng phóng xạ, và liều lượng trong y học hạt nhân.
+
+[VÍ DỤ]
+Nhãn: BÀI TOÁN 1
+Tiêu đề: Kiểm chứng bẫy phân rã β⁺ của cacbon 11
+Xét phân rã $^{11}_6\text{C} \to ^{11}_5\text{B} + ^0_{+1}e + \nu$. Cho khối lượng nguyên tử $M(^{11}\text{C}) = 11,011433$ u, $M(^{11}\text{B}) = 11,009305$ u và $m_e = 0,00054858$ u. Tính năng lượng tỏa ra.
+Lời giải:
+Năng lượng tỏa ra chính xác là $\Delta E = [11,011433 - 11,009305 - 2 \times 0,00054858] \times 931,5 \approx \mathbf{0,96}$ MeV — nếu sập bẫy quên trừ $2 m_e$ sẽ ra sai hẳn 1,98 MeV.
+
+[VÍ DỤ]
+Nhãn: BÀI TOÁN 2
+Tiêu đề: Nhiên liệu nhà máy điện hạt nhân
+Xét nhà máy công suất điện 1000 MW (10⁹ W), hiệu suất 35%, mỗi phân hạch $^{235}\text{U}$ tỏa 200 MeV (3,2 × 10⁻¹¹ J). Tính khối lượng $^{235}\text{U}$ nguyên chất tiêu thụ trong 1 năm (365 ngày).
+Lời giải:
+Trong 1 năm (365 × 86.400 s), tổng nhiệt lượng lò sinh ra là $E_{\text{nhiệt}} = \frac{P_{\text{đ}}}{H} t$, số phân hạch cần thiết là $N = \frac{E_{\text{nhiệt}}}{E_f}$, tương ứng (lấy $N_A = 6,022 \times 10^{23}$ mol⁻¹) khối lượng $^{235}\text{U}$ nguyên chất tiêu thụ trọn một năm chỉ khoảng $m = \frac{N}{N_A} \cdot 0,235 \approx \mathbf{1098,79}$ kg (chưa tới 1,1 tấn).
+
+[VÍ DỤ]
+Nhãn: BÀI TOÁN 3
+Tiêu đề: Định tuổi cổ vật bằng cacbon 14 và mẫu đá bằng urani 238
+1. Cổ vật gỗ có độ phóng xạ riêng 9,2 phân rã/(phút·g), mẫu gỗ tươi cùng loại 15,3 phân rã/(phút·g). $^{14}\text{C}$ có $T = 5730$ năm. Tính tuổi cổ vật.
+2. Mẫu đá cổ ban đầu không chứa chì nay có $\frac{m(^{206}\text{Pb})}{m(^{238}\text{U})} = 0,35$. $^{238}\text{U}$ có $T = 4,47$ tỉ năm. Tính tuổi mẫu đá.
+Lời giải:
+Một cổ vật gỗ có độ phóng xạ riêng 9,2 phân rã/(phút·g) so với mẫu gỗ tươi cùng loại 15,3 phân rã/(phút·g) có tuổi $t = T \log_2\left(\frac{H_0}{H}\right) = 5730 \times \log_2\left(\frac{15,3}{9,2}\right) \approx \mathbf{4205}$ năm.
+
+Tương tự, một mẫu đá cổ ban đầu không chứa chì nay có tỉ lệ khối lượng $\frac{m(^{206}\text{Pb})}{m(^{238}\text{U})} = 0,35$; đổi sang tỉ lệ số hạt $\frac{N_{\text{Pb}}}{N_{\text{U}}} = \frac{238}{206} \times 0,35 \approx 0,40437 = 2^{t/T} - 1$, suy ra tuổi mẫu đá là $t = 4,47 \times 10^9 \times \log_2(1,40437) \approx \mathbf{2,19}$ tỉ năm.
+
+[VÍ DỤ]
+Nhãn: BÀI TOÁN 4
+Tiêu đề: Liều lượng y học hạt nhân với iôt 131
+Đồng vị $^{131}\text{I}$ có chu kì bán rã $T = 8,02$ ngày. Một liều phóng xạ được điều chế lúc 8 giờ sáng thứ Hai với độ phóng xạ 370 MBq (10 mCi), tiêm cho bệnh nhân sau 48 giờ (2,0 ngày). Tính độ phóng xạ lúc tiêm, số hạt nhân và khối lượng $^{131}\text{I}$ đưa vào cơ thể.
+Lời giải:
+Độ phóng xạ tại thời điểm tiêm còn $H = 370 \times 2^{-2,0/8,02} \approx \mathbf{311,27}$ MBq; đổi $\lambda = \frac{\ln 2}{8,02 \times 86.400}$ s⁻¹, số hạt nhân $^{131}\text{I}$ đưa vào cơ thể là $N = \frac{H}{\lambda} \approx 3,11 \times 10^{14}$, tương ứng (lấy $N_A = 6,022 \times 10^{23}$ mol⁻¹) khối lượng vật chất siêu nhỏ $m = \frac{N}{N_A} \cdot 131 \approx \mathbf{67,69}$ nanôgam.
+
+[CHƯƠNG]
+Nhãn: MỞ RỘNG
+Tiêu đề: Ba chuyên đề học tập Vật lí 12: học bạ, đánh giá năng lực và tư duy hệ thống
+Theo Chương trình GDPT 2018, ba chuyên đề học tập Vật lí 12 là cụm kiến thức tự chọn nhằm phân hóa định hướng nghề nghiệp trong các ngành kĩ thuật điện – điện tử, y sinh và khoa học vật liệu. Dù đề thi tốt nghiệp THPT tập trung vào 4 chủ đề cốt lõi, việc làm chủ trọn vẹn ba chuyên đề này vừa đảm bảo điểm tổng kết học bạ cao nhất, vừa tạo lợi thế áp đảo trong các kỳ thi Đánh giá năng lực và Đánh giá tư duy.
+
+[BÀI HỌC]
+Nhãn: CHUYÊN ĐỀ 1
+Tiêu đề: Dòng điện xoay chiều: mạch RLC, công suất và chỉnh lưu
+Nội dung mở rộng trực tiếp Chương 3 cốt lõi bằng khảo sát định lượng đoạn mạch xoay chiều nối tiếp gồm điện trở thuần $R$, cuộn cảm thuần độ tự cảm $L$ (cảm kháng $Z_L = \omega L$, điện áp $u_L$ sớm pha $\pi/2$ so với $i$) và tụ điện điện dung $C$ (dung kháng $Z_C = \frac{1}{\omega C}$, điện áp $u_C$ trễ pha $\pi/2$ so với $i$).
+
+Tổng trở mạch là $Z = \sqrt{R^2 + (Z_L - Z_C)^2}$, định luật Ohm hiệu dụng $I = \frac{U}{Z}$, độ lệch pha giữa $u$ và $i$ xác định qua $\tan\varphi = \frac{Z_L - Z_C}{R}$ và công suất tiêu thụ $P = U I \cos\varphi = I^2 R$ với hệ số công suất $\cos\varphi = \frac{R}{Z}$.
+
+**Hiện tượng cộng hưởng điện** xuất hiện khi $Z_L = Z_C \iff \omega = \frac{1}{\sqrt{LC}}$: lúc này $Z_{\min} = R$, cường độ dòng điện đạt cực đại $I_{\max} = U/R$, $u$ cùng pha $i$ ($\varphi = 0$, $\cos\varphi = 1$) và công suất đạt cực đại $P_{\max} = U^2/R$.
+
+Bên cạnh đó, chuyên đề trình bày nguyên lí **chỉnh lưu dòng điện xoay chiều** thành một chiều bằng điốt bán dẫn (chỉnh lưu nửa chu kì dùng 1 điốt; chỉnh lưu cả chu kì kiểu cầu dùng 4 điốt), kết hợp **tụ điện mắc song song với tải** để phóng nạp làm phẳng điện áp một chiều đầu ra.
+
+[BÀI HỌC]
+Nhãn: CHUYÊN ĐỀ 2
+Tiêu đề: Một số ứng dụng vật lí trong chẩn đoán y học
+Chuyên đề giải thích cơ chế vật lí của ba công nghệ hình ảnh trụ cột trong bệnh viện hiện đại.
+
+Với **chẩn đoán bằng siêu âm**, sóng âm tần số cao (> 20 kHz, y học thường dùng dải 1–20 MHz) được phát và thu bởi cùng một đầu dò áp điện; khi gặp mặt phân cách giữa hai mô có **âm trở** $Z = \rho v$ khác nhau, một phần sóng bị phản xạ trở lại (chênh lệch âm trở càng lớn thì phản xạ càng mạnh, giải thích vì sao phải bôi gel siêu âm lên da để đẩy sạch không khí khỏi khe hở) và máy tính đo thời gian phản xạ để dựng hình lát cắt mô mềm an toàn không bức xạ ion hóa.
+
+Với **Tia X, Chụp X-quang và Chụp cắt lớp (CT)**, tia X sinh ra khi chùm electron gia tốc dưới điện áp cao đập vào đối catôt kim loại nặng; khi chùm tia X song song đi qua cơ thể, cường độ bị **suy giảm** theo hàm mũ $I = I_0 e^{-\mu x}$.
+
+Xương hấp thụ tia X mạnh hơn nhiều so với mô mềm nên ít tia X tới phim hơn tạo hình sáng (trắng), còn mô mềm cho nhiều tia đi qua tạo vùng tối (đậm); chụp cắt lớp CT quay đồng thời nguồn tia X và cảm biến để máy tính dựng lát cắt không gian 3D sắc nét.
+
+Với **chụp ảnh cộng hưởng từ (MRI)**, cơ thể đặt trong từ trường tĩnh rất mạnh (1,5–3 T) để định hướng mômen từ spin của các prôtôn (hạt nhân $^1\text{H}$ giàu trong nước và mỡ), sau đó kích thích bằng xung sóng vô tuyến cộng hưởng và thu tín hiệu hồi phục để tạo ảnh mô mềm có độ tương phản cao mà không dùng tia X.
+
+[BÀI HỌC]
+Nhãn: CHUYÊN ĐỀ 3
+Tiêu đề: Vật lí lượng tử
+Chuyên đề dẫn nhập bốn trụ cột của vật lí hiện đại.
+
+Thứ nhất, trong **hiệu ứng quang điện**, ánh sáng gồm các lượng tử năng lượng (photon) mang năng lượng $\varepsilon = h f = \frac{h c}{\lambda}$ (với hằng số Planck $h \approx 6,626 \times 10^{-34}$ J·s); để bứt electron khỏi bề mặt kim loại có công thoát $A$, bước sóng kích thích phải thỏa $\lambda \le \lambda_0 = \frac{h c}{A}$, và động năng ban đầu cực đại của quang electron tuân theo phương trình Einstein $\frac{h c}{\lambda} = A + W_{\text{đ}0\max}$.
+
+Thứ hai, theo **lưỡng tính sóng – hạt**, mọi vi hạt có động lượng $p = m v$ đều gắn với **bước sóng de Broglie** $\lambda = \frac{h}{p} = \frac{h}{m v}$, được kiểm chứng qua thí nghiệm nhiễu xạ electron của Davisson và Germer.
+
+Thứ ba, **quang phổ vạch nguyên tử** bắt nguồn từ việc nguyên tử chỉ tồn tại ở các mức năng lượng gián đoạn; khi chuyển từ mức cao $E_n$ về mức thấp $E_m$, nguyên tử phát photon năng lượng $\varepsilon = h f = E_n - E_m$, tạo hệ vạch đặc trưng riêng cho từng nguyên tố.
+
+Thứ tư, **lí thuyết vùng năng lượng chất rắn** mô tả các mức năng lượng mở rộng thành **vùng hóa trị** (chứa electron liên kết) và **vùng dẫn** (chứa electron tự do dẫn điện), ngăn cách bởi **vùng cấm** có độ rộng $E_g$: kim loại có vùng dẫn và vùng hóa trị chồng lấp (hoặc vùng dẫn điền một phần) nên dẫn điện mạnh; chất điện môi có vùng cấm rất rộng; còn chất bán dẫn có vùng cấm hẹp nên khi tăng nhiệt độ hoặc chiếu sáng thích hợp, electron dễ nhảy lên vùng dẫn làm độ dẫn điện tăng mạnh.
+
+[CHƯƠNG]
+Nhãn: VỀ ĐÍCH
+Tiêu đề: Cẩm nang thực chiến phòng thi và lộ trình tự học đạt 10 tuyệt đối
+
+
+[BÀI HỌC]
+Nhãn: 5.1
+Tiêu đề: 10 lỗi mất điểm oan cần triệt tiêu
+Tổng kết từ giáo viên luyện thi và trải nghiệm thực tế qua hai kỳ thi 2025–2026 cho thấy phần lớn thí sinh học lực giỏi hụt điểm 10 không phải vì thiếu kiến thức nâng cao, mà do lặp lại một trong 10 lỗi kĩ thuật dưới đây:
+
+| STT | Lỗi thường gặp dễ mất điểm | Ví dụ sai lầm thực tế | Nguyên tắc tự kiểm soát tuyệt đối |
+|---|---|---|---|
+| 1 | **Nhầm độ biến thiên với giá trị** | Đề hỏi "áp suất **tăng thêm** bao nhiêu %" (11,8%) nhưng tính tỉ số $p_2/p_1$ (111,8%). | Gạch chân ngay từ khóa lệnh hỏi: "tăng thêm", "giảm đi", "còn lại", "đã phân rã", "đã xả ra". |
+| 2 | **Quên đổi nhiệt độ sang Kelvin** | Chia trực tiếp 48,5 °C cho 14,5 °C trong định luật chất khí. | Mọi tỉ số khí ($p, V, T$) cùng $\overline{W_{\text{đ}}}, v_{\text{rms}}$ bắt buộc dùng Kelvin; chỉ độ chênh $\Delta T = \Delta t$ không cần cộng 273. |
+| 3 | **Sai đơn vị SI và tiền tố thập phân** | Thay $M$ theo g/mol vào $v_{\text{rms}} = \sqrt{3RT/M}$; quên đổi mV, µT, cm², lít. | Luôn viết kèm đơn vị khi thế số; đối chiếu lại tiền tố đơn vị câu hỏi yêu cầu trước khi tô phiếu. |
+| 4 | **Làm tròn ở bước trung gian** | Làm tròn $\Phi_0 = 0,1414 \to 0,14$ rồi thế tiếp tìm $B$ làm lệch chữ số cuối. | Lưu giá trị trung gian bằng biến nhớ máy tính; **chỉ làm tròn đúng một lần ở kết quả cuối cùng**. |
+| 5 | **Nhầm góc từ thông $\alpha$ và lực từ $\theta$** | Lấy góc giữa $\vec{B}$ và //mặt khung// thay vào $\cos\alpha$; nhân thêm $\cos\theta$ khi $\vec{I} \perp \vec{B}$. | Vẽ phác nhanh pháp tuyến $\vec{n}$ cho từ thông và hình chiếu không gian cho lực từ. |
+| 6 | **Nhầm dấu công $A$ trong Định luật I** | Thấy khí dãn nở nên thay $A = +p\Delta V$ vào $\Delta U = A + Q$. | Ghi nhớ quy tắc bất biến: **Nén là Nhận ($A > 0$), Dãn là Sinh ($A < 0$)**. |
+| 7 | **Nhầm phân tử khí theo môn Hóa học** | Lấy $M_{\text{O}} = 16$ thay cho $M_{\text{O}_2} = 32$; coi O₂ là khí đơn nguyên tử. | Khí thông thường tồn tại dạng hai nguyên tử (H₂, N₂, O₂); chỉ khí hiếm (He, Ne, Ar) là đơn nguyên tử. |
+| 8 | **Quên đổi chu kì $T$ sang giây khi tính $H$** | Dùng $\lambda$ đơn vị ngày⁻¹ nhân với $N$ rồi kết luận ra Bq. | 1 Bq = 1 s⁻¹, bắt buộc đổi $T$ sang giây (1 ngày = 86.400 s; 1 năm = 365 × 86.400 s). |
+| 9 | **Quên trừ $2 m_e$ ở $\beta^+$ & Nhầm tỉ số $m$ với $N$** | Lấy $M(^{11}\text{C}) - M(^{11}\text{B})$ bỏ sót $2 m_e$; lấy $m_{\text{con}}/m_{\text{mẹ}} = 2^{t/T} - 1$. | Kiểm tra đề cho //khối lượng nguyên tử// hay //hạt nhân//; tỉ số khối lượng luôn nhân thêm $A_{\text{con}}/A_{\text{mẹ}}$. |
+| 10 | **Nhầm chiều sai số thí nghiệm nhiệt** | Tưởng hao phí nhiệt ra môi trường làm $c$ đo được //nhỏ hơn// giá trị thực. | Hao phí làm $\Delta T_{\text{đo}}$ nhỏ đi $\implies c_{\text{đo}} = \frac{P t}{m \Delta T_{\text{đo}}}$ **lớn hơn** thực tế; nước càng nóng hao phí càng lớn. |
+
+[BÀI HỌC]
+Nhãn: 5.2
+Tiêu đề: Quy chuẩn tô phiếu Phần III và chiến thuật phân bổ 50 phút
+Theo hướng dẫn chính thức tại **Công văn 1239/BGDĐT-QLCL** của Bộ Giáo dục và Đào tạo về phiếu trả lời trắc nghiệm kỳ thi tốt nghiệp THPT, mỗi câu ở Phần III (trả lời ngắn) gồm đúng **4 cột kí tự** (tối đa 4 kí tự tính cả dấu trừ và dấu phẩy thập phân):
+
+- Điền và tô **căn lề trái** từ cột 1 sang phải, bỏ trống các cột bên phải nếu không dùng hết (ví dụ đáp số ``10``: cột 1 tô ``1``, cột 2 tô ``0``, để trống cột 3 và 4).
+- Hàng dấu trừ (``-``) **chỉ tồn tại ở cột 1**. Ví dụ đáp số ``-1,4`` chiếm trọn 4 cột: cột 1 tô ``-``, cột 2 tô ``1``, cột 3 tô dấu phẩy ``,``, cột 4 tô ``4``.
+- Đọc thật kĩ yêu cầu làm tròn ở cuối mỗi câu (hàng đơn vị, hàng phần mười hay hàng phần trăm) và chỉ làm tròn một lần cuối cùng.
+
+Chiến thuật phân bổ 50 phút thi để khóa chặt điểm 10:
+
+1. **Phút 0 – 12 (Hoàn tất 18 câu Phần I — 4,5 điểm):** Làm dứt khoát từ câu dễ đến câu khó, đọc hết cả 4 phương án A, B, C, D để tránh bẫy phủ định ("không đúng", "sai"), tô kín và chính xác vào phiếu, không bỏ trống bất kì câu nào.
+2. **Phút 12 – 28 (Chinh phục 4 câu Phần II — 4,0 điểm):** Dành khoảng 4 phút mỗi câu, đọc kĩ toàn bộ ngữ cảnh thí nghiệm hoặc hiện tượng gốc trước khi xét 4 ý a, b, c, d. **Chỉ tô đáp án sau khi đã hoàn chỉnh cả 4 ý của câu đó** để đối chiếu logic chéo giữa các ý.
+3. **Phút 28 – 45 (Giải quyết 6 câu Phần III — 1,5 điểm):** Mỗi chùm 2 câu dùng chung ngữ cảnh nên tóm tắt dữ kiện ra nháp một lần thật sạch, bấm máy tính kiểm tra hai lần và **làm xong câu nào tô ngay câu đó** đúng quy tắc căn lề trái 4 cột.
+4. **Phút 45 – 50 (Kiểm tra chéo toàn bài):** Rà soát các ý Phần II còn phân vân, kiểm tra lại đơn vị và quy định làm tròn của 6 câu Phần III, đối chiếu mã đề và số báo danh trên phiếu trước khi nộp bài.
+
+[BÀI HỌC]
+Nhãn: 5.3
+Tiêu đề: Lộ trình tự học cả năm lớp 12
+Để biến giáo trình này thành điểm 10 trong phòng thi, hãy bám sát 4 giai đoạn thực thi tuần tự theo năm học:
+
+1. **Giai đoạn 1 — Học sâu nền tảng và Tự giải thích bản chất (Học kì I: Chương 1 & 2; đầu Học kì II: Chương 3 & 4):** Với mỗi bài học, tự diễn giải bằng ngôn từ của chính mình //vì sao// công thức đúng trong điều kiện nào, tự vẽ lại toàn bộ sơ đồ thí nghiệm của cả ba bộ sách (KNTT, CTST, CD) và tự đặt câu hỏi biến đổi ("nếu đảo chiều dòng điện / tăng nhiệt độ phòng / thay dây nylon thì số liệu đo đổi ra sao?").
+2. **Giai đoạn 2 — Chuyên đề hóa bài tập phân hóa và Sai số thực nghiệm (Song song cuối từng chương):** Giải lại hoàn toàn độc lập tất cả các bài mẫu 9–10 điểm trong tài liệu này mà không nhìn lời giải, sau đó mở rộng sang Sách bài tập của cả 3 bộ SGK, chú trọng các bài toán liên môn – liên lớp (lực đẩy Archimedes, mặt phẳng nghiêng, mạch điện một chiều, sai số phép đo).
+3. **Giai đoạn 3 — Rèn tư duy phản biện Phần II và Kỉ luật bấm máy Phần III (Tháng 3 – Tháng 4):** Lập một "Sổ tay bẫy Đúng/Sai" ghi chép mọi ý Phần II từng chọn nhầm kèm giải thích bản chất ngắn gọn; luyện thao tác lưu biến nhớ ``STO/RCL`` trên máy tính cầm tay để triệt tiêu hoàn toàn sai số làm tròn trung gian.
+4. **Giai đoạn 4 — Luyện đề thực chiến đúng 50 phút chuẩn cấu trúc Bộ GD&ĐT (Tháng 5 – Tháng 6):** Thi thử tối thiểu 20–30 đề chuẩn cấu trúc 2025–2026 (đề chính thức và đề các Sở GD&ĐT) với đồng hồ đếm ngược 50 phút, tô trực tiếp trên mẫu phiếu trả lời trắc nghiệm 4 cột theo Công văn 1239 để rèn phản xạ phòng thi không sai sót. Tối hôm trước ngày thi, ngủ sớm và xếp sẵn vào túi trong suốt 2 máy tính bỏ túi, 3–4 bút chì gọt sẵn, tẩy, nước uống xé nhãn và đầy đủ giấy tờ dự thi.

@@ -39,12 +39,13 @@ web.web.mon.forEach((mon) => {
   const fMon = path.join(GOC, mon, 'mon.txt');
   if (!fs.existsSync(fMon)) { soLoi++; console.log('LỖI   Không thấy ' + path.join('du-lieu', mon, 'mon.txt')); return; }
   bao(fMon, D.docMon(doc(fMon)));
-  const fCn = path.join(GOC, mon, 'cam-nang.txt');
-  if (fs.existsSync(fCn)) {
+  ['cam-nang.txt', 'meo-lam-de.txt'].forEach((ten) => {
+    const fCn = path.join(GOC, mon, ten);
+    if (!fs.existsSync(fCn)) return;
     const chu = doc(fCn), kq = D.docCamNang(chu);
     kq.loi.push(...soatTex(chu), ...kiemHinh(mon, D.hinhCamNang(kq.muc)));
     bao(fCn, kq);
-  }
+  });
   const tm = path.join(GOC, mon, 'de');
   const cac = fs.existsSync(tm) ? fs.readdirSync(tm).sort() : [];
   let cau = 0;
