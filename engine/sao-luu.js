@@ -189,8 +189,10 @@
     }
     return r;
   }
-  function docBang(k, kho = localStorage) {
-    return loc(k, docKhoa(kho, k));
+  // Trình duyệt chặn lưu thì chỉ đọc tới localStorage cũng ném lỗi: coi như bảng trống, trang vẫn chạy.
+  const khoMay = () => { try { return localStorage; } catch { return null; } };
+  function docBang(k, kho = khoMay()) {
+    return kho ? loc(k, docKhoa(kho, k)) : {};
   }
   function ghiBang(k, id, x) {
     try {
