@@ -10,7 +10,7 @@
   let web = null, cacMon = [], loai = 'de', luot = 0, tenFile = 'de-01.txt';
   const LOAI = {
     de: { ten: 'Đề thi', mau: 'mau/de-mau.txt', goiY: 'Dán đề vào đây, hoặc kéo file .txt thả vào khung này.' },
-    camnang: { ten: 'Cẩm nang', mau: 'mau/cam-nang-mau.txt', goiY: 'Dán nội dung cam-nang.txt vào đây.' },
+    camnang: { ten: 'Kiến thức', mau: 'mau/cam-nang-mau.txt', goiY: 'Dán nội dung cam-nang.txt vào đây.' },
     mon: { ten: 'Thông tin môn', mau: 'mau/mon-mau.txt', goiY: 'Dán nội dung mon.txt vào đây.' }
   };
 

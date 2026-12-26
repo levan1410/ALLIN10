@@ -1,6 +1,6 @@
 # Hệ Thống Ôn Tập 20/80
 
-Một trang web, nhiều môn. Mỗi môn có phòng luyện đề tự chấm, cẩm nang và sổ tay câu sai riêng.
+Một trang web, nhiều môn. Mỗi môn gồm hai phần tách riêng: ôn kiến thức theo lộ trình từng bài (có dấu đã học và tiến độ) và phần làm đề tự chấm kèm sổ tay câu sai.
 
 Thêm đề hay thêm môn chỉ cần tải file chữ lên, không phải sửa mã. Cách làm nằm trong [HUONG-DAN.md](HUONG-DAN.md).
 

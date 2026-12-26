@@ -16,7 +16,7 @@ Ai có địa chỉ web đều xem được nội dung.
 
 Đề là file chữ, tên theo số thứ tự: `de-11.txt`, `de-12.txt`... Trang web tự tìm thấy đề mới, không phải khai báo ở đâu.
 
-1. Mở trang web, bấm **Nạp thêm đề, thêm môn** ở cuối trang.
+1. Mở trang web, bấm **Nạp thêm nội dung** ở cuối trang.
 2. Chọn môn, dán đề vào khung. Trang báo chỗ sai kèm số dòng và cho xem trước tờ đề.
 3. Khi trang báo **File đúng mẫu**, bấm **Tải file về máy**.
 4. Bấm **Mở chỗ tải lên**, kéo file vào trang GitHub vừa mở, bấm **Commit changes**.
@@ -32,7 +32,7 @@ Số thứ tự nên liền nhau. Muốn sửa một đề đã có, tải lên 
 
 ## 4. Thêm một môn
 
-1. Mở trang **Nạp thêm đề, thêm môn**, kéo xuống phần **Thêm môn mới**, gõ tên môn.
+1. Mở trang **Nạp thêm nội dung**, kéo xuống phần **Thêm môn mới**, gõ tên môn.
 2. Làm theo ba bước trang viết sẵn: tạo file `mon.txt`, thêm một dòng vào `du-lieu/trang-web.txt`, tải đề đầu tiên.
 
 Thư mục của một môn:
@@ -40,18 +40,19 @@ Thư mục của một môn:
 ```
 du-lieu/hoa-hoc-12/
   mon.txt         tên môn, kí hiệu, số phút
-  cam-nang.txt    cẩm nang, có thể chưa cần
+  cam-nang.txt    phần ôn kiến thức, mỗi [BÀI HỌC] là một bài trong lộ trình
+  meo-lam-de.txt  cẩm nang ngắn trong phần làm đề, có thể không cần
   de/de-01.txt    các đề
   hinh/           các hình
 ```
 
-### Cẩm nang hoặc giáo trình của môn
+### Phần kiến thức (lộ trình) của môn
 
-Viết trong file `cam-nang.txt`, theo mẫu `mau/cam-nang-mau.txt`. Kiểm tra trước ở trang **Nạp thêm đề, thêm môn**, chọn **Cẩm nang**.
+Viết trong file `cam-nang.txt`, theo mẫu `mau/cam-nang-mau.txt`. Kiểm tra trước ở trang **Nạp thêm nội dung**, chọn **Kiến thức**.
 
 - `[BÀI HỌC]`: bài dài có đoạn văn, bảng, hình, công thức `$...$`.
 - `[VÍ DỤ]`: đề bài hiện sẵn, phần sau dòng `Lời giải:` bấm mới mở.
-- `[CHƯƠNG]`: tài liệu dài thì đặt một mục này trước mỗi chương. Từ 2 chương trở lên, web tự chia trang và hiện mục lục. Xem `du-lieu/toan-12/cam-nang.txt`.
+- `[CHƯƠNG]`: tài liệu dài thì đặt một mục này trước mỗi chương, web gom các bài phía sau thành một chặng trong lộ trình. Xem `du-lieu/toan-12/cam-nang.txt`.
 
 ## 5. Cách viết một đề
 

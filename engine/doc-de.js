@@ -567,7 +567,7 @@
   // THÔNG TIN MÔN (mon.txt) VÀ TRANG WEB (trang-web.txt)
   // -----------------------------------------------------------------------
   const KHOA_MON = {
-    'tên môn': 'ten', 'tên ngắn': 'tenNgan', 'kí hiệu': 'kiHieu', 'ký hiệu': 'kiHieu', 'dòng phụ': 'dongPhu',
+    'tên môn': 'ten', 'tên ngắn': 'tenNgan', 'kí hiệu': 'kiHieu', 'ký hiệu': 'kiHieu', 'dòng phụ': 'dongPhu', 'dòng phụ đề': 'dongPhuDe',
     'giới thiệu': 'gioiThieu', 'đơn vị ra đề': 'donVi', 'tên đề': 'tenDe', 'thời gian': 'phut',
     'dòng cuối đề': 'dongCuoi', 'lưu ý đề': 'luuY', 'tên cẩm nang': 'tenCamNang'
   };
@@ -583,7 +583,7 @@
     return { loi, canhBao, con };
   }
   function docMon(raw) {
-    const mon = { ten: '', tenNgan: '', kiHieu: '', dongPhu: '', gioiThieu: '', donVi: '', tenDe: 'Đề ôn tập', phut: 45, dongCuoi: 'HẾT', luuY: '', tenCamNang: 'Cẩm nang' };
+    const mon = { ten: '', tenNgan: '', kiHieu: '', dongPhu: '', dongPhuDe: '', gioiThieu: '', donVi: '', tenDe: 'Đề ôn tập', phut: 45, dongCuoi: 'HẾT', luuY: '', tenCamNang: 'Cẩm nang' };
     const r = docKhoa(raw, KHOA_MON, mon);
     r.con.forEach((x) => r.canhBao.push({ dong: x.dong, chu: 'Không hiểu dòng "' + x.chu.slice(0, 50) + '" nên bỏ qua.' }));
     if (!mon.ten) r.loi.push({ dong: 1, chu: 'Thiếu dòng "Tên môn: ..."' });
@@ -655,17 +655,39 @@
     return { muc, loi, canhBao };
   }
 
-  // Cẩm nang có từ 2 mục [CHƯƠNG] trở lên thì hiện từng chương. Các mục đứng trước chương đầu thuộc chương đầu.
-  function chiaChuong(muc) {
-    if (muc.filter((m) => m.loai === 'chuong').length < 2) return null;
-    const ds = [];
-    let dau = [];
+  // Chia cẩm nang thành lộ trình học: mỗi [CHƯƠNG] là một chặng, mỗi [BÀI HỌC] là một bài, theo đúng thứ tự trong file.
+  // [VÍ DỤ] và [CẢNH BÁO] đi kèm bài đứng trước. Trả về { dau, chang: [{ chuong, bai: [bài] }], bai: [mọi bài] };
+  // mỗi bài: { khoa, nhan, tieuDe, muc, chang, vt } với vt là số thứ tự từ 0, khoa dùng để nhớ bài đã học.
+  const MO_BAI = { baiHoc: 1, the: 1, dsMeo: 1, meo: 1, dsBay: 1, dsBang: 1, bang: 1 };
+  const DI_KEM = { meo: ['meo', 'dsMeo'], bang: ['bang', 'dsBang'] };
+  function chiaLoTrinh(muc) {
+    const lt = { dau: [], chang: [], bai: [] };
+    let chang = null, bai = null, cho = [];
+    const moBai = (m) => {
+      if (!chang) { chang = { chuong: null, bai: [] }; lt.chang.push(chang); }
+      bai = { nhan: m.nhan, tieuDe: m.tieuDe, loai: m.loai, muc: cho, chang: lt.chang.length - 1, vt: lt.bai.length };
+      cho = [];
+      chang.bai.push(bai); lt.bai.push(bai);
+    };
+    const dongChang = () => { if (chang && chang.chuong && !chang.bai.length) moBai(chang.chuong); };
     muc.forEach((m) => {
-      if (m.loai === 'chuong') { ds.push({ chuong: m, muc: dau.concat(m) }); dau = []; }
-      else if (ds.length) ds[ds.length - 1].muc.push(m);
-      else dau.push(m);
+      if (m.loai === 'moDau' || m.loai === 'maTran' || (m.loai === 'canhBao' && !chang)) { lt.dau.push(m); return; }
+      if (m.loai === 'chuong') { dongChang(); chang = { chuong: m, bai: [] }; lt.chang.push(chang); bai = null; return; }
+      if (m.loai === 'canhBao' && !bai) { cho.push(m); return; }
+      const kem = bai && (!MO_BAI[m.loai] || (DI_KEM[m.loai] || []).includes(bai.loai));
+      if (!kem) moBai(m);
+      bai.muc.push(m);
     });
-    return ds;
+    dongChang();
+    const dem = {};
+    lt.bai.forEach((b) => { if (b.nhan) dem[b.nhan] = (dem[b.nhan] || 0) + 1; });
+    const co = new Set();
+    lt.bai.forEach((b) => {
+      let k = b.nhan && dem[b.nhan] === 1 ? b.nhan : (b.nhan + '|' + b.tieuDe);
+      while (co.has(k)) k += '+';
+      co.add(k); b.khoa = k;
+    });
+    return lt;
   }
   const hinhCamNang = (muc) => muc.flatMap((m) => timHinh(m.noiDung).concat(timHinh(m.loiGiai)));
 
@@ -710,6 +732,6 @@
 
   return {
     CHU, TEN_LOAI, giaiMa, chuanHoa, docSo, thoat, thoatThuocTinh, trongDong, khoi, timHinh, hinhTrongDe,
-    docDe, docMon, docTrangWeb, docCamNang, chiaChuong, hinhCamNang, chamCau, chamDe, dungTraLoiNgan
+    docDe, docMon, docTrangWeb, docCamNang, chiaLoTrinh, hinhCamNang, chamCau, chamDe, dungTraLoiNgan
   };
 });

@@ -30,9 +30,17 @@
       return chu === null ? { ma, loi: [{ chu: 'Không thấy file ' + goc(ma) + 'mon.txt.' }] } : { ma, ...D.docMon(chu) };
     } catch (e) { return { ma, loi: [{ chu: e.message }] }; }
   }
-  async function layCamNang(ma) {
-    const chu = await layChu(goc(ma) + 'cam-nang.txt').catch(async (e) => { if (e.sai || !(await layChu(goc(ma) + 'mon.txt'))) throw e; return null; });
-    return chu === null ? null : D.docCamNang(chu);
+  // cam-nang.txt là phần kiến thức; meo-lam-de.txt (có thể không có) là cẩm nang ngắn nằm trong phần làm đề.
+  // Tải một lần rồi nhớ trong lúc trang còn mở.
+  const nhoCn = new Map();
+  function layCamNang(ma, ten) {
+    const url = goc(ma) + (ten || 'cam-nang.txt');
+    if (!nhoCn.has(url)) {
+      nhoCn.set(url, layChu(url).catch(async (e) => { if (e.sai || !(await layChu(goc(ma) + 'mon.txt'))) throw e; return null; })
+        .then((chu) => { if (chu === null) return null; const cn = D.docCamNang(chu); cn.loTrinh = D.chiaLoTrinh(cn.muc); return cn; }));
+      nhoCn.get(url).catch(() => nhoCn.delete(url));
+    }
+    return nhoCn.get(url);
   }
 
   // Tải mọi đề của một môn. khiCo(map) được gọi sau mỗi lượt để trang hiện dần.
@@ -58,27 +66,18 @@
       if (co.length && khiCo) khiCo(ds);
       if (!co.length) break;
     }
-    nhoSoDe(ma, ds.size);
     return ds;
   }
 
-  // Đếm số đề cho trang chủ, nhớ 10 phút
-  const khoaDem = (ma) => 'ontap.dem.' + ma;
-  function nhoSoDe(ma, n) { try { sessionStorage.setItem(khoaDem(ma), JSON.stringify({ n, luc: Date.now() })); } catch (e) { /* bỏ qua */ } }
+  // Đếm số đề đang có, cho trang nạp nội dung gợi ý số tiếp theo
   async function demDe(ma) {
-    try {
-      const x = JSON.parse(sessionStorage.getItem(khoaDem(ma)));
-      if (x && Date.now() - x.luc < 600000) return x.n;
-    } catch (e) { /* bỏ qua */ }
     let n = 0;
     for (let tu = 1; ; tu += NHOM) {
       const kq = await Promise.all(Array.from({ length: NHOM }, (_, k) => fetch(goc(ma) + 'de/' + tenDe(tu + k), { method: 'HEAD', cache: 'no-cache' }).then((r) => r.ok && !/html/.test(r.headers.get('content-type') || ''), () => false)));
       const co = kq.filter(Boolean).length;
-      if (!co) break;
+      if (!co) return n;
       n += co;
     }
-    nhoSoDe(ma, n);
-    return n;
   }
 
   // Hình: SVG chèn thẳng, ảnh khác dùng thẻ img
