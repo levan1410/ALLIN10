@@ -68,14 +68,14 @@
 
   // -----------------------------------------------------------------------
   // CÂU HỎI
-  // ctx = { tl: câu trả lời, mo(pi,ci): đã mở lời giải chưa, khoa: khóa sửa, cheDo, hinh }
+  // ctx = { tl: câu trả lời, mo(pi,ci): đã mở lời giải chưa, khoa: khóa sửa, khoaKhiMo: mở lời giải rồi thì khóa câu đó, gach(pi,ci,i): phương án đã gạch, cheDo, hinh }
   // -----------------------------------------------------------------------
   const layTl = (ctx, pi, ci) => ((ctx.tl || {})[pi] || {})[ci];
   const hopGiai = (dau, giai, ok, ctx) => '<div class="explain-box ' + (ok ? '' : 'wrong-exp') + ' no-print"><strong>' + dau + (giai ? ':' : '') + '</strong> ' + (giai ? D.khoi(giai, ctx) : '') + '</div>';
   const hopMeo = (c, ctx) => (c.meo ? '<div class="pro-tip-box no-print"><strong>⚡ Mẹo giải vượt trội:</strong> ' + D.khoi(c.meo, ctx) + '</div>' : '');
 
   function veCau(p, pi, c, ci, ctx) {
-    const v = layTl(ctx, pi, ci), mo = ctx.mo(pi, ci), khoa = ctx.khoa ? ' disabled' : '';
+    const v = layTl(ctx, pi, ci), mo = ctx.mo(pi, ci), khoaCau = ctx.khoa || (ctx.khoaKhiMo && mo), khoa = khoaCau ? ' disabled' : '';
     const ma = ' data-p="' + pi + '" data-c="' + ci + '"';
     let than = '', cuoi = '', the = c.the.slice();
 
@@ -85,7 +85,9 @@
       than = '<div class="options-list ' + (dai ? 'single-col' : '') + '">' + cac.map((x, i) => {
         let lop = 'opt-btn';
         if (mo) { if (i === c.dung) lop += ' is-correct'; else if (v === i) lop += ' is-wrong'; } else if (v === i) lop += ' selected';
-        return '<button type="button" class="' + lop + '" data-v="chon"' + ma + ' data-i="' + i + '" aria-pressed="' + (v === i) + '"' + khoa + '><span class="opt-letter">' + CHU[i] + '</span><span>' + x + '</span></button>';
+        const gach = !mo && !!ctx.gach && ctx.gach(pi, ci, i), chu = (gach ? 'Bỏ gạch' : 'Gạch bỏ') + ' phương án ' + CHU[i];
+        const nut = '<button type="button" class="' + lop + (gach ? ' is-struck' : '') + '" data-v="chon"' + ma + ' data-i="' + i + '" aria-pressed="' + (v === i) + '"' + khoa + '><span class="opt-letter">' + CHU[i] + '</span><span>' + x + '</span></button>';
+        return !ctx.gach || mo || khoaCau ? nut : '<div class="opt-wrap">' + nut + '<button type="button" class="opt-gach no-print" data-v="gach"' + ma + ' data-i="' + i + '" title="' + chu + '" aria-label="' + chu + '" aria-pressed="' + gach + '"><span aria-hidden="true">✕</span></button></div>';
       }).join('') + '</div>';
       if (mo) {
         const ok = v === c.dung;
@@ -112,7 +114,7 @@
       const ok = mo && D.dungTraLoiNgan(c, v);
       than = '<div class="sa-row"><input type="text" ' + (c.dapAn !== null ? 'inputmode="text" ' : '') + 'autocomplete="off" class="sa-input' + (mo ? (ok ? ' sa-right' : ' sa-wrong') : '') + '" placeholder="Nhập đáp số..." aria-label="Đáp số Câu ' + c.so + ' phần ' + p.so + '" value="' + tt(v || '') + '" data-nhap="ngan"' + ma + khoa + '>' +
         (c.donVi ? '<span>' + trongDong(c.donVi) + '</span>' : '') +
-        (ctx.cheDo === 'practice' && !ctx.khoa ? '<button type="button" class="btn btn-sm no-print" data-v="kiemtra"' + ma + '>Kiểm tra</button>' : '') + '</div>';
+        (ctx.cheDo === 'practice' && !khoaCau ? '<button type="button" class="btn btn-sm no-print" data-v="kiemtra"' + ma + '>Kiểm tra</button>' : '') + '</div>';
       if (mo) cuoi = hopGiai(ok ? '✓ Chính xác (+' + gon(c.diem) + 'đ)' : '✕ Đáp án chuẩn là ' + thoat(c.dapAnChu.replace(/\s*\|\s*/g, ' hoặc ')), c.loiGiai, ok, ctx) + hopMeo(c, ctx);
     } else {
       const x = v || {};

@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="engine/giao-dien.css?v=7cb883a0">
+  <link rel="stylesheet" href="engine/giao-dien.css?v=e3545270">
 </head>
 <body>
   <script>try { if (localStorage.getItem('ontap.nen') === 'dark') document.body.classList.add('dark'); } catch (e) {}</script>
@@ -31,14 +31,21 @@
 
   <footer class="chan-trang no-print">
     <span>Tiến độ học và bài làm chỉ lưu trên trình duyệt này, không gửi đi đâu.</span>
-    <a href="nap-de.html">Nạp thêm nội dung</a>
+    <div class="sao-luu">
+      <button type="button" id="nutSaoLuu" title="Tải về một file chứa toàn bộ tiến độ và bài làm">Sao lưu tiến độ</button>
+      <button type="button" id="nutKhoiPhuc" title="Mở file sao lưu để học tiếp trên máy này">Khôi phục</button>
+      <input type="file" id="tepSaoLuu" accept=".json,application/json" aria-label="Chọn file sao lưu" hidden>
+      <a href="nap-de.html">Nạp thêm nội dung</a>
+    </div>
+    <div id="hopSaoLuu" class="hop-sao-luu" role="status" hidden></div>
   </footer>
 
-  <script src="engine/doc-de.js?v=7cb883a0"></script>
-  <script src="engine/hien-thi.js?v=7cb883a0"></script>
-  <script src="engine/lich-thi.js?v=7cb883a0"></script>
-  <script src="engine/hoc-nen.js?v=7cb883a0"></script>
-  <script src="engine/kho.js?v=7cb883a0"></script>
-  <script src="engine/trang-chinh.js?v=7cb883a0"></script>
+  <script src="engine/doc-de.js?v=e3545270"></script>
+  <script src="engine/hien-thi.js?v=e3545270"></script>
+  <script src="engine/lich-thi.js?v=e3545270"></script>
+  <script src="engine/hoc-nen.js?v=e3545270"></script>
+  <script src="engine/sao-luu.js?v=e3545270"></script>
+  <script src="engine/kho.js?v=e3545270"></script>
+  <script src="engine/trang-chinh.js?v=e3545270"></script>
 </body>
 </html>

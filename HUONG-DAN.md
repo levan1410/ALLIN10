@@ -121,7 +121,14 @@ Câu 1. Nội dung
 
 Có đề Word hay PDF nhiều công thức thì bấm **Chép câu lệnh nhờ Claude chuyển đề** ở trang nạp đề, rồi gửi câu lệnh đó cùng file đề cho Claude.
 
-## 6. Khi có gì đó chưa đúng
+## 6. Các nút giúp học
+
+- **Sao lưu tiến độ** (cuối trang): tải về một file `.json` chứa bài đã học, bài làm, sổ tay câu sai và việc đã tích ở Lịch thi. Sang máy khác, mở web rồi bấm **Khôi phục**, chọn file đó. **Gộp** giữ cả hai bên, **Thay hẳn** xóa tiến độ đang có trên máy.
+- **Che công thức** (đầu mỗi bài có công thức, phím `H`): công thức phần lý thuyết bị làm mờ để tự nhớ lại, bấm từng ô để so. Ví dụ, bài tập và gợi ý không bị che.
+- **Gạch bỏ phương án** khi làm đề: bấm dấu ✕ ở cuối phương án, hoặc bấm chuột phải.
+- **Luyện lại câu sai**: mở **Sổ Tay Câu Sai**, bấm **Luyện lại**. Làm đúng thì câu đó tự rời khỏi sổ tay, bỏ dấu tích nếu muốn giữ.
+
+## 7. Khi có gì đó chưa đúng
 
 - **Tải lên rồi mà chưa thấy đề:** chờ đủ 10 phút rồi tải lại trang. Kiểm tra tên file viết thường, đúng dạng `de-11.txt`, nằm trong thư mục `de` của môn.
 - **Số đề hiện dấu !** ở bảng chọn đề: bấm vào để xem dòng nào cần sửa. Các đề khác vẫn làm bình thường.
