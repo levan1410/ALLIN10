@@ -184,6 +184,7 @@
     const nhan = (m) => (m.nhan ? '<span class="cluster-tag">' + trongDong(m.nhan) + '</span>' : '');
     const h2 = (m) => (m.tieuDe ? '<h2>' + trongDong(m.tieuDe) + '</h2>' : '');
     const moc = {
+      nhanh: (m, i) => '<div data-nhanh="' + i + '"></div>',
       baiHoc: (m, i) => '<div class="editorial-card guide-khoi" id="muc-' + i + '">' + nhan(m) + h2(m) + veNoiDung(m.noiDung, ctxBang) + '</div>',
       viDu: (m, i) => '<div class="editorial-card guide-khoi vi-du" id="muc-' + i + '">' + nhan(m) + h2(m) + veNoiDung(m.noiDung, ctxBang) +
         (m.loiGiai ? '<details class="xem-giai"><summary>Xem lời giải</summary>' + veNoiDung(m.loiGiai, ctxBang) + '</details>' : '') + '</div>',

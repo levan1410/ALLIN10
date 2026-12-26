@@ -618,10 +618,26 @@
   // -----------------------------------------------------------------------
   const MUC = {
     'CẢNH BÁO': 'canhBao', 'MỞ ĐẦU': 'moDau', 'MA TRẬN': 'maTran', 'THẺ': 'the', 'BÀI HỌC': 'baiHoc',
-    'CHƯƠNG': 'chuong', 'VÍ DỤ': 'viDu',
+    'CHƯƠNG': 'chuong', 'VÍ DỤ': 'viDu', 'CÂU HỎI NHANH': 'nhanh',
     'DANH SÁCH MẸO': 'dsMeo', 'MẸO': 'meo', 'DANH SÁCH BẪY': 'dsBay', 'DANH SÁCH BẢNG': 'dsBang', 'BẢNG': 'bang'
   };
   const KHOA_MUC = { 'nhãn': 'nhan', 'tiêu đề': 'tieuDe', 'công thức': 'congThuc', 'nội dung': 'noiDung', 'lời giải': 'loiGiai' };
+
+  // Dùng lại bộ đọc trắc nghiệm. Trừ dòng tiêu đề phần được thêm ở đây.
+  function docNhanh(raw, dong = 1) {
+    const d = docDe('PHẦN I. Trắc nghiệm (10 điểm)\n' + raw);
+    const loi = d.loi.map(x => ({ dong: dong + x.dong - 1, chu: x.chu }));
+    const cau = d.de.phan[0].cau;
+    const bao = (n,chu) => loi.push({ dong:n, chu:'[CÂU HỎI NHANH] ' + chu });
+    if (d.de.phan.length !== 1 || cau.length < 3 || cau.length > 5) bao(dong,'Mỗi bài cần 3 đến 5 câu trắc nghiệm.');
+    cau.forEach((c,i) => {
+      c.dong += dong - 1;
+      if (c.so !== i + 1) bao(c.dong,'Đánh số liên tục từ Câu 1.');
+      if (c.luaChon.length !== 4 || new Set(c.luaChon).size !== 4) bao(c.dong,'Cần bốn lựa chọn khác nhau A, B, C, D.');
+      if (!c.loiGiai) bao(c.dong,'Thêm Lời giải ngắn để người học biết vì sao.');
+    });
+    return { cau, loi };
+  }
 
   function docCamNang(raw) {
     const loi = [], canhBao = [], muc = [];
@@ -640,12 +656,24 @@
         return;
       }
       if (!m) { if (l.trim() && !loi.length) loi.push({ dong, chu: 'Dòng này nằm ngoài mọi mục. Thêm một dòng tên mục phía trên, ví dụ [THẺ].' }); return; }
+      if (m.loai === 'nhanh') { m.noiDung += l + '\n'; return; }
       x = l.match(/^\s*([^:]{2,12}?)\s*:\s*(.*)$/u);
       const k = x && KHOA_MUC[x[1].toLowerCase()];
       if (k) { m[k] = x[2].trim(); o = k === 'nhan' || k === 'tieuDe' ? 'noiDung' : k; return; }
       if (l.trim() || m[o]) m[o] += (m[o] ? '\n' : '') + l.trimEnd();
     });
+    let coBai = false, daHoi = false;
     muc.forEach((x) => {
+      if (x.loai === 'chuong') coBai = false;
+      if (MO_BAI[x.loai]) { coBai = true; daHoi = false; }
+      if (x.loai === 'nhanh') {
+        if (!coBai || daHoi) loi.push({ dong:x.dong, chu:'Chỉ đặt một mục [CÂU HỎI NHANH] sau mỗi bài.' });
+        daHoi = true;
+        const r = docNhanh(x.noiDung, x.dong);
+        x.cau = r.cau;
+        loi.push(...r.loi);
+        return;
+      }
       ['noiDung', 'congThuc', 'loiGiai'].forEach((k) => { x[k] = x[k].trim(); });
       const ten = '[' + Object.keys(MUC).find((k) => MUC[k] === x.loai) + ']';
       const soat = (chu, kieu) => (kieu === 'dong' ? String(chu).split('\n').forEach((d) => trongDong(d, baoLoi)) : khoi(chu, { bao: baoLoi }));
@@ -736,6 +764,6 @@
 
   return {
     CHU, TEN_LOAI, giaiMa, chuanHoa, docSo, thoat, thoatThuocTinh, trongDong, khoi, timHinh, hinhTrongDe,
-    docDe, docMon, docTrangWeb, docCamNang, chiaLoTrinh, hinhCamNang, chamCau, chamDe, dungTraLoiNgan
+    docDe, docMon, docTrangWeb, docCamNang, docNhanh, chiaLoTrinh, hinhCamNang, chamCau, chamDe, dungTraLoiNgan
   };
 });

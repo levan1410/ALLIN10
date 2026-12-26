@@ -66,6 +66,8 @@ web.web.mon.forEach((mon) => {
     const chu = doc(fCn), kq = D.docCamNang(chu);
     kq.loi.push(...soatTex(chu), ...kiemHinh(mon, D.hinhCamNang(kq.muc)));
     bao(fCn, kq);
+    const nhanh = kq.muc.filter(m => m.loai === 'nhanh');
+    if (nhanh.length) console.log(mon + '/' + ten + ': ' + nhanh.reduce((s,m)=>s+m.cau.length,0) + ' câu hỏi nhanh.');
   });
   const tm = path.join(GOC, mon, 'de');
   const cac = fs.existsSync(tm) ? fs.readdirSync(tm).sort() : [];
@@ -79,5 +81,11 @@ web.web.mon.forEach((mon) => {
   });
   console.log(mon + ': ' + cac.length + ' đề, ' + cau + ' câu.');
 });
+// Mẫu nhập cũng phải qua bộ đọc dùng trên web.
+const mau = path.join(__dirname, '../mau/cam-nang-mau.txt');
+const viDu = D.docCamNang(doc(mau));
+viDu.loi.push(...soatTex(doc(mau)));
+if (!viDu.muc.some(x=>x.loai==='nhanh')) viDu.loi.push({chu:'Mẫu thiếu câu hỏi nhanh.'});
+bao(mau,viDu);
 console.log(soLoi ? soLoi + ' lỗi cần sửa.' : soDe + ' đề đều đúng mẫu.');
 process.exitCode = soLoi ? 1 : 0;

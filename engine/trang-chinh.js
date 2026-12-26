@@ -276,6 +276,7 @@
     const moi = H.veBaiHoc(lt, bai, tt.hoc, c.ma, { hinh: H.taoHinh(c.hinh), than: c.tab === 'nen' ? (daVe ? ' ' : N.veBai(bai, ctxNen())) : '' });
     if (daVe) { const t = document.createElement('div'); t.innerHTML = moi; app.querySelector('.cuoi-bai').replaceWith(t.querySelector('.cuoi-bai')); } else { $('oBai').innerHTML = moi; ganChe($('oBai')); }
     H.veTex(app);
+    if (!daVe) Nhanh.gan($('oBai'), bai.muc, Hoc.khoa(c.ma,c.tab === 'nen',bai),H.taoHinh(c.hinh));
     if (!daVe) VideoHoc.gan($('oBai'), Hoc.khoa(c.ma, c.tab === 'nen', bai));
     Hoc.nhacOn($('oBai'), Hoc.khoa(c.ma, c.tab === 'nen', bai), tt.hoc[bai.khoa]);
     const huy = $(c.tab === 'nen' ? 'demNenBadge' : 'demHocBadge');

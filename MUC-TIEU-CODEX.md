@@ -53,7 +53,7 @@ Công việc chỉ được coi là xong khi MỌI ô trong mục 5 và mục 6 
 - [x] **An toàn link:** chỉ nhận `https`. Chữ người dùng nhập luôn hiện dưới dạng văn bản. Link có `pwd=`, `token=`, `password=` thì hiện lời nhắc trước khi lưu. Link chỉ lưu trong máy
 
 ### Giai đoạn A3: nhớ lâu hơn
-- [ ] **Câu hỏi nhanh cuối bài:** 3 đến 5 câu tự chấm. Thêm mục `[CÂU HỎI NHANH]` vào định dạng `cam-nang.txt`, có mẫu trong `mau/`, có hướng dẫn, có kiểm tra trong `cong-cu/kiem-tra.js`. Bài chưa có câu hỏi thì không hiện gì
+- [x] **Câu hỏi nhanh cuối bài:** 3 đến 5 câu tự chấm. Thêm mục `[CÂU HỎI NHANH]` vào định dạng `cam-nang.txt`, có mẫu trong `mau/`, có hướng dẫn, có kiểm tra trong `cong-cu/kiem-tra.js`. Bài chưa có câu hỏi thì không hiện gì
 - [ ] **Thẻ ghi nhớ:** tạo thẻ từ mục "Cần nhớ" và công thức của bài, lật thẻ, chia "đã thuộc" và "chưa thuộc"
 - [ ] **Tìm kiếm:** tìm trong mọi môn, gõ có dấu hay không dấu đều ra, kết quả dẫn tới đúng bài
 - [ ] **Ghi chú và tô đậm:** ngay trong bài, có trang gom mọi ghi chú theo môn

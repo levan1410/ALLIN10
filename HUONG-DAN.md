@@ -166,3 +166,9 @@ Có đề Word hay PDF nhiều công thức thì bấm **Chép câu lệnh nhờ
 **Lớp học online.** Từ trang chủ hoặc đầu bài, mở **Lớp học online**. Thêm tên và địa chỉ HTTPS của trang, dùng **Lên**, **Xuống**, **Sửa** hoặc **Xóa** để quản lí. Ngay trong bài đang học, chọn lớp rồi bấm **Mở cạnh bài học**. Trình duyệt có thể yêu cầu cho phép cửa sổ bật lên hoặc mở tab mới. Em đăng nhập trực tiếp trên trang của lớp. ALLIN10 không nhúng trang đăng nhập và không nhận mật khẩu.
 
 **Kiểm tra đường dẫn.** Dùng địa chỉ bắt đầu bằng `https://`. Trang không nhận địa chỉ chứa tên đăng nhập hoặc mật khẩu trước dấu @. Nếu thấy cảnh báo về `pwd=`, `token=` hoặc `password=`, nên bấm **Hủy**, xin đường dẫn thông thường rồi lưu lại. Cảnh báo cũng áp dụng khi khôi phục. Tên, ghi chú và link chỉ lưu trên trình duyệt và trong bản sao lưu của em. Không chia sẻ bản sao lưu cho người khác.
+
+## 10. Ôn kiến thức
+
+**Câu hỏi nhanh.** Cuối bài có câu hỏi, bấm một đáp án để xem kết quả kèm lời giải. Bấm **Làm lại câu hỏi nhanh** để tự thử lần nữa. Nếu bài chưa có câu hỏi, trang không hiện khung này.
+
+Người soạn xem [mẫu cẩm nang](mau/cam-nang-mau.txt). Đặt một dòng `[CÂU HỎI NHANH]` sau bài và ví dụ, trước bài tiếp theo. Viết từ 3 đến 5 câu, đánh số liên tiếp từ `Câu 1.`. Mỗi câu có bốn lựa chọn A, B, C, D khác nhau, đánh dấu * ngay trước chữ cái đúng và kết thúc bằng dòng `Lời giải:` kèm giải thích. Chọn **Nạp thêm nội dung → Kiến thức** để kiểm tra và bấm thử. Bấm trong bản xem trước không ghi tiến độ.

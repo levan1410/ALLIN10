@@ -65,3 +65,7 @@ Mọi trang lớp học đều mở riêng với `noopener,noreferrer`, không n
 ### A2.5 · An toàn đường dẫn và chữ nhập
 
 Chỉ nhận HTTPS, tên/ghi chú hiện dạng chữ. Cảnh báo trước khi lưu và khôi phục địa chỉ có thể chứa mã riêng, kể cả chuỗi được mã hóa. `test_09_link` thử hủy/đồng ý, URL giả, thẻ HTML, file có link sai và xác nhận không gửi yêu cầu ngoài khi lưu. Đạt bộ cũ và ca mới ở 390/1440 px (40,7 giây cho Chrome). Không còn vướng ở ô này.
+
+### A3.1 · Câu hỏi nhanh cuối bài
+
+Đã fetch và merge main `4409c30` trước A3. Bộ đọc nhận 3–5 câu kèm giải thích, mẫu và hướng dẫn có thể thử ở trang nạp. Node kiểm mẫu lẫn nội dung. `test_10_nhanh` dùng mẫu trong hồ sơ thử, kiểm thiếu đáp án, ẩn bài không có câu, đúng/sai, làm lại, tải lại, sao lưu `ontap.nhanh`. Đạt bộ cũ và ca mới ở 390/1440 px (42,7 giây cho Chrome). Không còn vướng ở ô này.
