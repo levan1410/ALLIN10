@@ -38,7 +38,13 @@
   </header>
 
   <aside class="video-hoc no-print" aria-label="Video đang xem" hidden>
-    <div class="dau-video"><strong></strong><button class="btn btn-sm" data-dong-video>Đóng</button></div>
+    <div class="dau-video">
+      <strong title="Kéo để di chuyển"></strong>
+      <button class="btn btn-sm" data-co-video title="Đổi cỡ video">Cỡ 2</button>
+      <button class="btn btn-sm" data-chia-video aria-pressed="false">Chia đôi</button>
+      <button class="btn btn-sm" data-gon-video aria-expanded="true">Thu gọn</button>
+      <button class="btn btn-sm" data-dong-video>Đóng</button>
+    </div>
     <div class="phim"></div>
   </aside>
   <main class="container" id="app"></main>

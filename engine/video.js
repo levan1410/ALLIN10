@@ -8,6 +8,8 @@
     phim.replaceChildren();
     dang = '';
     khung.hidden = true;
+    khung.classList.remove('gon', 'chia');
+    canKhung();
   }
   khung.querySelector('[data-dong-video]').onclick = dong;
 
@@ -24,7 +26,60 @@
     phim.replaceChildren(frame);
     dang = id;
     khung.hidden = false;
+    khung.classList.remove('gon');
+    canKhung();
   }
+  // Giữ nguyên iframe ngoài #app khi đổi bài và chỉ đổi bố cục bằng CSS.
+  const co = khung.querySelector('[data-co-video]'), chia = khung.querySelector('[data-chia-video]');
+  const gon = khung.querySelector('[data-gon-video]'), tay = khung.querySelector('strong');
+  const nho = matchMedia('(max-width: 900px)');
+  let kich = 1, keo = null, viTri = null;
+  function canKhung() {
+    const nhoLai = khung.classList.contains('gon');
+    const doi = khung.classList.contains('chia') && !nhoLai && !nho.matches;
+    document.body.classList.toggle('chia-video', doi && !khung.hidden);
+    document.body.classList.toggle('co-video', !khung.hidden);
+    chia.textContent = doi ? 'Khung nổi' : 'Chia đôi';
+    chia.setAttribute('aria-pressed',doi);
+    co.hidden = doi || nhoLai;
+    chia.hidden = nhoLai;
+    gon.textContent = nhoLai ? 'Mở rộng' : 'Thu gọn';
+    gon.setAttribute('aria-expanded',!nhoLai);
+    khung.style.setProperty('--rong', [360,460,620][kich] + 'px');
+    khung.style.left = khung.style.top = '';
+    if (viTri && !nho.matches && !doi) datViTri(viTri.x, viTri.y);
+    doCao();
+  }
+  function doCao() {
+    document.body.style.setProperty('--dau', document.querySelector('.topbar').offsetHeight + 'px');
+    document.body.style.setProperty('--ghim', nho.matches ? khung.offsetHeight + 'px' : '0px');
+  }
+  function datViTri(x, y) {
+    viTri = { x: Math.max(0, Math.min(x, innerWidth - khung.offsetWidth)),
+      y: Math.max(0, Math.min(y, innerHeight - khung.offsetHeight)) };
+    khung.style.left = viTri.x + 'px';
+    khung.style.top = viTri.y + 'px';
+  }
+  co.onclick = () => {
+    kich = (kich + 1) % 3;
+    co.textContent = 'Cỡ ' + (kich + 1);
+    canKhung();
+  };
+  chia.onclick = () => { khung.classList.toggle('chia'); canKhung(); };
+  gon.onclick = () => { khung.classList.toggle('gon'); canKhung(); };
+  tay.onpointerdown = e => {
+    if (e.button !== 0 || nho.matches || document.body.classList.contains('chia-video')) return;
+    const r = khung.getBoundingClientRect();
+    keo = { x: e.clientX - r.left, y: e.clientY - r.top };
+    tay.setPointerCapture(e.pointerId);
+  };
+  tay.onpointermove = e => { if (keo) datViTri(e.clientX - keo.x, e.clientY - keo.y); };
+  tay.onlostpointercapture = () => { keo = null; };
+  const kichThuoc = new ResizeObserver(doCao);
+  kichThuoc.observe(document.querySelector('.topbar'));
+  kichThuoc.observe(khung);
+  window.addEventListener('resize',canKhung);
+
   function gan(vung, bai) {
     const o = document.createElement('div');
     o.className = 'video-bai no-print';

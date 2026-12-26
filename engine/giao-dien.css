@@ -1639,8 +1639,27 @@ body a.viec:hover { border-color:var(--terracotta); background:var(--card-hover)
 .ds-video .hang { margin-top:10px; }
 .ds-video button { max-width:100%; overflow-wrap:anywhere; text-align:left; }
 .ds-video small { color:var(--mute); }
-.video-hoc { width:min(440px,100%); background:var(--card); color:var(--ink); box-shadow:var(--shadow-md); border:1px solid var(--line); border-radius:14px; overflow:hidden; position:fixed; z-index:110; bottom:24px; right:24px; }
+.video-hoc { width:min(var(--rong,460px),100%); background:var(--card); color:var(--ink); box-shadow:var(--shadow-md); border:1px solid var(--line); border-radius:14px; overflow:hidden; position:fixed; z-index:110; bottom:24px; right:24px; }
 .dau-video { display:flex; align-items:center; gap:8px; padding:8px 12px; }
 .dau-video strong { font:500 14px var(--sans); margin-right:auto; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
 .phim iframe { border:none; width:100%; aspect-ratio:16/9; display:block; background:#12110e; }
-@media(max-width:720px) { .video-hoc { right:0; bottom:0; } }
+.dau-video strong { flex:1; cursor:move; user-select:none; touch-action:none; min-width:0; }
+.dau-video button { flex:none; }
+.video-hoc.gon .phim { display:none; }
+.video-hoc.gon { max-width:360px; }
+@media (min-width:901px) {
+  .chia-video .video-hoc { width:47vw; top:calc(var(--dau) + 20px); right:2vw; bottom:auto; }
+  .chia-video .dau-video strong { cursor:default; }
+  .chia-video #app { width:50%; margin-left:0; }
+  .chia-video :is(.exam-layout,.editorial-hero,.split-panel,.tricks-grid,.cluster-grid) { grid-template-columns:minmax(0,1fr); }
+  .chia-video .sidebar-panel { position:static; max-height:34vh; overflow:auto; }
+  .video-hoc { max-height:94vh; overflow-y:auto; }
+  .phim iframe { min-height:200px; }
+}
+@media (max-width:900px) {
+  .video-hoc, .video-hoc.gon { position:sticky; top:var(--dau); width:100%; max-width:none; bottom:auto; right:auto; border-radius:0; z-index:95; }
+  .dau-video strong { cursor:default; }
+  .dau-video :is([data-chia-video],[data-co-video]) { display:none; }
+  .phim iframe { max-height:36vh; }
+}
+.co-video :is(.nen-phan,.guide-khoi,.q-card,.nen-cau,input,textarea,button) { scroll-margin-top:calc(var(--dau) + var(--ghim) + 12px); }

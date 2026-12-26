@@ -158,3 +158,5 @@ Có đề Word hay PDF nhiều công thức thì bấm **Chép câu lệnh nhờ
 ## 9. Học cùng video
 
 Ở đầu một bài, bấm **Thêm video**, đặt tên, dán đường dẫn HTTPS từ YouTube hoặc Google Drive và **Lưu video**. Bấm tên để mở trình phát, **Đóng** để dừng. Chỉ người có quyền xem và video cho phép nhúng mới phát được. Với Drive, dùng liên kết chia sẻ của tệp video. Link nằm trên trình duyệt và trong file sao lưu riêng của em. Đừng đăng file đó lên mạng.
+
+**Vừa xem vừa học.** Trên máy tính, kéo tên video để di chuyển, bấm **Cỡ** để đổi giữa ba kích thước hoặc chọn **Chia đôi**. Bấm **Khung nổi** để trở lại. Trên điện thoại, video nằm ngay dưới thanh đầu trang. **Thu gọn** chừa chỗ đọc và **Mở rộng** hiện lại video. Bấm bài khác trong lộ trình sẽ giữ nguyên trình phát. Tải lại cả trang hoặc đóng video sẽ dừng phát.

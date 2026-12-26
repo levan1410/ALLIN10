@@ -49,3 +49,7 @@ Chọn một môn ưu tiên và thời lượng, lịch nghỉ, mốc thi có ng
 ### A2.1 · Video cạnh bài
 
 Đã fetch và merge main `4409c30` trước A2. Thêm, đặt tên, mở và xóa theo bài thường hoặc nền. `test_05_video` kiểm iframe bằng phản hồi thử UTF-8, YouTube không cookie, Drive `/preview`, chỉ kết nối khi bấm xem, sao lưu `ontap.video`. Chrome còn tải được khung minh họa thật của YouTube Developers. Không dùng video Drive riêng của học sinh, quyền xem tùy nhà cung cấp. Đạt bộ cũ và ca mới ở 390/1440 px (34,4 giây cho Chrome). Không còn vướng ở ô này.
+
+### A2.2 · Khung video
+
+`test_06_khung` kiểm ba cỡ, kéo, chia đôi, ghim điện thoại, cuộn, thu/mở và chuyển bài vẫn cùng iframe. Kiểm thêm với video minh họa thật của YouTube Developers trên Chrome 1440 px, thời gian phát tăng từ 1,83 đến 3,90 giây qua lúc chuyển bài, trạng thái phát không bị tạm dừng. Đạt bộ cũ và ca mới ở 390/1440 px (36,5 giây cho Chrome). Không còn vướng ở ô này.
