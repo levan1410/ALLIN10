@@ -85,3 +85,7 @@ Lưu riêng lời nhắc và đoạn chữ trong `ontap.ghi-chu`. Chỉ đánh d
 ### A3.5 · Bảng công thức tra nhanh và in theo môn
 
 Lấy trực tiếp lý thuyết từ từng bài, giữ liên kết ngược, lọc rồi in. Tin có mẫu cú pháp, Văn có khung trả lời vì hai môn chưa dùng công thức toán. `test_14_cong_thuc` mở 1.403 mục, tạo đủ 6 bản PDF A4 ở từng cỡ. Thử thêm vùng in 700 px, số mục tràn bằng 0. Đạt bộ cũ và ca mới ở 390/1440 px (60,9 giây cho Chrome). Không còn vướng ở ô này.
+
+### A4.1 · Thống kê và ba bài cần ôn
+
+Đã fetch và merge main `4409c30` trước A4. Mỗi câu tính một lần, ưu tiên lần luyện lại trong `ontap.luyen-lai`. Xếp bài theo tỉ lệ sai, sau đó số sai. `test_15_thong_ke` kiểm 20 câu Toán theo nhãn bài, các bộ lọc, mở bài và sao lưu. Kiểm thêm 280 câu Vật lí có gợi ý theo nhãn chương và từ khóa. Đã chờ trang tải trọn để tránh ngắt yêu cầu khi kiểm thử. Đạt bộ cũ và ca mới ở 390/1440 px (62,7 giây cho Chrome). Không còn vướng ở ô này.

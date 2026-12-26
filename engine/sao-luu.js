@@ -155,6 +155,7 @@
     return { bai:x.bai, ten:x.ten, url:x.url, tu, den, ghi };
   }
   const boa = {
+    'ontap.luyen-lai': x => typeof x.dung === 'boolean' ? {dung:x.dung} : null,
     'ontap.ghi-chu': x => typeof x.bai === 'string' && typeof x.chu === 'string' && x.chu.length <= 4000 &&
       typeof x.trich === 'string' && x.trich.length <= 2000 && (x.chu || x.trich) && Number.isInteger(x.tu) &&
       typeof x.ten === 'string' && typeof x.ma === 'string' && RE_MA.test(x.ma)

@@ -491,6 +491,7 @@
   const ghi = (st, pi, ci, v) => { (st.tl[pi] = st.tl[pi] || {})[ci] = v; };
   function ghiCauSai(so, pi, ci) {
     const x = C.ds.get(so), p = x.de.phan[pi], c = p.cau[ci], st = ttDe(so), v = (st.tl[pi] || {})[ci];
+    ThongKeHoc.luyen(C.ma,[so,pi,ci].join('-'));
     if (p.loai === 'tl' || D.chamCau(p, c, v).dung) return;
     C.tt.sai[so + '-' + pi + '-' + ci] = { luc: Date.now(), v: v === undefined ? null : JSON.parse(JSON.stringify(v)) };
   }
@@ -639,6 +640,7 @@
   // Làm đúng thì gỡ câu khỏi sổ tay (nếu đang bật), làm sai thì ghi lại lần sai mới
   function ghiKetQuaOn(pi, ci) {
     const on = C.onSai, p = on.de.phan[pi], c = p.cau[ci], v = (on.st.tl[pi] || {})[ci];
+    ThongKeHoc.luyen(C.ma,c.nguon,D.chamCau(p,c,v).dung);
     if (!D.chamCau(p, c, v).dung) C.tt.sai[c.nguon] = { luc: Date.now(), v: v === undefined ? null : JSON.parse(JSON.stringify(v)) };
     else if (on.tuGo && C.tt.sai[c.nguon]) { delete C.tt.sai[c.nguon]; on.daGo.add(c.nguon); }
   }
