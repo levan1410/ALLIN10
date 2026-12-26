@@ -1630,3 +1630,17 @@ body a.viec:hover { border-color:var(--terracotta); background:var(--card-hover)
   .top-actions { gap:5px; }
   .top-actions .btn-sm { padding-inline:7px; }
 }
+
+/* Video cạnh bài */
+.video-bai { margin-bottom:14px; }
+.video-bai form { margin-block:12px; }
+.video-bai form p { margin:12px 0; }
+[role=alert] { color:var(--err); font-size:14px; }
+.ds-video .hang { margin-top:10px; }
+.ds-video button { max-width:100%; overflow-wrap:anywhere; text-align:left; }
+.ds-video small { color:var(--mute); }
+.video-hoc { width:min(440px,100%); background:var(--card); color:var(--ink); box-shadow:var(--shadow-md); border:1px solid var(--line); border-radius:14px; overflow:hidden; position:fixed; z-index:110; bottom:24px; right:24px; }
+.dau-video { display:flex; align-items:center; gap:8px; padding:8px 12px; }
+.dau-video strong { font:500 14px var(--sans); margin-right:auto; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.phim iframe { border:none; width:100%; aspect-ratio:16/9; display:block; background:#12110e; }
+@media(max-width:720px) { .video-hoc { right:0; bottom:0; } }

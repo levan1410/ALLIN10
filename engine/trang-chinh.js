@@ -276,6 +276,7 @@
     const moi = H.veBaiHoc(lt, bai, tt.hoc, c.ma, { hinh: H.taoHinh(c.hinh), than: c.tab === 'nen' ? (daVe ? ' ' : N.veBai(bai, ctxNen())) : '' });
     if (daVe) { const t = document.createElement('div'); t.innerHTML = moi; app.querySelector('.cuoi-bai').replaceWith(t.querySelector('.cuoi-bai')); } else { $('oBai').innerHTML = moi; ganChe($('oBai')); }
     H.veTex(app);
+    if (!daVe) VideoHoc.gan($('oBai'), Hoc.khoa(c.ma, c.tab === 'nen', bai));
     Hoc.nhacOn($('oBai'), Hoc.khoa(c.ma, c.tab === 'nen', bai), tt.hoc[bai.khoa]);
     const huy = $(c.tab === 'nen' ? 'demNenBadge' : 'demHocBadge');
     if (huy) huy.textContent = H.demHoc(lt.bai, tt.hoc) + '/' + lt.bai.length;
@@ -799,7 +800,7 @@
     choNap = null;
     if (C) { C.tt = docTt(C.ma); C.onSai = null; C.daLuu = localStorage.getItem(khoaTt(C.ma)); }
     H.apNen(H.docNen());
-    DongHoHoc.nap();
+    DongHoHoc.nap(); VideoHoc.dong();
     dieuHuong().then(() => { baoSl(thay ? 'Đã thay tiến độ trên máy này bằng bản sao lưu.' : 'Đã gộp bản sao lưu vào tiến độ trên máy này.', '', 'ok'); });
   }
   const VIEC_SL = {

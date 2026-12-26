@@ -154,3 +154,7 @@ Có đề Word hay PDF nhiều công thức thì bấm **Chép câu lệnh nhờ
 **Kế hoạch của em.** Chọn môn, 30, 60 hoặc 90 phút mỗi ngày và một ngày thi trong lịch. Tích các ngày nghỉ, xem trước rồi bấm **Lưu kế hoạch**. Bấm vào ngày để mở từng bài. Toán nền được xếp trước Toán 12. Trang tính lại theo số bài chưa học và số ngày không nghỉ trước kì thi. Khi chưa có ngày thi sắp tới, em xem kế hoạch 7 ngày. Nếu hết tuần đều là ngày nghỉ, hãy bỏ bớt một dấu tích để có buổi học.
 
 **Đồng hồ học.** Bấm đồng hồ ở đầu trang, chọn **Bắt đầu**. Sau 25 phút học, đồng hồ tự tính 5 phút nghỉ rồi đợi em bắt đầu lượt mới. **Tạm dừng** giữ thời gian để **Tiếp tục**. **Đặt lại** đưa về 25 phút. Em có thể đổi bài và tải lại trang. Một ngày có đánh dấu học, ôn, chấm câu, chấm đề hoặc hoàn tất lượt học chỉ được tính một lần. Tuần bắt đầu vào thứ Hai.
+
+## 9. Học cùng video
+
+Ở đầu một bài, bấm **Thêm video**, đặt tên, dán đường dẫn HTTPS từ YouTube hoặc Google Drive và **Lưu video**. Bấm tên để mở trình phát, **Đóng** để dừng. Chỉ người có quyền xem và video cho phép nhúng mới phát được. Với Drive, dùng liên kết chia sẻ của tệp video. Link nằm trên trình duyệt và trong file sao lưu riêng của em. Đừng đăng file đó lên mạng.

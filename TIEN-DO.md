@@ -45,3 +45,7 @@ Chọn một môn ưu tiên và thời lượng, lịch nghỉ, mốc thi có ng
 ### A1.4 · Đồng hồ học và số ngày trong tuần
 
 Đồng hồ học chạy riêng, lưu hạn, tạm dừng, tiếp tục, tự nghỉ 5 phút sau 25 phút rồi đợi bắt đầu. Đếm ngày từ thứ Hai, gồm dấu học cũ. `test_04_dong_ho` đổi giờ Chrome qua lúc nghỉ, tải lại, chuyển tuần UTC+7 lúc 00:30 và kiểm sao lưu `ontap.dong-ho`, `ontap.ngay-hoc`. Đạt bộ cũ và ca mới ở 390/1440 px (29,9 giây cho Chrome). Không còn vướng ở ô này.
+
+### A2.1 · Video cạnh bài
+
+Đã fetch và merge main `4409c30` trước A2. Thêm, đặt tên, mở và xóa theo bài thường hoặc nền. `test_05_video` kiểm iframe bằng phản hồi thử UTF-8, YouTube không cookie, Drive `/preview`, chỉ kết nối khi bấm xem, sao lưu `ontap.video`. Chrome còn tải được khung minh họa thật của YouTube Developers. Không dùng video Drive riêng của học sinh, quyền xem tùy nhà cung cấp. Đạt bộ cũ và ca mới ở 390/1440 px (34,4 giây cho Chrome). Không còn vướng ở ô này.

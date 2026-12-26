@@ -112,7 +112,35 @@
 
   // Phiên bản 3: mỗi kho mới là một bảng mã -> bản ghi có thời điểm sửa.
   // Chỉ đọc các trường đã đăng ký, kể cả khi dữ liệu đến từ tệp bên ngoài.
+  function https(chu) {
+    if (typeof chu !== 'string' || chu.length > 4096 || !/^https:\/\/[^/]/i.test(chu) || /[\s<>"\\]/.test(chu)) return null;
+    try {
+      const u = new URL(chu);
+      return u.protocol === 'https:' && !u.username && !u.password && !u.port ? u : null;
+    } catch { return null; }
+  }
+  function video(chu) {
+    const u = https(chu);
+    if (!u) return null;
+    const h = u.hostname, p = u.pathname.split('/');
+    if (h === 'drive.google.com') {
+      const id = p[1] === 'file' && p[2] === 'd' ? p[3] : u.searchParams.get('id');
+      if (!id || !/^[\w-]+$/.test(id)) return null;
+      const url = new URL('https://drive.google.com/file/d/' + id + '/preview');
+      const khoa = u.searchParams.get('resourcekey');
+      if (khoa) url.searchParams.set('resourcekey',khoa);
+      return { loai: 'Drive', url };
+    }
+    if (!/^(?:(?:www\.|m\.)?youtube(?:-nocookie)?\.com|youtu\.be)$/.test(h)) return null;
+    const id = h === 'youtu.be' ? p[1] : p[1] === 'watch' ? u.searchParams.get('v') :
+      ['embed','shorts','live'].includes(p[1]) ? p[2] : '';
+    if (!id || !/^[\w-]{11}$/.test(id)) return null;
+    return { loai: 'YouTube', url: new URL('https://www.youtube-nocookie.com/embed/' + id) };
+  }
+  const tenHopLe = x => typeof x === 'string' && x.trim() && x.length <= 120;
   const boa = {
+    'ontap.video': x => typeof x.bai === 'string' && tenHopLe(x.ten) && video(x.url)
+      ? { bai: x.bai, ten: x.ten, url: x.url } : null,
     'ontap.ngay-hoc': x => ({ hoc: true }),
     'ontap.dong-ho': x => so(x.con) !== null && x.con >= 0 && x.con <= 1500000 && so(x.den) !== null
       ? { nghi: !!x.nghi, den: x.den, con: x.con } : null,
@@ -211,5 +239,5 @@
     try { moi.forEach((v, k) => dat(k, v)); } catch (e) { cu.forEach(([k]) => kho.removeItem(k)); cu.forEach(([k, v]) => dat(k, v)); throw e; }
   }
 
-  return { MON, LICH, NEN, CHE, docBang, ghiBang, chuanMon, gopMon, goi, dem, trong, doc, nap };
+  return { MON, LICH, NEN, CHE, docBang, ghiBang, https, video, chuanMon, gopMon, goi, dem, trong, doc, nap };
 });

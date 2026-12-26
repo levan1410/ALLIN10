@@ -46,7 +46,7 @@ Công việc chỉ được coi là xong khi MỌI ô trong mục 5 và mục 6 
 - [x] **Đồng hồ học:** 25 phút học, 5 phút nghỉ, có dừng và tiếp tục. Hiện số ngày đã học trong tuần
 
 ### Giai đoạn A2: video và lớp học online
-- [ ] **Video cạnh bài:** mỗi bài có nút "Thêm video", dán link và đặt tên. YouTube phát bằng `youtube-nocookie.com`, video Google Drive phát bằng trang `/preview`
+- [x] **Video cạnh bài:** mỗi bài có nút "Thêm video", dán link và đặt tên. YouTube phát bằng `youtube-nocookie.com`, video Google Drive phát bằng trang `/preview`
 - [ ] **Khung video:** máy tính có hai kiểu: khung nổi (kéo được, 3 cỡ, thu gọn) và chia đôi màn hình. Điện thoại ghim video ở trên. Cuộn trang hay chuyển bài thì video vẫn chạy
 - [ ] **Học theo đoạn:** đặt phút bắt đầu và kết thúc, ghi chú theo phút. Với YouTube bấm vào ghi chú thì tua tới đúng phút, có tốc độ 1x, 1,25x, 1,5x
 - [ ] **Lớp học online:** danh sách các trang học đã lưu, thêm, sửa, xóa, sắp xếp. Trang cần đăng nhập thì chỉ có nút "Mở cạnh bài học" mở cửa sổ nhỏ bên phải. Không nhúng, không vượt chặn nhúng, không có ô mật khẩu
