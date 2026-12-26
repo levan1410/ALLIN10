@@ -5,7 +5,8 @@ const D = require('../engine/doc-de.js');
 const N = require('../engine/hoc-nen.js');
 const katex = require('../engine/katex/katex.min.js');
 global.katex = katex;
-try { require('../engine/katex/mhchem.min.js'); } catch (e) { /* mhchem tự nạp vào katex */ }
+// mhchem (công thức hóa học \ce) đòi gói "katex" cài sẵn, nên đưa luôn bản nằm trong kho cho nó
+new Function('module', 'exports', 'require', fs.readFileSync(path.join(__dirname, '../engine/katex/mhchem.min.js'), 'utf8'))({ exports: {} }, {}, () => katex);
 const GOC = path.join(__dirname, '..', 'du-lieu');
 let soLoi = 0, soDe = 0;
 
@@ -59,7 +60,7 @@ web.web.mon.forEach((mon) => {
   });
   if (coNen.length > 1) N.doc(coNen.map(doc)).loi.filter((x) => /hai lần/.test(x.chu)).forEach((x) => { soLoi++; console.log('LỖI   ' + mon + ', phần nền: ' + x.chu); });
   fs.readdirSync(path.join(GOC, mon)).filter((f) => /^nen\b.*\.(txt|md)$/.test(f) && !thongTin.mon.fileNen.includes(f)).forEach((f) => console.log('Nhắc  du-lieu/' + mon + '/' + f + ': chưa ghi ở dòng "File phần nền" trong mon.txt nên chưa hiện lên web.'));
-  ['cam-nang.txt', 'meo-lam-de.txt'].forEach((ten) => {
+  [...new Set([...thongTin.mon.fileCn, 'meo-lam-de.txt'])].forEach((ten) => {
     const fCn = path.join(GOC, mon, ten);
     if (!fs.existsSync(fCn)) return;
     const chu = doc(fCn), kq = D.docCamNang(chu);

@@ -76,7 +76,7 @@
       veDauTrang();
       app.innerHTML = '<div class="editorial-card trong"><p>Đang mở...</p></div>';
       const moi = C;
-      moi.san = K.layCamNang(moi.ma).then((cn) => { moi.camNang = cn; moi.lt = cn && cn.loTrinh.bai.length ? cn.loTrinh : null; });
+      moi.san = K.layCamNang(moi.ma, moi.mon.fileCn).then((cn) => { moi.camNang = cn; moi.lt = cn && cn.loTrinh.bai.length ? cn.loTrinh : null; });
     }
     const c = C;
     try { await c.san; } catch (e) { if (C === c) { C = null; veHong('Chưa tải được dữ liệu', [{ chu: loiMang(e) }]); } return; }
@@ -163,7 +163,7 @@
       }).join('') + '</div>';
     lenDau();
     K.layLich().then((t) => { if (t && t.ki.length && luot === luotMo && $('daiLich')) $('daiLich').innerHTML = L.veDai(t, L.homNay()); }).catch(() => { /* chưa tải được thì bỏ dòng lịch thi */ });
-    cacMon.filter((x) => x.mon && !x.loi.length).forEach((x) => K.layCamNang(x.ma).catch(() => null).then((cn) => {
+    cacMon.filter((x) => x.mon && !x.loi.length).forEach((x) => K.layCamNang(x.ma, x.mon.fileCn).catch(() => null).then((cn) => {
       const o = luot === luotMo && app.querySelector('[data-hoc="' + x.ma + '"]');
       if (!o) return;
       const lt = cn && cn.loTrinh, tt = docTt(x.ma);
@@ -234,10 +234,10 @@
   async function veTrangHoc() {
     const c = C, { lt, tt } = dangHoc(), bai = c.baiMo, nen = c.tab === 'nen';
     if (!lt && nen) { app.innerHTML = '<div class="editorial-card trong"><h2>Phần này chưa có bài</h2><p>Các bài học từ gốc sẽ hiện ở đây khi được đưa lên.</p><a class="btn" href="#' + c.ma + '">Ôn kiến thức</a></div>'; return; }
-    if (!lt) { app.innerHTML = '<div class="editorial-card trong"><h2>Phần kiến thức sẽ có ở đây</h2><p>Khi có file cam-nang.txt, các bài sẽ xếp thành lộ trình ở trang này.</p>' + (c.camNang ? loiCamNang(c.camNang, 'cam-nang.txt') : '') + '</div>'; return; }
+    if (!lt) { app.innerHTML = '<div class="editorial-card trong"><h2>Phần kiến thức sẽ có ở đây</h2><p>Khi có file ' + c.mon.fileCn[0] + ', các bài sẽ xếp thành lộ trình ở trang này.</p>' + (c.camNang ? loiCamNang(c.camNang, c.mon.fileCn.length > 1 ? 'kiến thức' : c.mon.fileCn[0]) : '') + '</div>'; return; }
     if (!bai) {
       app.innerHTML = nen ? H.veLoTrinh({ ...lt, dau: [{ ...lt.dau[0], tieuDe: c.mon.tenNen, noiDung: lt.dau[0].noiDung || c.mon.gioiThieuNen }] }, tt.hoc, baiTiep(lt, tt), c.ma, c.mon.tenNen, {})
-        : loiCamNang(c.camNang, 'cam-nang.txt') + H.veLoTrinh(lt, tt.hoc, baiTiep(lt, tt), c.ma, c.mon.tenNgan, { hinh: H.taoHinh(c.hinh) });
+        : loiCamNang(c.camNang, c.mon.fileCn.length > 1 ? 'kiến thức' : c.mon.fileCn[0]) + H.veLoTrinh(lt, tt.hoc, baiTiep(lt, tt), c.ma, c.mon.tenNgan, { hinh: H.taoHinh(c.hinh) });
       H.veTex(app);
       return;
     }

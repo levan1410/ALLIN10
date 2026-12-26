@@ -40,14 +40,21 @@
     const lt = chu.length ? root.HocNen.doc(chu).lt : null;
     return lt && lt.bai.length ? lt : null;
   }
-  // cam-nang.txt là phần kiến thức; meo-lam-de.txt (có thể không có) là cẩm nang ngắn nằm trong phần làm đề.
-  // Tải một lần rồi nhớ trong lúc trang còn mở.
+  // Phần kiến thức: cam-nang.txt, hoặc nhiều file rời (mỗi chương một file) ghi ở dòng "File kiến thức" trong mon.txt.
+  // File nào chưa có thì bỏ qua, nên có thêm một chương là chỉ việc tải thêm một file.
+  // meo-lam-de.txt (có thể không có) là cẩm nang ngắn nằm trong phần làm đề. Tải một lần rồi nhớ trong lúc trang còn mở.
   const nhoCn = new Map();
   function layCamNang(ma, ten) {
-    const url = goc(ma) + (ten || 'cam-nang.txt');
+    const ds = [].concat(ten || 'cam-nang.txt'), url = goc(ma) + ds.join(',');
     if (!nhoCn.has(url)) {
-      nhoCn.set(url, layChu(url).catch(async (e) => { if (e.sai || !(await layChu(goc(ma) + 'mon.txt'))) throw e; return null; })
-        .then((chu) => { if (chu === null) return null; const cn = D.docCamNang(chu); cn.loTrinh = D.chiaLoTrinh(cn.muc); return cn; }));
+      const lay = (t) => layChu(goc(ma) + t).catch(async (e) => { if (e.sai || !(await layChu(goc(ma) + 'mon.txt'))) throw e; return null; });
+      nhoCn.set(url, Promise.all(ds.map(lay)).then((chu) => {
+        const co = chu.map((x, i) => x !== null && { ten: ds[i], ...D.docCamNang(x) }).filter(Boolean);
+        if (!co.length) return null;
+        const cn = { muc: co.flatMap((x) => x.muc), loi: co.flatMap((x) => x.loi.map((l) => ({ ...l, chu: (co.length > 1 ? x.ten + ': ' : '') + l.chu }))), canhBao: co.flatMap((x) => x.canhBao) };
+        cn.loTrinh = D.chiaLoTrinh(cn.muc);
+        return cn;
+      }));
       nhoCn.get(url).catch(() => nhoCn.delete(url));
     }
     return nhoCn.get(url);

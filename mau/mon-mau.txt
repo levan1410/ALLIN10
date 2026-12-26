@@ -5,6 +5,8 @@ Kí hiệu: H
 Dòng phụ: Dòng chữ nhỏ dưới tên môn
 Giới thiệu: Vài chữ hiện ở trang chọn môn.
 Tên cẩm nang: Cẩm nang
+# Tài liệu gửi dần thì mỗi chương một file, file chưa có web tự bỏ qua. Chỉ dùng một file cam-nang.txt thì bỏ dòng dưới.
+File kiến thức: chuong-1.txt, chuong-2.txt, chuong-3.txt
 Đơn vị ra đề: Năm học 2026 – 2027
 Tên đề: Đề ôn tập
 Thời gian: 50

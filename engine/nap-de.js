@@ -7,7 +7,7 @@
   const D = window.DocDe, H = window.HienThi, K = window.Kho, N = window.HocNen;
   const $ = (id) => document.getElementById(id);
   const o = $('oNhap');
-  let web = null, cacMon = [], loai = 'de', luot = 0, tenFile = 'de-01.txt', xemNen = null, soChuong = 1;
+  let web = null, cacMon = [], loai = 'de', luot = 0, tenFile = 'de-01.txt', xemNen = null, soChuong = 1, tenChuong = '';
   const LOAI = {
     de: { ten: 'Đề thi', mau: 'mau/de-mau.txt', goiY: 'Dán đề vào đây, hoặc kéo file .txt thả vào khung này.' },
     camnang: { ten: 'Kiến thức', mau: 'mau/cam-nang-mau.txt', goiY: 'Dán nội dung cam-nang.txt vào đây.' },
@@ -63,7 +63,7 @@
   // -----------------------------------------------------------------------
   const monChon = () => $('chonMon').value;
   function layTen() {
-    if (loai === 'camnang') return 'cam-nang.txt';
+    if (loai === 'camnang') return tenChuong || ((cacMon.find((x) => x.ma === monChon()) || {}).mon || { fileCn: ['cam-nang.txt'] }).fileCn[0];
     if (loai === 'mon') return 'mon.txt';
     if (loai === 'nen') return 'nen-' + soChuong + '.txt';
     return K.tenDe(Math.max(1, parseInt($('soDe').value, 10) || 1));
@@ -157,7 +157,10 @@
       if (/\.(docx?|pdf)$/i.test(f.name)) { $('ketQua').innerHTML = '<div class="bao-nhac"><strong>Khung này nhận file .txt.</strong><p style="font-size:13.6px; margin-top:6px;">Với Word hoặc PDF: mở file, chọn hết nội dung, chép rồi dán vào khung. Đề nhiều công thức thì dùng nút "Chép câu lệnh nhờ Claude chuyển đề".</p></div>'; return; }
       o.value = D.chuanHoa(D.giaiMa(await f.arrayBuffer()));
       if (m && loai === 'de') $('soDe').value = +m[1];
-      if (/^cam-nang/i.test(f.name)) doiLoai('camnang'); else if (/^nen\b/i.test(f.name)) doiLoai('nen'); else if (/^mon\.txt$/i.test(f.name)) doiLoai('mon'); else kiemTra();
+      const cuaMon = cacMon.find((x) => x.mon && x.mon.fileCn.length > 1 && x.mon.fileCn.includes(f.name));
+      tenChuong = cuaMon || /^(?:chuong|phan)-\d+\.txt$/i.test(f.name) ? f.name.toLowerCase() : '';
+      if (cuaMon && !(cacMon.find((x) => x.ma === monChon() && x.mon && x.mon.fileCn.includes(f.name)))) $('chonMon').value = cuaMon.ma;
+      if (tenChuong || /^cam-nang/i.test(f.name)) doiLoai('camnang'); else if (/^nen\b/i.test(f.name)) doiLoai('nen'); else if (/^mon\.txt$/i.test(f.name)) doiLoai('mon'); else kiemTra();
     } catch (e) { $('ketQua').innerHTML = '<div class="bao-loi">' + H.veLoi([{ chu: e.message }]) + '</div>'; }
   }
   function doiLoai(x) {

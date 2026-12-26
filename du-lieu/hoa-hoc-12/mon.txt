@@ -1,0 +1,14 @@
+# Thông tin môn. Chỉ sửa phần sau dấu hai chấm.
+Tên môn: Hóa học 12 · Mục Tiêu 10
+Tên ngắn: Hóa học 12
+Kí hiệu: H
+Dòng phụ: 8 chương · 30 bài · Chương trình GDPT 2018
+Dòng phụ đề: 18 câu nhiều lựa chọn · 4 câu Đúng/Sai · 6 câu trả lời ngắn · 50 phút
+Giới thiệu: Theo sách Kết nối tri thức, học từ gốc bản chất, nhắm cả thi tốt nghiệp và 25 câu Hóa của mã QĐ01. Đã có Chương 1: Ester, lipid.
+Đơn vị ra đề: Năm học 2026 – 2027
+Tên đề: Đề ôn tập Hóa học 12
+Thời gian: 50
+Lưu ý đề: Đề luyện tập, không phải đề thi chính thức.
+Dòng cuối đề: HẾT
+# Mỗi chương một file. File nào chưa có thì web bỏ qua, tải file đó lên là chương tự hiện.
+File kiến thức: mo-dau.txt, chuong-1.txt, chuong-2.txt, chuong-3.txt, chuong-4.txt, chuong-5.txt, chuong-6.txt, chuong-7.txt, chuong-8.txt

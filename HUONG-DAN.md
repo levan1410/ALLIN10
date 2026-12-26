@@ -40,7 +40,7 @@ Thư mục của một môn:
 ```
 du-lieu/hoa-hoc-12/
   mon.txt         tên môn, kí hiệu, số phút
-  cam-nang.txt    phần ôn kiến thức, mỗi [BÀI HỌC] là một bài trong lộ trình
+  cam-nang.txt    phần ôn kiến thức, mỗi [BÀI HỌC] là một bài trong lộ trình (hoặc chia nhỏ: chuong-1.txt, chuong-2.txt...)
   nen-1.txt       bài học từ gốc của Chương I, nen-2.txt của Chương II... có thể không cần
   meo-lam-de.txt  cẩm nang ngắn trong phần làm đề, có thể không cần
   de/de-01.txt    các đề
@@ -54,6 +54,16 @@ Viết trong file `cam-nang.txt`, theo mẫu `mau/cam-nang-mau.txt`. Kiểm tra 
 - `[BÀI HỌC]`: bài dài có đoạn văn, bảng, hình, công thức `$...$`.
 - `[VÍ DỤ]`: đề bài hiện sẵn, phần sau dòng `Lời giải:` bấm mới mở.
 - `[CHƯƠNG]`: tài liệu dài thì đặt một mục này trước mỗi chương, web gom các bài phía sau thành một chặng trong lộ trình. Xem `du-lieu/toan-12/cam-nang.txt`.
+
+Tài liệu gửi dần từng chương thì mỗi chương để một file. Trong `mon.txt` ghi một dòng, đúng thứ tự muốn hiện:
+
+```
+File kiến thức: mo-dau.txt, chuong-1.txt, chuong-2.txt, chuong-3.txt
+```
+
+- File chưa có thì web bỏ qua, tải file đó lên là chương tự hiện, không phải sửa chương cũ. Xem `du-lieu/hoa-hoc-12`.
+- `Nhãn:` của các bài không được trùng nhau giữa các file, vì tiến độ học lưu theo nhãn. Nên ghi số bài vào nhãn, ví dụ `4.1`, `4.2`.
+- Đã có người học rồi thì đừng đổi nhãn cũ, đổi là mất dấu đã học của bài đó.
 
 ### Học lại từ gốc
 

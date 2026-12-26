@@ -1,0 +1,21 @@
+# Phần giới thiệu, hiện ở đầu lộ trình Hóa học 12.
+
+[MỞ ĐẦU]
+Nhãn: Giáo trình tự học Hóa học 12 · Kết nối tri thức
+Tiêu đề: Học từ gốc //bản chất hóa học//, theo từng bài của sách.
+Giáo trình phục vụ đồng thời hai mục tiêu: đạt điểm 10 kỳ thi Tốt nghiệp THPT và làm chủ trọn vẹn 25 câu Hóa học trong bài thi Đánh giá năng lực Quân đội (QDA) mã QĐ01. Kiến thức nền lớp 10–11 (liên kết hydrogen, tương tác van der Waals, hằng số cân bằng $K_C$, phổ hồng ngoại IR) được tích hợp ngay trong từng bài học.
+
+[MA TRẬN]
+Tiêu đề: Đề thi tốt nghiệp THPT: 50 phút (10 điểm)
+- Phần I · 18 câu nhiều lựa chọn | 4,5đ
+- Phần II · 4 câu Đúng/Sai, 16 ý | 4,0đ
+- Phần III · 6 câu trả lời ngắn | 1,5đ
+- Tổng: 28 câu, 40 lệnh hỏi | 10,0đ
+
+[MA TRẬN]
+Tiêu đề: Phần Hóa của mã QĐ01, theo đề cương năm 2026
+- Số câu trong Phần 3, tổng 50 câu, 60 phút | 25 câu
+- Lớp 12, lớp 11, lớp 10 | khoảng 60%, 30%, 10%
+- Cấp độ 1, cấp độ 2, cấp độ 3 | 20%, 60%, 20%
+- Chùm câu hỏi, mỗi chùm 1 ngữ cảnh và 3 câu | 1 đến 3 chùm
+- Câu điền đáp án: số nguyên hoặc phân số tối giản, không ghi đơn vị | ít nhất 1 câu

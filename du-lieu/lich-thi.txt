@@ -83,7 +83,7 @@ Việc: Làm thử đề tham khảo 2026 trên máy tính để quen giao diệ
 Việc: Từ tháng 4/2027, xem thông báo lịch thi mỗi tuần
 Môn: toan-12 | Phần 1, 50 câu trong 80 phút. Web có trọn Toán 12 và phần cầu nối lớp 10, 11.
 Môn: vat-li-12 | Phần 3 của mã QĐ01, 25 câu. Web có trọn Vật lí 12, đề còn hỏi cả cơ học, dao động, sóng, điện của lớp 10 và 11.
-Thiếu: Hóa học | Phần 3 của mã QĐ01, 25 câu
+Môn: hoa-hoc-12 | Phần 3 của mã QĐ01, 25 câu. Web mới có Chương 1, các chương sau nạp dần.
 Thiếu: Ngữ văn | Phần 2, 50 câu trong 55 phút
 Nguồn: Báo Công Luận, có ảnh bảng cấu trúc bài thi của Bộ Quốc phòng (04/02/2026) | https://congluan.vn/bo-quoc-phong-cong-bo-cau-truc-bai-thi-danh-gia-nang-luc-qda-post332028.html | 26/12/2026
 Nguồn: Trường Sĩ quan Công binh: đề tham khảo 2026, mã QĐ01 và nơi thi thử trực tuyến | https://www.tsqcb.edu.vn/tin-tuc/ban-tuyen-sinh-quan-su-bo-quoc-phong-cong-bo-de-thi-tham-khao-nam-2026-1118.html | 26/12/2026
@@ -125,6 +125,7 @@ Việc: Làm một đề mẫu đủ 120 câu để biết phần nào yếu
 Việc: Quyết định có thi thêm đợt 2 sau khi biết điểm đợt 1
 Môn: toan-12 | Phần Toán học. Đề hỏi cả lớp 10 và 11.
 Môn: vat-li-12 | Một phần của Tư duy khoa học.
+Môn: hoa-hoc-12 | Một phần của Tư duy khoa học. Web mới có Chương 1.
 Thiếu: Ngữ văn | Phần Tiếng Việt
 Thiếu: Tiếng Anh | Phần Tiếng Anh
 Nguồn: Thông tấn xã Việt Nam (27/11/2026) | https://chinhsachcuocsong.vnanet.vn/dai-hoc-quoc-gia-thanh-pho-ho-chi-minh-giu-on-dinh-cau-truc-de-thi-danh-gia-nang-luc-nam-2027/102913.html | 26/12/2026
@@ -149,6 +150,7 @@ Việc: Học hết lộ trình các môn thi trên web, đánh dấu từng bà
 Việc: Từ tháng 5, làm đề đủ thời gian như thi thật
 Môn: toan-12 | Môn bắt buộc, 90 phút, 22 câu.
 Môn: vat-li-12 | Môn tự chọn, 50 phút, 28 câu.
+Môn: hoa-hoc-12 | Môn tự chọn, 50 phút, 28 câu. Web mới có Chương 1.
 Môn: tin-hoc-12 | Môn tự chọn, 50 phút.
 Thiếu: Ngữ văn | Môn bắt buộc, thi tự luận
 Nguồn: Cổng thông tin tỉnh Hà Tĩnh đăng khung kế hoạch năm học của Bộ GD&ĐT (07/8/2026) | https://hatinh.gov.vn/vi/bai-viet/bo-gddt-ban-hanh-khung-ke-hoach-thoi-gian-nam-hoc-ap-dung-tu-nam-2026-2027 | 26/12/2026
