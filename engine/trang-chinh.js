@@ -30,7 +30,16 @@
   function docTt(ma) { let x = null; try { x = JSON.parse(localStorage.getItem(khoaTt(ma))); } catch (e) { /* chưa có hoặc hỏng thì bắt đầu mới */ } return S.chuanMon(x); }
   function luu() {
     if (!C) return;
-    try { localStorage.setItem(khoaTt(C.ma), JSON.stringify(C.tt)); } catch (e) { /* trình duyệt chặn lưu */ }
+    try {
+      const chu = JSON.stringify(C.tt);
+      localStorage.setItem(khoaTt(C.ma), chu);
+      C.daLuu = chu;
+    } catch (e) { /* trình duyệt chặn lưu */ }
+  }
+  function luuKhiAn() {
+    if (!C) return;
+    // Không ghi đè tiến độ vừa được khôi phục ở tab khác khi đóng/tải lại.
+    try { if (localStorage.getItem(khoaTt(C.ma)) === C.daLuu) luu(); } catch { /* lưu bị chặn */ }
   }
   const deMoi = (diemCao) => ({ tl: {}, mo: {}, gach: {}, daCham: false, diemCuoi: null, diemCao: diemCao ?? null, conLai: null });
   const ttDe = (so) => (C.tt.de[so] = C.tt.de[so] || deMoi());
@@ -82,6 +91,7 @@
       const x = cacMon.find((y) => y.ma === d.ma);
       if (!x || !x.mon || x.loi.length) { C = null; veHong('Chưa mở được môn này', x ? x.loi : [{ chu: 'Không có môn "' + d.ma + '" trong danh sách.' }]); return; }
       C = { ma: d.ma, mon: x.mon, nen: x.nen, ds: new Map(), choDe: null, camNang: null, lt: null, meo: undefined, tt: docTt(d.ma), tab: d.tab, hinh: new Map(), onSai: null, locSai: '' };
+      try { C.daLuu = localStorage.getItem(khoaTt(C.ma)); } catch { /* lưu bị chặn */ }
       document.title = x.mon.tenNgan + ' · ' + web.ten;
       veDauTrang();
       app.innerHTML = '<div class="editorial-card trong"><p>Đang mở...</p></div>';
@@ -266,12 +276,21 @@
     const moi = H.veBaiHoc(lt, bai, tt.hoc, c.ma, { hinh: H.taoHinh(c.hinh), than: c.tab === 'nen' ? (daVe ? ' ' : N.veBai(bai, ctxNen())) : '' });
     if (daVe) { const t = document.createElement('div'); t.innerHTML = moi; app.querySelector('.cuoi-bai').replaceWith(t.querySelector('.cuoi-bai')); } else { $('oBai').innerHTML = moi; ganChe($('oBai')); }
     H.veTex(app);
+    Hoc.nhacOn($('oBai'), Hoc.khoa(c.ma, c.tab === 'nen', bai), tt.hoc[bai.khoa]);
     const huy = $(c.tab === 'nen' ? 'demNenBadge' : 'demHocBadge');
     if (huy) huy.textContent = H.demHoc(lt.bai, tt.hoc) + '/' + lt.bai.length;
     const cot = app.querySelector('.giao-trinh .sidebar-panel'), dang = cot && cot.querySelector('.bai-dong.dang');
     if (dang && cot.scrollHeight > cot.clientHeight + 4) cot.scrollTop = Math.max(0, dang.offsetTop - cot.offsetTop - cot.clientHeight / 2);
   }
-  const ghiHoc = (co) => { const k = C.baiMo.khoa, { tt } = dangHoc(); if (co) tt.hoc[k] = Date.now(); else delete tt.hoc[k]; luu(); };
+  function ghiHoc(co) {
+    const b = C.baiMo, { tt } = dangHoc();
+    if (co) tt.hoc[b.khoa] ||= Date.now();
+    else {
+      delete tt.hoc[b.khoa];
+      S.ghiBang('ontap.on-lai', Hoc.khoa(C.ma, C.tab === 'nen', b), null);
+    }
+    luu();
+  }
 
   // Học lại từ gốc: chỗ N.nghe lấy bài đang mở và nơi lưu bài làm
   function ctxNen() {
@@ -741,15 +760,15 @@
     }
   });
   window.addEventListener('hashchange', () => dieuHuong().then(() => { if (C && C.choCau) { const [p, c] = C.choCau; C.choCau = null; toiCau(p, c); } }));
-  window.addEventListener('pagehide', luu);
-  document.addEventListener('visibilitychange', () => { if (document.hidden) luu(); });
+  window.addEventListener('pagehide', luuKhiAn);
+  document.addEventListener('visibilitychange', () => { if (document.hidden) luuKhiAn(); });
   $('themeToggleBtn').addEventListener('click', H.doiNen);
   $('nutIn').addEventListener('click', () => window.print());
 
   // ---- Sao lưu và khôi phục tiến độ (cuối trang) ----
   const hopSl = $('hopSaoLuu'), nutSl = (viec, ten, chinh) => '<button type="button" class="btn btn-sm' + (chinh ? ' btn-primary' : '') + '" data-sl="' + viec + '">' + ten + '</button>';
   function baoSl(chu, nut, loai) { hopSl.className = 'hop-sao-luu' + (loai ? ' ' + loai : ''); hopSl.innerHTML = '<span>' + chu + '</span><div class="sl-nut">' + (nut || nutSl('dong', 'Đóng')) + '</div>'; hopSl.hidden = false; hopSl.scrollIntoView({ block: 'center' }); }
-  const keSl = (d) => [[d.mon, 'môn'], [d.bai, 'bài đã học'], [d.cau, 'câu Học từ gốc đã làm đúng'], [d.de, 'đề đã chấm'], [d.sai, 'câu trong sổ tay'], [d.viec, 'việc Lịch thi đã tích']].filter((x) => x[0]).map((x) => x[0] + ' ' + x[1]).join(', ');
+  const keSl = (d) => [[d.mon, 'môn'], [d.bai, 'bài đã học'], [d.cau, 'câu Học từ gốc đã làm đúng'], [d.de, 'đề đã chấm'], [d.sai, 'câu trong sổ tay'], [d.viec, 'việc Lịch thi đã tích'], [d.moi, 'mục học tập cá nhân']].filter((x) => x[0]).map((x) => x[0] + ' ' + x[1]).join(', ');
   const ngayVn = (d) => H.hai(d.getDate()) + '/' + H.hai(d.getMonth() + 1) + '/' + d.getFullYear();
   function saoLuu() {
     choNap = null; luu();
@@ -776,7 +795,7 @@
     luu();
     try { S.nap(localStorage, x, thay); } catch (e) { baoSl('Trình duyệt không cho lưu, tiến độ trên máy này vẫn như cũ.', '', 'loi'); return; }
     choNap = null;
-    if (C) { C.tt = docTt(C.ma); C.onSai = null; }
+    if (C) { C.tt = docTt(C.ma); C.onSai = null; C.daLuu = localStorage.getItem(khoaTt(C.ma)); }
     H.apNen(H.docNen());
     dieuHuong().then(() => { baoSl(thay ? 'Đã thay tiến độ trên máy này bằng bản sao lưu.' : 'Đã gộp bản sao lưu vào tiến độ trên máy này.', '', 'ok'); });
   }

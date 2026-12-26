@@ -43,9 +43,40 @@
     const x = cac[0];
     return x && x.ds[baiTiep(x.lt, x.tt).vt];
   }
+  const ON = 'ontap.on-lai', MOC = [2,7,21], S = window.SaoLuu;
+  function lich(hoc, cu) {
+    const { bac, goc } = cu?.hoc === hoc ? cu : { bac: 0, goc: hoc };
+    return { hoc, bac, goc, han: bac < MOC.length ? congNgay(goc, MOC[bac]) : Infinity };
+  }
   function chonOn(ds) {
-    return ds.flatMap(x => x.ds).filter(b => b.luc && congNgay(b.luc, 2) <= +ngay())
-      .sort((a,b) => a.luc - b.luc)[0];
+    const da = S.docBang(ON);
+    return ds.flatMap(x => x.ds).filter(b => b.luc)
+      .map(b => ({ ...b, han: lich(b.luc, da[b.id]).han }))
+      .filter(b => b.han <= +ngay()).sort((a,b) => a.han - b.han)[0];
+  }
+  function nhacOn(vung, id, hoc) {
+    vung.querySelector('.nhac-on')?.remove();
+    if (!hoc) return;
+    const o = document.createElement('section');
+    o.className = 'nhac-on lt-dai no-print';
+    o.setAttribute('aria-live','polite');
+    vung.prepend(o);
+    const x = lich(hoc, S.docBang(ON)[id]);
+    const den = x.han <= +ngay();
+    o.innerHTML = x.bac === 3 ? 'Đã ôn đủ ba mốc.' : !den
+      ? 'Lần ôn tiếp theo vào ' + new Date(x.han).toLocaleDateString('vi-VN') + ' · Mốc ' + MOC[x.bac] + ' ngày'
+      : '<strong>Đến mốc ' + MOC[x.bac] + ' ngày</strong><span>Em còn nhớ bài này không?</span>' +
+        '<button class="btn btn-primary" data-nho="1">Còn nhớ</button>';
+    if (den || x.bac === 3) o.insertAdjacentHTML('beforeend','<button class="btn" data-nho="0">Quên rồi</button>');
+    o.onclick = e => {
+      const nut = e.target.closest('[data-nho]');
+      if (!nut) return;
+      const bac = nut.dataset.nho === '1' ? x.bac + 1 : 0;
+      // Nếu ôn muộn, dời cả lịch theo số ngày trễ để không dồn hai mốc cùng ngày.
+      const goc = congNgay(ngay(), bac ? -MOC[x.bac] : 0);
+      if (S.ghiBang(ON, id, { hoc, bac, goc })) nhacOn(vung,id,hoc);
+      else o.textContent = 'Chưa lưu được. Hãy kiểm tra quyền lưu của trình duyệt.';
+    };
   }
 
   // Chỉ tải các đề thực sự có câu sai. Bỏ qua tham chiếu cũ tới câu đã rút.
@@ -152,5 +183,5 @@
       ve();
     }));
   });
-  window.Hoc = { khoiTao, danhMuc, khoa, ngay, congNgay, trangChu, trang, mo };
+  window.Hoc = { khoiTao, nhacOn, danhMuc, khoa, ngay, congNgay, trangChu, trang, mo };
 })();

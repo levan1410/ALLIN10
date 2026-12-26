@@ -1599,3 +1599,5 @@ body a.viec:hover { border-color:var(--terracotta); background:var(--card-hover)
   body a.viec { padding:14px 16px; }
   .viec strong { font-size:20px; }
 }
+.nhac-on { flex-wrap:wrap; gap:10px; }
+.nhac-on > span { flex:1 1 200px; }

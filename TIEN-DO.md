@@ -33,3 +33,7 @@ Mỗi dòng “đạt bộ cũ” ghi nhận đã chạy lại `node cong-cu/kie
 ### A1.1 · Hôm nay học gì
 
 Ưu tiên lộ trình đang dở, mặc định bài đầu Toán nền. Dùng thời điểm học để tìm bài đã qua hai ngày. Ghép tối đa 5 câu gần nhất từ nhiều môn, chấm và gỡ đúng sổ. `test_01_hom_nay` thử hồ sơ trống, đủ ba việc và 7 câu từ hai môn. Đạt bộ cũ và ca mới ở 390/1440 px (19,5 giây cho Chrome). Không còn vướng ở ô này.
+
+### A1.2 · Nhắc ôn lại theo ngày địa phương
+
+Mốc 2/7/21 tính từ ngày học. Ôn muộn thì dời những mốc sau theo số ngày trễ, quên thì hẹn lại sau 2 ngày. `ontap.on-lai` vào sao lưu v3, đọc được v2. `test_02_on` mô phỏng 00:30 UTC+7, xác nhận cả ba mốc, quên, bỏ dấu, khôi phục JSON và nạp localStorage cũ. Phát hiện khi đóng tab có thể ghi đè dữ liệu vừa khôi phục, đã chặn và kiểm lại. Thử gộp riêng bằng Node giữ đúng bản ghi mới hơn. Đạt bộ cũ và ca mới ở 390/1440 px (23,5 giây cho Chrome). Không còn vướng ở ô này.

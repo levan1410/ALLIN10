@@ -110,14 +110,50 @@
   const khoaMon = (kho) => { const r = []; for (let i = 0; i < kho.length; i++) { const k = kho.key(i); if (k && k.startsWith(MON) && RE_MA.test(k.slice(MON.length))) r.push(k); } return r.sort(); };
   const viecLich = (kho) => { const x = docKhoa(kho, LICH); return dsLuc(la(x) ? x.viec : null); };
 
+  // Phiên bản 3: mỗi kho mới là một bảng mã -> bản ghi có thời điểm sửa.
+  // Chỉ đọc các trường đã đăng ký, kể cả khi dữ liệu đến từ tệp bên ngoài.
+  const boa = {
+    'ontap.on-lai': x => Number.isInteger(x.bac) && x.bac >= 0 && x.bac <= 3 && so(x.goc) && so(x.hoc)
+      ? { bac: x.bac, goc: x.goc, hoc: x.hoc } : null
+  };
+  function loc(k, ds) {
+    const r = {};
+    if (!Object.hasOwn(boa, k)) return r;
+    for (const [id, x] of cap(ds)) {
+      if (!id || !la(x) || !so(x.luc)) continue;
+      const y = boa[k](x);
+      if (y) r[id] = { ...y, luc: x.luc };
+    }
+    return r;
+  }
+  function docBang(k, kho = localStorage) {
+    return loc(k, docKhoa(kho, k));
+  }
+  function ghiBang(k, id, x) {
+    try {
+      const ds = docBang(k);
+      if (x === null) delete ds[id];
+      else {
+        const y = loc(k, { [id]: { ...x, luc: Date.now() } })[id];
+        if (!y) return false;
+        ds[id] = y;
+      }
+      localStorage.setItem(k, JSON.stringify(ds));
+      return true;
+    } catch { return false; }
+  }
+  function boSung(nguon) {
+    return Object.fromEntries(Object.keys(boa).filter(k => nguon(k) != null).map(k => [k, loc(k, nguon(k))]));
+  }
+
   function goi(kho) {
     const mon = {};
     khoaMon(kho).forEach((k) => { mon[k.slice(MON.length)] = chuanMon(docKhoa(kho, k)); });
-    return { ungDung: 'allin10', phienBan: 2, xuatLuc: new Date().toISOString(), nen: kho.getItem(NEN) === 'dark' ? 'dark' : 'light', cheCongThuc: kho.getItem(CHE) === '1', lichThi: { viec: viecLich(kho) }, mon };
+    return { ungDung: 'allin10', phienBan: 3, boSung: boSung(k => docKhoa(kho,k)), xuatLuc: new Date().toISOString(), nen: kho.getItem(NEN) === 'dark' ? 'dark' : 'light', cheCongThuc: kho.getItem(CHE) === '1', lichThi: { viec: viecLich(kho) }, mon };
   }
   // Số bài đã học, câu Học từ gốc đã làm đúng, đề đã chấm, câu sai, việc Lịch thi đã tích
   function dem(x) {
-    const r = { mon: 0, bai: 0, cau: 0, de: 0, sai: 0, viec: Object.keys((x.lichThi && x.lichThi.viec) || {}).length };
+    const r = { moi: Object.values(x.boSung || {}).reduce((n,d) => n + Object.keys(d).length, 0), mon: 0, bai: 0, cau: 0, de: 0, sai: 0, viec: Object.keys((x.lichThi && x.lichThi.viec) || {}).length };
     Object.values(x.mon).forEach((t) => {
       const truoc = r.bai + r.cau + r.de + r.sai;
       r.bai += Object.keys(t.hoc).length + Object.keys(t.nen.hoc).length;
@@ -136,10 +172,11 @@
     let x;
     try { x = JSON.parse(chu.replace(/^\uFEFF/, '')); } catch (e) { return { loi: 'Không đọc được file. File có thể bị cắt hoặc bị sửa.' }; }
     if (!la(x) || x.ungDung !== 'allin10' || !la(x.mon)) return { loi: 'Đây không phải file sao lưu của trang này.' };
-    if (Number(x.phienBan) > 2) return { loi: 'File được tạo từ bản mới hơn của trang. Tải lại trang rồi thử lại.' };
+    if (Number(x.phienBan) > 3) return { loi: 'File được tạo từ bản mới hơn của trang. Tải lại trang rồi thử lại.' };
     const mon = {};
     cap(x.mon).forEach(([ma, t]) => { if (RE_MA.test(ma) && la(t)) mon[ma] = chuanMon(t); });
     const r = { mon, nen: x.nen === 'dark' || x.nen === 'light' ? x.nen : null, cheCongThuc: typeof x.cheCongThuc === 'boolean' ? x.cheCongThuc : null, lichThi: la(x.lichThi) ? { viec: dsLuc(x.lichThi.viec) } : null };
+    r.boSung = la(x.boSung) ? boSung(k => x.boSung[k]) : null;
     const ngay = new Date(typeof x.xuatLuc === 'string' ? x.xuatLuc : NaN);
     if (trong(dem(r))) return { loi: 'File sao lưu này chưa có tiến độ nào.' };
     return { x: r, ngay: isNaN(ngay) ? null : ngay };
@@ -152,10 +189,21 @@
     if (x.lichThi) moi.set(LICH, JSON.stringify({ viec: ghiDe ? x.lichThi.viec : gopLuc(viecLich(kho), x.lichThi.viec) }));
     if (ghiDe && x.nen) moi.set(NEN, x.nen);
     if (ghiDe && x.cheCongThuc !== null) moi.set(CHE, x.cheCongThuc ? '1' : '0');
+    if (x.boSung) {
+      if (ghiDe) Object.keys(boa).forEach(k => moi.set(k, null));
+      for (const [k, ds] of Object.entries(x.boSung)) {
+        if (!Object.hasOwn(boa, k)) continue;
+        const bang = ghiDe ? {} : docBang(k, kho);
+        for (const [id, y] of cap(loc(k, ds))) {
+          if (!Object.hasOwn(bang, id) || y.luc > bang[id].luc) bang[id] = y;
+        }
+        moi.set(k, JSON.stringify(bang));
+      }
+    }
     const cu = [...moi.keys()].map((k) => [k, kho.getItem(k)]);
     const dat = (k, v) => { if (v === null) kho.removeItem(k); else kho.setItem(k, v); };
     try { moi.forEach((v, k) => dat(k, v)); } catch (e) { cu.forEach(([k]) => kho.removeItem(k)); cu.forEach(([k, v]) => dat(k, v)); throw e; }
   }
 
-  return { MON, LICH, NEN, CHE, chuanMon, gopMon, goi, dem, trong, doc, nap };
+  return { MON, LICH, NEN, CHE, docBang, ghiBang, chuanMon, gopMon, goi, dem, trong, doc, nap };
 });
