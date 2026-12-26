@@ -8,16 +8,16 @@ Nhánh làm việc `codex-nang-cap`. Mốc ban đầu `4409c30` trên main, 26/1
 
 | Mã | Tính năng cần giữ | Đối chiếu cuối |
 |---|---|---|
-| C1 | Trang chủ, đổi môn, tiến độ, tiếp tục bài đang học, lộ trình và từng chặng, địa chỉ cũ | Chờ |
-| C2 | Mục lục, bài trước và sau, đánh dấu và bỏ dấu, ví dụ mở lời giải, công thức, hình, mã và bảng | Chờ |
-| C3 | Toán nền, đi tới từng mục, mở từng bước, bàn phím kí hiệu, hai gợi ý, chấm, sửa sai và làm lại | Chờ |
-| C4 | Che công thức bằng nút hoặc H, lật từng ô, che lại, cẩm nang và bảng so sánh | Chờ |
-| C5 | Tự tìm đề, chuyển đề, bản đồ câu, luyện tức thì, chọn bằng phím, gạch và bỏ gạch, Đúng/Sai, đáp số và tự luận | Chờ |
-| C6 | Thi thử, đặt lại giờ, nộp, kết quả từng phần, điểm cao, làm lại, in đề | Chờ |
-| C7 | Sổ sai, lọc, mở lại, xóa, luyện lại ngay hoặc chấm cuối, tùy chọn gỡ và ôn tiếp | Chờ |
-| C8 | Lịch thi, đếm ngược, chi tiết, nguồn, liên kết môn, danh sách việc và dấu tích | Chờ |
-| C9 | Sáng/tối, giữ tiến độ cũ, sao lưu, gộp, thay hẳn, từ chối file hỏng | Chờ |
-| C10 | Nạp nội dung, mẫu, dán/đọc file, chỉ lỗi, xem trước, ẩn đáp án, tải xuống, thêm môn, đường dẫn GitHub | Chờ |
+| C1 | Trang chủ, đổi môn, tiến độ, tiếp tục bài đang học, lộ trình và từng chặng, địa chỉ cũ | Đạt · cac_trang, 00, 01, 03, 12 |
+| C2 | Mục lục, bài trước và sau, đánh dấu và bỏ dấu, ví dụ mở lời giải, công thức, hình, mã và bảng | Đạt · cac_trang, 00, 06, 13 |
+| C3 | Toán nền, đi tới từng mục, mở từng bước, bàn phím kí hiệu, hai gợi ý, chấm, sửa sai và làm lại | Đạt · 00, 20 (phím kí hiệu) |
+| C4 | Che công thức bằng nút hoặc H, lật từng ô, che lại, cẩm nang và bảng so sánh | Đạt · 00, 14 |
+| C5 | Tự tìm đề, chuyển đề, bản đồ câu, luyện tức thì, chọn bằng phím, gạch và bỏ gạch, Đúng/Sai, đáp số và tự luận | Đạt · cac_trang, 00, 01, 20 (tự luận ở mẫu nạp) |
+| C6 | Thi thử, đặt lại giờ, nộp, kết quả từng phần, điểm cao, làm lại, in đề | Đạt · 00, 20 (gọi in và tạo PDF) |
+| C7 | Sổ sai, lọc, mở lại, xóa, luyện lại ngay hoặc chấm cuối, tùy chọn gỡ và ôn tiếp | Đạt · 00, 01, 20 (mở lại, gỡ và ôn tiếp) |
+| C8 | Lịch thi, đếm ngược, chi tiết, nguồn, liên kết môn, danh sách việc và dấu tích | Đạt · cac_trang, 00, 03 |
+| C9 | Sáng/tối, giữ tiến độ cũ, sao lưu, gộp, thay hẳn, từ chối file hỏng | Đạt · 00, 02, 09, 19 |
+| C10 | Nạp nội dung, mẫu, dán/đọc file, chỉ lỗi, xem trước, ẩn đáp án, tải xuống, thêm môn, đường dẫn GitHub | Đạt · cac_trang, 00, 10 |
 
 ## Cách đọc nhật ký
 
@@ -115,3 +115,7 @@ Sắp công cụ theo hai cột trên điện thoại và bốn cột trên máy
 ### 8.2 · Bằng chứng kiểm thử web
 
 `python cong-cu/kiem-thu/chay.py` đạt `cac_trang` và 20 ca 00–19 ở từng cỡ. 249 bài, 7 lộ trình, 4 kì, các đề và 4 mẫu trang nạp. Gồm dữ liệu cũ, 00:30 UTC+7, sao lưu rồi xóa và khôi phục chung. Đã sửa cắt tên web ở đầu trang nhỏ. Ảnh thật và cách chạy trong `cong-cu/kiem-thu/`. Chrome 159 đạt 390 × 844 và 1440 × 960, 84,1 giây. Không có lỗi console, tràn ngang trang hoặc hình hỏng.
+
+### 8.3 · Đối chiếu C1–C10
+
+Đã điền bằng chứng tại từng dòng trong bảng đầu tệp. `test_20_doi_chieu` kiểm bổ sung bàn phím kí hiệu, in đề, điểm cao, mở lại, xóa, hủy xóa và ôn tiếp. Không phát hiện mất tính năng trong danh sách. Chrome 159 đạt 390 × 844 và 1440 × 960, 77,7 giây. Không có lỗi console, tràn ngang trang hoặc hình hỏng.

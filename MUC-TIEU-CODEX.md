@@ -97,7 +97,7 @@ Viết bộ kiểm tra trình duyệt trong `cong-cu/kiem-thu/` (được dùng 
 
 - [ ] `node cong-cu/kiem-tra.js` không có lỗi, với cả `du-lieu` và `ban-soan`
 - [x] Toàn bộ kiểm tra ở mục 7 đều đạt, có kết quả chạy lần cuối trong `TIEN-DO.md`
-- [ ] Đối chiếu từng dòng danh sách tính năng ghi ở mục 2: không mất tính năng nào
+- [x] Đối chiếu từng dòng danh sách tính năng ghi ở mục 2: không mất tính năng nào
 - [ ] `HUONG-DAN.md` có hướng dẫn cho từng tính năng mới, viết cho người không biết lập trình
 - [ ] Mở một pull request từ `codex-nang-cap` vào `main`, liệt kê tính năng mới, ảnh chụp máy tính và điện thoại, việc chưa xong và lý do. KHÔNG tự gộp
 
