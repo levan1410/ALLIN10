@@ -444,7 +444,7 @@ Nhãn: THỰC HÀNH · 3.3
 Tiêu đề: Đo độ lớn cảm ứng từ bằng cân dòng điện
 Bộ dụng cụ chuẩn gồm nam châm điện chữ U tạo từ trường đều giữa hai cực, khung dây hình chữ nhật gồm $N$ vòng (cạnh đáy dài $l$), lực kế (hoặc cân đòn/cân điện tử), nguồn điện một chiều, biến trở, ampe kế và công tắc đảo chiều.
 
-Hình: can-dong-dien.svg | Cân dòng điện: khung dây N vòng treo dưới lực kế, cạnh đáy dài l nằm giữa hai cực nam châm chữ U, lực từ kéo cạnh đáy theo phương thẳng đứng
+Hình: can-dong-dien.svg | Cân dòng điện: khung dây N vòng treo dưới lực kế, cạnh đáy dài l nằm giữa hai cực nam châm chữ U và vuông góc với đường sức từ, lực từ kéo cạnh đáy theo phương thẳng đứng
 
 Quy trình đo chuẩn: trước khi đóng mạch điện khung dây, hiệu chỉnh lực kế về 0 để loại trừ trọng lượng khung; đặt cạnh đáy khung vuông góc với đường sức từ ($\theta = 90^\circ$), thay đổi cường độ dòng điện $I$ bằng biến trở và ghi số chỉ lực từ $F$ tương ứng.
 
