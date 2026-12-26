@@ -13,7 +13,7 @@
       return { ...x, chu, tenBai:gon(b.tieuDe), tieuDe:gon([x.ten,b.nhan,b.tieuDe,x.chuong?.tieuDe].join(' ')), noiDung:gon(chu) };
     });
     const mon = new Map(ds.map(x => [x.ma, x.ten]));
-    o.innerHTML = '<div class="hom-dau"><h1>Tìm bài học</h1><a href="#">Về trang chủ</a></div>' +
+    o.innerHTML = '<div class="hom-dau"><h1>Tìm bài học</h1></div>' +
       '<div class="hang tim-bai"><label class="truong">Từ khóa<input type="search" maxlength="180" placeholder="Ví dụ: dao ham" autocomplete="off"></label>' +
       '<label class="truong">Môn<select><option value="">Tất cả các môn</option>' +
       [...mon].map(([ma,t]) => '<option value="'+ma+'">'+D.thoat(t)+'</option>').join('') + '</select></label></div>' +

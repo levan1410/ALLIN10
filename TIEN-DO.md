@@ -77,3 +77,7 @@ Trích Cần nhớ, bảng và công thức lý thuyết. Đã sửa trùng th�
 ### A3.3 · Tìm bài trong mọi môn
 
 Tìm cả nội dung lẫn tiêu đề, lọc môn, giữ truy vấn khi quay lại trong phiên mở. `test_12_tim` đối chiếu chữ có dấu, không dấu và dấu tổ hợp, thử đủ sáu môn và liên kết thẳng đến bài. Gõ “dao ham” ở 390 px trả 65 bài trên dữ liệu hiện tại. Đạt bộ cũ và ca mới ở 390/1440 px (47,0 giây cho Chrome). Không còn vướng ở ô này.
+
+### A3.4 · Ghi chú và tô đậm
+
+Lưu riêng lời nhắc và đoạn chữ trong `ontap.ghi-chu`. Chỉ đánh dấu trong phần đọc, bỏ qua công thức và điều khiển. Giữ lời nhắc nếu đoạn gốc thay đổi. `test_13_ghi` chọn cả phần mở đầu, thử sửa, xóa, hai môn, liên kết ngược, chữ có dấu HTML và khôi phục chính xác. Đạt bộ cũ và ca mới ở 390/1440 px (50,0 giây cho Chrome). Không còn vướng ở ô này.

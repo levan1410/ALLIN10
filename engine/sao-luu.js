@@ -155,6 +155,10 @@
     return { bai:x.bai, ten:x.ten, url:x.url, tu, den, ghi };
   }
   const boa = {
+    'ontap.ghi-chu': x => typeof x.bai === 'string' && typeof x.chu === 'string' && x.chu.length <= 4000 &&
+      typeof x.trich === 'string' && x.trich.length <= 2000 && (x.chu || x.trich) && Number.isInteger(x.tu) &&
+      typeof x.ten === 'string' && typeof x.ma === 'string' && RE_MA.test(x.ma)
+      ? { bai:x.bai, chu:x.chu, trich:x.trich, tu:x.tu, ten:x.ten, ma:x.ma } : null,
     'ontap.the': x => typeof x.thuoc === 'boolean' ? {thuoc:x.thuoc} : null,
     'ontap.nhanh': x => Array.isArray(x.chon) && x.chon.length <= 5 && typeof x.de === 'string' &&
       x.chon.every(i => Number.isInteger(i) && i >= -1 && i <= 3) ? { chon:x.chon, de:x.de } : null,

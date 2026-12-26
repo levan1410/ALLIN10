@@ -176,3 +176,5 @@ Người soạn xem [mẫu cẩm nang](mau/cam-nang-mau.txt). Đặt một dòng
 **Thẻ ghi nhớ.** Bấm **Thẻ ghi nhớ** ở đầu bài có phần Cần nhớ hoặc công thức. Tự nhẩm đáp án rồi chạm vào thẻ để lật. Chọn **Đã thuộc** hoặc **Chưa thuộc** để chuyển sang thẻ tiếp theo. Bấm tên nhóm để chỉ xem lại những thẻ trong nhóm đó, hoặc **Tất cả** để học cả thẻ chưa phân loại.
 
 **Tìm bài học.** Chọn kính lúp ở đầu trang, gõ một phần tiêu đề hoặc nội dung. Ví dụ, `dao ham` và `đạo hàm` cho cùng kết quả. Chọn môn nếu cần thu hẹp, bấm kết quả để đến thẳng bài. Nút quay lại của trình duyệt đưa em về danh sách vừa tìm.
+
+**Ghi chú và tô đậm.** Mở **Ghi chú** trong bài, gõ lời nhắc rồi lưu. Để đánh dấu một đoạn chữ, kéo chuột hoặc nhấn giữ và chọn đoạn trong phần đọc, bấm **Tô đậm** hoặc **Ghi chú đoạn này**. Chọn đoạn ngắn, tối đa 2.000 kí tự, tránh kéo qua công thức hay nút bấm. Bấm vùng đã tô để sửa. Trang chủ → **Ghi chú** gom tất cả theo môn. Bấm tên bài để trở lại. Nếu bài được biên tập và đoạn cũ không còn, lời nhắc vẫn có trong danh sách.

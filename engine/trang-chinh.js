@@ -74,6 +74,7 @@
   const lenDau = () => window.scrollTo({ top: 0, behavior: 'auto' });
 
   async function dieuHuong() {
+    GhiChu.dong();
     const d = docDuongDan();
     const luot = ++luotMo;
     lichMo = null;
@@ -145,12 +146,14 @@
     const o = (tab) => C.tab === tab || (tab === 'mistakes' && C.tab === 'drill');
     const nut = (tab, duoi, ten, id, dem) => '<a class="nav-tab' + (o(tab) ? ' active' : '') + '" href="#' + C.ma + duoi + '"' + (C.tab === tab ? ' aria-current="page"' : '') + '><span>' + ten + '</span>' + (dem !== null ? '<span class="badge-count" id="' + id + '">' + dem + '</span>' : '') + '</a>';
     if (!C) {
+      $('dauTrai').style.setProperty('--ten-ngan', JSON.stringify('ALLIN10'));
       $('dauTrai').innerHTML = '<a class="brand" href="#"><div class="brand-mark">Φ</div><div><div class="brand-title">' + trongDong(web ? web.ten : '') + '</div><div class="brand-sub">' + (web ? cacMon.length + ' môn' : '') + '</div></div></a>';
       const lich = /^#lich-thi/.test(location.hash);
       $('dauGiua').innerHTML = ''; $('dauGiua').hidden = true; $('nutIn').hidden = true; $('nutMon').hidden = !lich; $('nutMon').textContent = 'Về trang chủ';
       return;
     }
     const k = thongKe(C.tt), n = C.ds.size, hoc = laHoc(C.tab);
+    $('dauTrai').style.setProperty('--ten-ngan', JSON.stringify(C.tab === 'nen' ? C.mon.tenNen : C.mon.tenNgan));
     $('dauTrai').innerHTML = '<a class="brand" href="#' + C.ma + '"><div class="brand-mark">' + thoat(C.mon.kiHieu) + '</div><div><div class="brand-title">' + trongDong(C.mon.ten) + '</div><div class="brand-sub">' + trongDong(hoc ? C.mon.dongPhu : C.mon.dongPhuDe || C.mon.dongPhu) + '</div></div></a>';
     $('dauGiua').hidden = false; $('nutMon').hidden = false; $('nutMon').textContent = 'Đổi môn'; $('nutIn').hidden = !laDe(C.tab) || !n;
     $('dauGiua').innerHTML = (C.nen ? nut('nen', '--nen', trongDong(C.mon.tenNen), 'demNenBadge', H.demHoc(C.nen.bai, C.tt.nen.hoc) + '/' + C.nen.bai.length) : '') + nut('learn', '', 'Ôn kiến thức', 'demHocBadge', C.lt ? H.demHoc(C.lt.bai, C.tt.hoc) + '/' + C.lt.bai.length : null) + '<span class="nav-ngan" aria-hidden="true"></span>' +
@@ -280,6 +283,7 @@
     if (!daVe) Nhanh.gan($('oBai'), bai.muc, Hoc.khoa(c.ma,c.tab === 'nen',bai),H.taoHinh(c.hinh));
     if (!daVe) VideoHoc.gan($('oBai'), Hoc.khoa(c.ma, c.tab === 'nen', bai));
     if (!daVe) GhiNho.gan($('oBai'), bai, Hoc.khoa(c.ma,c.tab === 'nen',bai));
+    if (!daVe) GhiChu.gan($('oBai'), bai, c.ma, Hoc.khoa(c.ma,c.tab === 'nen',bai));
     Hoc.nhacOn($('oBai'), Hoc.khoa(c.ma, c.tab === 'nen', bai), tt.hoc[bai.khoa]);
     const huy = $(c.tab === 'nen' ? 'demNenBadge' : 'demHocBadge');
     if (huy) huy.textContent = H.demHoc(lt.bai, tt.hoc) + '/' + lt.bai.length;

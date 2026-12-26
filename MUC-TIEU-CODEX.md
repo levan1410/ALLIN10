@@ -56,7 +56,7 @@ Công việc chỉ được coi là xong khi MỌI ô trong mục 5 và mục 6 
 - [x] **Câu hỏi nhanh cuối bài:** 3 đến 5 câu tự chấm. Thêm mục `[CÂU HỎI NHANH]` vào định dạng `cam-nang.txt`, có mẫu trong `mau/`, có hướng dẫn, có kiểm tra trong `cong-cu/kiem-tra.js`. Bài chưa có câu hỏi thì không hiện gì
 - [x] **Thẻ ghi nhớ:** tạo thẻ từ mục "Cần nhớ" và công thức của bài, lật thẻ, chia "đã thuộc" và "chưa thuộc"
 - [x] **Tìm kiếm:** tìm trong mọi môn, gõ có dấu hay không dấu đều ra, kết quả dẫn tới đúng bài
-- [ ] **Ghi chú và tô đậm:** ngay trong bài, có trang gom mọi ghi chú theo môn
+- [x] **Ghi chú và tô đậm:** ngay trong bài, có trang gom mọi ghi chú theo môn
 - [ ] **Bảng công thức:** mỗi môn một trang tra nhanh, lấy từ bài học, in được ra giấy
 
 ### Giai đoạn A4: biết mình ở đâu
