@@ -74,7 +74,7 @@
       const bac = nut.dataset.nho === '1' ? x.bac + 1 : 0;
       // Nếu ôn muộn, dời cả lịch theo số ngày trễ để không dồn hai mốc cùng ngày.
       const goc = congNgay(ngay(), bac ? -MOC[x.bac] : 0);
-      if (S.ghiBang(ON, id, { hoc, bac, goc })) nhacOn(vung,id,hoc);
+      if (S.ghiBang(ON, id, { hoc, bac, goc })) { DongHoHoc.ghiNgay(); nhacOn(vung,id,hoc); }
       else o.textContent = 'Chưa lưu được. Hãy kiểm tra quyền lưu của trình duyệt.';
     };
   }
@@ -115,7 +115,8 @@
     o.innerHTML = '<div class="hom-dau"><h1>Hôm nay học gì?</h1><span class="eyebrow">' +
       ngay().toLocaleDateString('vi-VN', {weekday:'long',day:'numeric',month:'long'}) + '</span></div>' +
       '<div class="viec-hoc">' + (nut.join('') || 'Hôm nay đã xong. Em có thể chọn bài bên dưới để đọc lại.') + '</div>';
-    o.insertAdjacentHTML('beforeend','<div class="hang cong-cu-hoc"><a class="btn" href="#hoc/ke-hoach">Kế hoạch của em</a></div>');
+    o.insertAdjacentHTML('beforeend','<div class="hang cong-cu-hoc"><span class="tuan" data-tuan></span><a class="btn" href="#hoc/ke-hoach">Kế hoạch của em</a></div>');
+    DongHoHoc.veTuan();
     if (kh && uuTien.length) {
       const lich = await ngayThi();
       const chia = chiaBai(uuTien, kh, lich);
@@ -229,7 +230,7 @@
           return;
         }
         const tt = docTt(ma);
-        da = true; xong++;
+        da = true; xong++; DongHoHoc.ghiNgay();
         if (D.chamCau(p,c,v).dung) { dung++; delete tt.sai[key]; }
         else tt.sai[key] = { luc: Date.now(), v };
         const kq = o.querySelector('[role=status]');

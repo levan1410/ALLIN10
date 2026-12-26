@@ -1611,3 +1611,22 @@ body a.viec:hover { border-color:var(--terracotta); background:var(--card-hover)
 .buoi { padding:12px 0; border-bottom:1px solid var(--line); }
 .buoi summary { cursor:pointer; font-weight:500; }
 .buoi a { display:block; margin:10px 0; }
+.dong-ho { position:relative; }
+.dong-ho summary { font:600 12px var(--mono); list-style:none; }
+.dong-ho summary::-webkit-details-marker { display:none; }
+.dong-ho.dang-chay summary, .tuan { color:var(--ok); background:var(--ok-soft); border-color:var(--ok-border); }
+.dong-ho.nghi summary { color:var(--amber); background:var(--amber-soft); }
+.dong-ho .editorial-card { position:absolute; top:calc(100% + 8px); right:0; width:290px; box-shadow:var(--shadow-md); }
+.dong-ho .hang { margin-top:12px; }
+.tuan { padding:6px 10px; font-size:13px; border-radius:8px; }
+@media (max-width:1024px) {
+  .topbar-inner { position:relative; }
+  .dong-ho { position:static; }
+  .dong-ho .editorial-card { right:12px; max-width:calc(100vw - 24px); }
+}
+@media (max-width:720px) {
+  #dauTrai { flex:1; min-width:0; }
+  .brand-title { text-overflow:ellipsis; white-space:nowrap; overflow:hidden; }
+  .top-actions { gap:5px; }
+  .top-actions .btn-sm { padding-inline:7px; }
+}

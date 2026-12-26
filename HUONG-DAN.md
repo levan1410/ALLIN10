@@ -152,3 +152,5 @@ Có đề Word hay PDF nhiều công thức thì bấm **Chép câu lệnh nhờ
 **Nhắc ôn lại.** Bấm **Đánh dấu đã học** ở cuối bài. Trở lại sau 2 ngày và chọn bài ở dòng **Đến lúc ôn**. Bấm **Còn nhớ** để chuyển sang mốc ngày thứ 7, rồi 21 tính từ ngày học. Nếu ôn muộn, các mốc sau cũng dời theo. **Quên rồi** bắt đầu lại từ 2 ngày nữa. Trang dùng ngày trên máy. Bỏ dấu đã học sẽ bỏ lịch ôn của bài đó.
 
 **Kế hoạch của em.** Chọn môn, 30, 60 hoặc 90 phút mỗi ngày và một ngày thi trong lịch. Tích các ngày nghỉ, xem trước rồi bấm **Lưu kế hoạch**. Bấm vào ngày để mở từng bài. Toán nền được xếp trước Toán 12. Trang tính lại theo số bài chưa học và số ngày không nghỉ trước kì thi. Khi chưa có ngày thi sắp tới, em xem kế hoạch 7 ngày. Nếu hết tuần đều là ngày nghỉ, hãy bỏ bớt một dấu tích để có buổi học.
+
+**Đồng hồ học.** Bấm đồng hồ ở đầu trang, chọn **Bắt đầu**. Sau 25 phút học, đồng hồ tự tính 5 phút nghỉ rồi đợi em bắt đầu lượt mới. **Tạm dừng** giữ thời gian để **Tiếp tục**. **Đặt lại** đưa về 25 phút. Em có thể đổi bài và tải lại trang. Một ngày có đánh dấu học, ôn, chấm câu, chấm đề hoặc hoàn tất lượt học chỉ được tính một lần. Tuần bắt đầu vào thứ Hai.

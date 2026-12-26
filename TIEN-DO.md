@@ -41,3 +41,7 @@ Mốc 2/7/21 tính từ ngày học. Ôn muộn thì dời những mốc sau the
 ### A1.3 · Kế hoạch của em
 
 Chọn một môn ưu tiên và thời lượng, lịch nghỉ, mốc thi có ngày từ lịch công bố trên web. Chia đều các bài còn lại trước ngày thi, tính lại khi mở, tạm chia 7 ngày nếu chưa có mốc. `test_03_ke_hoach` kiểm 35 bài qua 4 buổi rồi 2 buổi, ngày nghỉ, hết mốc, liên kết, khôi phục `ontap.ke-hoach`. Đạt bộ cũ và ca mới ở 390/1440 px (26,6 giây cho Chrome). Không còn vướng ở ô này.
+
+### A1.4 · Đồng hồ học và số ngày trong tuần
+
+Đồng hồ học chạy riêng, lưu hạn, tạm dừng, tiếp tục, tự nghỉ 5 phút sau 25 phút rồi đợi bắt đầu. Đếm ngày từ thứ Hai, gồm dấu học cũ. `test_04_dong_ho` đổi giờ Chrome qua lúc nghỉ, tải lại, chuyển tuần UTC+7 lúc 00:30 và kiểm sao lưu `ontap.dong-ho`, `ontap.ngay-hoc`. Đạt bộ cũ và ca mới ở 390/1440 px (29,9 giây cho Chrome). Không còn vướng ở ô này.

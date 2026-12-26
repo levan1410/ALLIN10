@@ -16,6 +16,18 @@
       <div id="dauTrai"></div>
       <nav class="nav-tabs" id="dauGiua" aria-label="Các phần của môn" hidden></nav>
       <div class="top-actions">
+        <details class="dong-ho" id="dongHoHoc">
+          <summary class="btn btn-sm" aria-label="Đồng hồ học" title="Đồng hồ học"><span aria-hidden="true">◷</span> <span data-gio-hoc>25:00</span></summary>
+          <div class="editorial-card">
+            <div class="scope-card-title">Đồng hồ học</div>
+            <h2 id="phaHoc" aria-live="polite">Học 25 phút</h2>
+            <div class="hang">
+              <button class="btn btn-primary" id="chayHoc">Bắt đầu</button>
+              <button class="btn" id="datHoc">Đặt lại</button>
+            </div>
+            <p class="nen-nho" data-tuan></p>
+          </div>
+        </details>
         <a class="btn btn-sm" href="#" id="nutMon" hidden>Đổi môn</a>
         <button type="button" class="btn btn-sm" id="themeToggleBtn" title="Đổi giao diện Sáng / Tối ấm áp">
           <span id="themeIcon">☾</span> <span id="themeLabel" class="nhan-nut">Dark Umber</span>
@@ -45,6 +57,7 @@
   <script src="engine/sao-luu.js?v=da06ecdd"></script>
   <script src="engine/kho.js?v=da06ecdd"></script>
   <script src="engine/hoc.js"></script>
+  <script src="engine/dong-ho.js"></script>
   <script src="engine/trang-chinh.js?v=da06ecdd"></script>
 </body>
 </html>

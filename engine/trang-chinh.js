@@ -284,7 +284,7 @@
   }
   function ghiHoc(co) {
     const b = C.baiMo, { tt } = dangHoc();
-    if (co) tt.hoc[b.khoa] ||= Date.now();
+    if (co) { tt.hoc[b.khoa] ||= Date.now(); DongHoHoc.ghiNgay(); }
     else {
       delete tt.hoc[b.khoa];
       S.ghiBang('ontap.on-lai', Hoc.khoa(C.ma, C.tab === 'nen', b), null);
@@ -296,7 +296,7 @@
   function ctxNen() {
     const { lt, tt } = dangHoc(), bai = C.baiMo, hinh = H.taoHinh(C.hinh), chang = lt.chang[bai.chang];
     return {
-      bai, lam: (tt.lam[bai.khoa] = tt.lam[bai.khoa] || {}), nd: (chu) => H.veNoiDung(chu, { lopBang: 'compare-table', hinh }), xong: (o) => { luu(); if (o) H.veTex(o); },
+      bai, lam: (tt.lam[bai.khoa] = tt.lam[bai.khoa] || {}), nd: (chu) => H.veNoiDung(chu, { lopBang: 'compare-table', hinh }), xong: (o) => { luu(); if (o) { H.veTex(o); if (o.querySelector('.nen-bao')) DongHoHoc.ghiNgay(); } },
       linkBai: (nhan) => { const b = chang.bai.find((x) => x.nhan === nhan && x !== bai); return b ? H.linkBai(lt, C.ma, b) : ''; }
     };
   }
@@ -484,6 +484,7 @@
     C.tt.sai[so + '-' + pi + '-' + ci] = { luc: Date.now(), v: v === undefined ? null : JSON.parse(JSON.stringify(v)) };
   }
   function moLoiGiai(pi, ci) {
+    DongHoHoc.ghiNgay();
     const st = stNay(), truoc = daMo(st, pi, ci);
     (st.mo[pi] = st.mo[pi] || {})[ci] = true;
     if (!onSai()) ghiCauSai(C.tt.deHienTai, pi, ci); else if (!truoc) ghiKetQuaOn(pi, ci);
@@ -518,6 +519,7 @@
     luu(); veLaiCau(pi, ci);
   }
   function cham() {
+    DongHoHoc.ghiNgay();
     const on = onSai();
     if (on) {
       if (on.st.daCham) return;
@@ -797,6 +799,7 @@
     choNap = null;
     if (C) { C.tt = docTt(C.ma); C.onSai = null; C.daLuu = localStorage.getItem(khoaTt(C.ma)); }
     H.apNen(H.docNen());
+    DongHoHoc.nap();
     dieuHuong().then(() => { baoSl(thay ? 'Đã thay tiến độ trên máy này bằng bản sao lưu.' : 'Đã gộp bản sao lưu vào tiến độ trên máy này.', '', 'ok'); });
   }
   const VIEC_SL = {
