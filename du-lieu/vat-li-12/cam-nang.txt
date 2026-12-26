@@ -332,7 +332,9 @@ Với **khí lí tưởng đơn nguyên tử** (như He, Ne, Ar), do thế năng
 
 $$U = N \cdot \overline{W_{\text{đ}}} = \frac{3}{2} N k T = \frac{3}{2} n R T = \frac{3}{2} p V \implies \Delta U = \frac{3}{2} n R \Delta T$$
 
-(Mở rộng nâng cao mục tiêu 10: với khí lí tưởng có bậc tự do $i$, tổng nội năng là $U = \frac{i}{2} n R T$, trong đó khí đơn nguyên tử có $i = 3$, khí lưỡng nguyên tử như O₂, N₂ ở nhiệt độ phòng có $i = 5$) Khi khối khí biến đổi **đẳng áp** từ thể tích $V_1$ sang $V_2$, lực đẩy của khí lên pit-tông là $F = pS$ không đổi, nên công mà khối khí **thực hiện** là $A' = p(V_2 - V_1) = p\Delta V$ (đúng bằng diện tích hình chữ nhật dưới đoạn đẳng áp trên đồ thị $(p, V)$); còn theo quy ước dấu Định luật I của chương trình mới, công mà khối khí **nhận được** là $A = -A' = -p\Delta V$.
+(Mở rộng nâng cao mục tiêu 10: với khí lí tưởng có bậc tự do $i$, tổng nội năng là $U = \frac{i}{2} n R T$, trong đó khí đơn nguyên tử có $i = 3$, khí lưỡng nguyên tử như O₂, N₂ ở nhiệt độ phòng có $i = 5$).
+
+Khi khối khí biến đổi **đẳng áp** từ thể tích $V_1$ sang $V_2$, lực đẩy của khí lên pit-tông là $F = pS$ không đổi, nên công mà khối khí **thực hiện** là $A' = p(V_2 - V_1) = p\Delta V$ (đúng bằng diện tích hình chữ nhật dưới đoạn đẳng áp trên đồ thị $(p, V)$); còn theo quy ước dấu Định luật I của chương trình mới, công mà khối khí **nhận được** là $A = -A' = -p\Delta V$.
 
 Tổng quát cho một chu trình kín chạy thuận chiều kim đồng hồ trên hệ tọa độ $(p, V)$, tổng độ biến thiên nội năng cả chu trình bằng 0 ($\Delta U_{\text{chu trình}} = 0$), công ròng khí thực hiện trong cả chu trình $A'_{\text{chu trình}}$ đúng bằng **diện tích miền kín bao bởi chu trình**, và hiệu suất chu trình động cơ nhiệt được tính bằng $H = \frac{A'_{\text{chu trình}}}{Q_{\text{nhận}}} \cdot 100\%$ (lưu ý chỉ cộng các quá trình khí //nhận nhiệt// $Q > 0$ ở mẫu số).
 
@@ -665,7 +667,7 @@ Tiêu đề: Hiện tượng phóng xạ và các loại tia
 | **Tia $\beta^+$** | Dòng pôzitron $^0_{+1}e$ kèm neutrino $\nu$ ($p \to n + e^+ + \nu$) | $^A_Z\text{X} \to ^A_{Z-1}\text{Y} + ^0_{+1}e + \nu$ | Tương tự $\beta^-$ (nhanh chóng hủy cặp với electron tạo bức xạ $\gamma$ — ứng dụng chụp PET) | Lệch mạnh về bản âm | Tương tự $\beta^-$ và đi kèm bức xạ $\gamma$ thứ cấp. |
 | **Tia $\gamma$** | Sóng điện từ bước sóng cực ngắn (< 10⁻¹¹ m), không mang điện | $^A_Z\text{X}^* \to ^A_Z\text{X} + \gamma$ ($A, Z$ không đổi) | Ion hóa yếu nhất; đâm xuyên **mạnh nhất** (cần tường bê tông dày hoặc cửa chì) | **Đi thẳng**, không bị lệch trong điện trường và từ trường | Gây tổn hại nghiêm trọng cho mọi mô cơ thể ngay cả ở khoảng cách tương đối xa nguồn. |
 
-(Ghi chú nâng cao: Hạt neutrino $\nu$ và phản neutrino $\bar{\nu}$ không mang điện, có khối lượng nghỉ cực kì nhỏ gần như bằng 0 và khả năng xuyên thấu rất mạnh; do chúng mang đi một phần động năng nên phổ năng lượng của hạt $\beta$ là phổ liên tục)
+(Ghi chú nâng cao: Hạt neutrino $\nu$ và phản neutrino $\bar{\nu}$ không mang điện, có khối lượng nghỉ cực kì nhỏ gần như bằng 0 và khả năng xuyên thấu rất mạnh; do chúng mang đi một phần động năng nên phổ năng lượng của hạt $\beta$ là phổ liên tục).
 
 [BÀI HỌC]
 Nhãn: 4.6

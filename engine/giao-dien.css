@@ -1189,6 +1189,7 @@ body a.btn { color: var(--ink); }
 body a.btn-primary, body a.btn-primary:hover { color: #fffaf4; }
 :focus-visible { outline: 2px solid var(--terracotta); outline-offset: 2px; }
 [hidden] { display: none !important; }
+.dang-tai-tex .tex { color: transparent; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
 .q-stem .doan, .guide-text .doan, .explain-box .doan { margin-bottom: 8px; }

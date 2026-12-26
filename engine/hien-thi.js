@@ -37,8 +37,11 @@
     if (root.katex) return Promise.resolve();
     if (!choTex) {
       const them = (the, thuoc) => new Promise((ok, hong) => { const n = Object.assign(document.createElement(the), thuoc); n.onload = ok; n.onerror = hong; document.head.appendChild(n); });
+      // Trong lúc tải, ẩn chữ LaTeX thô để không nhấp nháy
+      document.documentElement.classList.add('dang-tai-tex');
       choTex = Promise.all([them('link', { rel: 'stylesheet', href: goc + 'katex.min.css' }), them('script', { src: goc + 'katex.min.js' })])
-        .then(() => them('script', { src: goc + 'mhchem.min.js' })).catch(() => { choTex = null; });
+        .then(() => them('script', { src: goc + 'mhchem.min.js' })).catch(() => { choTex = null; })
+        .then(() => document.documentElement.classList.remove('dang-tai-tex'));
     }
     return choTex;
   }
