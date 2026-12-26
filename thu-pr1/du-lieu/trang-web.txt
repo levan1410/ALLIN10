@@ -3,7 +3,7 @@
 
 Tên web: Hệ Thống Ôn Tập 20/80
 Nhãn: Học theo lộ trình
-Tiêu đề: BẢN THỬ SỐ 2, máy đã nhận bản mới
+Tiêu đề: BẢN THỬ SỐ 3, máy đã nhận bản mới
 Giới thiệu: Chọn một môn rồi học lần lượt từng bài theo thứ tự. Học xong bài nào thì đánh dấu bài đó để biết mình đang ở đâu. Phần làm đề theo mẫu nằm riêng trong từng môn.
 
 # Kho chứa web, để trang Nạp đề mở đúng chỗ tải lên.
