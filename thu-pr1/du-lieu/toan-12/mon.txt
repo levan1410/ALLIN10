@@ -1,0 +1,14 @@
+Tên môn: Toán 12 · Mục Tiêu 10
+Tên ngắn: Toán 12
+Kí hiệu: ∫
+Dòng phụ: 6 chương · 3 chuyên đề · Chương trình GDPT 2018
+Dòng phụ đề: Đề 12 – 4 – 6 câu · 90 phút · Chương trình GDPT 2018
+Giới thiệu: 6 chương theo sách Kết nối tri thức, 3 chuyên đề học tập và phần cầu nối kiến thức lớp 10, 11, kèm 12 ví dụ giải mẫu.
+Đơn vị ra đề: Năm học 2026 – 2027
+Tên đề: Đề ôn tập Toán 12
+Thời gian: 90
+Lưu ý đề: Đề luyện tập, không phải đề thi chính thức.
+Dòng cuối đề: HẾT
+Phần nền: Toán nền
+Giới thiệu phần nền: Học lại từ gốc theo từng chương. Mỗi bài một ý, có ví dụ giải từng bước và câu luyện kèm gợi ý.
+File phần nền: nen-1.txt

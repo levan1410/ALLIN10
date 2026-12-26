@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="230" viewBox="0 0 470 230" aria-label="Sơ đồ cây hai tầng của ví dụ 11">
+  <line x1="24" y1="115" x2="140" y2="58" stroke="var(--terracotta)" stroke-width="1.8"/>
+  <text x="82.0" y="78.5" fill="var(--terracotta)" font-size="12" text-anchor="middle" font-family="var(--mono)">3/10</text>
+  <line x1="24" y1="115" x2="140" y2="172" stroke="var(--mute)" stroke-width="1.8"/>
+  <text x="82.0" y="160.5" fill="var(--mute)" font-size="12" text-anchor="middle" font-family="var(--mono)">7/10</text>
+  <line x1="140" y1="58" x2="270" y2="28" stroke="var(--terracotta)" stroke-width="1.8"/>
+  <text x="205.0" y="35.0" fill="var(--terracotta)" font-size="12" text-anchor="middle" font-family="var(--mono)">7/11</text>
+  <line x1="140" y1="58" x2="270" y2="88" stroke="var(--mute)" stroke-width="1.8"/>
+  <text x="205.0" y="90.0" fill="var(--mute)" font-size="12" text-anchor="middle" font-family="var(--mono)">4/11</text>
+  <line x1="140" y1="172" x2="270" y2="142" stroke="var(--terracotta)" stroke-width="1.8"/>
+  <text x="205.0" y="149.0" fill="var(--terracotta)" font-size="12" text-anchor="middle" font-family="var(--mono)">6/11</text>
+  <line x1="140" y1="172" x2="270" y2="202" stroke="var(--mute)" stroke-width="1.8"/>
+  <text x="205.0" y="204.0" fill="var(--mute)" font-size="12" text-anchor="middle" font-family="var(--mono)">5/11</text>
+  <circle cx="24" cy="115" r="4.5" fill="var(--ink)"/>
+  <circle cx="140" cy="58" r="4.5" fill="var(--terracotta)"/>
+  <text x="140" y="48" fill="var(--ink)" font-size="12" font-weight="600" text-anchor="middle" font-family="var(--mono)">R₁</text>
+  <circle cx="140" cy="172" r="4.5" fill="var(--mute)"/>
+  <text x="130" y="194" fill="var(--ink)" font-size="12" font-weight="600" text-anchor="middle" font-family="var(--mono)">không R₁</text>
+  <circle cx="270" cy="28" r="4.5" fill="var(--terracotta)"/>
+  <text x="279" y="32" fill="var(--ink)" font-size="12" font-weight="600" text-anchor="start" font-family="var(--mono)">R₂: 3/10 · 7/11 = 21/110</text>
+  <circle cx="270" cy="88" r="4.5" fill="var(--mute)"/>
+  <text x="279" y="92" fill="var(--ink)" font-size="12" font-weight="600" text-anchor="start" font-family="var(--mono)">không R₂</text>
+  <circle cx="270" cy="142" r="4.5" fill="var(--terracotta)"/>
+  <text x="279" y="146" fill="var(--ink)" font-size="12" font-weight="600" text-anchor="start" font-family="var(--mono)">R₂: 7/10 · 6/11 = 42/110</text>
+  <circle cx="270" cy="202" r="4.5" fill="var(--mute)"/>
+  <text x="279" y="206" fill="var(--ink)" font-size="12" font-weight="600" text-anchor="start" font-family="var(--mono)">không R₂</text>
+</svg>

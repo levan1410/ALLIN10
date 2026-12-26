@@ -1,0 +1,14 @@
+# Thông tin nhóm V-ACT. Chỉ sửa phần sau dấu hai chấm.
+Tên môn: V-ACT · Tiếng Anh và Tư duy khoa học
+Tên ngắn: V-ACT Tiếng Anh
+Kí hiệu: A
+Dòng phụ: Ngữ pháp và từ vựng · V-ACT và tốt nghiệp THPT
+Dòng phụ đề: 120 câu · 150 phút · thang 1.200 điểm
+Giới thiệu: Tiếng Anh học từ gốc cho kì thi đánh giá năng lực ĐHQG-HCM và thi tốt nghiệp. Đã có 14 bài ngữ pháp và 4 bài từ vựng.
+Đơn vị ra đề: Năm học 2026 – 2027
+Tên đề: Đề ôn tập V-ACT
+Thời gian: 150
+Lưu ý đề: Đề luyện tập, không phải đề thi chính thức.
+Dòng cuối đề: HẾT
+# Mỗi phần một file. File nào chưa có thì web bỏ qua, tải file đó lên là phần tự hiện.
+File kiến thức: mo-dau.txt, phan-1.txt, phan-2.txt, phan-2b.txt, phan-3.txt, phan-4.txt, phan-5.txt, phan-6.txt

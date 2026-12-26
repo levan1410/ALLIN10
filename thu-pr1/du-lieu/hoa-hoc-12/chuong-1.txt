@@ -1,0 +1,931 @@
+# HÓA HỌC 12, CHƯƠNG 1. Mỗi [CHƯƠNG] là một bài trong sách, mỗi [BÀI HỌC] là một bước nhỏ.
+
+[CHƯƠNG]
+Nhãn: CHƯƠNG 1 · ESTER – LIPID
+Tiêu đề: Bài 1. Ester – Lipid
+
+
+[BÀI HỌC]
+Nhãn: 1.1
+Tiêu đề: Bản chất cấu tạo và cơ chế phản ứng
+Khi thay thế nhóm hydroxyl ($\ce{-OH}$) ở nhóm carboxyl ($\ce{-COOH}$) của phân tử carboxylic acid bằng nhóm $\ce{-OR'}$ (với $\ce{R'}$ là gốc hydrocarbon), ta thu được hợp chất **ester**. Ester đơn chức có công thức chung là $\ce{R-COO-R'}$, trong đó $\ce{R}$ có thể là nguyên tử $\ce{H}$ hoặc gốc hydrocarbon, còn $\ce{R'}$ nhất thiết phải là gốc hydrocarbon (nếu $\ce{R'}$ là $\ce{H}$ thì hợp chất trở lại thành carboxylic acid).
+
+Về mặt cấu tạo điện tử, nguyên tử carbon trong nhóm carbonyl ($\ce{C=O}$) của ester có trạng thái lai hóa $sp^2$ (phẳng).
+
+Do cả nguyên tử oxygen của nhóm $\ce{C=O}$ lẫn oxygen của nhóm $\ce{-OR'}$ đều có độ âm điện lớn hút electron mạnh theo hiệu ứng cảm ứng ($-I$), nguyên tử carbon carbonyl mang điện tích dương riêng phần ($\delta^+$) và trở thành **tâm ái điện tử** (electrophile) để các tác nhân giàu electron (tác nhân ái nhân – nucleophile như $\ce{H2O}$ hay $\ce{OH-}$) tấn công.
+
+Tuy nhiên, cặp electron tự do trên nguyên tử oxygen của nhóm $\ce{-OR'}$ lại đẩy electron liên hợp ($+C$) về phía nhóm $\ce{C=O}$, làm giảm một phần điện tích dương trên carbon carbonyl so với aldehyde hay acyl chloride. Chính sự bù trừ điện tử này khiến liên kết ester tương đối bền ở điều kiện thường và đòi hỏi xúc tác acid hoặc đun nóng với kiềm mới thủy phân rõ rệt.
+
+Để làm sáng tỏ cơ chế phản ứng **ester hóa** và **thủy phân ester**, năm 1938 hai nhà hóa học Irving Roberts và Harold Urey đã thực hiện thí nghiệm kinh điển dùng đồng vị đánh dấu $\ce{^{18}O}$: cho benzoic acid ($\ce{C6H5COOH}$) ester hóa với methanol giàu đồng vị nặng ($\ce{CH3^{18}OH}$) trong môi trường acid. Kết quả phân tích đồng vị cho thấy toàn bộ lượng $\ce{^{18}O}$ đều đi vào phân tử ester ($\ce{C6H5CO^{18}OCH3}$), còn nước tạo thành chỉ chứa $\ce{^{16}O}$ xuất phát từ acid.
+
+Bằng chứng này xác nhận phản ứng diễn ra theo hướng **cắt liên kết $\ce{C-OH}$ của carboxylic acid và cắt liên kết $\ce{O-H}$ của alcohol** (cơ chế cộng – tách ái nhân vào nhóm carbonyl).
+
+Trong **môi trường acid** (xúc tác $\ce{H+}$), quá trình ester hóa (cơ chế Fischer) và phản ứng thủy phân ester là hai chiều đối xứng nhau theo nguyên lí vi thuận nghịch.
+
+Khi thủy phân trong acid, ion $\ce{H+}$ proton hóa nguyên tử oxygen carbonyl, làm tăng mạnh điện tích dương trên nguyên tử carbon để phân tử nước (một tác nhân ái nhân yếu) có thể tấn công tạo hợp chất trung gian tứ diện; sau đó quá trình chuyển proton và tách alcohol $\ce{R'OH}$ diễn ra, tái tạo carboxylic acid $\ce{RCOOH}$ và giải phóng lại chất xúc tác $\ce{H+}$.
+
+Vì chênh lệch năng lượng tự do giữa hai vế rất nhỏ (theo công trình kinh điển của Berthelot và Saint-Gilles với hệ acetic acid – ethanol ở 25 °C, hằng số cân bằng $K_C \approx 4$ ứng với $\Delta G^\circ \approx -3,4\text{ kJ/mol}$), hệ dễ dàng phản ứng theo cả hai chiều. Do đó, **phản ứng thủy phân ester trong môi trường acid và phản ứng ester hóa đều là phản ứng thuận nghịch**.
+
+Ngược lại, trong **môi trường kiềm** ($\ce{NaOH}$, $\ce{KOH}$, gọi là phản ứng xà phòng hóa), ion $\ce{OH-}$ là tác nhân ái nhân mạnh nên tấn công thẳng vào carbon carbonyl tạo trung gian tứ diện, rồi đẩy ion alkoxide ($\ce{R'O-}$) ra và tạm thời hình thành carboxylic acid ($\ce{RCOOH}$).
+
+Ngay sau đó xảy ra bước trung hòa acid–base cực nhanh và gần như tuyệt đối một chiều: $\ce{RCOOH}$ (acid yếu có $\text{p}K_a$ khoảng 4–5) nhường proton cho $\ce{R'O-}$ (alcohol $\ce{R'OH}$ có $\text{p}K_a$ khoảng 16, yếu hơn acid trên $10^{11}$ lần) để tạo thành anion carboxylate $\ce{RCOO-}$ và $\ce{R'OH}$.
+
+Anion $\ce{RCOO-}$ được bền hóa bởi hệ cộng hưởng giải tỏa điện tích âm đều trên hai nguyên tử oxygen và mang điện tích âm nên đẩy lùi các tác nhân ái nhân, không thể phản ứng ngược với alcohol. Chính bước chuyển proton bất thuận nghịch cuối cùng này khiến **phản ứng thủy phân ester trong môi trường base xảy ra một chiều và hoàn toàn**.
+
+Chuyển sang nhóm **Lipid**, cần tách bạch ba khái niệm dễ nhầm lẫn. **Lipid** là tên gọi chung của các hợp chất hữu cơ có trong tế bào sống, không tan trong nước nhưng tan trong các dung môi hữu cơ không phân cực; dựa trên cấu tạo, lipid được chia thành nhiều loại như chất béo, sáp, steroid và phospholipid.
+
+**Chất béo** chỉ là một phân nhóm của lipid, bản chất là triester (ester ba chức) của glycerol ($\ce{C3H5(OH)3}$) với các acid béo, gọi chung là **triglyceride**. **Acid béo** là các carboxylic acid đơn chức, hầu hết có mạch carbon dài (thường từ 12 đến 24 nguyên tử C), không phân nhánh và có số nguyên tử carbon chẵn.
+
+Trạng thái vật lí (rắn hay lỏng) của chất béo ở nhiệt độ phòng bắt nguồn trực tiếp từ hình học phân tử của mạch gốc acid béo. Trong các acid béo no (palmitic, stearic), mạch carbon chỉ gồm liên kết đơn $\ce{C-C}$ quay tự do nên các chuỗi duỗi thẳng đều đặn và xếp rất khít nhau trong mạng tinh thể, tối đa hóa tương tác van der Waals → nhiệt độ nóng chảy cao (trên 60 °C), tạo thành **chất béo rắn** như mỡ lợn, mỡ bò, mỡ cừu.
+
+Trong các acid béo không no tự nhiên (oleic, linoleic, $\alpha$-linolenic), các liên kết đôi $\ce{C=C}$ có cấu hình **cis**, tạo ra các "khúc gập" rõ rệt dọc theo mạch hydrocarbon khiến các phân tử không thể xếp chặt khít vào nhau. Lực tương tác van der Waals giữa các chuỗi vì thế suy giảm mạnh, kéo nhiệt độ nóng chảy xuống dưới nhiệt độ phòng → tạo thành **chất béo lỏng** như dầu lạc, dầu vừng, dầu đậu nành, dầu cá.
+
+Đáng chú ý, nếu quá trình hydrogen hóa không hoàn toàn dầu thực vật tạo ra đồng phân hình học **trans** (ví dụ elaidic acid – đồng phân //trans// của oleic acid, nóng chảy ở khoảng 43–45 °C so với oleic acid chỉ 13,4–16,3 °C), mạch carbon lại duỗi gần thẳng như acid béo no nên xếp khít hơn và có nhiệt độ nóng chảy cao hơn, nhưng chất béo dạng //trans// lại gây hại cho sức khỏe tim mạch.
+
+[BÀI HỌC]
+Nhãn: 1.2a
+Tiêu đề: Quy tắc gọi tên ester đơn chức và quy luật đếm đồng phân
+Theo danh pháp sử dụng trong Chương trình GDPT 2018 (kết hợp tên thay thế hệ thống và tên thông thường được IUPAC chấp nhận như formate, acetate, propionate, butyrate, benzoate), tên ester đơn chức $\ce{RCOOR'}$ được ghép theo quy tắc:
+
+$$\text{Tên ester} = \text{Tên gốc } \ce{R'} + \text{Tên gốc acid } \ce{RCOO-}\ (\text{đổi đuôi }\textit{-ic acid}\text{ thành }\textit{-ate})$$
+
+Để không bị lúng túng trước các đề thi dùng xen kẽ tên thay thế và tên thông thường, cần nắm chắc bảng danh pháp các ester trọng tâm sau:
+
+| Công thức cấu tạo | Tên thay thế (Systematic) | Tên thông thường / PIN hay gặp | Công thức phân tử & $M$ | Đặc điểm / Ghi chú thi cử |
+|---|---|---|---|---|
+| $\ce{HCOOCH3}$ | methyl methanoate | methyl formate | $\ce{C2H4O2}$ (60) | Ester nhỏ nhất; có phản ứng tráng bạc |
+| $\ce{HCOOC2H5}$ | ethyl methanoate | ethyl formate | $\ce{C3H6O2}$ (74) | Đồng phân với methyl acetate |
+| $\ce{CH3COOCH3}$ | methyl ethanoate | methyl acetate | $\ce{C3H6O2}$ (74) | Dung môi công nghiệp phổ biến |
+| $\ce{CH3COOC2H5}$ | ethyl ethanoate | ethyl acetate | $\ce{C4H8O2}$ (88) | Dung môi tách chiết hữu cơ, chất mẫu thí nghiệm |
+| $\ce{CH3CH2COOCH3}$ | methyl propanoate | methyl propionate | $\ce{C4H8O2}$ (88) | Một trong 4 đồng phân ester $\ce{C4H8O2}$ |
+| $\ce{CH3COOCH2CH2CH3}$ | propyl ethanoate | propyl acetate | $\ce{C5H10O2}$ (102) | Có mùi quả lê |
+| $\ce{CH3CH2CH2COOCH3}$ | methyl butanoate | methyl butyrate | $\ce{C5H10O2}$ (102) | Có mùi quả táo |
+| $\ce{CH3CH2CH2COOC2H5}$ | ethyl butanoate | ethyl butyrate | $\ce{C6H12O2}$ (116) | Có mùi dứa chín |
+| $\ce{CH3COOCH2CH2CH(CH3)2}$ | 3-methylbutyl ethanoate | isoamyl acetate | $\ce{C7H14O2}$ (130) | Mùi chuối chín (dầu chuối) |
+| $\ce{CH3COOCH=CH2}$ | ethenyl ethanoate | vinyl acetate | $\ce{C4H6O2}$ (86) | Thủy phân kiềm tạo $\ce{CH3CHO}$; điều chế PVAc |
+| $\ce{CH2=CHCOOCH3}$ | methyl propenoate | methyl acrylate | $\ce{C4H6O2}$ (86) | Có $\ce{C=C}$ ở gốc acid; trùng hợp tạo sơn polyacrylate |
+| $\ce{CH2=C(CH3)COOCH3}$ | methyl 2-methylpropenoate | methyl methacrylate | $\ce{C5H8O2}$ (100) | Trùng hợp tạo thủy tinh hữu cơ PMMA |
+| $\ce{CH3COOCH2C6H5}$ | phenylmethyl ethanoate (benzyl ethanoate) | benzyl acetate | $\ce{C9H10O2}$ (150) | Mùi hoa nhài; nặng hơn nước (d = 1,054 g/mL) |
+| $\ce{CH3COOC6H5}$ | phenyl ethanoate | phenyl acetate | $\ce{C8H8O2}$ (136) | Ester của phenol; phản ứng $\ce{NaOH}$ tỉ lệ 1:2 |
+| $o\text{-}\ce{HO-C6H4-COOCH3}$ | methyl 2-hydroxybenzoate | methyl salicylate | $\ce{C8H8O3}$ (152) | Tạp chức (ester + phenol); thành phần dầu gió |
+
+Về **đếm số đồng phân cấu tạo ester no, đơn chức, mạch hở** ($\ce{C_nH_{2n}O2}$, $n \ge 2$), công thức tính nhanh $2^{n-2}$ chỉ đúng cho $n = 2, 3, 4$: $\ce{C2H4O2}$ có 1 ester; $\ce{C3H6O2}$ có 2 ester; $\ce{C4H8O2}$ có 4 ester ($\ce{HCOOCH2CH2CH3}$, $\ce{HCOOCH(CH3)2}$, $\ce{CH3COOC2H5}$, $\ce{C2H5COOCH3}$).
+
+Riêng với $\ce{C5H10O2}$ ($n = 5$), công thức $2^{n-2} = 8$ **không còn đúng** mà phải đếm hệ thống theo từng gốc acid: 4 đồng phân formate ($\ce{HCOOC4H9}$ ứng với 4 gốc butyl: butyl, isobutyl, //sec//-butyl, //tert//-butyl), 2 đồng phân acetate ($\ce{CH3COOC3H7}$ ứng với propyl và isopropyl), 1 đồng phân propanoate ($\ce{C2H5COOC2H5}$) và 2 đồng phân butanoate/isobutanoate ($\ce{C3H7COOCH3}$ ứng với mạch thẳng và mạch nhánh) — tổng cộng là **9 đồng phân cấu tạo ester**.
+
+[BÀI HỌC]
+Nhãn: 1.2b
+Tiêu đề: Công thức, phân nhóm omega và thông số các acid béo, chất béo thường gặp
+Học sinh cần thuộc chắc 5 acid béo nền tảng và 4–5 triglyceride tương ứng dưới đây:
+
+| Tên acid béo | Công thức cấu tạo thu gọn | Công thức ($M$) | Phân loại & số $\pi_{\ce{C=C}}$ | Nhiệt độ nóng chảy ($t_{nc}$) | Chất béo tương ứng ($M$) & trạng thái ở 25 °C |
+|---|---|---|---|---|---|
+| Palmitic acid | $\ce{CH3[CH2]14COOH}$ | $\ce{C15H31COOH}$ (256) | Acid béo no (C16:0), 0 $\ce{C=C}$ | 62–65 °C | Tripalmitin: $\ce{(C15H31COO)3C3H5}$ (806), rắn ($t_{nc}$ dạng bền ≈ 66 °C) |
+| Stearic acid | $\ce{CH3[CH2]16COOH}$ | $\ce{C17H35COOH}$ (284) | Acid béo no (C18:0), 0 $\ce{C=C}$ | 69–70 °C | Tristearin: $\ce{(C17H35COO)3C3H5}$ (890), rắn ($t_{nc}$ dạng bền ≈ 72–73 °C) |
+| Oleic acid | $\ce{CH3[CH2]7CH=CH[CH2]7COOH}$ (//cis//-9) | $\ce{C17H33COOH}$ (282) | Không no (C18:1, omega-9), 1 $\ce{C=C}$ | 13,4–16,3 °C (2 dạng tinh thể $\alpha$/$\beta$) | Triolein: $\ce{(C17H33COO)3C3H5}$ (884), lỏng ($t_{nc}$ ≈ 5 °C) |
+| Linoleic acid | $\ce{CH3[CH2]4CH=CHCH2CH=CH[CH2]7COOH}$ (//cis//-9,12) | $\ce{C17H31COOH}$ (280) | Không no (C18:2, **omega-6**), 2 $\ce{C=C}$ | −5 °C | Trilinolein: $\ce{(C17H31COO)3C3H5}$ (878), lỏng ($t_{nc}$ khoảng −17 đến −5 °C tùy dạng tinh thể) |
+| $\alpha$-Linolenic acid (ALA) | $\ce{CH3CH2CH=CHCH2CH=CHCH2CH=CH[CH2]7COOH}$ (//cis//-9,12,15) | $\ce{C17H29COOH}$ (278) | Không no (C18:3, **omega-3**), 3 $\ce{C=C}$ | −11 °C | Trilinolenin: $\ce{(C17H29COO)3C3H5}$ (872), lỏng |
+
+//Quy tắc xác định nhóm omega-$n$:// Đánh số nguyên tử carbon bắt đầu từ nhóm methyl cuối mạch ($\ce{-CH3}$, gọi là carbon $\omega$). Nếu liên kết đôi $\ce{C=C}$ đầu tiên gặp ở carbon số 3 thì acid béo thuộc nhóm **omega-3** (như $\alpha$-linolenic acid, EPA, DHA); nếu ở carbon số 6 thì thuộc nhóm **omega-6** (như linoleic acid).
+
+[BÀI HỌC]
+Nhãn: 1.2c
+Tiêu đề: Tính chất vật lí và giải thích từ liên kết hydrogen
+Vì phân tử ester không có nguyên tử hydrogen linh động gắn trực tiếp với oxygen ($\ce{-OH}$), **các phân tử ester không tạo được liên kết hydrogen với nhau**. Trong khi đó, alcohol tạo liên kết hydrogen liên phân tử dạng mạch, còn carboxylic acid tạo liên kết hydrogen bền hơn nhiều (thường kết hợp thành dimer vòng gồm 2 liên kết hydrogen). Do đó, khi so sánh các hợp chất hữu cơ có **phân tử khối tương đương** hoặc cùng số nguyên tử carbon, nhiệt độ sôi luôn tăng theo thứ tự:
+
+$$\text{Hydrocarbon} < \text{Ester} < \text{Alcohol} < \text{Carboxylic acid}$$
+
+Về khả năng hòa tan, nguyên tử oxygen trong nhóm chức $\ce{-COO-}$ vẫn còn cặp electron tự do nên có thể làm chất nhận liên kết hydrogen yếu với phân tử nước.
+
+Vì vậy, các ester rất nhỏ như methyl formate hay methyl acetate còn tan được một phần trong nước; nhưng khi tăng dần số nguyên tử carbon, gốc hydrocarbon kị nước phình to lấn át khả năng tạo liên kết hydrogen yếu làm **độ tan trong nước giảm mạnh**, đồng thời **nhiệt độ sôi tăng dần** theo chiều tăng phân tử khối do lực tương tác van der Waals tăng lên.
+
+Ở nhiệt độ phòng, các ester có phân tử khối thấp và trung bình thường là chất lỏng, phân tử khối lớn ở thể rắn, đa số nhẹ hơn nước (d < 1 g/cm³). Ngoại lệ quan trọng cần ghi nhớ cho câu hỏi điểm 10 là một số ester thơm chứa vòng benzene (chẳng hạn benzyl acetate có d = 1,054 g/mL, methyl salicylate có d = 1,181 g/cm³) lại **nặng hơn nước**.
+
+| Nhóm so sánh | Hợp chất ($M$) | Nhiệt độ sôi (°C) | Độ tan trong nước (20–25 °C) | Khối lượng riêng (g/cm³) | Giải thích bản chất |
+|---|---|---|---|---|---|
+| Đồng $M = 60$ | $\ce{HCOOCH3}$ (ester) | 31,5–32 | 23,0 g/100 g (25 °C) hoặc 30% (20 °C) | 0,98 | Không có liên kết H liên phân tử |
+| Đồng $M = 60$ | $\ce{CH3CH2CH2OH}$ (alcohol) | 97–97,2 | Tan vô hạn | 0,803 | Có liên kết H liên phân tử $\ce{O-H\cdots O}$ |
+| Đồng $M = 60$ | $\ce{CH3COOH}$ (acid) | 117,9–118 | Tan vô hạn | 1,049 | Tạo dimer 2 liên kết H rất bền |
+| Đồng $M = 74$ (Câu 3 tr. 8 KNTT) | $\ce{CH3COOCH3}$ (ester) | 57 | khoảng 24–25 g/100 g (20 °C) | 0,932 | Không có liên kết H liên phân tử |
+| Đồng $M = 74$ (Câu 3 tr. 8 KNTT) | $\ce{CH3[CH2]3OH}$ (alcohol) | 118 | 7,3 g/100 mL (25 °C) | 0,81 | Có liên kết H liên phân tử |
+| Đồng $M = 74$ (Câu 3 tr. 8 KNTT) | $\ce{CH3CH2COOH}$ (acid) | 141 | Tan vô hạn | 0,988 | Liên kết H giữa các phân tử acid bền nhất |
+| Đồng $M = 88$ | $\ce{CH3COOC2H5}$ (ester) | 77,1 | 8,3 g/100 mL (20 °C) | 0,902 | Mạch C dài hơn → $t_s$ tăng, độ tan giảm |
+| Đồng $M = 88$ | $\ce{CH3[CH2]4OH}$ (alcohol) | 137–139 | 2,2 g/100 mL | 0,811 | Mạch kị nước dài làm giảm độ tan |
+| Đồng $M = 88$ | $\ce{CH3[CH2]2COOH}$ (acid) | 163,5–163,7 | Trộn lẫn hoàn toàn | 0,96 | Liên kết H mạnh nhất trong nhóm đồng $M$ |
+| Xu hướng tăng $M$ ester | $\ce{CH3COOC3H7}$ (102) → $\ce{CH3COOC4H9}$ (116) → isoamyl acetate (130) | 102 → 126,1 → 142,5 | 1,89 → 0,68 → rất ít (g/100 mL) | 0,89 → 0,8825 → 0,876 | $M$ tăng → van der Waals tăng ($t_s$ tăng), kị nước tăng (độ tan giảm) |
+
+//Ghi chú:// Các số liệu nhiệt độ sôi, độ tan và khối lượng riêng trong bảng trên được tổng hợp từ lời giải SGK Hóa 12 KNTT và dữ liệu thực nghiệm chuẩn quốc tế. Bài kiểm tra trên lớp hỏi sát số liệu thì lấy theo Bảng 1.1 của SGK KNTT (trang 7–8).
+
+[BÀI HỌC]
+Nhãn: 1.2d
+Tiêu đề: Nhận diện ester bằng phổ hồng ngoại (IR) – Kiến thức bổ trợ lớp 11 KNTT
+Trong đề thi Tốt nghiệp THPT và QDA mã QĐ01, dạng câu hỏi phân biệt đồng phân ester, carboxylic acid và alcohol bằng phổ hồng ngoại IR (Bài 10 Hóa học 11 KNTT) xuất hiện thường xuyên. Bảng dưới đây tổng hợp các vùng số sóng đặc trưng theo bảng SGK Hóa 11 KNTT:
+
+| Loại hợp chất | Liên kết đặc trưng | Vùng số sóng hấp thụ (cm⁻¹) | Dấu hiệu nhận dạng quyết định trên phổ IR |
+|---|---|---|---|
+| **Ester** ($\ce{RCOOR'}$) | $\ce{C=O}$ và $\ce{C-O}$ | $\ce{C=O}$: 1750–1715; $\ce{C-O}$: 1300–1000 | Có mũi nhọn, cường độ mạnh ở vùng ~1740 cm⁻¹ kết hợp tín hiệu $\ce{C-O}$ và **không có** vùng hấp thụ $\ce{O-H}$ trên 2500 cm⁻¹ |
+| **Carboxylic acid** ($\ce{RCOOH}$) | $\ce{C=O}$ và $\ce{O-H}$ (acid) | $\ce{C=O}$: 1760–1690; $\ce{O-H}$: 3300–2500 | Có peak $\ce{C=O}$ mạnh **đi kèm** dải $\ce{O-H}$ cực rộng, chân bè trùm lên cả vùng $\ce{C-H}$ (2500–3300 cm⁻¹) |
+| **Alcohol** ($\ce{R-OH}$) | $\ce{O-H}$ (alcohol) | $\ce{O-H}$: 3500–3200 | Có mũi bầu, rộng, nhẵn quanh ~3350 cm⁻¹ và **không có** peak $\ce{C=O}$ ở vùng 1700–1750 cm⁻¹ |
+
+[BÀI HỌC]
+Nhãn: 1.3a
+Tiêu đề: Phản ứng thủy phân cơ bản ở nhóm chức ester (cả ester đơn giản và chất béo)
+Phản ứng đặc trưng nhất của ester là **phản ứng thủy phân**, cho sản phẩm khác nhau tùy môi trường acid hay base. Trong **môi trường acid** (xúc tác $\ce{H2SO4}$ loãng hoặc $\ce{HCl}$), phản ứng diễn ra thuận nghịch tạo carboxylic acid và alcohol (hoặc phenol) tương ứng:
+
+$$\ce{RCOOR'} + \ce{H2O} \overset{\ce{H2SO4}\text{ loãng (hoặc }\ce{H+}\text{), } t^\circ}{\rightleftharpoons} \ce{RCOOH} + \ce{R'OH}$$
+
+$$\ce{CH3COOC2H5} + \ce{H2O} \overset{\ce{H2SO4}\text{, } t^\circ}{\rightleftharpoons} \ce{CH3COOH} + \ce{C2H5OH}$$
+
+$$\ce{(RCOO)3C3H5} + 3\ce{H2O} \overset{\ce{H+}\text{, } t^\circ}{\rightleftharpoons} 3\ce{RCOOH} + \ce{C3H5(OH)3}$$
+
+Trong **môi trường kiềm** ($\ce{NaOH}$, $\ce{KOH}$, gọi là phản ứng xà phòng hóa), phản ứng xảy ra một chiều tạo muối carboxylate và alcohol:
+
+$$\ce{RCOOR'} + \ce{NaOH} \xrightarrow{t^\circ} \ce{RCOONa} + \ce{R'OH}$$
+
+$$\ce{CH3COOCH3} + \ce{NaOH} \xrightarrow{t^\circ} \ce{CH3COONa} + \ce{CH3OH}$$
+
+$$\ce{(C15H31COO)3C3H5} + 3\ce{NaOH} \xrightarrow{t^\circ} 3\ce{C15H31COONa} + \ce{C3H5(OH)3}$$
+
+[BÀI HỌC]
+Nhãn: 1.3b
+Tiêu đề: Các trường hợp thủy phân đặc biệt bắt buộc phải nắm để đạt điểm 9–10
+**Ester của phenol ($\ce{RCOO-C6H4-R_1}$):** Khi nhóm $\ce{-COO-}$ liên kết trực tiếp với nguyên tử carbon của vòng benzene, phenol sinh ra sau khi cắt mạch ester có tính acid yếu nên lập tức bị $\ce{NaOH}$ dư trung hòa thành muối phenolate và nước. Vì thế phản ứng tuân theo tỉ lệ mol **1 ester : 2 $\ce{NaOH}$**, sinh ra **hai muối và nước (không tạo alcohol)**:
+
+$$\ce{CH3COOC6H5} + 2\ce{NaOH} \xrightarrow{t^\circ} \ce{CH3COONa} + \ce{C6H5ONa} + \ce{H2O}$$
+
+Cần phân biệt rạch ròi với **benzyl acetate** ($\ce{CH3COOCH2C6H5}$): nhóm $\ce{-COO-}$ gắn vào nhóm $\ce{-CH2-}$ rồi mới tới vòng thơm nên đây là ester của alcohol, chỉ tác dụng với $\ce{NaOH}$ theo tỉ lệ **1:1** sinh ra $\ce{CH3COONa}$ và benzyl alcohol ($\ce{C6H5CH2OH}$).
+
+**Ester tạo alcohol không bền (enol):** Khi gốc $\ce{R'}$ có nguyên tử oxygen gắn trực tiếp vào nguyên tử carbon mang liên kết đôi $\ce{C=C}$, dạng enol tạm thời không bền sẽ lập tức chuyển vị thành aldehyde (nếu carbon gắn $\ce{-O-}$ là bậc 1) hoặc ketone (nếu carbon gắn $\ce{-O-}$ là bậc 2):
+
+$$\ce{CH3COOCH=CH2} + \ce{NaOH} \xrightarrow{t^\circ} \ce{CH3COONa} + \ce{CH3CHO}$$
+
+$$\ce{CH3COOC(CH3)=CH2} + \ce{NaOH} \xrightarrow{t^\circ} \ce{CH3COONa} + \ce{CH3COCH3}$$
+
+**Phản ứng chuyển vị ester (transesterification – ứng dụng sản xuất nhiên liệu sinh học biodiesel):** Đun nóng triglyceride với lượng dư methanol có xúc tác kiềm để thay thế khung glycerol bằng gốc methyl, tạo hỗn hợp methyl ester của acid béo (FAME – biodiesel) và glycerol:
+
+$$\ce{(C17H33COO)3C3H5} + 3\ce{CH3OH} \overset{\text{xt kiềm, } t^\circ}{\rightleftharpoons} 3\ce{C17H33COOCH3} + \ce{C3H5(OH)3}$$
+
+[BÀI HỌC]
+Nhãn: 1.3c
+Tiêu đề: Phản ứng ở gốc hydrocarbon và phản ứng đốt cháy
+**Phản ứng cộng $\ce{H2}$ (hydrogen hóa chất béo lỏng thành chất béo rắn):** Các chất béo chứa gốc acid béo không no cộng $\ce{H2}$ ở liên kết đôi $\ce{C=C}$ khi có xúc tác Ni, nhiệt độ và áp suất thích hợp để chuyển hóa thành chất béo no (dùng trong công nghiệp sản xuất bơ thực vật nhân tạo từ dầu thực vật):
+
+$$\ce{(C17H33COO)3C3H5} + 3\ce{H2} \xrightarrow{\text{Ni, } t^\circ, p} \ce{(C17H35COO)3C3H5}$$
+
+$$\ce{(C17H31COO)3C3H5} + 6\ce{H2} \xrightarrow{\text{Ni, } t^\circ, p} \ce{(C17H35COO)3C3H5}$$
+
+**Phản ứng cộng $\ce{Br2}$ và phản ứng trùng hợp:** Các ester có liên kết đôi $\ce{C=C}$ ở gốc hydrocarbon (vinyl acetate, methyl acrylate, triolein, trilinolein) đều làm mất màu dung dịch nước bromine (1 mol triolein cộng tối đa 3 mol $\ce{Br2}$; 1 mol trilinolein cộng tối đa 6 mol $\ce{Br2}$; lưu ý liên kết $\ce{C=O}$ của nhóm ester không cộng $\ce{H2}$ hay $\ce{Br2}$ ở điều kiện thường). Những ester có liên kết đôi $\ce{C=C}$ ở đầu mạch còn tham gia trùng hợp tạo các polymer công nghiệp quan trọng:
+
+$$n\,\ce{CH2=C(CH3)-COOCH3} \xrightarrow{t^\circ, p, \text{xt}} \ce{(-CH2-C(CH3)(COOCH3)-)}_n$$
+
+Sản phẩm là PMMA, tức thủy tinh hữu cơ.
+
+**Phản ứng với thuốc thử Tollens (tráng bạc):** Chỉ các **ester của formic acid** ($\ce{HCOOR'}$) mới mang nhóm chức $\ce{-CHO}$ ẩn trong cấu trúc $\ce{H-C(=O)-OR'}$, nên khử được phức bạc trong thuốc thử Tollens theo tỉ lệ **1 mol $\ce{HCOOR'}$ tạo 2 mol $\ce{Ag}$**:
+
+$$\ce{HCOOR'} \xrightarrow{+\ce{[Ag(NH3)2]OH},\ t^\circ} 2\ce{Ag}\downarrow$$
+
+**Phản ứng oxi hóa chất béo bởi oxygen không khí (hiện tượng ôi dầu mỡ):** Khi để lâu trong không khí, các gốc acid béo không no trong chất béo (đặc biệt tại nhóm $\ce{-CH2-}$ kẹp giữa hai liên kết đôi bis-allylic ở linoleic acid và $\alpha$-linolenic acid do có năng lượng tách nguyên tử H rất thấp) bị oxi hóa chậm bởi $\ce{O2}$ thành các hợp chất phân cắt mạch có mùi khó chịu. Vì thế dầu thực vật giàu acid béo đa nối đôi dễ bị ôi hơn mỡ no và không nên dùng chiên rán lặp lại nhiều lần ở nhiệt độ cao.
+
+**Phản ứng đốt cháy hoàn toàn:** Với mọi ester no, đơn chức, mạch hở $\ce{C_nH_{2n}O2}$ ($n \ge 2$), sản phẩm cháy luôn thỏa mãn $n_{\ce{CO2}} = n_{\ce{H2O}}$:
+
+$$\ce{C_nH_{2n}O2} + \frac{3n-2}{2}\ce{O2} \xrightarrow{t^\circ} n\ce{CO2} + n\ce{H2O}$$
+
+Tổng quát cho mọi hợp chất hữu cơ chỉ chứa $\ce{C, H, O}$ có độ bất bão hòa $k$: $n_{\ce{CO2}} - n_{\ce{H2O}} = (k - 1)n_{\text{chất hữu cơ}}$.
+
+[BÀI HỌC]
+Nhãn: 1.3d
+Tiêu đề: Các phương pháp điều chế ester
+**Phương pháp thông dụng (phản ứng ester hóa):** Đun nóng carboxylic acid với alcohol có mặt $\ce{H2SO4}$ đặc làm xúc tác:
+
+$$\ce{RCOOH} + \ce{R'OH} \overset{\ce{H2SO4}\text{ đặc, } t^\circ}{\rightleftharpoons} \ce{RCOOR'} + \ce{H2O}$$
+
+Trong quá trình này, $\ce{H2SO4}$ đặc giữ **hai vai trò**: vừa là **chất xúc tác** (cung cấp $\ce{H+}$ đẩy nhanh tốc độ đạt cân bằng) vừa là **chất hút nước** (giảm nồng độ sản phẩm $\ce{H2O}$ để chuyển dịch cân bằng về phía tạo ester theo nguyên lí Le Chatelier). Trong sản xuất và phòng thí nghiệm, để nâng cao hiệu suất hơn nữa, người ta còn dùng dư một trong hai chất đầu (thường là chất rẻ hơn) hoặc chưng cất tách liên tục ester (vốn có nhiệt độ sôi thấp nhất trong hệ) ra khỏi bình phản ứng.
+
+**Các ester không thể điều chế trực tiếp từ carboxylic acid và alcohol:** Thứ nhất là **vinyl acetate** ($\ce{CH3COOCH=CH2}$), vì vinyl alcohol ($\ce{CH2=CH-OH}$) không tồn tại bền (chuyển vị ngay sang $\ce{CH3CHO}$). Trong công nghiệp hiện đại (SGK Hóa 12 KNTT có nêu), vinyl acetate được tổng hợp trực tiếp từ ethylene, acetic acid và oxygen có xúc tác palladium ($\ce{Pd}$); ngoài ra một phần công suất thế giới vẫn dùng phương pháp cộng acetic acid vào acetylene có xúc tác $\ce{Zn(CH3COO)2}$:
+
+$$2\ce{CH2=CH2} + 2\ce{CH3COOH} + \ce{O2} \xrightarrow{\text{xt Pd, } t^\circ} 2\ce{CH3COOCH=CH2} + 2\ce{H2O}$$
+
+$$\ce{CH3COOH} + \ce{CH#CH} \xrightarrow{\text{xt } \ce{Zn(CH3COO)2},\ t^\circ} \ce{CH3COOCH=CH2}$$
+
+Thứ hai là **ester của phenol** (như phenyl acetate $\ce{CH3COOC6H5}$): do cặp electron tự do của oxygen liên hợp vào vòng benzene khiến phenol có tính ái nhân rất yếu, không thực hiện được phản ứng ester hóa thông thường với carboxylic acid. Thay vào đó, người ta cho phenol tác dụng với anhydride acid (như acetic anhydride $\ce{(CH3CO)2O}$) hoặc acyl chloride:
+
+$$\ce{(CH3CO)2O} + \ce{C6H5OH} \xrightarrow{t^\circ} \ce{CH3COOC6H5} + \ce{CH3COOH}$$
+
+[BÀI HỌC]
+Nhãn: 1.4a
+Tiêu đề: Thí nghiệm 1: Nghiên cứu phản ứng thủy phân ethyl acetate (Hoạt động trang 8 SGK Hóa 12 KNTT)
+1. **Cách làm:** Cho vào hai ống nghiệm (1) và (2) mỗi ống khoảng 1,0 mL ethyl acetate ($\ce{CH3COOC2H5}$). Thêm khoảng 2 mL dung dịch $\ce{H2SO4}$ 20% vào ống (1) và khoảng 2 mL dung dịch $\ce{NaOH}$ 30% vào ống (2), lắc đều rồi quan sát. Sau đó đun cách thủy cả hai ống nghiệm trong cốc nước nóng ở 60–70 °C trong khoảng 5–7 phút rồi quan sát sự biến đổi.
+2. **Hiện tượng:** Trước khi đun, chất lỏng trong cả hai ống nghiệm đều **tách thành hai lớp** (lớp trên là ethyl acetate không màu, lớp dưới là dung dịch acid hoặc kiềm). Sau khi đun cách thủy, ở ống (1) hỗn hợp **vẫn tách thành hai lớp** nhưng thể tích lớp chất lỏng phía trên giảm xuống; ở ống (2) lớp chất lỏng phía trên biến mất hoàn toàn tạo thành **dung dịch đồng nhất**.
+3. **Giải thích:** Ban đầu tách hai lớp vì ethyl acetate rất ít tan trong nước và dung dịch điện li, đồng thời có khối lượng riêng (0,902 g/cm³) nhỏ hơn nước nên nổi ở lớp trên. Nhiệt độ đun cách thủy được khống chế ở 60–70 °C (thấp hơn nhiệt độ sôi 77,1 °C của ethyl acetate) để phản ứng đủ nhanh mà vẫn hạn chế ester bay hơi gây thất thoát. Ở ống (1), phản ứng thủy phân trong môi trường acid là thuận nghịch nên xảy ra không hoàn toàn, còn dư lớp ester ở trên. Ở ống (2), phản ứng xà phòng hóa trong kiềm là một chiều, hoàn toàn, tạo $\ce{CH3COONa}$ và $\ce{C2H5OH}$ đều tan tốt trong nước nên thu được hỗn hợp đồng nhất — chứng minh thủy phân ester trong môi trường kiềm xảy ra tốt hơn trong môi trường acid.
+
+[BÀI HỌC]
+Nhãn: 1.4b
+Tiêu đề: Thí nghiệm 2: Điều chế ethyl acetate trong phòng thí nghiệm (Liên thông Bài 24 Hóa 11 KNTT)
+1. **Cách làm:** Cho khoảng 2 mL ethanol và 2 mL acetic acid tuyệt đối vào ống nghiệm, lắc đều; nhỏ từ từ khoảng 1 mL dung dịch $\ce{H2SO4}$ đặc, lắc nhẹ. Kẹp ống nghiệm đặt vào cốc nước nóng 60–70 °C trong khoảng 5 phút (thỉnh thoảng lắc đều), sau đó để nguội rồi rót hỗn hợp sang ống nghiệm khác chứa sẵn 5 mL dung dịch $\ce{NaCl}$ bão hòa.
+2. **Hiện tượng:** Chất lỏng trong ống nghiệm chứa $\ce{NaCl}$ bão hòa tách thành hai lớp rõ rệt; lớp chất lỏng không màu, có mùi thơm dịu đặc trưng nổi lên trên mặt dung dịch.
+3. **Giải thích:** Dung dịch $\ce{NaCl}$ bão hòa vừa làm **giảm độ tan** của ethyl acetate trong nước, vừa làm **tăng khối lượng riêng** của lớp dung dịch nước phía dưới, giúp lớp ethyl acetate nhẹ hơn tách lớp rõ ràng và nổi hẳn lên trên. Trong bước tinh chế phòng thí nghiệm, để loại bỏ hoàn toàn vết $\ce{CH3COOH}$ và $\ce{H2SO4}$ lẫn trong ester, người ta rửa lớp hữu cơ bằng dung dịch $\ce{Na2CO3}$ (hoặc $\ce{NaHCO3}$) rồi làm khan bằng $\ce{CaCl2}$ khan (tuyệt đối không rửa bằng dung dịch $\ce{NaOH}$ mạnh vì sẽ làm thủy phân ngược lại ester).
+
+[BÀI HỌC]
+Nhãn: 1.5
+Tiêu đề: Ứng dụng thực tế của ester, chất béo và acid béo
+Các ester giữ vai trò thiết yếu trong bốn lĩnh vực lớn của đời sống và công nghiệp. Trong ngành **hương liệu thực phẩm và mĩ phẩm**, nhiều ester có mùi hoa quả tự nhiên, ít độc được dùng rộng rãi như ethyl butyrate (mùi dứa), propyl ethanoate (mùi lê), methyl butanoate (mùi táo), isoamyl acetate (mùi chuối chín), benzyl acetate (mùi hoa nhài), linalyl acetate và geranyl acetate (trong nước hoa, mĩ phẩm).
+
+Trong ngành **dung môi công nghiệp**, methyl acetate, ethyl acetate và butyl acetate là các dung môi bay hơi nhanh dùng để tách chiết chất hữu cơ, pha sơn, mực in và nước rửa sơn móng tay. Trong **công nghiệp vật liệu polymer**, methyl methacrylate dùng sản xuất thủy tinh hữu cơ PMMA, các ester acrylate sản xuất sơn tường polyacrylate và vinyl acetate dùng điều chế keo dán, sơn phủ PVAc.
+
+Trong **y dược**, các ester nổi bật gồm aspirin (thuốc giảm đau, hạ sốt) và methyl salicylate (hoạt chất trong dầu gió, thuốc xoa bóp giảm đau cơ khớp).
+
+Đối với **chất béo và acid béo**, đây là nguồn dự trữ và cung cấp năng lượng cô đặc bậc nhất cho cơ thể: theo hệ số chuyển hóa Atwater của Tổ chức Lương thực và Nông nghiệp Liên Hợp Quốc (FAO), trung bình 1 g chất béo cung cấp khoảng **37 kJ (9 kcal)**, cao hơn gấp đôi so với carbohydrate (16–17 kJ/g hay 4 kcal/g) và protein (17 kJ/g hay 4 kcal/g).
+
+Chất béo còn là dung môi hòa tan, vận chuyển và hỗ trợ cơ thể hấp thụ nhóm **vitamin tan trong dầu gồm A, D, E và K**, đồng thời là nguyên liệu đầu vào cho ngành sản xuất thực phẩm, xà phòng, glycerol và nhiên liệu biodiesel.
+
+Về mặt sinh học dinh dưỡng, hai acid béo không no đa nối đôi là **$\alpha$-linolenic acid (omega-3)** và **linoleic acid (omega-6)** là hai **acid béo thiết yếu** do cơ thể người thiếu các enzyme $\Delta$-12 và $\Delta$-15 desaturase để tự tổng hợp mà buộc phải hấp thụ qua chế độ ăn.
+
+Acid béo omega-3 (giàu trong cá hồi, cá thu, cá ngừ, cá trích, hạt lanh, hạt chia, tảo biển) và omega-6 (giàu trong các loại dầu thực vật) có lợi cho tim mạch và hỗ trợ ngăn ngừa bệnh động mạch vành.
+
+[BÀI HỌC]
+Nhãn: 1.6
+Tiêu đề: Phương pháp giải từng dạng bài từ cơ bản đến mức 9–10
+**Dạng 1 (Cơ bản – Thông hiểu): Xác định công thức ester qua thủy phân và đốt cháy.** Với ester đơn chức mạch hở $\ce{RCOOR'}$ tác dụng với $\ce{NaOH}$ theo tỉ lệ 1:1, ta luôn có $n_{\ce{RCOOR'}} = n_{\ce{NaOH}\text{ pư}} = n_{\ce{RCOONa}} = n_{\ce{R'OH}}$. Để nhận diện nhanh methyl ester, hãy so sánh khối lượng muối và khối lượng ester: vì $M_{\ce{RCOONa}} - M_{\ce{RCOOR'}} = 23 - R'$, nên nếu **$m_{\text{muối}} > m_{\text{ester}}$** (và không phải ester của phenol) thì bắt buộc $R' < 23 \implies R' = 15$ ($\ce{-CH3}$). Ở bài toán đốt cháy, dấu hiệu $n_{\ce{CO2}} = n_{\ce{H2O}}$ xác nhận ngay ester no, đơn chức, mạch hở ($\ce{C_nH_{2n}O2}$) với số carbon $n = n_{\ce{CO2}} / n_{\text{ester}}$.
+
+**Dạng 2 (Vận dụng): Hiệu suất phản ứng và hằng số cân bằng $K_C$ của phản ứng ester hóa.** Hiệu suất luôn được tính theo chất **hết trước** (chất có số mol nhỏ hơn theo tỉ lệ phương trình). Quy tắc tính nhanh: tính xuôi (từ chất đầu → sản phẩm) thì **nhân** với $H\%$; tính ngược (từ sản phẩm → lượng chất đầu cần lấy) thì **chia** cho $H\%$. Khi bài toán cho hằng số cân bằng $K_C$, do tổng số mol chất hai vế đều bằng 2 nên thể tích $V$ của hệ tự triệt tiêu hoàn toàn, cho phép thay thẳng số mol lúc cân bằng vào biểu thức:
+
+$$K_C = \frac{n_{\ce{RCOOR'}} \cdot n_{\ce{H2O}}}{n_{\ce{RCOOH}} \cdot n_{\ce{R'OH}}}$$
+
+**Dạng 3 (Vận dụng cao 9–10): Hỗn hợp ester thơm (chứa ester của phenol) và ester đa chức.** Khi gặp ester thơm công thức $\ce{C8H8O2}$ hoặc $\ce{C9H10O2}$ phản ứng với $\ce{NaOH}$, hãy lập ngay tỉ lệ $T = n_{\ce{NaOH}\text{ pư}} / n_{\text{ester}}$. Nếu $1 < T < 2$, hỗn hợp gồm cả ester của alcohol ($a$ mol, tỉ lệ 1:1) và ester của phenol ($b$ mol, tỉ lệ 1:2), giải hệ $a + b = n_{\text{ester}}$ và $a + 2b = n_{\ce{NaOH}\text{ pư}}$. Khi dùng Bảo toàn khối lượng (BTKL), luôn nhớ **trừ thêm khối lượng nước** ($n_{\ce{H2O}} = b$) sinh ra từ ester của phenol:
+
+$$m_{\text{ester}} + m_{\ce{NaOH}\text{ pư}} = m_{\text{muối}} + m_{\text{alcohol}} + m_{\ce{H2O}}$$
+
+Nếu đề bài yêu cầu tính khối lượng **chất rắn khan** sau khi cô cạn dung dịch có dùng **dư $\ce{NaOH}$**, bắt buộc phải cộng thêm $m_{\ce{NaOH}\text{ dư}}$ vào $m_{\text{muối}}$.
+
+**Dạng 4 (Vận dụng thực tiễn 9–10): Hydrogen hóa chất béo và chuyển vị ester sản xuất Biodiesel.** Khi hydrogen hóa hoàn toàn hỗn hợp các triglyceride không no 18C (triolein, trilinolein, trilinolenin), sản phẩm duy nhất thu được là **tristearin** ($\ce{C57H110O6}$, $M = 890$) có số mol đúng bằng tổng số mol chất béo ban đầu, đồng thời $m_{\text{tristearin}} = m_{\text{chất béo lỏng}} + m_{\ce{H2}}$. Với bài toán sản xuất biodiesel từ dầu thực vật chứa tạp chất trơ, tách riêng phần khối lượng triglyceride nguyên chất trước khi áp dụng tỉ lệ $1\text{ triglyceride} + 3\ce{CH3OH} \to 3\text{ FAME} + 1\text{ glycerol}$.
+
+[BÀI HỌC]
+Nhãn: 1.7
+Tiêu đề: Ví dụ minh họa
+Đọc đề, tự làm thử rồi mới mở lời giải từng bước.
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ 1
+Tiêu đề: Mức Cơ bản – Thông hiểu
+Đun nóng 8,8 g một ester đơn chức, mạch hở X có công thức phân tử $\ce{C4H8O2}$ với dung dịch $\ce{NaOH}$ dư đến khi phản ứng hoàn toàn. Cô cạn dung dịch sau phản ứng thu được 8,2 g muối khan. Xác định công thức cấu tạo, gọi tên X (cả tên thay thế và tên thông thường) và viết phương trình hóa học.
+Lời giải:
+1. Tính số mol ester X:
+
+$$M_{\ce{C4H8O2}} = 4 \times 12 + 8 \times 1 + 2 \times 16 = 88\text{ g/mol} \implies n_{\ce{X}} = \frac{8,8}{88} = 0,1\text{ mol}$$
+
+2. Viết phương trình xà phòng hóa tổng quát (vì X mạch hở nên là ester của alcohol):
+
+$$\ce{RCOOR'} + \ce{NaOH} \xrightarrow{t^\circ} \ce{RCOONa} + \ce{R'OH}$$
+
+Theo tỉ lệ phương trình, $n_{\ce{RCOONa}} = n_{\ce{X}} = 0,1\text{ mol}$.
+3. Tìm khối lượng mol của muối khan:
+
+$$M_{\ce{RCOONa}} = \frac{8,2}{0,1} = 82\text{ g/mol} \implies M_{\ce{R}} + 44 + 23 = 82 \implies M_{\ce{R}} = 15\ (\text{gốc }\ce{-CH3})$$
+
+4. Xác định gốc $\ce{R'}$: tổng phân tử X có 4 nguyên tử carbon, phần $\ce{CH3COO-}$ đã chiếm 2 carbon, nên gốc $\ce{R'}$ là $\ce{-C2H5}$.
+5. Kết luận: X là $\ce{CH3COOC2H5}$, tên thay thế là **ethyl ethanoate**, tên thông thường là **ethyl acetate**. Phương trình phản ứng:
+
+$$\ce{CH3COOC2H5} + \ce{NaOH} \xrightarrow{t^\circ} \ce{CH3COONa} + \ce{C2H5OH}$$
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ 2
+Tiêu đề: Mức Vận dụng – Kết nối cân bằng hóa học lớp 11
+Thực hiện phản ứng ester hóa giữa acetic acid ($\ce{CH3COOH}$) và ethanol ($\ce{C2H5OH}$) với xúc tác $\ce{H2SO4}$ đặc trong bình kín ở nhiệt độ không đổi, biết hằng số cân bằng của phản ứng tại điều kiện này là $K_C = 4,0$.
+
+a) Nếu ban đầu trộn 1,0 mol $\ce{CH3COOH}$ với 1,0 mol $\ce{C2H5OH}$, tính hiệu suất phản ứng khi đạt cân bằng.
+b) Nếu giữ nguyên 1,0 mol $\ce{CH3COOH}$ nhưng tăng lượng $\ce{C2H5OH}$ ban đầu lên 2,0 mol, tính hiệu suất phản ứng tính theo acetic acid và giải thích theo nguyên lí Le Chatelier.
+Lời giải:
+1. Phương trình cân bằng ester hóa:
+
+$$\ce{CH3COOH} + \ce{C2H5OH} \overset{\ce{H2SO4}\text{ đặc, } t^\circ}{\rightleftharpoons} \ce{CH3COOC2H5} + \ce{H2O}$$
+
+Gọi $x$ (mol) là số mol mỗi chất đã phản ứng lúc cân bằng. Do tổng số mol hai vế bằng nhau, thể tích $V$ triệt tiêu trong biểu thức $K_C$.
+2. Trường hợp (a): tại cân bằng có $n_{\ce{CH3COOH}} = n_{\ce{C2H5OH}} = 1 - x$ và $n_{\ce{CH3COOC2H5}} = n_{\ce{H2O}} = x$. Thay vào biểu thức $K_C$:
+
+$$\frac{x^2}{(1 - x)^2} = 4,0 \implies \frac{x}{1 - x} = 2\quad (\text{vì } 0 < x < 1) \implies x = \frac{2}{3} \approx 0,6667\text{ mol}$$
+
+Hiệu suất phản ứng đạt $H_a = \frac{2/3}{1,0} \times 100\% \approx 66,67\%$.
+3. Trường hợp (b): tại cân bằng có $n_{\ce{CH3COOH}} = 1 - x$, $n_{\ce{C2H5OH}} = 2 - x$ và $n_{\ce{CH3COOC2H5}} = n_{\ce{H2O}} = x$. Thay vào $K_C = 4,0$:
+
+$$\frac{x^2}{(1 - x)(2 - x)} = 4 \implies 3x^2 - 12x + 8 = 0$$
+
+Chọn nghiệm thỏa mãn $0 < x < 1$:
+
+$$x = \frac{12 - \sqrt{144 - 96}}{6} = 2 - \frac{2\sqrt{3}}{3} \approx 0,8453\text{ mol}$$
+
+Hiệu suất chuyển hóa $\ce{CH3COOH}$ tăng lên $H_b = 84,53\%$.
+4. Giải thích: Việc tăng nồng độ $\ce{C2H5OH}$ làm cân bằng chuyển dịch theo chiều thuận (chiều làm giảm nồng độ $\ce{C2H5OH}$) theo nguyên lí Le Chatelier, giúp nâng hiệu suất thêm gần 18 điểm phần trăm.
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ 3
+Tiêu đề: Mức Vận dụng cao 9–10 – Hỗn hợp ester thơm có ester của phenol
+Hỗn hợp E gồm hai ester là đồng phân cấu tạo có cùng công thức phân tử $\ce{C8H8O2}$ (đều chứa vòng benzene và đều không phản ứng với thuốc thử Tollens). Cho 20,4 g E phản ứng hoàn toàn với vừa đủ 200 mL dung dịch $\ce{NaOH}$ 1,0 M đun nóng, thu được dung dịch chứa ba muối và 3,2 g một alcohol duy nhất Z. Xác định công thức cấu tạo của hai ester trong E và tính tổng khối lượng muối khan thu được khi cô cạn dung dịch sau phản ứng.
+Lời giải:
+1. Tính số mol E và $\ce{NaOH}$, xét tỉ lệ phản ứng:
+
+$$M_{\ce{C8H8O2}} = 136\text{ g/mol} \implies n_{\ce{E}} = \frac{20,4}{136} = 0,15\text{ mol}; \quad n_{\ce{NaOH}} = 0,2 \times 1,0 = 0,20\text{ mol}$$
+
+Vì $T = \frac{0,20}{0,15} = 1,33$ nằm trong khoảng $(1; 2)$ và E gồm các ester đơn chức, nên E chứa một ester của alcohol ($a$ mol, tỉ lệ 1:1) và một ester của phenol ($b$ mol, tỉ lệ 1:2).
+2. Giải hệ phương trình tìm $a, b$:
+
+$$\begin{cases} a + b = 0,15 \\ a + 2b = 0,20 \end{cases} \implies \begin{cases} a = 0,10\text{ mol (ester của alcohol)} \\ b = 0,05\text{ mol (ester của phenol)} \end{cases}$$
+
+3. Biện luận công thức hai ester: Chỉ ester của alcohol tạo ra alcohol Z nên $n_{\ce{Z}} = a = 0,10\text{ mol}$:
+
+$$M_{\ce{Z}} = \frac{3,2}{0,10} = 32\text{ g/mol} \implies \ce{Z}\text{ là }\ce{CH3OH}$$
+
+Ester $\ce{C8H8O2}$ tạo $\ce{CH3OH}$ duy nhất là **methyl benzoate** ($\ce{C6H5COOCH3}$, 0,10 mol). Ester của phenol còn lại có công thức $\ce{C8H8O2}$ và không phản ứng với thuốc thử Tollens (loại nhóm $\ce{HCOO-}$) duy nhất là **phenyl acetate** ($\ce{CH3COOC6H5}$, 0,05 mol).
+4. Tính khối lượng muối khan bằng BTKL (lưu ý trừ thêm $n_{\ce{H2O}} = b = 0,05\text{ mol}$):
+
+$$m_{\text{muối}} = m_{\ce{E}} + m_{\ce{NaOH}} - m_{\ce{CH3OH}} - m_{\ce{H2O}} = 20,4 + (0,20 \times 40) - 3,2 - (0,05 \times 18) = 24,3\text{ g}$$
+
+(Kiểm chứng độc lập: $0,10 \times 144\ [\ce{C6H5COONa}] + 0,05 \times 82\ [\ce{CH3COONa}] + 0,05 \times 116\ [\ce{C6H5ONa}] = 14,4 + 4,1 + 5,8 = 24,3\text{ g}$).
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ 4
+Tiêu đề: Mức Vận dụng thực tiễn 9–10 – Chuyển vị ester sản xuất Biodiesel
+Một nhà máy thực hiện phản ứng chuyển vị ester bằng cách đun nóng 1000 kg dầu thực vật đã tinh luyện (chứa 88,4% khối lượng là triolein, phần còn lại là tạp chất trơ không phản ứng) với lượng dư methanol ($\ce{CH3OH}$) có xúc tác kiềm, đạt hiệu suất 90%. Tính khối lượng methyl oleate (biodiesel) và khối lượng glycerol thu được.
+Lời giải:
+1. Tính lượng triolein nguyên chất ($M = 884$):
+
+$$m_{\text{triolein}} = 1000 \times 88,4\% = 884\text{ kg} \implies n_{\text{triolein}} = \frac{884}{884} = 1,0\text{ kmol}$$
+
+2. Viết phương trình phản ứng chuyển vị ester:
+
+$$\ce{(C17H33COO)3C3H5} + 3\ce{CH3OH} \overset{\text{xt kiềm, } t^\circ}{\rightleftharpoons} 3\ce{C17H33COOCH3} + \ce{C3H5(OH)3}$$
+
+3. Tính khối lượng mol của methyl oleate ($\ce{C17H33COOCH3}$ hay $\ce{C19H36O2}$):
+
+$$M_{\ce{C17H33COOCH3}} = 19 \times 12 + 36 \times 1 + 2 \times 16 = 296\text{ g/mol}$$
+
+4. Tính khối lượng sản phẩm thực tế với hiệu suất 90%:
+
+$$m_{\text{methyl oleate}} = 3 \times 1,0 \times 296 \times 90\% = 799,2\text{ kg}; \quad m_{\text{glycerol}} = 1,0 \times 92 \times 90\% = 82,8\text{ kg}$$
+
+[BÀI HỌC]
+Nhãn: 1.8
+Tiêu đề: Các bẫy thường gặp trong đề thi ở Bài 1
+| Bẫy thường gặp | Lầm tưởng phổ biến | Bản chất đúng để giữ điểm 10 |
+|---|---|---|
+| Đánh đồng **lipid** với **chất béo** | Nghĩ mọi lipid đều là triester của glycerol | Lipid là tập hợp lớn (gồm chất béo, sáp, steroid, phospholipid); chất béo chỉ là một phân nhóm |
+| Đánh đồng **dầu ăn** với **dầu mỏ / dầu bôi trơn** | Thấy cùng chữ "dầu" nên tưởng cùng thành phần nguyên tố | Dầu ăn là chất béo (chứa $\ce{C, H, O}$); dầu mỏ/dầu khoáng là hỗn hợp hydrocarbon (chủ yếu $\ce{C, H}$) |
+| Nhận nhầm **$\ce{(CH3COO)3C3H5}$** là chất béo | Thấy là triester của glycerol nên chọn | Không phải chất béo vì $\ce{CH3COOH}$ mạch ngắn (2C), không phải acid béo (12–24C) |
+| Câu tuyệt đối "mọi ester thủy phân trong kiềm đều tạo muối và alcohol" | Quên các ngoại lệ cấu trúc đặc biệt | **Sai!** Ester của phenol tạo 2 muối + $\ce{H2O}$; vinyl ester tạo aldehyde; isopropenyl ester tạo ketone |
+| Nhầm **tổng số liên kết $\pi$** với **số liên kết $\pi_{\ce{C=C}}$** | Nói oleic acid có 1 liên kết $\pi$, triolein có 3 liên kết $\pi$ | Oleic acid có **2 liên kết $\pi$** (1 $\ce{C=C}$ + 1 $\ce{C=O}$); triolein có **6 liên kết $\pi$** (3 $\ce{C=C}$ + 3 $\ce{C=O}$), nhưng chỉ cộng tối đa 3 $\ce{H2}$ hoặc 3 $\ce{Br2}$ |
+| Dùng công thức $2^{n-2}$ cho $\ce{C5H10O2}$ | Tính $2^{5-2} = 8$ đồng phân ester | $\ce{C5H10O2}$ có **9 đồng phân cấu tạo ester** (công thức $2^{n-2}$ chỉ đúng khi $2 \le n \le 4$) |
+| Câu tuyệt đối "mọi ester đều nhẹ hơn nước" | Bỏ sót chữ "hầu hết" trong định nghĩa | Một số ester thơm (benzyl acetate d = 1,054 g/mL; methyl salicylate d = 1,181 g/cm³) **nặng hơn nước** |
+| Dùng nhầm thể tích mol khí 22,4 L/mol | Theo thói quen chương trình cũ | Chương trình GDPT 2018 quy ước đkc là 25 °C, 1 bar với **$V_m$ = 24,79 L/mol** |
+
+[BÀI HỌC]
+Nhãn: 1.9
+Tiêu đề: Câu hỏi tự kiểm tra Bài 1
+Tự làm ra giấy trước, xong mới mở lời giải từng câu để so.
+
+[VÍ DỤ]
+Nhãn: CÂU 1
+Tiêu đề: Trắc nghiệm 4 lựa chọn · Mức Biết/Hiểu
+Cho ba hợp chất hữu cơ có cùng phân tử khối ($M = 74$): methyl acetate (X), butan-1-ol (Y) và propanoic acid (Z). Thứ tự sắp xếp các chất theo chiều **tăng dần** nhiệt độ sôi là:
+
+A. Z < Y < X.
+B. X < Y < Z.
+C. Y < X < Z.
+D. X < Z < Y.
+Lời giải:
+**Đáp án B.** Ở cùng $M = 74$, methyl acetate ($t_s$ = 57 °C) không có liên kết hydrogen liên phân tử nên sôi thấp nhất; butan-1-ol ($t_s$ = 118 °C) có liên kết hydrogen liên phân tử; propanoic acid ($t_s$ = 141 °C) có liên kết hydrogen dimer bền nhất nên sôi cao nhất.
+
+[VÍ DỤ]
+Nhãn: CÂU 2
+Tiêu đề: Trắc nghiệm 4 lựa chọn · Mức Hiểu
+Phát biểu nào sau đây **đúng** về acid béo và chất béo?
+
+A. Linoleic acid ($\ce{CH3[CH2]4CH=CHCH2CH=CH[CH2]7COOH}$) thuộc nhóm acid béo omega-3.
+B. Ở 25 °C, tristearin và tripalmitin ở trạng thái lỏng, không tan trong nước.
+C. Dầu mỡ để lâu trong không khí bị ôi là do liên kết đôi $\ce{C=C}$ trong gốc acid béo không no bị oxi hóa chậm bởi oxygen không khí tạo chất có mùi khó chịu.
+D. Phân tử triolein chứa tổng cộng 3 liên kết $\pi$ và làm mất màu tối đa 3 phân tử $\ce{Br2}$.
+Lời giải:
+**Đáp án C.** Phương án A sai vì liên kết đôi đầu tiên tính từ đuôi $\ce{-CH3}$ của linoleic acid nằm ở C số 6 nên là **omega-6**; B sai vì tristearin và tripalmitin chứa gốc acid béo no nên ở trạng thái **rắn** ở 25 °C; D sai vì triolein có tổng cộng **6 liên kết $\pi$** (3 $\ce{C=C}$ và 3 $\ce{C=O}$); chỉ C đúng.
+
+[VÍ DỤ]
+Nhãn: CÂU 3
+Tiêu đề: Trắc nghiệm Đúng/Sai · Chuẩn Phần II TN THPT
+Một học sinh tiến hành thí nghiệm thủy phân ethyl acetate theo đúng quy trình SGK Hóa học 12 KNTT: cho 1,0 mL ethyl acetate vào hai ống nghiệm (1) và (2); thêm 2 mL dung dịch $\ce{H2SO4}$ 20% vào ống (1) và 2 mL dung dịch $\ce{NaOH}$ 30% vào ống (2); sau đó đun cách thủy hai ống nghiệm ở 60–70 °C trong vài phút. Xác định tính **Đúng (Đ)** hay **Sai (S)** của từng nhận định:
+
+a) Trước khi đun nóng, chất lỏng trong cả hai ống nghiệm tách thành hai lớp và ethyl acetate nằm ở lớp dưới.
+b) Sau khi đun cách thủy một thời gian, chất lỏng trong ống nghiệm (2) trở thành hỗn hợp đồng nhất.
+c) Đun cách thủy ở 60–70 °C nhằm cung cấp nhiệt cho phản ứng mà vẫn hạn chế sự bay hơi của ethyl acetate (sôi ở 77,1 °C).
+d) Thí nghiệm chứng tỏ thủy phân ester trong môi trường acid xảy ra hoàn toàn hơn so với trong môi trường kiềm.
+Lời giải:
+**Đáp án: a) Sai | b) Đúng | c) Đúng | d) Sai.** Ý (a) sai vì ethyl acetate (d = 0,902 g/cm³) nhẹ hơn nước và dung dịch acid/kiềm nên nổi ở **lớp trên**; ý (b) đúng vì phản ứng xà phòng hóa trong $\ce{NaOH}$ diễn ra một chiều tạo $\ce{CH3COONa}$ và $\ce{C2H5OH}$ đều tan tốt trong nước; ý (c) đúng vì nhiệt độ 60–70 °C thấp hơn điểm sôi 77,1 °C của ester giúp hạn chế thất thoát hơi; ý (d) sai vì thủy phân trong môi trường **kiềm** (một chiều) hoàn toàn và tốt hơn trong môi trường acid (thuận nghịch).
+
+[VÍ DỤ]
+Nhãn: CÂU 4
+Tiêu đề: Trả lời ngắn · Chuẩn Phần III TN THPT
+Dầu chuối (isoamyl acetate) được điều chế bằng cách đun nóng hỗn hợp gồm 30,0 g acetic acid và 35,2 g isoamyl alcohol ($\ce{(CH3)2CHCH2CH2OH}$) có xúc tác $\ce{H2SO4}$ đặc. Biết hiệu suất phản ứng đạt 75%. Tính khối lượng (gam) isoamyl acetate thu được.
+Lời giải:
+**Đáp án: 39.** Ta có $n_{\ce{CH3COOH}} = 30,0 / 60 = 0,5\text{ mol}$ và $n_{\text{isoamyl alcohol}} = 35,2 / 88 = 0,4\text{ mol}$. Vì 0,4 < 0,5 nên hiệu suất tính theo isoamyl alcohol, suy ra khối lượng isoamyl acetate ($\ce{C7H14O2}$, $M = 130$) là $m = 0,4 \times 75\% \times 130 = 39\text{ g}$.
+
+[VÍ DỤ]
+Nhãn: CÂU 5
+Tiêu đề: Điền đáp án số nguyên · Chuẩn bài thi QDA mã QĐ01
+Hydrogen hóa hoàn toàn hỗn hợp gồm 176,8 g triolein và 87,8 g trilinolein (xúc tác Ni, $t^\circ, p$) thu được $m$ gam tristearin. Giá trị của $m$ là bao nhiêu? //(Quy cách QĐ01: chỉ nhập số nguyên, không ghi đơn vị).//
+Lời giải:
+**Đáp án: 267.** Ta có $n_{\text{triolein}} = 176,8 / 884 = 0,2\text{ mol}$ và $n_{\text{trilinolein}} = 87,8 / 878 = 0,1\text{ mol}$. Khi hydrogen hóa hoàn toàn, cả hai chất đều chuyển về tristearin ($M = 890$) với tổng số mol bảo toàn là $0,2 + 0,1 = 0,3\text{ mol}$, suy ra $m = 0,3 \times 890 = 267\text{ g}$. //(Kiểm chứng BTKL: $n_{\ce{H2}} = 0,2 \times 3 + 0,1 \times 6 = 1,2\text{ mol} \implies m = 176,8 + 87,8 + 1,2 \times 2 = 267\text{ g}$).//
+
+[CHƯƠNG]
+Nhãn: CHƯƠNG 1 · ESTER – LIPID
+Tiêu đề: Bài 2. Xà phòng và chất giặt rửa
+
+
+[BÀI HỌC]
+Nhãn: 2.1
+Tiêu đề: Bản chất cấu tạo lưỡng cực và cơ chế giặt rửa
+Nước là dung môi phân cực mạnh có mạng lưới liên kết hydrogen bền chặt, trong khi các vết dầu mỡ bám trên quần áo hoặc chén bát là triglyceride và hydrocarbon không phân cực. Do khác biệt bản chất phân cực và do nước có sức căng bề mặt lớn, nước tinh khiết không thể thấm ướt sâu hay hòa tan vết dầu mỡ.
+
+Các phân tử **chất hoạt động bề mặt** trong xà phòng, chất giặt rửa tổng hợp và chất giặt rửa tự nhiên giải quyết nghịch lí này nhờ sở hữu **cấu tạo lưỡng cực gồm hai phần đối lập gắn liền trong cùng một phân tử**.
+
+Phần phân cực ("đầu" ưa nước) là nhóm ion tích điện âm có tương tác mạnh với phân tử nước — cụ thể là nhóm carboxylate ($\ce{-COO-Na+}$ hoặc $\ce{-COO-K+}$) ở xà phòng, hoặc nhóm sulfate ($\ce{-O-SO3-Na+}$) và sulfonate ($\ce{-SO3-Na+}$) ở chất giặt rửa tổng hợp (riêng saponin tự nhiên có phần ưa nước là mạch đường giàu nhóm $\ce{-OH}$ tạo liên kết hydrogen với nước).
+
+Phần không phân cực ("đuôi" kị nước / ưa dầu) là gốc hydrocarbon mạch dài (thường 12–18 nguyên tử carbon như $\ce{C15H31-}$, $\ce{C17H35-}$, $\ce{CH3[CH2]11-}$, $\ce{CH3[CH2]11C6H4-}$), không tan trong nước nhưng có ái lực mạnh với dầu mỡ nhờ tương tác van der Waals.
+
+**Cơ chế giặt rửa** diễn ra qua ba bước kế tiếp nhau. Khi hòa tan vào nước, các phân tử chất hoạt động bề mặt sắp xếp tại bề mặt phân cách pha làm **giảm sức căng bề mặt của nước**, giúp dung dịch dễ dàng thấm ướt sợi vải và len lỏi xuống dưới lớp bẩn. Tiếp theo, các **đuôi kị nước** đâm sâu vào vết dầu mỡ còn các **đầu ưa nước** quay ra phía ngoài môi trường nước.
+
+Dưới tác động vò, khuấy cơ học, mảng dầu mỡ bị bóc khỏi bề mặt vật rắn và chia nhỏ thành vô số giọt cầu siêu mịn (hạt **micelle** / nhũ tương) có nhân là dầu mỡ và lớp vỏ ngoài phủ kín các đầu ưa nước tích điện âm. Vì cùng tích điện âm, các hạt micelle đẩy tĩnh điện nhau nên không thể kết tụ trở lại hay bám ngược lên sợi vải, mà phân tán ổn định trong nước và bị rửa trôi.
+
+**Bản chất hóa học giải thích sự khác biệt giữa xà phòng và chất giặt rửa tổng hợp trong nước cứng và môi trường acid:**
+
+**Trong nước cứng** (chứa nhiều ion $\ce{Ca^{2+}}$ và $\ce{Mg^{2+}}$), đầu $\ce{-COO-}$ của xà phòng kết hợp ngay với $\ce{Ca^{2+}}$ và $\ce{Mg^{2+}}$ sinh ra các muối carboxylate mạch dài **không tan**, kết tủa dạng váng bám lên sợi vải vừa làm hao tốn xà phòng, mất khả năng tẩy rửa vừa làm giảm độ bền vải:
+
+$$2\ce{C17H35COONa} + \ce{Ca^{2+}} \longrightarrow \ce{(C17H35COO)2Ca}\downarrow + 2\ce{Na+}$$
+
+$$2\ce{C17H35COONa} + \ce{Mg^{2+}} \longrightarrow \ce{(C17H35COO)2Mg}\downarrow + 2\ce{Na+}$$
+
+Ngược lại, các muối calcium và magnesium của alkylsulfate ($\ce{(R-OSO3)2Ca}$) và alkylbenzenesulfonate ($\ce{(R-C6H4-SO3)2Ca}$) đều **dễ tan trong nước**, nên chất giặt rửa tổng hợp không bị kết tủa mất hoạt tính.
+
+**Trong môi trường acid** (có ion $\ce{H+}$), vì acid béo $\ce{RCOOH}$ là acid yếu ($\text{p}K_a$ khoảng 4–5), anion $\ce{RCOO-}$ nhận ngay proton trở thành acid béo tự do $\ce{RCOOH}$ không tan, nổi váng mất đầu ưa nước:
+
+$$\ce{RCOO-} + \ce{H+} \longrightarrow \ce{RCOOH}\downarrow$$
+
+Trái lại, các acid tương ứng của chất giặt rửa tổng hợp ($\ce{R-C6H4-SO3H}$ và $\ce{R-OSO3H}$) đều là **acid mạnh** ($\text{p}K_a$ rất nhỏ, khoảng < 1), phân li hoàn toàn nên các anion $\ce{R-C6H4-SO3-}$ và $\ce{R-OSO3-}$ hầu như không bị proton hóa trong môi trường acid nhẹ, duy trì trọn vẹn khả năng giặt rửa. Đồng thời, chính vì $\ce{RCOO-}$ là base liên hợp của acid yếu nên trong nước xảy ra phản ứng thủy phân anion ($\ce{RCOO-} + \ce{H2O} \rightleftharpoons \ce{RCOOH} + \ce{OH-}$), khiến dung dịch xà phòng có tính kiềm nhẹ (pH khoảng 9–10 trong dung dịch 1% sodium stearate).
+
+[BÀI HỌC]
+Nhãn: 2.2
+Tiêu đề: Phân loại, danh pháp, tính chất và so sánh các nhóm chất giặt rửa
+| Tiêu chí so sánh | Xà phòng | Chất giặt rửa tổng hợp | Chất giặt rửa tự nhiên |
+|---|---|---|---|
+| **Bản chất hóa học** | Hỗn hợp muối $\ce{Na+}$ hoặc $\ce{K+}$ của các acid béo mạch dài và phụ gia | Hợp chất tổng hợp không phải muối acid béo; thường là muối sodium alkylsulfate ($\ce{R-OSO3Na}$) hoặc sodium alkylbenzenesulfonate ($\ce{R-C6H4-SO3Na}$) | Chiết xuất thực vật (nước quả bồ kết, vỏ quả bồ hòn) chứa **saponin** |
+| **Ví dụ công thức & tên gọi** | $\ce{CH3[CH2]14COONa}$ (sodium palmitate, $M = 278$); $\ce{CH3[CH2]16COONa}$ (sodium stearate, $M = 306$); $\ce{C17H33COOK}$ (potassium oleate) | $\ce{CH3[CH2]10CH2OSO3Na}$ (sodium dodecyl sulfate – SDS, $M = 288$); $\ce{CH3[CH2]11C6H4SO3Na}$ (sodium 4-dodecylbenzenesulfonate – SDBS, $M = 348$) | Saponin gồm khung triterpene hoặc steroid đa vòng gắn với mạch đường chứa nhiều nhóm $\ce{-OH}$ |
+| **Đầu ưa nước** | $\ce{-COO-Na+}$ (hoặc $\ce{-COO-K+}$) | $\ce{-O-SO3-Na+}$ hoặc $\ce{-SO3-Na+}$ | Phần đường có nhiều nhóm $\ce{-OH}$ tạo liên kết H với nước |
+| **Đuôi kị nước** | Gốc hydrocarbon mạch dài (thường 15–17C) | Gốc hydrocarbon mạch dài (alkyl hoặc alkylbenzene) | Khung aglycon hydrocarbon đa vòng |
+| **Độ tan & dạng thương phẩm** | Muối $\ce{Na+}$ tạo xà phòng bánh cứng; muối $\ce{K+}$ tạo xà phòng mềm/lỏng | Dễ hòa tan trong nước hơn xà phòng | Tan khi đun/ngâm nước, tạo lớp bọt nhẹ |
+| **Dùng trong nước cứng / acid** | **Kém tác dụng** (tạo kết tủa $\ce{(RCOO)2Ca}$, $\ce{(RCOO)2Mg}$, $\ce{RCOOH}$) | **Dùng tốt** (không tạo kết tủa với $\ce{Ca^{2+}}$, $\ce{Mg^{2+}}$ và bền trong môi trường acid) | **Dùng tốt** trong nước cứng |
+| **Tác động môi trường** | **Dễ phân hủy sinh học**, thân thiện môi trường | **Một số** loại (đặc biệt mạch phân nhánh) khó phân hủy sinh học nên kém thân thiện môi trường | **Dễ phân hủy sinh học**, lành tính với da và môi trường |
+| **Nguồn nguyên liệu** | Chủ yếu mỡ động vật, dầu thực vật; có thể đi từ alkane dầu mỏ | Chủ yếu sản xuất từ dầu mỏ | Thực vật tự nhiên; sản lượng nhỏ, khó bảo quản lâu |
+
+[BÀI HỌC]
+Nhãn: 2.3a
+Tiêu đề: Sản xuất xà phòng
+**Phương pháp xà phòng hóa chất béo (chủ yếu):** Đun nóng mỡ động vật hoặc dầu thực vật với dung dịch $\ce{NaOH}$ đặc (sản xuất xà phòng bánh cứng) hoặc $\ce{KOH}$ đặc (sản xuất xà phòng mềm/lỏng):
+
+$$\ce{(RCOO)3C3H5} + 3\ce{NaOH} \xrightarrow{t^\circ} 3\ce{RCOONa} + \ce{C3H5(OH)3}$$
+
+$$\ce{(C15H31COO)3C3H5} + 3\ce{NaOH} \xrightarrow{t^\circ} 3\ce{C15H31COONa} + \ce{C3H5(OH)3}$$
+
+Muối của acid béo sau khi tách khỏi hỗn hợp phản ứng bằng dung dịch $\ce{NaCl}$ bão hòa sẽ được trộn cùng chất diệt khuẩn, chất tạo hương, chất tạo màu rồi ép thành bánh; phần dung dịch phía dưới được xử lí để thu hồi glycerol.
+
+**Phương pháp sản xuất xà phòng từ dầu mỏ:** Để tiết kiệm nguồn chất béo lương thực, người ta tách các alkane mạch dài từ dầu mỏ, oxi hóa cắt mạch ở nhiệt độ cao có xúc tác thích hợp để tạo các acid béo, sau đó trung hòa bằng $\ce{NaOH}$ hoặc $\ce{KOH}$ tạo muối của acid béo:
+
+$$\text{Alkane (từ dầu mỏ)} \xrightarrow{\text{oxi hóa cắt mạch}} \text{Acid béo}\ (\ce{RCOOH}) \xrightarrow{+\ce{NaOH}\text{ hoặc }\ce{KOH}} \text{Muối của acid béo}\ (\ce{RCOONa}/\ce{RCOOK})$$
+
+$$\ce{RCOOH} + \ce{NaOH} \longrightarrow \ce{RCOONa} + \ce{H2O}$$
+
+[BÀI HỌC]
+Nhãn: 2.3b
+Tiêu đề: Sản xuất chất giặt rửa tổng hợp từ dầu mỏ
+Từ nguồn nguyên liệu dầu mỏ, thông qua nhiều giai đoạn chế biến hóa dầu (tạo các hợp chất alkylbenzene mạch dài hoặc alcohol béo mạch dài, rồi sulfonate hóa hay sulfate hóa bằng $\ce{H2SO4}$ đặc hoặc oleum), thu được các acid tương ứng ($\ce{R-C6H4-SO3H}$ hoặc $\ce{R-OSO3H}$), sau đó trung hòa bằng $\ce{NaOH}$ (hoặc $\ce{Na2CO3}$) tạo muối sodium và phối trộn thêm phụ gia:
+
+$$\text{Dầu mỏ} \xrightarrow{\text{nhiều giai đoạn}} \ce{R-C6H4-SO3H}\ /\ \ce{R-OSO3H} \xrightarrow{+\ce{NaOH}} \ce{R-C6H4-SO3Na}\ /\ \ce{R-OSO3Na}$$
+
+$$\ce{CH3[CH2]11OSO3H} + \ce{NaOH} \longrightarrow \ce{CH3[CH2]11OSO3Na} + \ce{H2O}$$
+
+$$\ce{CH3[CH2]11C6H4SO3H} + \ce{NaOH} \longrightarrow \ce{CH3[CH2]11C6H4SO3Na} + \ce{H2O}$$
+
+Về mặt môi trường, các chất giặt rửa tổng hợp mạch hydrocarbon phân nhánh thế hệ cũ (ABS) rất khó bị vi sinh vật phân hủy; từ những năm 1960, ngành công nghiệp đã chuyển sang sử dụng chủ yếu các alkylbenzenesulfonate mạch thẳng (LAS) có khả năng phân hủy sinh học tốt hơn nhiều.
+
+[BÀI HỌC]
+Nhãn: 2.4
+Tiêu đề: Thí nghiệm trọng tâm: Phản ứng xà phòng hóa chất béo (Hoạt động trang 16 SGK Hóa 12 KNTT)
+1. **Chuẩn bị và tiến hành:** Dùng chất béo (dầu thực vật hoặc mỡ động vật), dung dịch $\ce{NaOH}$ 40% và dung dịch $\ce{NaCl}$ bão hòa. Cho khoảng 2 g chất béo và 4 mL dung dịch $\ce{NaOH}$ 40% vào bát sứ; đun sôi nhẹ trong khoảng 10 phút đồng thời **khuấy liên tục** bằng đũa thủy tinh, nếu thể tích nước giảm thì bổ sung thêm nước cất. Kết thúc phản ứng, đổ hỗn hợp vào cốc thủy tinh chứa sẵn khoảng 30 mL dung dịch $\ce{NaCl}$ bão hòa, khuấy nhẹ, để nguội rồi vớt lấy khối rắn nổi lên trên.
+2. **Hiện tượng:** Lúc đầu hỗn hợp trong bát sứ tách thành hai lớp (chất béo ở lớp trên, dung dịch $\ce{NaOH}$ ở lớp dưới). Khi đun và khuấy đều, hỗn hợp dần trở nên đồng nhất và đặc sệt. Sau khi rót vào dung dịch $\ce{NaCl}$ bão hòa và để nguội, xuất hiện lớp **chất rắn màu trắng (xà phòng)** tách ra nổi lên trên bề mặt; phần dung dịch nước muối phía dưới chứa glycerol (nếu lọc lấy phần dung dịch này tác dụng với $\ce{Cu(OH)2}$ thu được dung dịch phức màu xanh lam thẫm).
+3. **Giải thích các thao tác then chốt (trọng tâm câu hỏi Đúng/Sai):**
+
+| Thao tác / Câu hỏi thực nghiệm | Giải thích bản chất hóa học |
+|---|---|
+| Tại sao phải khuấy liên tục bằng đũa thủy tinh? | Chất béo không tan trong dung dịch $\ce{NaOH}$, nên khuấy liên tục giúp tăng diện tích tiếp xúc giữa hai pha, làm phản ứng xảy ra nhanh và hoàn toàn |
+| Tại sao phải thỉnh thoảng thêm nước cất khi đun? | Bù lượng nước bay hơi để giữ thể tích hỗn hợp không đổi, đảm bảo môi trường dung môi cho phản ứng thủy phân diễn ra liên tục và tránh cháy khét |
+| Vai trò của dung dịch $\ce{NaCl}$ bão hòa là gì? | Giảm độ tan của muối sodium của acid béo (hiệu ứng ion chung $\ce{Na+}$) và tăng khối lượng riêng lớp dung dịch dưới, đẩy khối xà phòng nhẹ hơn nổi hẳn lên trên để dễ tách |
+| Có thay $\ce{NaCl}$ bão hòa bằng $\ce{HCl}$ hoặc $\ce{CaCl2}$ bão hòa được không? | **Tuyệt đối không!** $\ce{HCl}$ biến muối xà phòng thành acid béo $\ce{RCOOH}\downarrow$; $\ce{CaCl2}$ biến xà phòng thành kết tủa $\ce{(RCOO)2Ca}\downarrow$, đều làm mất xà phòng |
+
+[BÀI HỌC]
+Nhãn: 2.5
+Tiêu đề: Ứng dụng và sử dụng hợp lí, an toàn xà phòng và chất giặt rửa
+Xà phòng có đặc tính làm sạch dịu nhẹ, dễ phân hủy sinh học nên thích hợp cho nhu cầu **tắm, rửa tay và vệ sinh cá nhân hằng ngày**. Tuy nhiên, do dung dịch xà phòng có pH kiềm nhẹ (pH khoảng 9–10) và tạo cặn kết tủa với nước cứng, cần xả sạch lại bằng nước sau khi dùng (tránh lưu lâu gây khô da) và không dùng giặt quần áo bằng nước giếng khoan cứng.
+
+Chất giặt rửa tổng hợp hòa tan nhanh, dùng tốt cả trong nước cứng và môi trường acid nhẹ nên được sử dụng rộng rãi cho **giặt quần áo, rửa chén bát và lau sàn**.
+
+Để sử dụng hợp lí, an toàn và bảo vệ môi trường, cần dùng đúng liều lượng, mang găng tay khi tiếp xúc lâu với dung dịch tẩy rửa đậm đặc, ưu tiên chọn các chất giặt rửa tổng hợp mạch thẳng (LAS) dễ phân hủy sinh học hơn loại mạch phân nhánh (ABS), và cân nhắc dùng chất giặt rửa tự nhiên từ quả bồ kết, bồ hòn cho đồ trẻ nhỏ hoặc người có làn da nhạy cảm.
+
+[BÀI HỌC]
+Nhãn: 2.6
+Tiêu đề: Phương pháp giải từng dạng bài từ cơ bản đến mức 9–10
+**Dạng 1 (Cơ bản): Tính lượng xà phòng và glycerol từ chất béo nguyên chất.** Áp dụng trực tiếp tỉ lệ $1\text{ triglyceride} + 3\ce{NaOH} \to 3\text{ muối} + 1\text{ glycerol}$ hoặc Bảo toàn khối lượng $m_{\text{chất béo}} + m_{\ce{NaOH}} = m_{\text{muối}} + m_{\text{glycerol}}$. Nếu đề hỏi **số bánh xà phòng** có khối lượng mỗi bánh là $m_{\text{bánh}}$ và hàm lượng muối acid béo là $C\%$, dùng công thức $\text{Số bánh} = m_{\text{muối thực tế}} / (m_{\text{bánh}} \times C\%)$.
+
+**Dạng 2 (Vận dụng 8–9): Bài toán Chỉ số acid, Chỉ số xà phòng hóa và Chỉ số ester.** Đây là dạng bài thực tiễn rất phổ biến trong SBT Hóa 12 KNTT. Mọi chỉ số đều quy ước theo **số miligam $\ce{KOH}$** ($M_{\ce{KOH}} = 56$) tính cho **1 gam** mẫu chất béo: **Chỉ số acid ($I_a$)** là số mg $\ce{KOH}$ trung hòa hết acid béo tự do trong 1 g chất béo, suy ra trong $m$ gam chất béo có $n_{\text{acid tự do}} = m \cdot I_a \cdot 10^{-3} / 56\ (\text{mol})$.
+
+**Chỉ số xà phòng hóa ($I_x$)** là tổng số mg $\ce{KOH}$ cần để vừa trung hòa acid tự do vừa xà phòng hóa hết triglyceride trong 1 g chất béo, suy ra $n_{\ce{KOH}\text{ tổng}} = m \cdot I_x \cdot 10^{-3} / 56\ (\text{mol})$. Hiệu **chỉ số ester** ($I_e = I_x - I_a$) cho biết lượng $\ce{KOH}$ chỉ dùng xà phòng hóa nhóm ester, từ đó $n_{\text{nhóm ester}} = m(I_x - I_a) \cdot 10^{-3} / 56$ và $n_{\text{glycerol}} = n_{\text{triglyceride}} = n_{\text{nhóm ester}} / 3$.
+
+Khi thực hiện xà phòng hóa mẫu chất béo đó bằng $\ce{NaOH}$, tổng số mol kiềm bằng nhau ($n_{\ce{NaOH}} = n_{\ce{KOH}\text{ tổng}}$), nhưng khi viết BTKL **bắt buộc phải trừ cả $m_{\text{glycerol}}$ và $m_{\ce{H2O}}$** (với $n_{\ce{H2O}} = n_{\text{acid tự do}}$):
+
+$$m_{\text{chất béo (không tạp chất)}} + m_{\ce{NaOH}} = m_{\text{muối}} + m_{\text{glycerol}} + m_{\ce{H2O}}$$
+
+**Dạng 3 (Vận dụng cao 9–10): Định lượng hao phí xà phòng trong nước cứng.** Từ thể tích $V$ (L) và nồng độ ion $\ce{Ca^{2+}}$, $\ce{Mg^{2+}}$, tính số mol muối xà phòng bị kết tủa vô ích theo tỉ lệ hóa trị: $n_{\ce{RCOONa}\text{ mất}} = 2(n_{\ce{Ca^{2+}}} + n_{\ce{Mg^{2+}}})$. Từ đó suy ra khối lượng bánh xà phòng hao phí và tổng khối lượng cặn kết tủa $\ce{(RCOO)2Ca}$, $\ce{(RCOO)2Mg}$.
+
+[BÀI HỌC]
+Nhãn: 2.7
+Tiêu đề: Ví dụ minh họa
+Đọc đề, tự làm thử rồi mới mở lời giải từng bước.
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ 1
+Tiêu đề: Mức Cơ bản
+Xà phòng hóa hoàn toàn 17,8 g tristearin bằng lượng dư dung dịch $\ce{NaOH}$ đun nóng. Tính khối lượng muối sodium stearate và khối lượng glycerol thu được.
+Lời giải:
+1. Tính số mol tristearin ($\ce{(C17H35COO)3C3H5}$, $M = 890$):
+
+$$n_{\text{tristearin}} = \frac{17,8}{890} = 0,02\text{ mol}$$
+
+2. Viết phương trình hóa học:
+
+$$\ce{(C17H35COO)3C3H5} + 3\ce{NaOH} \xrightarrow{t^\circ} 3\ce{C17H35COONa} + \ce{C3H5(OH)3}$$
+
+3. Tính khối lượng các sản phẩm ($M_{\ce{C17H35COONa}} = 306$, $M_{\ce{C3H5(OH)3}} = 92$):
+
+$$m_{\ce{C17H35COONa}} = 3 \times 0,02 \times 306 = 18,36\text{ g}; \quad m_{\ce{C3H5(OH)3}} = 0,02 \times 92 = 1,84\text{ g}$$
+
+//(Kiểm chứng BTKL: $17,8 + 0,06 \times 40 = 20,2\text{ g}$; $18,36 + 1,84 = 20,2\text{ g}$).//
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ 2
+Tiêu đề: Mức Vận dụng 8–9 – Chỉ số acid, chỉ số xà phòng hóa và đóng bánh công nghiệp
+Một loại mỡ động vật (chỉ chứa triglyceride và acid béo tự do, không chứa tạp chất trơ) có chỉ số acid bằng 7 và chỉ số xà phòng hóa bằng 196. Xà phòng hóa 1 tấn (1000 kg) mỡ này bằng dung dịch $\ce{NaOH}$ vừa đủ, hiệu suất tách và thu hồi muối của acid béo đạt 80%. Trộn toàn bộ lượng muối thu được với phụ gia để ép thành các bánh xà phòng loại 100 g chứa 75% khối lượng là muối sodium của acid béo. Tính số bánh xà phòng sản xuất được.
+Lời giải:
+1. Đổi khối lượng mỡ: 1 tấn = 1000 kg = $10^6\text{ g}$.
+2. Tính tổng số mol và khối lượng $\ce{NaOH}$ phản ứng (bằng tổng số mol $\ce{KOH}$ quy đổi từ chỉ số xà phòng hóa):
+
+$$n_{\ce{NaOH}} = \frac{10^6 \times 196 \times 10^{-3}}{56} = 3500\text{ mol} \implies m_{\ce{NaOH}} = 3500 \times 40 = 140\,000\text{ g} = 140\text{ kg}$$
+
+3. Tính số mol acid béo tự do và khối lượng nước sinh ra từ phản ứng trung hòa acid tự do:
+
+$$n_{\text{acid}} = n_{\ce{H2O}} = \frac{10^6 \times 7 \times 10^{-3}}{56} = 125\text{ mol} \implies m_{\ce{H2O}} = 125 \times 18 = 2250\text{ g} = 2,25\text{ kg}$$
+
+4. Tính số mol nhóm ester và khối lượng glycerol tạo thành:
+
+$$n_{\text{nhóm ester}} = 3500 - 125 = 3375\text{ mol} \implies n_{\text{glycerol}} = \frac{3375}{3} = 1125\text{ mol}$$
+
+$$\implies m_{\text{glycerol}} = 1125 \times 92 = 103\,500\text{ g} = 103,5\text{ kg}$$
+
+5. Áp dụng BTKL tính khối lượng muối lí thuyết ($H = 100\%$), sau đó tính số bánh xà phòng thực tế ($H = 80\%$):
+
+$$m_{\text{muối LT}} = 1000 + 140 - 103,5 - 2,25 = 1034,25\text{ kg} \implies m_{\text{muối TT}} = 1034,25 \times 80\% = 827,4\text{ kg}$$
+
+Mỗi bánh 100 g (0,100 kg) chứa $0,100 \times 75\% = 0,075\text{ kg}$ muối acid béo, nên số bánh xà phòng thu được là:
+
+$$\text{Số bánh} = \frac{827,4}{0,075} = 11\,032\text{ bánh}$$
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ 3
+Tiêu đề: Mức Vận dụng cao 9–10 – Tổn thất xà phòng trong nước cứng
+Một nguồn nước cứng có nồng độ $[\ce{Ca^{2+}}] = 2,0 \times 10^{-3}\text{ M}$ và $[\ce{Mg^{2+}}] = 1,0 \times 10^{-3}\text{ M}$. Khi dùng 50 L nước cứng này để giặt bằng xà phòng bánh chứa 80% khối lượng là sodium stearate ($\ce{C17H35COONa}$, phụ gia không phản ứng với $\ce{Ca^{2+}}$, $\ce{Mg^{2+}}$), hãy tính:
+
+a) Khối lượng bánh xà phòng tối thiểu bị tiêu hao vô ích để kết tủa hết các ion $\ce{Ca^{2+}}$, $\ce{Mg^{2+}}$.
+b) Tổng khối lượng kết tủa bám trên quần áo.
+c) Nếu thay bằng chất giặt rửa tổng hợp chứa $\ce{CH3[CH2]11C6H4SO3Na}$ thì khối lượng kết tủa sinh ra là bao nhiêu?
+Lời giải:
+1. Tính số mol các ion gây cứng trong 50 L nước:
+
+$$n_{\ce{Ca^{2+}}} = 50 \times 2,0 \times 10^{-3} = 0,10\text{ mol}; \quad n_{\ce{Mg^{2+}}} = 50 \times 1,0 \times 10^{-3} = 0,05\text{ mol}$$
+
+2. Viết phương trình ion rút gọn tạo kết tủa:
+
+$$\ce{Ca^{2+}} + 2\ce{C17H35COO-} \longrightarrow \ce{(C17H35COO)2Ca}\downarrow$$
+
+$$\ce{Mg^{2+}} + 2\ce{C17H35COO-} \longrightarrow \ce{(C17H35COO)2Mg}\downarrow$$
+
+3. Tính khối lượng bánh xà phòng bị tiêu hao vô ích:
+
+$$n_{\ce{C17H35COONa}} = 2(0,10 + 0,05) = 0,30\text{ mol} \implies m_{\ce{C17H35COONa}} = 0,30 \times 306 = 91,8\text{ g}$$
+
+$$m_{\text{bánh xà phòng}} = \frac{91,8}{80\%} = 114,75\text{ g}$$
+
+4. Tính tổng khối lượng kết tủa ($M_{\ce{C17H35COO-}} = 283$; $M_{\ce{(C17H35COO)2Ca}} = 606$; $M_{\ce{(C17H35COO)2Mg}} = 590$):
+
+$$m_{\text{kết tủa}} = 0,10 \times 606 + 0,05 \times 590 = 60,6 + 29,5 = 90,1\text{ g}$$
+
+5. Nếu thay bằng chất giặt rửa tổng hợp $\ce{CH3[CH2]11C6H4SO3Na}$, do muối calcium và magnesium tương ứng đều tan tốt trong nước nên khối lượng kết tủa bằng **0 g**.
+
+[BÀI HỌC]
+Nhãn: 2.8
+Tiêu đề: Các bẫy thường gặp trong đề thi ở Bài 2
+| Bẫy thường gặp | Lầm tưởng phổ biến | Bản chất đúng |
+|---|---|---|
+| Xem **$\ce{CH3COONa}$** hay **$\ce{C2H5COOK}$** là xà phòng | Thấy là muối $\ce{Na+}$/$\ce{K+}$ của carboxylic acid nên khoanh ngay | **Sai!** Xà phòng phải là muối của **acid béo mạch dài** (12–24C); muối mạch ngắn không có đuôi kị nước nên không có tính giặt rửa |
+| Nhầm chiều định hướng đầu ưa nước / đuôi kị nước | Nghĩ đầu ưa nước cắm vào vết dầu mỡ | **Đuôi kị nước** (ưa dầu) cắm vào vết dầu mỡ; **đầu ưa nước** quay ra ngoài phía môi trường nước |
+| Nhầm kết tủa trong nước cứng là $\ce{CaCO3}$, $\ce{MgCO3}$ | Liên tưởng nhầm sang đóng cặn ấm đun nước | Kết tủa với xà phòng là muối acid béo **$\ce{(RCOO)2Ca}\downarrow$ và $\ce{(RCOO)2Mg}\downarrow$** |
+| Nhầm lớp rắn nổi lên trong thí nghiệm xà phòng hóa là glycerol | Đọc lướt "sản phẩm xà phòng hóa" rồi chọn nhầm | Lớp rắn trắng nổi trên là **xà phòng (muối của acid béo)**; glycerol tan trong lớp dung dịch phía dưới |
+| Nghĩ xà phòng chỉ sản xuất từ chất béo | Nhầm rằng chỉ chất giặt rửa tổng hợp mới đi từ dầu mỏ | **Cả xà phòng và chất giặt rửa tổng hợp** đều có thể sản xuất từ dầu mỏ |
+| Phát biểu tuyệt đối "mọi chất giặt rửa tổng hợp đều khó phân hủy sinh học" | Bỏ qua cải tiến mạch thẳng (LAS) | SGK KNTT diễn đạt chuẩn là "**một số** chất giặt rửa tổng hợp khó phân hủy sinh học" |
+| Quên trừ $m_{\ce{H2O}}$ khi giải bài chỉ số acid + chỉ số xà phòng hóa | Chỉ áp dụng $m_{\text{mỡ}} + m_{\ce{NaOH}} = m_{\text{muối}} + m_{\text{glycerol}}$ | Khi có acid béo tự do ($I_a > 0$), phản ứng trung hòa sinh thêm $\ce{H2O}$ nên bắt buộc phải trừ cả $m_{\ce{H2O}}$ |
+
+[BÀI HỌC]
+Nhãn: 2.9
+Tiêu đề: Câu hỏi tự kiểm tra Bài 2
+Tự làm ra giấy trước, xong mới mở lời giải từng câu để so.
+
+[VÍ DỤ]
+Nhãn: CÂU 1
+Tiêu đề: Trắc nghiệm 4 lựa chọn · Mức Biết
+Chất nào sau đây là thành phần chính của **xà phòng**?
+
+A. $\ce{CH3COONa}$.
+B. $\ce{CH3[CH2]11OSO3Na}$.
+C. $\ce{C15H31COONa}$.
+D. $\ce{CH3[CH2]11C6H4SO3Na}$.
+Lời giải:
+**Đáp án C.** $\ce{C15H31COONa}$ (sodium palmitate) là muối sodium của acid béo nên là thành phần chính của xà phòng. $\ce{CH3COONa}$ là muối acid mạch ngắn (không phải xà phòng); B và D là chất giặt rửa tổng hợp.
+
+[VÍ DỤ]
+Nhãn: CÂU 2
+Tiêu đề: Trắc nghiệm 4 lựa chọn · Mức Hiểu
+Phát biểu nào sau đây **sai** khi nói về xà phòng và chất giặt rửa?
+
+A. Xà phòng và chất giặt rửa tổng hợp đều có cấu tạo gồm phần phân cực (đầu ưa nước) và phần không phân cực (đuôi kị nước).
+B. Khi giặt rửa trong nước cứng nên dùng chất giặt rửa tổng hợp thay vì xà phòng.
+C. Nước quả bồ kết, vỏ quả bồ hòn chứa saponin là chất giặt rửa tự nhiên.
+D. Trong công nghiệp, dầu mỏ chuyển hóa trực tiếp thành $\ce{R-SO3H}$ hoặc $\ce{R-OSO3H}$ chỉ qua một giai đoạn duy nhất để làm chất giặt rửa tổng hợp.
+Lời giải:
+**Đáp án D.** Quá trình sản xuất chất giặt rửa tổng hợp từ dầu mỏ phải trải qua **nhiều giai đoạn** chế biến hóa dầu (tách phân đoạn, tạo alkylbenzene hoặc alcohol béo, sau đó sulfonate hóa/sulfate hóa) chứ không thể chuyển hóa trực tiếp trong một giai đoạn. Các phát biểu A, B, C đều đúng.
+
+[VÍ DỤ]
+Nhãn: CÂU 3
+Tiêu đề: Trắc nghiệm Đúng/Sai · Chuẩn Phần II TN THPT
+Tiến hành thí nghiệm điều chế xà phòng theo quy trình SGK Hóa học 12 KNTT: Bước 1 cho khoảng 2 g dầu thực vật và 4 mL dung dịch $\ce{NaOH}$ 40% vào bát sứ; Bước 2 đun sôi nhẹ hỗn hợp khoảng 10 phút, khuấy liên tục bằng đũa thủy tinh và thỉnh thoảng thêm vài giọt nước cất; Bước 3 đổ hỗn hợp vào cốc chứa khoảng 30 mL dung dịch $\ce{NaCl}$ bão hòa, khuấy nhẹ rồi để nguội. Xác định tính **Đúng (Đ)** hay **Sai (S)** của từng nhận định:
+
+a) Ở bước 2, việc thêm nước cất nhằm giữ thể tích hỗn hợp không đổi để phản ứng thủy phân diễn ra liên tục và tránh cháy khét.
+b) Sau bước 3, lớp chất rắn màu trắng nổi lên trên bề mặt dung dịch là glycerol.
+c) Có thể thay dung dịch $\ce{NaCl}$ bão hòa ở bước 3 bằng dung dịch $\ce{HCl}$ bão hòa để tách xà phòng nhanh hơn.
+d) Phần dung dịch còn lại sau khi tách hết lớp rắn nổi lên ở bước 3 có khả năng hòa tan $\ce{Cu(OH)2}$ tạo dung dịch màu xanh lam thẫm.
+Lời giải:
+**Đáp án: a) Đúng | b) Sai | c) Sai | d) Đúng.** Ý (a) đúng; ý (b) sai vì lớp chất rắn trắng nổi lên là **xà phòng (muối sodium của acid béo)**, còn glycerol tan trong dung dịch phía dưới; ý (c) sai vì $\ce{HCl}$ phản ứng với muối xà phòng chuyển hết thành acid béo tự do $\ce{RCOOH}\downarrow$; ý (d) đúng vì dung dịch dưới chứa glycerol ($\ce{C3H5(OH)3}$) có các nhóm $\ce{-OH}$ liền kề nên hòa tan $\ce{Cu(OH)2}$ tạo dung dịch phức xanh lam thẫm.
+
+[VÍ DỤ]
+Nhãn: CÂU 4
+Tiêu đề: Trả lời ngắn · Chuẩn Phần III TN THPT
+Chỉ số xà phòng hóa là số miligam $\ce{KOH}$ cần để xà phòng hóa hết triglyceride và trung hòa hết acid béo tự do trong 1 g chất béo. Một mẫu chất béo chứa 80,6% tripalmitin và 6,4% palmitic acid tự do về khối lượng, phần còn lại là tạp chất trơ không phản ứng với $\ce{KOH}$. Tính chỉ số xà phòng hóa của mẫu chất béo này.
+Lời giải:
+**Đáp án: 182.** Xét 1 g mẫu chất béo: có 0,806 g tripalmitin ($0,806 / 806 = 0,001\text{ mol} \implies$ cần 0,003 mol $\ce{KOH}$) và 0,064 g palmitic acid ($0,064 / 256 = 0,00025\text{ mol} \implies$ cần 0,00025 mol $\ce{KOH}$). Tổng $n_{\ce{KOH}} = 0,00325\text{ mol}$, suy ra chỉ số xà phòng hóa $I_x = 0,00325 \times 56 \times 1000 = 182\text{ mg KOH/g}$.
+
+[VÍ DỤ]
+Nhãn: CÂU 5
+Tiêu đề: Điền đáp án số nguyên · Chuẩn bài thi QDA mã QĐ01
+Xà phòng hóa 806 kg tripalmitin bằng dung dịch $\ce{NaOH}$ dư với hiệu suất toàn bộ quá trình đạt 90%. Đem toàn bộ lượng muối sodium palmitate thu được phối trộn phụ gia để đóng thành các bánh xà phòng loại 90 g chứa 75% sodium palmitate về khối lượng. Số bánh xà phòng thu được là bao nhiêu? //(Quy cách QĐ01: chỉ nhập số nguyên, không ghi đơn vị).//
+Lời giải:
+**Đáp án: 11120.** Ta có $n_{\text{tripalmitin}} = 806 / 806 = 1,0\text{ kmol}$. Với $H = 90\%$, lượng sodium palmitate ($M = 278$) thu được là $m = 3 \times 1,0 \times 90\% \times 278 = 750,6\text{ kg}$. Mỗi bánh 90 g (0,090 kg) chứa $0,090 \times 75\% = 0,0675\text{ kg}$ muối, suy ra số bánh là $750,6 / 0,0675 = 11\,120$ bánh.
+
+[CHƯƠNG]
+Nhãn: CHƯƠNG 1 · ESTER – LIPID
+Tiêu đề: Bài 3. Ôn tập chương 1
+
+
+[BÀI HỌC]
+Nhãn: 3.1
+Tiêu đề: Hệ thống hóa bản chất liên thông toàn Chương 1 với kiến thức lớp 10–11
+Toàn bộ Chương 1 được xây dựng xoay quanh hạt nhân cấu trúc là **nhóm chức ester ($\ce{-COO-}$)** và những hệ quả trực tiếp của nó lên tính chất vật lí, cơ chế phản ứng và công nghệ vật liệu. Để đạt điểm 10, cần liên kết kiến thức Chương 1 thành chuỗi nhân – quả xuyên suốt từ lớp 10 lên lớp 12 thay vì học thuộc rời rạc.
+
+Từ **cấu tạo liên kết (lớp 10)** suy ra **tính chất vật lí (lớp 12)**: do không có nhóm $\ce{-OH}$ linh động để tạo liên kết hydrogen liên phân tử, ester luôn có nhiệt độ sôi thấp hơn hẳn alcohol và carboxylic acid có phân tử khối tương đương.
+
+Sự hiện diện của các liên kết đôi $\ce{C=C}$ cấu hình //cis// làm mạch acid béo bị gập góc, giảm khả năng xếp khít và giảm tương tác van der Waals nên dầu thực vật ở trạng thái lỏng; khi hydrogen hóa xóa liên kết đôi, mạch duỗi thẳng xếp khít hơn nên chuyển thành mỡ rắn.
+
+Khi phân tử mang đồng thời đầu ion phân cực ($\ce{-COO-}$, $\ce{-OSO3-}$, $\ce{-SO3-}$) và đuôi hydrocarbon dài không phân cực, nó tạo ra cấu trúc micelle nhũ hóa vết dầu mỡ trong nước.
+
+Từ **cân bằng hóa học, $\text{p}K_a$ và phổ IR (lớp 11)** suy ra **chiều phản ứng và phương pháp nhận diện (lớp 12)**: phản ứng ester hóa và thủy phân acid đều thuận nghịch, chịu chi phối bởi $K_C$ và nguyên lí Le Chatelier; trái lại, xà phòng hóa xảy ra một chiều nhờ phản ứng acid–base tạo anion carboxylate bền hóa cộng hưởng.
+
+Chính chênh lệch độ mạnh acid giữa acid béo yếu ($\text{p}K_a$ khoảng 4–5) và acid sulfonic mạnh ($\text{p}K_a < 1$) quyết định vì sao xà phòng kết tủa mất tác dụng trong nước acid còn chất giặt rửa tổng hợp vẫn bền.
+
+Về mặt phân tích, phổ hồng ngoại IR nhận diện tức thời ester qua mũi mạnh $\ce{C=O}$ ở 1750–1715 cm⁻¹ cùng $\ce{C-O}$ ở 1300–1000 cm⁻¹ và hoàn toàn vắng dải $\ce{O-H}$ (tách biệt hẳn với carboxylic acid có dải rộng 3300–2500 cm⁻¹ và alcohol có mũi bầu 3500–3200 cm⁻¹).
+
+[BÀI HỌC]
+Nhãn: 3.2
+Tiêu đề: Tổng hợp danh pháp, tính chất hóa học và các phương trình cốt lõi toàn chương
+| Chuyển hóa trọng tâm | Phương trình hóa học chuẩn (đã cân bằng kèm điều kiện) | Điểm cốt lõi cần nhớ khi làm đề |
+|---|---|---|
+| Ester hóa (Điều chế ester thường) | $\ce{RCOOH} + \ce{R'OH} \overset{\ce{H2SO4}\text{ đặc, } t^\circ}{\rightleftharpoons} \ce{RCOOR'} + \ce{H2O}$ | Thuận nghịch; cắt $\ce{C-OH}$ của acid và $\ce{O-H}$ của alcohol |
+| Tổng hợp vinyl acetate công nghiệp | $2\ce{CH2=CH2} + 2\ce{CH3COOH} + \ce{O2} \xrightarrow{\text{xt Pd, } t^\circ} 2\ce{CH3COOCH=CH2} + 2\ce{H2O}$ | Không đi từ vinyl alcohol (không tồn tại bền) |
+| Thủy phân ester trong acid | $\ce{RCOOR'} + \ce{H2O} \overset{\ce{H+}\text{, } t^\circ}{\rightleftharpoons} \ce{RCOOH} + \ce{R'OH}$ | Thuận nghịch; sau đun vẫn tách 2 lớp nhưng lớp trên giảm |
+| Xà phòng hóa ester thường | $\ce{RCOOR'} + \ce{NaOH} \xrightarrow{t^\circ} \ce{RCOONa} + \ce{R'OH}$ | Một chiều; ester mạch ngắn tạo dung dịch đồng nhất |
+| Xà phòng hóa ester của phenol | $\ce{RCOOC6H5} + 2\ce{NaOH} \xrightarrow{t^\circ} \ce{RCOONa} + \ce{C6H5ONa} + \ce{H2O}$ | Tỉ lệ 1:2; tạo **2 muối và nước**, không tạo alcohol |
+| Xà phòng hóa vinyl ester | $\ce{RCOOCH=CH2} + \ce{NaOH} \xrightarrow{t^\circ} \ce{RCOONa} + \ce{CH3CHO}$ | Tạo aldehyde thay vì alcohol |
+| Xà phòng hóa chất béo | $\ce{(RCOO)3C3H5} + 3\ce{NaOH} \xrightarrow{t^\circ} 3\ce{RCOONa} + \ce{C3H5(OH)3}$ | Tạo xà phòng + glycerol (hòa tan $\ce{Cu(OH)2}$ thành dung dịch xanh lam) |
+| Hydrogen hóa chất béo lỏng | $\ce{(C17H33COO)3C3H5} + 3\ce{H2} \xrightarrow{\text{Ni, } t^\circ, p} \ce{(C17H35COO)3C3H5}$ | Chuyển dầu thực vật thành mỡ rắn / bơ nhân tạo |
+| Chuyển vị ester (Biodiesel) | $\ce{(RCOO)3C3H5} + 3\ce{CH3OH} \overset{\text{xt kiềm, } t^\circ}{\rightleftharpoons} 3\ce{RCOOCH3} + \ce{C3H5(OH)3}$ | Tạo FAME (nhiên liệu sinh học) + glycerol |
+| Xà phòng gặp nước cứng / acid | $2\ce{RCOONa} + \ce{Ca^{2+}} \longrightarrow \ce{(RCOO)2Ca}\downarrow + 2\ce{Na+}$; $\ce{RCOO-} + \ce{H+} \longrightarrow \ce{RCOOH}\downarrow$ | Làm mất hoạt tính xà phòng; không xảy ra với $\ce{RSO3Na}$ / $\ce{ROSO3Na}$ |
+
+[BÀI HỌC]
+Nhãn: 3.3
+Tiêu đề: So sánh tổng hợp 3 thí nghiệm trọng tâm Chương 1 (hay xuất hiện ở Phần II Đúng/Sai)
+| Tiêu chí so sánh | Điều chế ethyl acetate (Hóa 11 KNTT) | Thủy phân ethyl acetate (Bài 1 KNTT) | Xà phòng hóa chất béo (Bài 2 KNTT) |
+|---|---|---|---|
+| **Hóa chất chính** | Ethanol + acetic acid tuyệt đối + $\ce{H2SO4}$ đặc | Ethyl acetate + $\ce{H2SO4}$ 20% (ống 1) / $\ce{NaOH}$ 30% (ống 2) | Dầu thực vật hoặc mỡ động vật + $\ce{NaOH}$ 40% |
+| **Chế độ đun nóng** | Đun cách thủy 60–70 °C khoảng 5 phút | Đun cách thủy 60–70 °C khoảng 5–7 phút | Đun sôi nhẹ ~10 phút, khuấy liên tục, châm thêm nước cất |
+| **Vai trò dung dịch $\ce{NaCl}$ bão hòa** | Giảm độ tan ester, tăng khối lượng riêng lớp dưới → ester nổi tách lớp trên | Không sử dụng | Giảm độ tan muối acid béo (hiệu ứng ion chung), tăng $d$ lớp dưới → khối xà phòng nổi hẳn lên trên |
+| **Hiện tượng cuối cùng** | Lớp chất lỏng không màu, mùi thơm nổi ở lớp trên | Ống 1 còn 2 lớp (lớp trên giảm thể tích); ống 2 đồng nhất | Lớp rắn màu trắng (xà phòng) nổi trên; dung dịch dưới hòa tan $\ce{Cu(OH)2}$ màu xanh lam |
+
+[BÀI HỌC]
+Nhãn: 3.4
+Tiêu đề: Ứng dụng thực tế mở rộng trong bối cảnh đề thi đánh giá năng lực
+Các đề thi hiện hành theo định hướng gắn với bối cảnh thực tiễn thường khai thác sâu ba mảng ứng dụng liên môn của Chương 1:
+
+| Hợp chất / Ứng dụng thực tiễn | Cấu tạo & khối lượng mol | Điểm hóa học cốt lõi hay ra câu hỏi phân loại |
+|---|---|---|
+| **Methyl salicylate** (dầu gió xanh, giảm đau cơ khớp) | $o\text{-}\ce{HO-C6H4-COOCH3}$ ($\ce{C8H8O3}$, $M = 152$) | Tạp chức gồm 1 nhóm ester $\ce{-COOCH3}$ và 1 nhóm $\ce{-OH}$ phenol; điều chế từ salicylic acid ($M = 138$) + $\ce{CH3OH}$; phản ứng với $\ce{NaOH}$ dư theo tỉ lệ **1:2** tạo $o\text{-}\ce{NaO-C6H4-COONa}$, $\ce{CH3OH}$ và $\ce{H2O}$ |
+| **Aspirin** (thuốc giảm đau, hạ sốt) | $o\text{-}\ce{CH3COO-C6H4-COOH}$ ($\ce{C9H8O4}$, $M = 180$) | Tạp chức gồm 1 nhóm **ester của phenol** và 1 nhóm $\ce{-COOH}$; điều chế từ salicylic acid + $\ce{(CH3CO)2O}$; phản ứng tối đa với $\ce{NaOH}$ dư đun nóng theo tỉ lệ **1:3** tạo $\ce{CH3COONa}$, $o\text{-}\ce{NaO-C6H4-COONa}$ và $2\ce{H2O}$ |
+| **Năng lượng dinh dưỡng của chất béo** | Triglyceride tự nhiên | Theo hệ số Atwater chuẩn FAO: 1 g chất béo cung cấp **37 kJ (9 kcal)**; 1 g protein hoặc carbohydrate cung cấp 17 kJ (4 kcal) |
+
+[BÀI HỌC]
+Nhãn: 3.5
+Tiêu đề: Chiến lược giải bài tập tổng hợp mức 9–10 và chùm câu hỏi QĐ01
+Để tối ưu tốc độ và tránh sập bẫy khi gặp câu vận dụng cao Chương 1, bạn cần thực hiện theo ba bước kỷ luật sau:
+
+1. **Chẩn đoán cấu trúc bằng độ bất bão hòa $k$ và tỉ lệ $\ce{NaOH}$:** Tính nhanh $k = (2C + 2 - H) / 2$ rồi so sánh với số nhóm chức $\ce{-COO-}$ để nhận diện ngay vòng benzene ($k_{\text{vòng}} = 4$) hoặc liên kết đôi $\ce{C=C}$. Dựa vào tỉ lệ $n_{\ce{NaOH}\text{ pư}} / n_{\text{hợp chất}}$ để khóa ngay các trường hợp ester của phenol (tỉ lệ 1:2), methyl salicylate (1:2) hay aspirin (1:3).
+2. **Dùng các định luật bảo toàn thay vì giải hệ dài dòng:** Kết hợp Bảo toàn khối lượng, Bảo toàn số mol nhóm $\ce{-COO-}$ và kỹ thuật quy đổi chất béo không no về tristearin. Trước khi chốt con số cuối cùng, luôn kiểm tra hai câu hỏi: //đề hỏi muối hay chất rắn khan (có $\ce{NaOH}$ dư không)?// và //phản ứng có sinh thêm $\ce{H2O}$ (từ ester của phenol, phenol, hoặc acid tự do) không?//
+3. **Kỷ luật xử lí chùm câu hỏi ngữ cảnh QĐ01:** Với mỗi chùm 3 câu đọc hiểu của bài thi QĐ01, đọc lướt yêu cầu của cả 3 câu trước để trích xuất chính xác các thông số cốt lõi từ đoạn ngữ cảnh (hàm lượng %, tạp chất trơ, hiệu suất), tính dứt điểm số mol gốc dùng chung cho cả 3 câu, và kiểm tra nghiêm ngặt quy cách ô điền đáp án (chỉ nhập **số nguyên** hoặc **phân số tối giản**, không nhập số thập phân hay đơn vị).
+
+[BÀI HỌC]
+Nhãn: 3.6
+Tiêu đề: Ví dụ tổng hợp mức 8–10
+Đọc đề, tự làm thử rồi mới mở lời giải từng bước.
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ 1
+Tiêu đề: Mức Vận dụng – Tích hợp Phổ IR và Điều chế Methyl salicylate
+Methyl salicylate được tổng hợp từ salicylic acid ($o\text{-}\ce{HO-C6H4-COOH}$, $M = 138$) và methanol ($\ce{CH3OH}$, $M = 32$) có xúc tác $\ce{H2SO4}$ đặc.
+
+a) Dựa vào phổ hồng ngoại (IR), nêu dấu hiệu phân biệt rõ nhất giữa nguyên liệu salicylic acid và sản phẩm methyl salicylate.
+b) Đun nóng 13,8 kg salicylic acid với 4,8 kg methanol, hiệu suất phản ứng đạt 80%. Đem toàn bộ lượng methyl salicylate thu được pha chế thành các chai dầu gió xanh loại chứa 3,04 g methyl salicylate/chai. Tính số chai dầu gió sản xuất được.
+Lời giải:
+1. Phân tích phổ IR (ý a): Salicylic acid mang nhóm $\ce{-COOH}$ nên xuất hiện **dải hấp thụ $\ce{O-H}$ carboxylic acid rất rộng, chân bè kéo dài trong vùng 3300–2500 cm⁻¹**. Khi ester hóa thành methyl salicylate ($\ce{-COOCH3}$), **dải rộng 3300–2500 cm⁻¹ này biến mất** (chỉ còn tín hiệu $\ce{O-H}$ phenol cùng peak $\ce{C=O}$ ester và $\ce{C-O}$ ở 1300–1000 cm⁻¹).
+2. Viết phương trình và so sánh số mol chất đầu (ý b):
+
+$$o\text{-}\ce{HO-C6H4-COOH} + \ce{CH3OH} \overset{\ce{H2SO4}\text{ đặc, } t^\circ}{\rightleftharpoons} o\text{-}\ce{HO-C6H4-COOCH3} + \ce{H2O}$$
+
+$$n_{\text{salicylic acid}} = \frac{13,8}{138} = 0,10\text{ kmol}; \quad n_{\ce{CH3OH}} = \frac{4,8}{32} = 0,15\text{ kmol}$$
+
+Do $0,10 < 0,15$, hiệu suất tính theo salicylic acid.
+3. Tính khối lượng methyl salicylate ($M = 152$) và số chai dầu gió:
+
+$$m_{\text{methyl salicylate}} = 0,10 \times 80\% \times 152 = 12,16\text{ kg} = 12\,160\text{ g} \implies \text{Số chai} = \frac{12\,160}{3,04} = 4000\text{ chai}$$
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ 2
+Tiêu đề: Mức Vận dụng cao 9–10 – Ester hai chức và bẫy $\ce{NaOH}$ dư trong chất rắn khan
+Cho 14,6 g ester no, mạch hở X có công thức phân tử $\ce{C6H10O4}$ phản ứng hoàn toàn với 100 mL dung dịch $\ce{NaOH}$ 2,5 M đun nóng, thu được dung dịch chứa một muối duy nhất Y và hai alcohol $\ce{Z1}$, $\ce{Z2}$ là đồng đẳng kế tiếp của nhau.
+
+a) Xác định công thức cấu tạo của X.
+b) Cô cạn dung dịch sau phản ứng thu được bao nhiêu gam chất rắn khan?
+Lời giải:
+1. Tính độ bất bão hòa $k$ và số mol ban đầu:
+
+$$k = \frac{2 \times 6 + 2 - 10}{2} = 2; \quad M_{\ce{C6H10O4}} = 146\text{ g/mol} \implies n_{\ce{X}} = \frac{14,6}{146} = 0,10\text{ mol}$$
+
+$$n_{\ce{NaOH}\text{ bđ}} = 0,10 \times 2,5 = 0,25\text{ mol}$$
+
+Vì X là ester no, mạch hở có 4 nguyên tử O và $k = 2$, nên X là **ester hai chức**.
+2. Biện luận cấu tạo X (ý a): Thủy phân diester X tạo **1 muối duy nhất** và **2 alcohol đồng đẳng kế tiếp** nên X phải tạo bởi 1 carboxylic acid hai chức và 2 alcohol đơn chức kế tiếp ($\ce{R1-OOC-R-COO-R2}$). Tổng số C của hai alcohol kế tiếp tối thiểu là $1 + 2 = 3$ ($\ce{CH3OH}$ và $\ce{C2H5OH}$), khi đó phần acid hai chức còn $6 - 3 = 3$ nguyên tử C là malonic acid ($\ce{HOOC-CH2-COOH}$). Nếu chọn cặp alcohol kế tiếp lớn hơn ($\ce{C2H5OH}$ và $\ce{C3H7OH}$, tổng 5 C) thì phần acid chỉ còn 1 C (vô lí). Vậy X duy nhất là $\ce{CH3OOC-CH2-COOC2H5}$ (ethyl methyl propanedioate).
+3. Tính khối lượng chất rắn khan sau cô cạn (ý b):
+
+$$\ce{CH3OOC-CH2-COOC2H5} + 2\ce{NaOH} \xrightarrow{t^\circ} \ce{NaOOC-CH2-COONa} + \ce{CH3OH} + \ce{C2H5OH}$$
+
+Lượng $\ce{NaOH}$ phản ứng là $2 \times 0,10 = 0,20\text{ mol}$, nên còn dư $0,25 - 0,20 = 0,05\text{ mol }\ce{NaOH}$. Chất rắn khan gồm 0,10 mol muối $\ce{CH2(COONa)2}$ ($M = 148$) và 0,05 mol $\ce{NaOH}$ dư ($M = 40$):
+
+$$m_{\text{rắn khan}} = 0,10 \times 148 + 0,05 \times 40 = 14,8 + 2,0 = 16,8\text{ g}$$
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ 3
+Tiêu đề: Mô phỏng chuẩn Chùm câu hỏi ngữ cảnh 3 câu của bài thi QDA mã QĐ01
+**Ngữ cảnh:** Một nhà máy chế biến dầu thực vật nhập về 2000 kg dầu đã tinh chế. Kết quả phân tích thành phần cho thấy mẫu dầu chứa 40,3% khối lượng là tripalmitin ($\ce{(C15H31COO)3C3H5}$, $M = 806$) và 44,2% khối lượng là triolein ($\ce{(C17H33COO)3C3H5}$, $M = 884$); 15,5% còn lại là tạp chất trơ không chứa nối đôi $\ce{C=C}$ và không phản ứng với $\ce{H2}$, $\ce{NaOH}$ hay $\ce{CH3OH}$. Nhà máy khảo sát ba phương án chế biến 2000 kg dầu này: (1) hydrogen hóa sản xuất bơ thực vật, (2) xà phòng hóa sản xuất xà phòng, và (3) chuyển vị ester với methanol sản xuất biodiesel.
+
+**Câu 3.1 (Cấp độ 1–2):** Theo phương án (1), để hydrogen hóa hoàn toàn toàn bộ lượng chất béo không no trong 2000 kg dầu trên (xúc tác Ni, $t^\circ, p$), khối lượng khí $\ce{H2}$ tối thiểu cần dùng là bao nhiêu?
+
+A. 3 kg.
+B. 6 kg.
+C. 9 kg.
+D. 12 kg.
+
+**Câu 3.2 (Cấp độ 2):** Theo phương án (2), nếu xà phòng hóa hoàn toàn 2000 kg dầu trên bằng dung dịch $\ce{NaOH}$ dư (hiệu suất 100%), tổng khối lượng hỗn hợp muối sodium của acid béo thu được là:
+
+A. 1698 kg.
+B. 1746 kg.
+C. 1764 kg.
+D. 1824 kg.
+
+**Câu 3.3 (Cấp độ 3 – Điền đáp án chuẩn QĐ01):** Theo phương án (3), nếu đem 2000 kg dầu trên thực hiện phản ứng chuyển vị ester với methanol dư (xúc tác kiềm) đạt hiệu suất 75% thì thu được bao nhiêu kg glycerol? //(Chỉ nhập số nguyên, không ghi đơn vị).//
+Lời giải:
+1. Tính số mol hai triglyceride cốt lõi từ ngữ cảnh:
+
+$$n_{\text{tripalmitin}} = \frac{2000 \times 40,3\%}{806} = 1,0\text{ kmol}; \quad n_{\text{triolein}} = \frac{2000 \times 44,2\%}{884} = 1,0\text{ kmol}$$
+
+2. Giải Câu 3.1: Chỉ có triolein (chứa 3 liên kết $\ce{C=C}$) cộng $\ce{H2}$ theo tỉ lệ 1:3, còn tripalmitin no không phản ứng:
+
+$$n_{\ce{H2}} = 3 \times 1,0 = 3,0\text{ kmol} \implies m_{\ce{H2}} = 3,0 \times 2 = 6\text{ kg} \implies \text{Chọn }\mathbf{B}$$
+
+3. Giải Câu 3.2: Xà phòng hóa thu được 3,0 kmol $\ce{C15H31COONa}$ ($M = 278$) và 3,0 kmol $\ce{C17H33COONa}$ ($M = 304$):
+
+$$m_{\text{muối}} = 3,0 \times 278 + 3,0 \times 304 = 834 + 912 = 1746\text{ kg} \implies \text{Chọn }\mathbf{B}$$
+
+4. Giải Câu 3.3: Tổng số mol triglyceride trong dầu là $1,0 + 1,0 = 2,0\text{ kmol}$; mỗi mol triglyceride tạo 1 mol glycerol ($M = 92$). Với hiệu suất 75%:
+
+$$m_{\text{glycerol}} = 2,0 \times 75\% \times 92 = 138\text{ kg} \implies \text{Điền đáp án: }\mathbf{138}$$
+
+[BÀI HỌC]
+Nhãn: 3.7
+Tiêu đề: Bảng tổng hợp các bẫy toàn Chương 1
+| Nhóm kiến thức | Lỗi dễ làm mất điểm 9,75 → 10 | Quy tắc phòng tránh dứt điểm |
+|---|---|---|
+| Tính chất rắn khan | Quên cộng $m_{\ce{NaOH}\text{ dư}}$ khi cô cạn dung dịch sau phản ứng | Luôn đối chiếu $n_{\ce{NaOH}\text{ bđ}}$ với $n_{\ce{NaOH}\text{ pư}}$ trước khi tính chất rắn |
+| Bảo toàn khối lượng | Quên trừ $m_{\ce{H2O}}$ ở ester của phenol, acid béo tự do, methyl salicylate, aspirin | Đếm riêng số mol $\ce{H2O}$ sinh ra từ từng nhóm $\ce{-COOH}$, $\ce{-OH}$ phenol và ester của phenol |
+| Đếm đồng phân $\ce{C4H6O2}$ | Nhầm số đồng phân **cấu tạo** với tổng số đồng phân (có cả //cis–trans//) | Ester mạch hở $\ce{C4H6O2}$ có **5 đồng phân cấu tạo** ($\ce{HCOOCH=CHCH3}$, $\ce{HCOOCH2CH=CH2}$, $\ce{HCOOC(CH3)=CH2}$, $\ce{CH3COOCH=CH2}$, $\ce{CH2=CHCOOCH3}$), riêng chất đầu có 2 đồng phân hình học → tổng **6 đồng phân** |
+| Nhận diện phổ IR | Nhầm peak $\ce{C=O}$ của ester với carboxylic acid | Ester **không có** dải rộng 3300–2500 cm⁻¹; carboxylic acid **luôn có** dải rộng này |
+| Quy cách nhập đáp án QĐ01 | Gõ số thập phân (ví dụ ``19,4``) hoặc kèm đơn vị (ví dụ ``138 kg``) | Bài thi QDA quy định nhập **số nguyên** hoặc **phân số tối giản** (ví dụ ``97/5``) và **không ghi đơn vị** |
+
+[BÀI HỌC]
+Nhãn: 3.8
+Tiêu đề: Câu hỏi tự kiểm tra tổng hợp Chương 1
+Tự làm ra giấy trước, xong mới mở lời giải từng câu để so.
+
+[VÍ DỤ]
+Nhãn: CÂU 1
+Tiêu đề: Trắc nghiệm 4 lựa chọn · Mức Hiểu
+Số đồng phân **cấu tạo** ester mạch hở ứng với công thức phân tử $\ce{C4H6O2}$ là:
+
+A. 4.
+B. 5.
+C. 6.
+D. 3.
+Lời giải:
+**Đáp án B.** Với $\ce{C4H6O2}$ ($k = 2$, gồm 1 nhóm $\ce{-COO-}$ và 1 liên kết $\ce{C=C}$), có **5 đồng phân cấu tạo** ester mạch hở là $\ce{HCOOCH=CH-CH3}$, $\ce{HCOOCH2-CH=CH2}$, $\ce{HCOOC(CH3)=CH2}$, $\ce{CH3COOCH=CH2}$ và $\ce{CH2=CH-COOCH3}$. //(Lưu ý: đề chỉ hỏi đồng phân **cấu tạo** nên không tách riêng cặp cis–trans của $\ce{HCOOCH=CH-CH3}$; nếu hỏi tổng số đồng phân cả hình học mới là 6).//
+
+[VÍ DỤ]
+Nhãn: CÂU 2
+Tiêu đề: Trắc nghiệm 4 lựa chọn · Mức Hiểu · Liên thông lớp 11
+Hợp chất hữu cơ đơn chức X có công thức phân tử $\ce{C3H6O2}$. Phổ hồng ngoại (IR) của X xuất hiện một mũi hấp thụ mạnh, nhọn ở số sóng 1740 cm⁻¹ và một tín hiệu ở 1240 cm⁻¹, nhưng **không** có bất kì vùng hấp thụ rộng nào trong khoảng 3650–2500 cm⁻¹. Biết X không phản ứng với thuốc thử Tollens. Tên gọi của X là:
+
+A. propanoic acid.
+B. ethyl formate.
+C. methyl acetate.
+D. hydroxyacetone.
+Lời giải:
+**Đáp án C.** Phổ IR có mũi mạnh $\ce{C=O}$ (1740 cm⁻¹) và $\ce{C-O}$ (1240 cm⁻¹), vắng hoàn toàn vùng $\ce{O-H}$ ở 3650–2500 cm⁻¹ nên X là **ester** $\ce{C3H6O2}$ (loại propanoic acid và hợp chất chứa $\ce{-OH}$). Vì X không tráng bạc với thuốc thử Tollens nên loại ethyl formate ($\ce{HCOOC2H5}$), suy ra X là **methyl acetate** ($\ce{CH3COOCH3}$).
+
+[VÍ DỤ]
+Nhãn: CÂU 3
+Tiêu đề: Trắc nghiệm Đúng/Sai · Chuẩn Phần II TN THPT
+Xác định tính **Đúng (Đ)** hay **Sai (S)** của mỗi nhận định tổng hợp sau:
+
+a) Aspirin ($o\text{-}\ce{CH3COO-C6H4-COOH}$) phản ứng tối đa với dung dịch $\ce{NaOH}$ đun nóng theo tỉ lệ mol 1:3.
+b) Saponin trong quả bồ kết, bồ hòn có phần kị nước là khung hydrocarbon đa vòng và phần ưa nước chứa nhiều nhóm $\ce{-OH}$, dùng tốt trong nước cứng và dễ bị phân hủy sinh học.
+c) Phản ứng thủy phân chất béo trong môi trường acid hoặc môi trường kiềm đều thu được glycerol và đều xảy ra một chiều.
+d) Nhiệt độ nóng chảy của elaidic acid (//trans//-9-octadecenoic acid) cao hơn oleic acid (//cis//-9-octadecenoic acid) do mạch carbon cấu hình //trans// thẳng hơn, xếp khít hơn làm tăng tương tác van der Waals.
+Lời giải:
+**Đáp án: a) Đúng | b) Đúng | c) Sai | d) Đúng.** Ý (a) đúng vì aspirin có 1 nhóm $\ce{-COOH}$ (tỉ lệ 1:1) và 1 nhóm ester của phenol $\ce{CH3COO-C6H4-}$ (tỉ lệ 1:2) → tổng tỉ lệ 1:3; ý (b) đúng; ý (c) sai vì thủy phân chất béo trong môi trường acid là **phản ứng thuận nghịch**; ý (d) đúng vì mạch dạng //trans// của elaidic acid ($t_{nc}$ khoảng 43–45 °C) xếp khít hơn mạch gập khúc dạng //cis// của oleic acid ($t_{nc}$ khoảng 13,4–16,3 °C).
+
+[VÍ DỤ]
+Nhãn: CÂU 4
+Tiêu đề: Trả lời ngắn · Chuẩn Phần III TN THPT
+Theo hệ số năng lượng thực phẩm Atwater của Tổ chức Lương thực và Nông nghiệp Liên Hợp Quốc (FAO), trung bình 1 g chất béo cung cấp khoảng 37 kJ năng lượng. Một khẩu phần ăn chứa 20 g dầu thực vật (coi là 100% chất béo) cung cấp khoảng bao nhiêu kilojoule (kJ) năng lượng từ lượng dầu đó?
+Lời giải:
+**Đáp án: 740.** Năng lượng từ 20 g chất béo theo hệ số Atwater FAO là $E = 20 \times 37 = 740\text{ kJ}$.
+
+[VÍ DỤ]
+Nhãn: CÂU 5
+Tiêu đề: Điền đáp án phân số tối giản · Chuẩn bài thi QDA mã QĐ01
+Đun nóng hỗn hợp gồm 0,10 mol vinyl acetate ($\ce{CH3COOCH=CH2}$) và 0,05 mol phenyl formate ($\ce{HCOOC6H5}$) với 250 mL dung dịch $\ce{NaOH}$ 1,0 M đến khi phản ứng hoàn toàn. Cô cạn cẩn thận dung dịch sau phản ứng (các sản phẩm hữu cơ dễ bay hơi đều bay hơi hết cùng nước) thu được $m$ gam chất rắn khan. Giá trị của $m$ là bao nhiêu? //(Quy cách QĐ01: nhập số nguyên hoặc phân số tối giản, không ghi đơn vị).//
+Lời giải:
+**Đáp án: 97/5.** Các phản ứng xảy ra hoàn toàn theo phương trình:
+
+$$\ce{CH3COOCH=CH2} + \ce{NaOH} \xrightarrow{t^\circ} \ce{CH3COONa} + \ce{CH3CHO}\uparrow$$
+
+$$\ce{HCOOC6H5} + 2\ce{NaOH} \xrightarrow{t^\circ} \ce{HCOONa} + \ce{C6H5ONa} + \ce{H2O}$$
+
+Ta có $n_{\ce{NaOH}\text{ bđ}} = 0,25\text{ mol}$, $n_{\ce{NaOH}\text{ pư}} = 0,10 + 2 \times 0,05 = 0,20\text{ mol} \implies n_{\ce{NaOH}\text{ dư}} = 0,05\text{ mol}$. Khi cô cạn, $\ce{CH3CHO}$ và $\ce{H2O}$ bay hơi hết, chất rắn khan gồm 0,10 mol $\ce{CH3COONa}$ ($M = 82$), 0,05 mol $\ce{HCOONa}$ ($M = 68$), 0,05 mol $\ce{C6H5ONa}$ ($M = 116$) và 0,05 mol $\ce{NaOH}$ dư ($M = 40$):
+
+$$m = 0,10 \times 82 + 0,05 \times 68 + 0,05 \times 116 + 0,05 \times 40 = 8,2 + 3,4 + 5,8 + 2,0 = 19,4\text{ g}$$
+
+//(Kiểm chứng BTKL: $m = (0,10 \times 86 + 0,05 \times 122 + 0,25 \times 40) - (0,10 \times 44 + 0,05 \times 18) = 24,7 - 5,3 = 19,4\text{ g}$).// Quy đổi sang phân số tối giản đúng quy cách QĐ01: $19,4 = 194/10 = \mathbf{97/5}$.

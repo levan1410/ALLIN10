@@ -1,0 +1,97 @@
+# CẨM NANG MẪU. Mỗi mục bắt đầu bằng một dòng [TÊN MỤC]. Mục nào không cần thì bỏ.
+
+[CẢNH BÁO]
+Nhãn: Lưu ý
+Tiêu đề: Phạm vi kiểm tra
+Chỉ ôn Chương I và Chương II.
+
+[MỞ ĐẦU]
+Nhãn: Cẩm nang môn học
+Tiêu đề: Nắm chắc //kiến thức cốt lõi// trước khi luyện đề.
+Một đoạn giới thiệu ngắn.
+
+[MA TRẬN]
+Tiêu đề: Ma trận 50 phút (10 điểm)
+- Phần I (12 câu) | 3,0đ
+- Phần II (4 câu) | 4,0đ
+- Phần III (6 câu) | 3,0đ
+
+[THẺ]
+Nhãn: CHƯƠNG I
+Tiêu đề: Ứng dụng đạo hàm
+- **Đồng biến:** $f'(x) > 0$ trên khoảng K.
+- **Cực trị:** $f'(x)$ đổi dấu khi qua $x_0$.
+
+[THẺ]
+Nhãn: CHƯƠNG II
+Tiêu đề: Vectơ trong không gian
+- **Độ dài:** $|\vec{a}| = \sqrt{x^2 + y^2 + z^2}$.
+
+[BÀI HỌC]
+Nhãn: BÀI 1
+Tiêu đề: Bài học dài, có đoạn văn, bảng và hình
+Viết từng đoạn như bình thường. Dòng trống tách hai đoạn.
+
+- Dòng bắt đầu bằng dấu gạch ngang thành danh sách.
+- Hình: viết một dòng "Hình: ten-hinh.png" rồi tải hình lên thư mục hinh.
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ 1
+Tiêu đề: Đề bài hiện sẵn, lời giải bấm mới mở
+Tìm giá trị cực đại của hàm số $y = x^3 - 3x$.
+Lời giải:
+1. $y' = 3x^2 - 3 = 0 \iff x = \pm 1$.
+2. $y'$ đổi dấu từ dương sang âm tại $x = -1$, giá trị cực đại là $2$.
+
+[CÂU HỎI NHANH]
+Câu 1. Nếu $f'(x)>0$ trên một khoảng thì hàm số có tính chất nào trên khoảng đó?
+*A. Đồng biến
+B. Nghịch biến
+C. Không đổi
+D. Không xác định
+Lời giải: Đạo hàm dương cho biết hàm tăng trên khoảng đang xét.
+
+Câu 2. Đạo hàm của $x^3-3x$ là biểu thức nào?
+A. $3x-3$
+B. $3x^2$
+*C. $3x^2-3$
+D. $x^2-3$
+Lời giải: Đạo hàm của $x^3$ là $3x^2$, của $-3x$ là $-3$.
+
+Câu 3. Đạo hàm đổi dấu từ dương sang âm khi qua một điểm trong khoảng khả vi. Điểm đó là gì?
+A. Điểm cực tiểu
+*B. Điểm cực đại
+C. Điểm gián đoạn
+D. Điểm không xác định
+Lời giải: Hàm tăng trước điểm ấy rồi giảm sau điểm ấy, nên đạt cực đại tại đó.
+
+# Tài liệu dài: đặt một mục [CHƯƠNG] trước mỗi chương. Có từ 2 chương trở lên thì
+# web tự chia trang theo chương và hiện mục lục bên trái. Ví dụ:
+# [CHƯƠNG]
+# Nhãn: CHƯƠNG I
+# Tiêu đề: Ứng dụng đạo hàm
+
+[DANH SÁCH MẸO]
+Nhãn: Mẹo làm bài
+Tiêu đề: Các mẹo giải nhanh
+
+[MẸO]
+Tiêu đề: Tên mẹo
+Công thức: $S = \frac{1}{2}ah$
+Nội dung: Giải thích và ví dụ.
+
+[DANH SÁCH BẪY]
+Nhãn: LỖI HAY GẶP
+Tiêu đề: Các bẫy thường mất điểm
+- **1. Quên điều kiện:** luôn tìm tập xác định trước.
+
+[DANH SÁCH BẢNG]
+Nhãn: SO SÁNH
+Tiêu đề: Bảng so sánh nhanh
+
+[BẢNG]
+Tiêu đề: Đạo hàm và nguyên hàm
+| Hàm số | Đạo hàm | Nguyên hàm |
+|---|---|---|
+| $x^n$ | $nx^{n-1}$ | $\frac{x^{n+1}}{n+1} + C$ |
+| $\sin x$ | $\cos x$ | $-\cos x + C$ |

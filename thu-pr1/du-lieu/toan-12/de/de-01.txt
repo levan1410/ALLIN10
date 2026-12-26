@@ -1,0 +1,109 @@
+# Bài luyện này chỉ dùng số liệu có sẵn trong giáo trình, không phải đề chuẩn 12 - 4 - 6.
+Tên đề: Bài luyện 01: số liệu lấy từ các ví dụ trong giáo trình
+Trọng tâm: 20 câu trả lời ngắn, đi qua đủ 6 chương, thêm phân bố nhị thức và quy hoạch tuyến tính
+Ghi chú: Chưa phải đề chuẩn 12 – 4 – 6 câu. Làm xong đối chiếu cách giải trong Giáo trình.
+
+PHẦN I. Trả lời ngắn (10 điểm)
+Mỗi câu 0,5 điểm. Làm tròn đúng theo yêu cầu của từng câu.
+
+Câu 1. Hàm số $y = \frac{mx + 4}{x + m}$ đồng biến trên khoảng $(-\infty; 1)$ khi và chỉ khi $m < a$. Tìm $a$.
+Đáp án: -2
+Lời giải: $y' = \frac{m^2 - 4}{(x + m)^2} > 0$ cho $m < -2$ hoặc $m > 2$; điểm gián đoạn $-m \notin (-\infty; 1)$ cho $m \le -1$. Giao lại được $m < -2$.
+Mẹo: Hàm bậc nhất trên bậc nhất không lấy dấu bằng, vì khi $m^2 - 4 = 0$ hàm thành hàm hằng.
+
+Câu 2. Tìm giá trị cực đại của hàm số $y = \frac{x^2 - 2x + 2}{x - 1}$.
+Đáp án: -2
+Lời giải: $y = x - 1 + \frac{1}{x - 1}$, $y' = \frac{x(x - 2)}{(x - 1)^2}$. Hàm số đạt cực đại tại $x = 0$, $y_{\text{CĐ}} = -2$; đạt cực tiểu tại $x = 2$, $y_{\text{CT}} = 2$.
+Mẹo: Với hàm phân thức 2/1, giá trị cực đại có thể nhỏ hơn giá trị cực tiểu.
+
+Câu 3. Một nhà máy sản xuất $x$ (nghìn sản phẩm) mỗi tháng với tổng chi phí $C(x) = x^3 - 15x^2 + 90x + 100$ (triệu đồng), đơn giá bán $p(x) = 150 - 3x$ (triệu đồng/nghìn sản phẩm). Lợi nhuận lớn nhất mỗi tháng là bao nhiêu triệu đồng?
+Đáp án: 700
+Đơn vị: triệu đồng
+Lời giải: $P(x) = x(150 - 3x) - C(x) = -x^3 + 12x^2 + 60x - 100$ trên $(0; 50)$; $P'(x) = -3(x - 10)(x + 2)$ nên GTLN đạt tại $x = 10$, $P(10) = 700$.
+Mẹo: Đọc kỹ đề hỏi sản lượng tối ưu ($x = 10$) hay lợi nhuận tối ưu ($P = 700$).
+
+Câu 4. Cho $f(t) = t^3 - 3t$. Hàm số $g(x) = f(x^2 - 2x)$ có bao nhiêu điểm cực trị?
+Đáp án: 3
+Lời giải: $g'(x) = 6(x - 1)^3(x^2 - 2x - 1)$ đổi dấu tại $x = 1$ và $x = 1 \pm \sqrt{2}$, nên có 3 điểm cực trị.
+Mẹo: Ghép trục: $u$ đi $+\infty \searrow -1 \nearrow +\infty$, hàng $f(u)$ đi $+\infty \searrow -2 \nearrow 2 \searrow -2 \nearrow +\infty$, đổi chiều 3 lần.
+
+Câu 5. Trong không gian $Oxyz$, cho $A(1; 0; 2)$, $B(3; 2; 1)$, $C(4; 5; 3)$. Tìm cao độ của điểm $D$ để $ABCD$ là hình bình hành.
+Đáp án: 4
+Lời giải: $D = A + C - B = (1 + 4 - 3; 0 + 5 - 2; 2 + 3 - 1) = (2; 3; 4)$. Cao độ của $D$ bằng 4.
+
+Câu 6. Mẫu số liệu ghép nhóm cỡ $n = 40$ có bảng tần số dưới đây. Tính khoảng tứ phân vị $\Delta_Q$.
+| Nhóm | $[10; 20)$ | $[20; 30)$ | $[30; 40)$ | $[40; 50)$ | $[50; 60)$ |
+|---|---|---|---|---|---|
+| **Tần số** | 4 | 8 | 14 | 10 | 4 |
+Đáp án: 16,5
+Lời giải: $Q_1 = 20 + \frac{10 - 4}{8} \cdot 10 = 27,5$; $Q_3 = 40 + \frac{30 - 26}{10} \cdot 10 = 44$; $\Delta_Q = 44 - 27,5 = 16,5$.
+
+Câu 7. Với mẫu số liệu ghép nhóm ở bảng dưới đây ($n = 40$), tính độ lệch chuẩn (làm tròn đến hàng phần mười).
+| Nhóm | $[10; 20)$ | $[20; 30)$ | $[30; 40)$ | $[40; 50)$ | $[50; 60)$ |
+|---|---|---|---|---|---|
+| **Tần số** | 4 | 8 | 14 | 10 | 4 |
+Đáp án: 11,2
+Lời giải: $\bar{x} = 35,5$; $s^2 = 1385 - 35,5^2 = 124,75$; $s = \sqrt{124,75} \approx 11,17$, làm tròn đến hàng phần mười là 11,2.
+Mẹo: Trên máy Casio đọc $\sigma_x$ (chia $n$), không đọc $s_x$ (chia $n - 1$).
+
+Câu 8. Một vật chuyển động thẳng với vận tốc $v(t) = 3t^2 - 12t + 9$ (m/s). Tính tổng quãng đường vật đi được trong khoảng thời gian từ $t = 0$ đến $t = 4$ giây.
+Đáp án: 12
+Đơn vị: m
+Lời giải: $v(t)$ đổi dấu tại $t = 1$ và $t = 3$, nên $S = \int_0^1 v\,dt - \int_1^3 v\,dt + \int_3^4 v\,dt = 4 + 4 + 4 = 12$ m.
+Mẹo: Độ dịch chuyển chỉ bằng 4 m. Quãng đường phải lấy trị tuyệt đối của vận tốc.
+
+Câu 9. Tốc độ lưu trữ năng lượng của một hệ thống pin mặt trời là $f(t) = -0,3t^2 + 3,6t$ (kW), $0 \le t \le 12$ (giờ). Tính điện năng nạp thêm từ $t = 2$ đến $t = 10$.
+Đáp án: 73,6
+Đơn vị: kWh
+Lời giải: $F(t) = -0,1t^3 + 1,8t^2$; $\int_2^{10} f(t)\,dt = F(10) - F(2) = 80 - 6,4 = 73,6$ kWh.
+
+Câu 10. Một cổng chào hình parabol có chiều rộng chân cổng 4 m và chiều cao đỉnh cổng 4 m. Tính diện tích mặt cổng (làm tròn đến hàng phần mười).
+Đáp án: 10,7
+Đơn vị: m²
+Lời giải: Chọn hệ trục để parabol là $y = 4 - x^2$. $S = \int_{-2}^2 (4 - x^2)\,dx = \frac{32}{3} \approx 10,7$ m².
+Mẹo: Diện tích vòm parabol bằng $\frac{2}{3}$ × rộng × cao.
+
+Câu 11. Vật thể có đáy giới hạn bởi $y = \sqrt{x}$, trục $Ox$, $x \in [0; 4]$; mỗi thiết diện vuông góc với $Ox$ là tam giác đều cạnh $\sqrt{x}$. Tính thể tích vật thể (làm tròn đến hàng phần trăm).
+Đáp án: 3,46
+Lời giải: $S(x) = \frac{\sqrt{3}}{4}x$, $V = \int_0^4 \frac{\sqrt{3}}{4}x\,dx = 2\sqrt{3} \approx 3,46$.
+Mẹo: Không nhân thêm $\pi$ khi thiết diện không phải hình tròn.
+
+Câu 12. Cho hàm số $f(x)$ có đạo hàm liên tục trên $\mathbb{R}$ thỏa mãn $f'(x) + 2f(x) = (2x + 1)e^{-2x}$ và $f(0) = 1$. Tính $I = \int_0^1 e^{2x}f(x)\,dx$ (làm tròn đến hàng phần trăm).
+Đáp án: 1,83
+Lời giải: Nhân hai vế với $e^{2x}$: $\left[e^{2x}f(x)\right]' = 2x + 1$, suy ra $e^{2x}f(x) = x^2 + x + 1$. Vậy $I = \int_0^1 (x^2 + x + 1)\,dx = \frac{11}{6} \approx 1,83$.
+
+Câu 13. Mặt cầu $(x - 1)^2 + (y + 2)^2 + (z - 2)^2 = 25$ cắt mặt phẳng $2x - y + 2z - 1 = 0$ theo một đường tròn. Tính bán kính đường tròn đó (làm tròn đến hàng phần trăm).
+Đáp án: 4,42
+Lời giải: Tâm $I(1; -2; 2)$, $R = 5$, $d = \frac{7}{3}$. Bán kính $r = \sqrt{25 - \frac{49}{9}} = \frac{4\sqrt{11}}{3} \approx 4,42$.
+
+Câu 14. Trong không gian $Oxyz$ (1 đơn vị tọa độ ứng với 100 m), trạm radar đặt tại $I(6; 4; 2)$. Một UAV xuất phát từ $A(2; 0; 6)$ bay thẳng đều với vectơ vận tốc $\vec{v} = (2; 2; -1)$ (đơn vị/phút). Khoảng cách ngắn nhất từ UAV đến radar là bao nhiêu mét (làm tròn đến hàng đơn vị)?
+Đáp án: 189
+Đơn vị: m
+Lời giải: $IM^2(t) = 9t^2 - 40t + 48$ nhỏ nhất tại $t = \frac{20}{9}$, $d_{\min} = \frac{4\sqrt{2}}{3} \approx 1,8856$ đơn vị, tức khoảng 188,6 m, làm tròn đến hàng đơn vị là 189 m.
+Mẹo: Đừng quên nhân tỷ lệ 1 đơn vị = 100 m.
+
+Câu 15. Vẫn với UAV và trạm radar ở trên (radar tại $I(6; 4; 2)$, UAV xuất phát từ $A(2; 0; 6)$, $\vec{v} = (2; 2; -1)$ đơn vị/phút), vùng phát hiện là hình cầu tâm $I$ bán kính 5 đơn vị. UAV nằm trong vùng phát hiện bao nhiêu phút (làm tròn đến hàng phần trăm)?
+Đáp án: 3,09
+Đơn vị: phút
+Lời giải: $9t^2 - 40t + 48 \le 25 \iff 9t^2 - 40t + 23 \le 0$, $\Delta t = \frac{2\sqrt{193}}{9} \approx 3,09$ phút.
+
+Câu 16. Cho hình chóp $S.ABCD$ có đáy là hình vuông cạnh 2, $SA \perp (ABCD)$ và $SA = 2$. Tính khoảng cách giữa hai đường thẳng $SB$ và $AC$ (làm tròn đến hàng phần trăm).
+Đáp án: 1,15
+Lời giải: Gắn hệ trục gốc $A$: $\overrightarrow{SB} = (2; 0; -2)$, $\overrightarrow{AC} = (2; 2; 0)$, $[\overrightarrow{SB}, \overrightarrow{AC}] = (4; -4; 4)$. $d = \frac{8}{4\sqrt{3}} = \frac{2\sqrt{3}}{3} \approx 1,15$.
+
+Câu 17. Trong không gian $Oxyz$, cho $A(1; 2; 3)$, $B(5; 0; 1)$ và điểm $M$ thay đổi trên mặt phẳng $(Oxy)$. Tìm giá trị nhỏ nhất của $MA + MB$.
+Đáp án: 6
+Lời giải: $A, B$ cùng phía với $(Oxy)$. Lấy $A'(1; 2; -3)$ đối xứng với $A$ qua $(Oxy)$, $MA + MB \ge A'B = 6$, đạt tại $M(4; 0,5; 0)$.
+
+Câu 18. Hộp I có 3 bi đỏ, 7 bi đen; Hộp II có 6 bi đỏ, 4 bi đen. Lấy ngẫu nhiên 1 bi từ Hộp I bỏ sang Hộp II, rồi lấy ngẫu nhiên 1 bi từ Hộp II. Biết bi lấy ra từ Hộp II là bi đỏ, tính xác suất bi đã chuyển từ Hộp I sang cũng là bi đỏ (làm tròn đến hàng phần trăm).
+Đáp án: 0,33
+Lời giải: $P(R_2) = \frac{3}{10} \cdot \frac{7}{11} + \frac{7}{10} \cdot \frac{6}{11} = \frac{63}{110}$; $P(R_1 \mid R_2) = \frac{21/110}{63/110} = \frac{1}{3} \approx 0,33$.
+
+Câu 19. Kiểm tra độc lập 10 sản phẩm trên dây chuyền có tỉ lệ lỗi 0,2. Tính xác suất gặp đúng 2 sản phẩm lỗi (làm tròn đến hàng phần trăm).
+Đáp án: 0,30
+Lời giải: $P(X = 2) = C_{10}^2 (0,2)^2 (0,8)^8 \approx 0,3020$, làm tròn đến hàng phần trăm là 0,30.
+
+Câu 20. Tìm giá trị lớn nhất của $F(x, y) = 40x + 30y$ (triệu đồng) với các ràng buộc $x \ge 0$, $y \ge 0$, $2x + y \le 10$, $x + y \le 7$, $x + 2y \le 12$.
+Đáp án: 240
+Đơn vị: triệu đồng
+Lời giải: Miền nghiệm có 5 đỉnh $O(0; 0)$, $A(5; 0)$, $B(3; 4)$, $C(2; 5)$, $D(0; 6)$ với $F$ lần lượt bằng 0, 200, 240, 230, 180. GTLN là 240 tại $(3; 4)$.

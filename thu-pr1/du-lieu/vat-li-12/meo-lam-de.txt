@@ -1,0 +1,148 @@
+[CẢNH BÁO]
+Nhãn: 20/80
+Tiêu đề: Cảnh báo chiến lược Pareto 20/80 — Bám sát Ma trận Cuối Kì I Vật Lí 12
+Phạm vi kiểm tra Cuối Kì I **CHỈ gói gọn trong Chương I (Vật lí nhiệt) và Chương II (Khí lí tưởng)**. **TUYỆT ĐỐI KHÔNG ôn Chương III (Từ trường, lực Lorentz, cảm ứng điện từ, máy biến thế)** trước giờ thi. Làm chủ 10 tuyệt chiêu giải nhanh bên dưới giúp bạn cân sạch mọi bài đánh đố 9,5–10,0 điểm!
+
+[MỞ ĐẦU]
+Nhãn: Cẩm nang cốt lõi 20/80 · Vật Lí 12 Cuối Kì I
+Tiêu đề: Làm chủ //Bản chất Nhiệt – Khí// & //10 Tuyệt chiêu giải nhanh// để khóa sổ 10,0 điểm.
+Không học vẹt công thức rời rạc: chỉ cần nắm chắc 3 trụ cột cốt lõi (Cân bằng nhiệt & Chuyển thể, Phương trình Clapeyron & Đồ thị đẳng quá trình, Hệ đơn vị chuẩn SI) kết hợp 10 mẹo giải tắt là bạn vượt trội hoàn toàn về tốc độ và độ chính xác.
+
+[MA TRẬN]
+Tiêu đề: Ma trận chuẩn 45 phút (10,0đ)
+- Phần I (18 câu 4 lựa chọn) | 4,50đ (45%)
+- Phần II (4 câu Đúng/Sai) | 4,00đ (40%)
+- Phần III (6 câu Trả lời ngắn) | 1,50đ (15%)
+- Phạm vi: Chương I & II | 50% / 50%
+
+[THẺ]
+Nhãn: CHƯƠNG I · VẬT LÍ NHIỆT (50%)
+Tiêu đề: Nội năng, Nhiệt độ & Chuyển thể
+- **Mô hình động học:** Rắn (dao động quanh VTCB cố định, lực hút lớn); Lỏng (dao động quanh VTCB không cố định); Khí (hỗn loạn, lực tương tác rất nhỏ, không có hình dạng/thể tích riêng).
+- **Nội năng & Nguyên lí I:** `ΔU = A + Q`. Quy ước vàng: **Nhận > 0, Truyền/Sinh < 0**. Khí lí tưởng chỉ có động năng phân tử (`U` chỉ phụ thuộc `T`).
+- **Thang nhiệt độ:** `T(K) = t(°C) + 273`; `t(°F) = 1,8·t(°C) + 32`. Lưu ý: **Độ chênh lệch `ΔT(K) = Δt(°C)`** (không cộng 273!).
+- **3 Công thức nhiệt lượng:** Tăng/giảm nhiệt `Q = m·c·ΔT`; Nóng chảy/Đông đặc `Q = λ·m`; Hóa hơi/Ngưng tụ `Q = L·m`. Khi chuyển thể ở áp suất không đổi, **nhiệt độ không đổi** nhưng nội năng vẫn thay đổi.
+
+[THẺ]
+Nhãn: CHƯƠNG II · KHÍ LÍ TƯỞNG (50%)
+Tiêu đề: Đẳng quá trình & Thuyết Động học
+- **3 Đẳng quá trình:** Đẳng nhiệt (Boyle): `p₁V₁ = p₂V₂`; Đẳng áp (Charles): `V₁/T₁ = V₂/T₂`; Đẳng tích: `p₁/T₁ = p₂/T₂`.
+- **Phương trình Clapeyron:** `pV = nRT = (m/M)RT`. Suy ra khối lượng riêng: `ρ = pM/(RT)` ⇒ `ρ/ρ₀ = (p/p₀)·(T₀/T)`.
+- **Áp suất & Động năng vi mô:** `p = \frac{1}{3}μm\overline{v²} = \frac{2}{3}μE_{đ} = μkT`. Động năng tịnh tiến trung bình: `E_{đ} = \frac{3}{2}kT` (chỉ phụ thuộc `T`!).
+- **Công của khí:** Quá trình đẳng áp `A' = p·ΔV` (dãn nở thì khí sinh công `A < 0`; nén thì khí nhận công `A > 0`). Đẳng tích luôn có `A = 0`.
+
+[THẺ]
+Nhãn: HỆ ĐƠN VỊ CỨU MẠNG & HẰNG SỐ
+Tiêu đề: Bộ Đổi Đơn Vị Chuẩn SI 100%
+- **Hằng số khí R:** Dùng `R = 8,31 J/(mol·K)` khi `p(Pa), V(m³)`; Dùng `R = 0,082 (atm·lít)/(mol·K)` khi `p(atm), V(lít)`.
+- **Hằng số Boltzmann & eV:** `k = 1,38×10^{-23} J/K`; `N_{A} = 6,02×10^{23} mol^{-1}`; `1 eV = 1,6×10^{-19} J`.
+- **Áp suất:** `1 atm = 1,013×10^{5} Pa ≈ 760 mmHg`; `1 bar = 10^{5} Pa`; `1 kPa = 10^{3} Pa`.
+- **Thể tích & Khối lượng riêng:** `1 lít = 1 dm³ = 10^{-3} m³`; `1 cm³ = 10^{-6} m³`; `1 kg/m³ = 1 g/lít`. Với nước: `1 lít ↔ 1 kg`.
+
+[DANH SÁCH MẸO]
+Nhãn: Vũ khí bí mật 9,5 – 10,0 điểm
+Tiêu đề: 10 Tuyệt Chiêu Giải Nhanh Vượt Trội (Cân Mọi Đề Đánh Đố)
+
+[MẸO]
+Tiêu đề: Rót nước qua lại 2 nhiệt lượng kế (1 dòng)
+Công thức: m_{A}·(t_{A} − t_{A,sau}) = m_{B}·(t_{1} − t_{B})
+Nội dung: **Bản chất:** Sau khi rót qua rồi rót lại về đúng thể tích ban đầu, tổng nhiệt lượng A mất đúng bằng tổng nhiệt lượng B nhận! Không cần đặt ẩn Δm nước rót. //VD:// 1·(60 − 56,8) = 0,4·(t₁ − 20) ⇒ t₁ = 28°C trong 3 giây!
+
+[MẸO]
+Tiêu đề: Pha trộn nước nóng–lạnh (Đường chéo 3 giây)
+Công thức: \frac{m_{nóng}}{m_{lạnh}} = \frac{t_{cb} − t_{lạnh}}{t_{nóng} − t_{cb}}
+Nội dung: **Mẹo:** Chia tỉ lệ ngược khoảng cách nhiệt độ đến t_{cb}. //VD:// Pha 20°C và 100°C được 120g ở 50°C ⇒ m_{nóng}/m_{lạnh} = (50−20)/(100−50) = 3/5 ⇒ m_{nóng} = 120×3/8 = 45 g.
+
+[MẸO]
+Tiêu đề: Kiểm tra nước đá tan hết hay còn dư
+Công thức: So sánh Q_{tỏa max} = m_{n}c(t_{n} − 0) với Q_{tan hết} = m_{đá}λ
+Nội dung: **Quy tắc 2 bước:** Nếu Q_{tỏa max} < Q_{tan hết} ⇒ Đá **tan một phần**, nhiệt độ cuối = 0°C, đá tan m_{tan} = Q_{tỏa max}/λ. Nếu Q_{tỏa max} > Q_{tan hết} ⇒ Đá tan hết, viết cân bằng nhiệt tìm t_{cb} > 0°C.
+
+[MẸO]
+Tiêu đề: Đọc đồ thị chuyển thể t − τ không cần P, m
+Công thức: \frac{c_{l}}{c_{r}} = \frac{Δt_{r} / Δτ_{r}}{Δt_{l} / Δτ_{l}}  và  λ = c_{r}·Δt_{r}·\frac{Δτ_{nc}}{Δτ_{r}}
+Nội dung: **Mẹo:** Công suất không đổi ⇒ **Độ dốc càng lớn thì nhiệt dung riêng c càng NHỎ**! Đoạn nằm ngang dài Δτ_{nc} cho trực tiếp nhiệt nóng chảy riêng λ.
+
+[MẸO]
+Tiêu đề: Đoạn thẳng (p, V) tìm T_{max} & T_{max}/T_{min}
+Công thức: Nếu p₁V₁ = p₂V₂ ⇒ \frac{T_{max}}{T_{min}} = \frac{(p₁ + p₂)(V₁ + V₂)}{4·p₁V₁}
+Nội dung: **Mẹo 5 giây:** Khi p₁V₁ = p₂V₂, T_{max} luôn nằm tại **TRUNG ĐIỂM**: V_{0} = (V₁+V₂)/2, p_{0} = (p₁+p₂)/2. Tổng quát p = aV + b ⇒ đỉnh parabol tại V_{0} = −b/(2a).
+
+[MẸO]
+Tiêu đề: Pit-tông ngăn 2 khí đẩy ra chính giữa
+Công thức: Cùng m, V₁' = V₂', p₁' = p₂' ⇒ T₁' = \frac{M₁}{M₂} · T₂'
+Nội dung: **Bản chất:** Từ pV = (m/M)RT, khi p, V, m như nhau thì T/M = const! //VD:// He (M=4) và H₂ (M=2, giữ 300 K) đẩy ra giữa ⇒ T_{He}' = (4/2)·300 = 600 K = 327°C trong 1 phép tính!
+
+[MẸO]
+Tiêu đề: Phòng hở thoát khí & Bóng thám không
+Công thức: Δm_{thoát} = m₁(1 − \frac{T₁}{T₂})  |  R₁ = R₂·∛(\frac{p₂T₁}{p₁T₂})
+Nội dung: **Mẹo:** Phòng hở có p, V không đổi nên m tỉ lệ nghịch với T(K). Bóng thám không hình cầu V ∝ R³ nên luôn nhớ lấy **căn bậc 3**!
+
+[MẸO]
+Tiêu đề: Bơm hút, Bơm nén n lần & Chiết bóng bay
+Công thức: Hút: p_{n} = (\frac{V₀}{V₀+V})^{n}p₀  |  Chiết: N = ⌊\frac{(p₁/p₂ − 1)V₁}{V_{b}}⌋
+Nội dung: **Cẩn thận:** Chiết khí sang bóng bay luôn **phải trừ lại phần khí còn trong bình** (khi áp suất bình giảm xuống bằng p_{bóng} thì ngừng cấp khí).
+
+[MẸO]
+Tiêu đề: Khinh khí cầu hở đáy & Lực mở nắp bình
+Công thức: m_{vỏ,max} = ρ₀T₀V(\frac{1}{T_{ng}} − \frac{1}{T_{tr}})  |  F_{min} = mg + (p₀ − p₂)S
+Nội dung: **Mẹo:** Khinh khí cầu bay lên khi F_{A} ≥ P_{vỏ} + P_{khí nóng}. Mở nắp bình khi làm lạnh: khí ngoài ép xuống mạnh hơn khí trong nên cộng thêm (p₀ − p₂)πR².
+
+[MẸO]
+Tiêu đề: Kẻ 1 đường thẳng đọc mọi đồ thị đẳng quá trình
+Công thức: (p,V): xa O ⇒ T lớn | (V,T): dốc ⇒ p nhỏ | (p,T): dốc ⇒ V nhỏ
+Nội dung: **Cách nhớ không bao giờ sai:** Muốn so sánh 2 đường, cứ kẻ 1 đường thẳng đứng (cố định trục hoành) cắt 2 đường rồi dùng `pV/T = const` suy ra ngay trong 2 giây!
+
+[DANH SÁCH BẪY]
+Nhãn: QUY TẮC LỖI SAI · NÉ MẤT ĐIỂM NGU
+Tiêu đề: Checklist 10 Bẫy Kinh Điển Hay Chết
+- **1. Quên đổi °C sang K:** Tăng từ 20°C lên 40°C KHÔNG phải nhiệt độ tăng gấp đôi! Phải tính 313/293 = 1,0683 (tăng 6,83%).
+- **2. Nhầm ΔT và T:** Độ chênh lệch 100°C − 0°C = 100 K (KHÔNG cộng thêm 273 thành 373 K).
+- **3. Nội năng vs Nhiệt lượng:** Vật lúc nào cũng có nội năng, nhưng //KHÔNG phải lúc nào cũng có nhiệt lượng// (nhiệt lượng chỉ tồn tại khi có truyền nhiệt).
+- **4. Chiều truyền nhiệt:** Nhiệt tự truyền từ vật có //nhiệt độ cao hơn// sang thấp hơn, KHÔNG phụ thuộc vật nào có nội năng lớn hơn hay nặng hơn.
+- **5. Đang chuyển thể thì ΔU vẫn đổi:** Nước đá đang tan có t = 0°C không đổi nhưng vẫn nhận nhiệt nên //nội năng TĂNG// (thế năng phân tử tăng).
+- **6. Bay hơi vs Sôi:** Bay hơi xảy ra ở //mọi nhiệt độ// và chỉ trên mặt thoáng; Sôi xảy ra ở nhiệt độ xác định, cả trong lòng và mặt thoáng.
+- **7. Lực ấn bơm xe đạp:** Phải dùng độ chênh lệch áp suất `Δp = p₂ − p₀` (vì khí quyển p₀ bên ngoài đã hỗ trợ đẩy sẵn!), KHÔNG lấy p₂·S.
+- **8. Nhầm R = 8,31 và R = 0,082:** Đề cho atm và lít thì dùng 0,082 (hoặc đổi hết sang Pa và m³ rồi dùng 8,31).
+- **9. Quên đơn vị g ↔ kg, phút ↔ giây:** Công suất W = J/s nên thời gian phút PHẢI nhân 60; khối lượng g PHẢI chia 1000.
+- **10. Đọc sót chữ "còn lại" hay "đã hóa hơi":** Đề hỏi khối lượng nước //còn lại trong ấm// thì nhớ lấy m₀ − m_{bay hơi}!
+
+[DANH SÁCH BẢNG]
+Nhãn: BỘ LỌC SO SÁNH 20/80
+Tiêu đề: So Sánh Nhanh Đồ Thị, Thể Chất & Công Thức
+Bấm chuyển đổi giữa 4 bảng đối chiếu cốt lõi hay xuất hiện nhất trong Phần I, II và III:
+
+[BẢNG]
+Tiêu đề: 3 Đẳng quá trình & Đồ thị
+| Quá trình | Định luật & Hệ thức | Đồ thị (p, V) | Đồ thị (V, T) | Đồ thị (p, T) |
+|---|---|---|---|---|
+| **Đẳng nhiệt**<br>(T = const) | **Boyle**<br>`p₁V₁ = p₂V₂` | Đường **hypebol** (xa O ⇒ T lớn) | Thẳng vuông góc OT | Thẳng vuông góc OT |
+| **Đẳng áp**<br>(p = const) | **Charles**<br>`V₁/T₁ = V₂/T₂` | Thẳng vuông góc Op | Xiên **qua gốc O** (dốc ⇒ p nhỏ) | Thẳng vuông góc Op |
+| **Đẳng tích**<br>(V = const) | `p₁/T₁ = p₂/T₂` | Thẳng vuông góc OV | Thẳng vuông góc OV | Xiên **qua gốc O** (dốc ⇒ V nhỏ) |
+
+[BẢNG]
+Tiêu đề: Rắn / Lỏng / Khí
+| Thể | Khoảng cách & Lực tương tác | Chuyển động phân tử | Hình dạng & Thể tích |
+|---|---|---|---|
+| **Rắn** | Rất gần nhau; lực tương tác rất mạnh. | Dao động quanh VTCB **cố định**. | Có hình dạng & thể tích riêng xác định. |
+| **Lỏng** | Xa hơn rắn; lực tương tác trung bình. | Dao động quanh VTCB **không cố định**. | Có thể tích riêng, không có hình dạng riêng. |
+| **Khí** | Rất xa nhau; lực tương tác rất nhỏ (bỏ qua). | Chuyển động **hỗn loạn không ngừng**. | Không có hình dạng & thể tích riêng; dễ nén. |
+
+[BẢNG]
+Tiêu đề: Công thức & Đơn vị SI
+| Đại lượng / Quy luật | Công thức chuẩn | Đơn vị SI & Lưu ý vàng |
+|---|---|---|
+| **Nguyên lí I NĐLH** | `ΔU = A + Q` | Joule (J). Nhận > 0, Truyền/Sinh < 0. |
+| **Nhiệt lượng** | `Q = mcΔT \| λm \| Lm` | c: J/(kg·K); λ, L: J/kg; m: kg. |
+| **Clapeyron & ρ** | `pV = nRT \| ρ = pM/(RT)` | Pa·m³ dùng R=8,31; atm·lít dùng R=0,082. |
+| **Động học phân tử** | `p = μkT \| E_{đ} = 1,5kT` | μ: phân tử/m³; k = 1,38×10^{-23} J/K. |
+
+[BẢNG]
+Tiêu đề: 8 Dạng Phân Loại 9–10đ
+| Dạng bài 9–10đ | Chìa khóa 1 dòng | Bẫy hay mất điểm |
+|---|---|---|
+| Rót nước qua lại 2 bình | `m_{A}Δt_{A} = m_{B}Δt_{B}` | Đặt ẩn Δm giải dài dễ nhầm dấu. |
+| Đoạn thẳng (p, V) | Trung điểm khi `p₁V₁ = p₂V₂` | Quên đổi atm·lít sang Joule khi tìm T_{max}(K). |
+| Pit-tông ngăn 2 khí | `T₁' = (M₁/M₂)·T₂'` | Quên trừ 273 để đổi về °C. |
+| Bơm hút / Chiết bóng | `p_{n} = (V₀/(V₀+V))^{n}p₀` | Chiết bóng quên trừ phần khí còn trong bình. |
+| Khinh khí cầu hở đáy | `m_{vỏ} = ρ₀T₀V(1/T_{ng} − 1/T_{tr})` | Nhầm đơn vị kg sang gam. |

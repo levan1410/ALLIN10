@@ -1,0 +1,74 @@
+# ĐỀ MẪU: chép file này rồi thay nội dung.
+# Dòng bắt đầu bằng dấu # là ghi chú, không hiện lên web.
+
+Tên đề: Đề ôn tập mẫu
+Mã đề: 001
+Trọng tâm: Đủ bốn kiểu câu hỏi
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn (4 điểm)
+Thí sinh trả lời từ câu 1 đến câu 4. Mỗi câu chọn một phương án.
+
+# Dấu * đứng trước đáp án đúng. Trong ngoặc vuông là [Chương | Mức độ], có thể bỏ.
+Câu 1. [Nguyên hàm | Biết] Họ nguyên hàm của hàm số $f(x) = 3x^2 + 1$ là
+A. $x^3 + C$.
+*B. $x^3 + x + C$.
+C. $6x + C$.
+D. $3x^3 + x + C$.
+Lời giải: $\int (3x^2 + 1)\,dx = x^3 + x + C$.
+Mẹo: Lấy đạo hàm từng đáp án rồi so với đề.
+
+# Bốn lựa chọn ngắn có thể viết chung một dòng.
+Câu 2. [Hóa học | Hiểu] Dung dịch H_2SO_4 0,01 mol/L (điện li hoàn toàn) có nồng độ ion H^+ bằng
+A. 0,01 mol/L.   *B. 0,02 mol/L.   C. 0,005 mol/L.   D. 10^{-3} mol/L.
+Lời giải: Mỗi phân tử cho 2 ion H^+ nên nồng độ là 2 × 0,01 = 0,02 mol/L.
+
+# Đoạn văn dùng chung cho các câu phía sau.
+Ngữ liệu: **Read the passage and answer the question.**
+Every morning, Lan rides her bike to school. It takes her fifteen minutes. On rainy days, she takes the bus instead.
+Câu 3. [Reading | Biết] How does Lan go to school when it rains?
+A. By bike.
+B. On foot.
+*C. By bus.
+D. By car.
+
+# Có thể ghi đáp án bằng một dòng riêng thay cho dấu *.
+Câu 4. [Bảng số liệu] Dựa vào bảng dưới đây, năm nào có sản lượng cao nhất?
+| Năm | 2021 | 2022 | 2023 | 2024 |
+| Sản lượng (tấn) | 120 | 135 | 128 | 131 |
+A. 2021.
+B. 2022.
+C. 2023.
+D. 2024.
+Đáp án: B
+Lời giải: Năm 2022 đạt 135 tấn, lớn nhất trong bảng.
+
+PHẦN II. Câu trắc nghiệm đúng sai (2 điểm)
+
+# Ghi [Đ] hoặc [S] ngay sau a) b) c) d). Dòng "Vì:" là lời giải của ý đó.
+Câu 1. [Khảo sát hàm số]
+Tiêu đề: Hàm số bậc ba
+Cho hàm số $y = x^3 - 3x$.
+a) [Đ] Đạo hàm của hàm số là $y' = 3x^2 - 3$.
+Vì: Đạo hàm của $x^3$ là $3x^2$, của $-3x$ là $-3$.
+b) [S] Hàm số đồng biến trên $(-1; 1)$.
+Vì: Trên khoảng này $y' < 0$ nên hàm số nghịch biến.
+c) [Đ] Hàm số có hai điểm cực trị.
+Vì: $y' = 0$ khi $x = \pm 1$ và đổi dấu tại hai điểm đó.
+d) [S] Giá trị cực đại bằng $-2$.
+Vì: Cực đại tại $x = -1$, giá trị là $2$.
+Mẹo: Lập bảng xét dấu $y'$ trước khi đọc các ý.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn (1 điểm)
+
+# Đáp án là số. "Sai số" và "Đơn vị" có thể bỏ. Không ghi sai số thì phải đúng y số đó.
+Câu 1. Một vật rơi tự do từ độ cao 20 m, lấy g = 10 m/s^2. Thời gian rơi bằng bao nhiêu?
+Đáp án: 2
+Đơn vị: giây
+Lời giải: Từ $h = \frac{1}{2}gt^2$ suy ra $t = \sqrt{\frac{2h}{g}} = \sqrt{\frac{2 \cdot 20}{10}} = 2$ giây.
+
+PHẦN IV. Tự luận (3 điểm)
+
+# Tự luận: học sinh viết bài, xem đáp án rồi tự cho điểm.
+Câu 1. Viết đoạn văn khoảng 150 chữ về một thói quen tốt mà em muốn rèn luyện.
+Lời giải: Bài làm cần có đủ ba ý: nêu thói quen (1 điểm), lí do chọn (1 điểm), cách rèn luyện cụ thể (1 điểm).
