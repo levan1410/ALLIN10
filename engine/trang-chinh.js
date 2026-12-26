@@ -782,7 +782,7 @@
     const url = URL.createObjectURL(new Blob([JSON.stringify(x)], { type: 'application/json' })), a = document.createElement('a');
     a.href = url; a.download = ten; document.body.appendChild(a); a.click(); a.remove();
     setTimeout(() => URL.revokeObjectURL(url), 10000);
-    baoSl('Đã tạo file <strong>' + ten + '</strong>: ' + keSl(d) + '. Sang máy khác, mở trang này rồi bấm Khôi phục.', '', 'ok');
+    baoSl('Đã tạo file <strong>' + ten + '</strong>: ' + keSl(d) + '. Giữ file riêng vì có thể chứa đường dẫn và ghi chú cá nhân. Sang máy khác, mở trang này rồi bấm Khôi phục.', '', 'ok');
   }
   async function docFileSl(tep) {
     choNap = null;
@@ -795,6 +795,8 @@
   function napSl(thay) {
     const x = choNap;
     if (!x) return;
+    const nhayCam = ['ontap.lop','ontap.video'].some(k => Object.values(x.boSung?.[k] || {}).some(v => S.canNhac(v.url)));
+    if (nhayCam && !confirm('File có đường dẫn chứa mã riêng tư. Vẫn khôi phục trên máy này?')) return;
     luu();
     try { S.nap(localStorage, x, thay); } catch (e) { baoSl('Trình duyệt không cho lưu, tiến độ trên máy này vẫn như cũ.', '', 'loi'); return; }
     choNap = null;

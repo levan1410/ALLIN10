@@ -166,7 +166,7 @@
       e.preventDefault();
       const ten = f.elements.ten.value.trim(), url = f.elements.url.value.trim();
       if (!ten || !S.video(url)) { bao.textContent = 'Nhập tên và link video HTTPS của YouTube hoặc Drive.'; return; }
-      if (/[?&#](pwd|password|token)=/i.test(url) && !confirm('Link có thể chứa mã riêng tư. Vẫn lưu trên máy?')) return;
+      if (!S.xacNhan(url)) return;
       const id = Date.now() + '-' + Math.random().toString(36).slice(2);
       if (!S.ghiBang(K,id,{ bai, ten, url })) { bao.textContent = 'Không lưu được video.'; return; }
       f.reset(); f.hidden = true; bao.textContent = ''; ve();

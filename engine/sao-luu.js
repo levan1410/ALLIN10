@@ -113,15 +113,23 @@
   // Phiên bản 3: mỗi kho mới là một bảng mã -> bản ghi có thời điểm sửa.
   // Chỉ đọc các trường đã đăng ký, kể cả khi dữ liệu đến từ tệp bên ngoài.
   function https(chu) {
-    if (typeof chu !== 'string' || chu.length > 4096 || !/^https:\/\/[^/]/i.test(chu) || /[\s<>"\\]/.test(chu)) return null;
+    if (typeof chu !== 'string' || chu.length > 4096 || !/^https:\/\/[^/]/i.test(chu) || /[\s\x00-\x1f\x7f<>"\\]/.test(chu)) return null;
     try {
       const u = new URL(chu);
-      return u.protocol === 'https:' && !u.username && !u.password && !u.port ? u : null;
+      return u.protocol === 'https:' && !u.username && !u.password ? u : null;
     } catch { return null; }
+  }
+  function canNhac(chu) {
+    // Gồm cả fragment, tham số mã hóa và tên viết hoa. Không in mã riêng ra thông báo.
+    const t = chu.replace(/%([0-9a-f]{2})/gi, (_,h) => String.fromCharCode(parseInt(h,16)));
+    return /(?:pwd|password|token)\s*=/i.test(t);
+  }
+  function xacNhan(chu) {
+    return !canNhac(chu) || confirm('Đường dẫn có thể chứa mật khẩu hoặc mã truy cập. Người có file sao lưu cũng có thể đọc mã này. Em nên xóa mã trước. Vẫn lưu trên máy?');
   }
   function video(chu) {
     const u = https(chu);
-    if (!u) return null;
+    if (!u || u.port) return null;
     const h = u.hostname, p = u.pathname.split('/');
     if (h === 'drive.google.com') {
       const id = p[1] === 'file' && p[2] === 'd' ? p[3] : u.searchParams.get('id');
@@ -255,5 +263,5 @@
     try { moi.forEach((v, k) => dat(k, v)); } catch (e) { cu.forEach(([k]) => kho.removeItem(k)); cu.forEach(([k, v]) => dat(k, v)); throw e; }
   }
 
-  return { MON, LICH, NEN, CHE, docBang, ghiBang, sapXep, https, video, chuanMon, gopMon, goi, dem, trong, doc, nap };
+  return { MON, LICH, NEN, CHE, docBang, ghiBang, sapXep, https, video, canNhac, xacNhan, chuanMon, gopMon, goi, dem, trong, doc, nap };
 });

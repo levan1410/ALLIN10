@@ -53,7 +53,7 @@
       e.preventDefault();
       const ten = f.elements.ten.value.trim(), url = f.elements.url.value.trim();
       if (!ten || !S.https(url)) { bao.textContent = 'Điền tên và đường dẫn HTTPS hợp lệ.'; return; }
-      if (/[?&#](pwd|password|token)=/i.test(url) && !confirm('Link có thể chứa mã riêng tư. Vẫn lưu trên máy?')) return;
+      if (!S.xacNhan(url)) return;
       const id = sua || Date.now() + '-' + Math.random().toString(36).slice(2);
       const thuTu = S.docBang(K)[id]?.thuTu ?? (ds().at(-1)?.[1].thuTu ?? -1)+1;
       if (!S.ghiBang(K,id,{ten,url,thuTu})) { bao.textContent = 'Không lưu được.'; return; }

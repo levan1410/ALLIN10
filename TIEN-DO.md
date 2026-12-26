@@ -61,3 +61,7 @@ Dùng mốc phút:giây cho hai loại video, tua và đổi tốc độ trực 
 ### A2.4 · Lớp học online
 
 Mọi trang lớp học đều mở riêng với `noopener,noreferrer`, không nhúng hay nhận mật khẩu. `test_08_lop` xác nhận thêm, đổi thứ tự, sửa, tải lại, xóa, khôi phục `ontap.lop` và mở cửa sổ thật bằng link thử, không có `opener`. Trình duyệt quyết định vị trí cuối cùng của cửa sổ. Đạt bộ cũ và ca mới ở 390/1440 px (37,8 giây cho Chrome). Không còn vướng ở ô này.
+
+### A2.5 · An toàn đường dẫn và chữ nhập
+
+Chỉ nhận HTTPS, tên/ghi chú hiện dạng chữ. Cảnh báo trước khi lưu và khôi phục địa chỉ có thể chứa mã riêng, kể cả chuỗi được mã hóa. `test_09_link` thử hủy/đồng ý, URL giả, thẻ HTML, file có link sai và xác nhận không gửi yêu cầu ngoài khi lưu. Đạt bộ cũ và ca mới ở 390/1440 px (40,7 giây cho Chrome). Không còn vướng ở ô này.
