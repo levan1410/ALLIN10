@@ -69,3 +69,7 @@ Chỉ nhận HTTPS, tên/ghi chú hiện dạng chữ. Cảnh báo trước khi 
 ### A3.1 · Câu hỏi nhanh cuối bài
 
 Đã fetch và merge main `4409c30` trước A3. Bộ đọc nhận 3–5 câu kèm giải thích, mẫu và hướng dẫn có thể thử ở trang nạp. Node kiểm mẫu lẫn nội dung. `test_10_nhanh` dùng mẫu trong hồ sơ thử, kiểm thiếu đáp án, ẩn bài không có câu, đúng/sai, làm lại, tải lại, sao lưu `ontap.nhanh`. Đạt bộ cũ và ca mới ở 390/1440 px (42,7 giây cho Chrome). Không còn vướng ở ô này.
+
+### A3.2 · Thẻ ghi nhớ
+
+Trích Cần nhớ, bảng và công thức lý thuyết. Đã sửa trùng thẻ và dấu gạch đứng trong công thức. Duyệt thêm hai mặt 1.454 thẻ bằng Chrome và KaTeX, không có lỗi công thức. `test_11_the` kiểm lật, phân nhóm, lọc và khôi phục `ontap.the`. Đạt bộ cũ và ca mới ở 390/1440 px (45,4 giây cho Chrome). Không còn vướng ở ô này.

@@ -172,3 +172,5 @@ Có đề Word hay PDF nhiều công thức thì bấm **Chép câu lệnh nhờ
 **Câu hỏi nhanh.** Cuối bài có câu hỏi, bấm một đáp án để xem kết quả kèm lời giải. Bấm **Làm lại câu hỏi nhanh** để tự thử lần nữa. Nếu bài chưa có câu hỏi, trang không hiện khung này.
 
 Người soạn xem [mẫu cẩm nang](mau/cam-nang-mau.txt). Đặt một dòng `[CÂU HỎI NHANH]` sau bài và ví dụ, trước bài tiếp theo. Viết từ 3 đến 5 câu, đánh số liên tiếp từ `Câu 1.`. Mỗi câu có bốn lựa chọn A, B, C, D khác nhau, đánh dấu * ngay trước chữ cái đúng và kết thúc bằng dòng `Lời giải:` kèm giải thích. Chọn **Nạp thêm nội dung → Kiến thức** để kiểm tra và bấm thử. Bấm trong bản xem trước không ghi tiến độ.
+
+**Thẻ ghi nhớ.** Bấm **Thẻ ghi nhớ** ở đầu bài có phần Cần nhớ hoặc công thức. Tự nhẩm đáp án rồi chạm vào thẻ để lật. Chọn **Đã thuộc** hoặc **Chưa thuộc** để chuyển sang thẻ tiếp theo. Bấm tên nhóm để chỉ xem lại những thẻ trong nhóm đó, hoặc **Tất cả** để học cả thẻ chưa phân loại.

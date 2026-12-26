@@ -278,6 +278,7 @@
     H.veTex(app);
     if (!daVe) Nhanh.gan($('oBai'), bai.muc, Hoc.khoa(c.ma,c.tab === 'nen',bai),H.taoHinh(c.hinh));
     if (!daVe) VideoHoc.gan($('oBai'), Hoc.khoa(c.ma, c.tab === 'nen', bai));
+    if (!daVe) GhiNho.gan($('oBai'), bai, Hoc.khoa(c.ma,c.tab === 'nen',bai));
     Hoc.nhacOn($('oBai'), Hoc.khoa(c.ma, c.tab === 'nen', bai), tt.hoc[bai.khoa]);
     const huy = $(c.tab === 'nen' ? 'demNenBadge' : 'demHocBadge');
     if (huy) huy.textContent = H.demHoc(lt.bai, tt.hoc) + '/' + lt.bai.length;

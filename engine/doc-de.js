@@ -763,7 +763,7 @@
   }
 
   return {
-    CHU, TEN_LOAI, giaiMa, chuanHoa, docSo, thoat, thoatThuocTinh, trongDong, khoi, timHinh, hinhTrongDe,
+    CHU, TEN_LOAI, giaiMa, chuanHoa, docSo, thoat, thoatThuocTinh, trongDong, khoi, tachO, timHinh, hinhTrongDe,
     docDe, docMon, docTrangWeb, docCamNang, docNhanh, chiaLoTrinh, hinhCamNang, chamCau, chamDe, dungTraLoiNgan
   };
 });

@@ -155,6 +155,7 @@
     return { bai:x.bai, ten:x.ten, url:x.url, tu, den, ghi };
   }
   const boa = {
+    'ontap.the': x => typeof x.thuoc === 'boolean' ? {thuoc:x.thuoc} : null,
     'ontap.nhanh': x => Array.isArray(x.chon) && x.chon.length <= 5 && typeof x.de === 'string' &&
       x.chon.every(i => Number.isInteger(i) && i >= -1 && i <= 3) ? { chon:x.chon, de:x.de } : null,
     'ontap.video': locVideo,

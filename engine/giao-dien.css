@@ -1674,3 +1674,10 @@ body a.viec:hover { border-color:var(--terracotta); background:var(--card-hover)
 .lop-nhanh { max-width:100%; }
 .lop-nhanh select { background:var(--card); color:var(--ink); font:inherit; font-size:14px; padding:6px; border:1px solid var(--line-strong); border-radius:8px; max-width:min(100%,240px); }
 .btn:disabled { cursor:default; opacity:.65; }
+.the-nho { margin-bottom:20px; }
+.the-nho .hang { justify-content:center; }
+.the-nho .btn[aria-pressed=true] { border-color:var(--terracotta); color:var(--terracotta-strong); }
+.mat-the { margin-block:16px; width:100%; min-height:175px; display:grid; align-content:center; gap:12px; padding:20px; border-radius:12px; background:var(--bg-elevated); border:1px solid var(--terracotta-border); color:var(--ink); font:500 18px/1.6 var(--sans); cursor:pointer; }
+.mat-the small { font:12px var(--mono); color:var(--terracotta-strong); }
+.mat-the > span { min-width:0; overflow:auto; overflow-wrap:anywhere; }
+.mat-the[aria-pressed=true] { background:var(--ok-soft); border-color:var(--ok-border); }
