@@ -40,7 +40,7 @@ Công việc chỉ được coi là xong khi MỌI ô trong mục 5 và mục 6 
 ## 5. Phần A: tính năng
 
 ### Giai đoạn A1: học hằng ngày
-- [ ] **Hôm nay học gì:** ở đầu trang chủ, tối đa 3 việc: 1 bài mới theo lộ trình, 1 bài cần ôn, 5 câu từ sổ câu sai. Bấm vào là tới đúng chỗ. Chưa có dữ liệu thì gợi ý bài đầu tiên
+- [x] **Hôm nay học gì:** ở đầu trang chủ, tối đa 3 việc: 1 bài mới theo lộ trình, 1 bài cần ôn, 5 câu từ sổ câu sai. Bấm vào là tới đúng chỗ. Chưa có dữ liệu thì gợi ý bài đầu tiên
 - [ ] **Nhắc ôn lại:** bài đã học được nhắc lại sau 2, 7, 21 ngày. Có nút "Còn nhớ" (sang mốc sau) và "Quên rồi" (về mốc 2 ngày). Ngày tính theo giờ trên máy, không dùng UTC
 - [ ] **Kế hoạch của em:** chọn môn ưu tiên, số phút mỗi ngày (30, 60, 90), ngày nghỉ trong tuần. Web chia bài còn lại tới ngày thi lấy từ `du-lieu/lich-thi.txt`, trễ thì tự chia lại, không báo lỗi trách móc
 - [ ] **Đồng hồ học:** 25 phút học, 5 phút nghỉ, có dừng và tiếp tục. Hiện số ngày đã học trong tuần

@@ -10,7 +10,7 @@
   const D = window.DocDe, H = window.HienThi, K = window.Kho, L = window.LichThi, N = window.HocNen, S = window.SaoLuu;
   const { trongDong, thoat } = D;
   const $ = (id) => document.getElementById(id);
-  const app = $('app');
+  const app = $('app'), Hoc = window.Hoc;
 
   let web = null;          // thông tin chung và danh sách môn
   let cacMon = [];         // [{ ma, mon, loi }]
@@ -48,6 +48,7 @@
   // -----------------------------------------------------------------------
   function docDuongDan() {
     const h = decodeURIComponent(location.hash.slice(1));
+    if (h.startsWith('hoc/')) return { trang: h.slice(4) };
     const l = h.match(/^lich-thi(?:--([a-z0-9-]+))?$/);
     if (l) return { ma: null, lich: l[1] || '' };
     const m = h.match(/^([a-z0-9]+(?:-[a-z0-9]+)*?)(?:--(?:de-(\d+)|bai-(\d+)|cam-nang(?:-(\d+))?|(cau-sai)|(meo)|(lam-de)|(nen)(?:-(\d+))?|(on-sai)))?$/);
@@ -66,6 +67,15 @@
     const d = docDuongDan();
     const luot = ++luotMo;
     lichMo = null;
+    if (d.trang) {
+      dungDongHo(); luu(); C = null;
+      document.body.classList.remove('co-thanh-duoi');
+      veDauTrang(); $('nutMon').hidden = false; lenDau();
+      app.innerHTML = '<div class="trong">Đang mở…</div>';
+      try { await Hoc.mo(d.trang, app, () => luotMo === luot); }
+      catch (e) { if (luotMo === luot) veHong('Chưa mở được trang', [{ chu: loiMang(e) }]); }
+      return;
+    }
     if (!d.ma) { dungDongHo(); luu(); C = null; if (d.lich !== undefined) await veTrangLich(d.lich, luot); else await veTrangChu(luot); return; }
     if (!C || C.ma !== d.ma) {
       dungDongHo(); luu();
@@ -150,8 +160,8 @@
     document.title = web.ten;
     document.body.classList.remove('co-thanh-duoi');
     veDauTrang();
-    app.innerHTML =
-      '<div class="editorial-hero" style="grid-template-columns:1fr;"><div>' + (web.nhan ? '<div class="eyebrow">' + trongDong(web.nhan) + '</div>' : '') +
+    app.innerHTML = '<section id="homNay" aria-label="Hôm nay học gì"></section>' +
+      '<div class="editorial-hero gioi-thieu" style="grid-template-columns:1fr;"><div>' + (web.nhan ? '<div class="eyebrow">' + trongDong(web.nhan) + '</div>' : '') +
       '<h1>' + trongDong(web.tieuDe || web.ten) + '</h1>' + (web.gioiThieu ? '<p>' + trongDong(web.gioiThieu) + '</p>' : '') + '</div></div>' +
       '<div id="daiLich"></div>' +
       '<div class="mon-grid">' + cacMon.map((x) => {
@@ -162,6 +172,7 @@
             '<p>' + trongDong(x.mon.gioiThieuNen || 'Học lại từ gốc, mỗi bài một ý, có câu luyện kèm gợi ý.') + '</p><div class="mon-hoc" data-hoc-nen="' + x.ma + '">' + veTienDoMon(x.nen, docTt(x.ma).nen) + '</div></a>');
       }).join('') + '</div>';
     lenDau();
+    Hoc.trangChu($('homNay'));
     K.layLich().then((t) => { if (t && t.ki.length && luot === luotMo && $('daiLich')) $('daiLich').innerHTML = L.veDai(t, L.homNay()); }).catch(() => { /* chưa tải được thì bỏ dòng lịch thi */ });
     cacMon.filter((x) => x.mon && !x.loi.length).forEach((x) => K.layCamNang(x.ma, x.mon.fileCn).catch(() => null).then((cn) => {
       const o = luot === luotMo && app.querySelector('[data-hoc="' + x.ma + '"]');
@@ -794,6 +805,7 @@
       web = r.web;
       cacMon = await Promise.all(web.mon.map(K.layMon));
       if (r.loi.length) cacMon.push({ ma: 'trang-web.txt', loi: r.loi });
+      Hoc.khoiTao(cacMon.filter(x => x.mon && !x.loi.length), docTt, baiTiep);
       await dieuHuong();
     } catch (e) {
       app.innerHTML = '<div class="editorial-card"><h2>Chưa tải được trang</h2><div class="bao-loi" style="margin-top:14px;">' + H.veLoi([{ chu: loiMang(e) }]) + '</div></div>';

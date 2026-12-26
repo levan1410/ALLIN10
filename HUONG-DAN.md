@@ -144,3 +144,7 @@ Có đề Word hay PDF nhiều công thức thì bấm **Chép câu lệnh nhờ
 - **Số đề hiện dấu !** ở bảng chọn đề: bấm vào để xem dòng nào cần sửa. Các đề khác vẫn làm bình thường.
 - **Thiếu hình:** trang ghi tên hình bị thiếu. Kiểm tra tên trong đề và tên file có giống hệt nhau không, kể cả chữ hoa.
 - **Kéo thư mục mà GitHub không nhận:** dùng Chrome hoặc Edge trên máy tính, hoặc tải từng nhóm file. Mỗi lần tải tối đa 100 file, mỗi file tối đa 25 MB.
+
+## 8. Học mỗi ngày
+
+**Hôm nay học gì?** Ở đầu trang chủ, chọn thẳng bài mới, bài đến hạn hoặc nhóm câu sai. Lần đầu, em có thể bắt đầu với Toán nền. Lần sau, trang ưu tiên lộ trình em đang học dở. Mỗi lượt ôn lấy tối đa 5 câu sai gần nhất của các môn. Trả lời đúng thì câu rời khỏi sổ tay của môn đó. Muốn giữ câu đúng, em hãy luyện trong Sổ Tay Câu Sai và bỏ chọn tự gỡ.

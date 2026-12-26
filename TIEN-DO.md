@@ -29,3 +29,7 @@ Mỗi dòng “đạt bộ cũ” ghi nhận đã chạy lại `node cong-cu/kie
 - Sửa lưới mẹo và công thức dài, giữ phông gốc ngay trong web kèm giấy phép OFL. Khi dò đề, chương chưa xuất bản, Service Worker trả kết quả trống cho đúng yêu cầu dò bị 404, vẫn báo lỗi file bắt buộc. Không thay đổi cách nạp bài.
 - Lần bấm gợi ý đầu có thể trượt vì nút nhận focus làm bật bàn phím. Đã sửa để chỉ bật khi chọn ô nhập.
 - Chạy lại Node và Chrome 390/1440 trong 18,5 giây cho phần trình duyệt. Đạt kiểm tra trang và thao tác `test_00_cu`, không lỗi console, hình hay tràn ngang. Không sửa nội dung đang đăng.
+
+### A1.1 · Hôm nay học gì
+
+Ưu tiên lộ trình đang dở, mặc định bài đầu Toán nền. Dùng thời điểm học để tìm bài đã qua hai ngày. Ghép tối đa 5 câu gần nhất từ nhiều môn, chấm và gỡ đúng sổ. `test_01_hom_nay` thử hồ sơ trống, đủ ba việc và 7 câu từ hai môn. Đạt bộ cũ và ca mới ở 390/1440 px (19,5 giây cho Chrome). Không còn vướng ở ô này.
