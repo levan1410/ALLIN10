@@ -138,9 +138,16 @@
     return { loai: 'YouTube', url: new URL('https://www.youtube-nocookie.com/embed/' + id) };
   }
   const tenHopLe = x => typeof x === 'string' && x.trim() && x.length <= 120;
+  const giay = n => Number.isInteger(n) && n >= 0 && n <= 604800;
+  function locVideo(x) {
+    if (typeof x.bai !== 'string' || !tenHopLe(x.ten) || !video(x.url)) return null;
+    const tu = giay(x.tu) ? x.tu : 0, den = giay(x.den) && x.den > tu ? x.den : 0;
+    const ghi = (Array.isArray(x.ghi) ? x.ghi : []).filter(g => la(g) && giay(g.t) && typeof g.chu === 'string' && g.chu.length <= 1000)
+      .map(g => ({ t:g.t, chu:g.chu }));
+    return { bai:x.bai, ten:x.ten, url:x.url, tu, den, ghi };
+  }
   const boa = {
-    'ontap.video': x => typeof x.bai === 'string' && tenHopLe(x.ten) && video(x.url)
-      ? { bai: x.bai, ten: x.ten, url: x.url } : null,
+    'ontap.video': locVideo,
     'ontap.ngay-hoc': x => ({ hoc: true }),
     'ontap.dong-ho': x => so(x.con) !== null && x.con >= 0 && x.con <= 1500000 && so(x.den) !== null
       ? { nghi: !!x.nghi, den: x.den, con: x.con } : null,

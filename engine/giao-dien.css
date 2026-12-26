@@ -1663,3 +1663,9 @@ body a.viec:hover { border-color:var(--terracotta); background:var(--card-hover)
   .phim iframe { max-height:36vh; }
 }
 .co-video :is(.nen-phan,.guide-khoi,.q-card,.nen-cau,input,textarea,button) { scroll-margin-top:calc(var(--dau) + var(--ghim) + 12px); }
+.doan { margin-top:8px; font-size:14px; }
+.doan summary { cursor:pointer; color:var(--terracotta-strong); }
+.doan select { font:inherit; padding:6px; background:var(--card); color:var(--ink); border:1px solid var(--line-strong); border-radius:6px; }
+.doan form { align-items:end; }
+.doan form .truong:first-child,.doan [data-khoang] .truong { flex:0 1 125px; }
+.dong-ghi span { overflow-wrap:anywhere; flex:1; }

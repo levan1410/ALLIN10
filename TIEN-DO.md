@@ -53,3 +53,7 @@ Chọn một môn ưu tiên và thời lượng, lịch nghỉ, mốc thi có ng
 ### A2.2 · Khung video
 
 `test_06_khung` kiểm ba cỡ, kéo, chia đôi, ghim điện thoại, cuộn, thu/mở và chuyển bài vẫn cùng iframe. Kiểm thêm với video minh họa thật của YouTube Developers trên Chrome 1440 px, thời gian phát tăng từ 1,83 đến 3,90 giây qua lúc chuyển bài, trạng thái phát không bị tạm dừng. Đạt bộ cũ và ca mới ở 390/1440 px (36,5 giây cho Chrome). Không còn vướng ở ô này.
+
+### A2.3 · Học theo đoạn và ghi chú theo phút
+
+Dùng mốc phút:giây cho hai loại video, tua và đổi tốc độ trực tiếp trên YouTube. Drive có ghi chú và mốc để tự kéo. `test_07_doan` kiểm đầu/cuối, 3 tốc độ, ghi chú dạng chữ và JSON. Thử thêm video YouTube Developers thật trên Chrome, tua 42 giây chạy tới 45,58 ở 1,5×, đoạn 12–19 giây dừng ở 19,004 giây. Đạt bộ cũ và ca mới ở 390/1440 px (39,2 giây cho Chrome). Không còn vướng ở ô này.
