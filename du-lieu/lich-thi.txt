@@ -59,10 +59,10 @@ Phải đạt sức khỏe **loại 1 hoặc loại 2**, chỉ số BMI không q
 
 | Nhóm | Nam | Nữ | Mắt |
 |---|---|---|---|
-| **Chỉ huy, chính trị, hậu cần** | 1,65 m · 50 kg | 1,54 m · 48 kg | **Không** tuyển người cận thị |
-| **Chuyên môn kĩ thuật và cao đẳng** | 1,63 m · 50 kg | 1,54 m · 48 kg | Cận không quá 3 đi-ốp, hoặc cận 3 đến 6 đi-ốp đã phẫu thuật ổn định |
-| Thường trú từ 3 năm ở khu vực 1, hải đảo; người dân tộc thiểu số | 1,60 m · 48 kg | 1,52 m · 46 kg | Theo nhóm trường |
-| 16 dân tộc rất ít người | 1,58 m · 46 kg | 1,52 m · 44 kg | Theo nhóm trường |
+| **Chỉ huy, chính trị, hậu cần** | 1,65 m<br>50 kg | 1,54 m<br>48 kg | **Không** tuyển người cận thị |
+| **Chuyên môn kĩ thuật và cao đẳng** | 1,63 m<br>50 kg | 1,54 m<br>48 kg | Cận không quá 3 đi-ốp, hoặc cận 3 đến 6 đi-ốp đã phẫu thuật ổn định |
+| Thường trú từ 3 năm ở khu vực 1, hải đảo; người dân tộc thiểu số | 1,60 m<br>48 kg | 1,52 m<br>46 kg | Theo nhóm trường |
+| 16 dân tộc rất ít người | 1,58 m<br>46 kg | 1,52 m<br>44 kg | Theo nhóm trường |
 
 Người cận thuộc diện được tuyển phải có thị lực sau chỉnh kính hoặc sau phẫu thuật đạt 10/10, tổng hai mắt từ 19/10.
 
