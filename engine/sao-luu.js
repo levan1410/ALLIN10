@@ -170,10 +170,13 @@
     'ontap.the': x => typeof x.thuoc === 'boolean' ? {thuoc:x.thuoc} : null,
     'ontap.nhanh': x => Array.isArray(x.chon) && x.chon.length <= 5 && typeof x.de === 'string' &&
       x.chon.every(i => Number.isInteger(i) && i >= -1 && i <= 3) ? { chon:x.chon, de:x.de } : null,
+    'ontap.sai-nhanh': x => Number.isInteger(x.v) && x.v >= -1 && x.v <= 3 && typeof x.de === 'string' &&
+      x.de.length <= 20000 ? { v:x.v, de:x.de } : null,
     'ontap.video': locVideo,
     'ontap.lop': x => tenHopLe(x.ten) && https(x.url) && so(x.thuTu) !== null
       ? { ten:x.ten, url:x.url, thuTu:x.thuTu } : null,
     'ontap.ngay-hoc': x => ({ hoc: true }),
+    'ontap.sao-luu': x => ({}), // file: lần tạo file gần nhất, hoan: lần bấm Để mai
     'ontap.dong-ho': x => so(x.con) !== null && x.con >= 0 && x.con <= 1500000 && so(x.den) !== null
       ? { nghi: !!x.nghi, den: x.den, con: x.con } : null,
     'ontap.ke-hoach': x => typeof x.mon === 'string' && RE_MA.test(x.mon) &&
@@ -221,6 +224,27 @@
     return Object.fromEntries(Object.keys(boa).filter(k => nguon(k) != null).map(k => [k, loc(k, nguon(k))]));
   }
 
+  // Nhắc sao lưu. Trả về 0: chưa cần, -1: chưa sao lưu lần nào, n: đã n ngày kể từ lần gần nhất.
+  const SL = 'ontap.sao-luu', HAN_SL = 7;
+  const ngayMay = (n) => { const d = new Date(n); return [d.getFullYear(), d.getMonth() + 1, d.getDate()].map((x) => String(x).padStart(2, '0')).join('-'); };
+  function canSaoLuu(ngayHoc, moc, nay = Date.now()) {
+    if (moc.hoan && ngayMay(moc.hoan.luc) === ngayMay(nay)) return 0;
+    const ngay = Object.keys(ngayHoc);
+    if (!moc.file) return ngay.length > 1 ? -1 : 0;
+    const qua = Math.floor((nay - moc.file.luc) / 864e5);
+    return qua >= HAN_SL && ngay.some((n) => n > ngayMay(moc.file.luc)) ? qua : 0;
+  }
+  // Xin trình duyệt đừng tự xóa dữ liệu khi máy đầy. Trả về true nếu đã được nhận, null nếu không hỏi được.
+  let daXin = false;
+  async function giuLau(xin) {
+    try {
+      if (await navigator.storage.persisted()) return true;
+      if (!xin || daXin) return false;
+      daXin = true;
+      return await navigator.storage.persist();
+    } catch { return null; }
+  }
+
   function goi(kho) {
     const mon = {};
     khoaMon(kho).forEach((k) => { mon[k.slice(MON.length)] = chuanMon(docKhoa(kho, k)); });
@@ -228,7 +252,7 @@
   }
   // Số bài đã học, câu Học từ gốc đã làm đúng, đề đã chấm, câu sai, việc Lịch thi đã tích
   function dem(x) {
-    const r = { moi: Object.values(x.boSung || {}).reduce((n,d) => n + Object.keys(d).length, 0), mon: 0, bai: 0, cau: 0, de: 0, sai: 0, viec: Object.keys((x.lichThi && x.lichThi.viec) || {}).length };
+    const r = { moi: Object.entries(x.boSung || {}).reduce((n,[k,d]) => n + (k === SL ? 0 : Object.keys(d).length), 0), mon: 0, bai: 0, cau: 0, de: 0, sai: 0, viec: Object.keys((x.lichThi && x.lichThi.viec) || {}).length };
     Object.values(x.mon).forEach((t) => {
       const truoc = r.bai + r.cau + r.de + r.sai;
       r.bai += Object.keys(t.hoc).length + Object.keys(t.nen.hoc).length;
@@ -280,5 +304,5 @@
     try { moi.forEach((v, k) => dat(k, v)); } catch (e) { cu.forEach(([k]) => kho.removeItem(k)); cu.forEach(([k, v]) => dat(k, v)); throw e; }
   }
 
-  return { MON, LICH, NEN, CHE, docBang, ghiBang, sapXep, https, video, canNhac, xacNhan, chuanMon, gopMon, goi, dem, trong, doc, nap };
+  return { MON, LICH, NEN, CHE, SL, canSaoLuu, giuLau, docBang, ghiBang, sapXep, https, video, canNhac, xacNhan, chuanMon, gopMon, goi, dem, trong, doc, nap };
 });

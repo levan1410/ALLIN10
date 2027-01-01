@@ -36,7 +36,11 @@
   ];
   const soChuong = ['','i','ii','iii','iv','v','vi','vii','viii'];
   function timBai(ds,c) {
-    const s = (c.tieuDe + ' ' + c.de).toLowerCase(), ma = ds[0].ma;
+    const s = (c.tieuDe + ' ' + c.de).toLowerCase(), ma = ds[0].ma, duoi = x => x.b.nhan.split(' · ').at(-1);
+    // Câu ghi sẵn bài cần ôn, ví dụ [Bài 1.2c | Hiểu], thì khỏi đoán theo từ khóa.
+    const ghi = c.the.map(t => t.match(/^bài (\S+)$/iu)?.[1]).find(Boolean);
+    const san = ghi && ds.find(x => !x.goc && duoi(x) === ghi);
+    if (san) return san;
     const nhan = c.the.join(' ').toLowerCase().match(/chương\s+([ivx]+|\d+)/)?.[1];
     const n = Number(nhan) || soChuong.indexOf(nhan);
     const trung = n > 0 ? ds.filter(x => {
@@ -46,7 +50,7 @@
     const nhom = trung.length ? trung : ds;
     for (const [dau,k,them] of (ma === 'toan-12' ? toan : ma === 'vat-li-12' ? li : [])) {
       if (!dau.test(s)) continue;
-      const x = nhom.find(x => x.b.nhan.split(' · ').at(-1) === k && (!them || them.test(x.b.tieuDe.toLowerCase())));
+      const x = nhom.find(x => duoi(x) === k && (!them || them.test(x.b.tieuDe.toLowerCase())));
       if (x) return x;
     }
     if (ma === 'vat-li-12' && trung.length && [1,2].includes(n)) return nhom[0];

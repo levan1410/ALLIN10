@@ -37,6 +37,7 @@
   function ghiNgay(luc = Date.now()) {
     const id = maNgay(T.ngay(luc));
     if (!S.docBang(NGAY)[id]) S.ghiBang(NGAY,id,{ hoc: true, luc });
+    S.giuLau(true); // có tiến độ đáng giữ rồi mới xin
     veTuan();
   }
   function luu() { S.ghiBang(GIO,'phien',x); }

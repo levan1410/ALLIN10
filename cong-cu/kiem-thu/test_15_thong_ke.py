@@ -25,6 +25,12 @@ def thu(p):
     assert p.evaluate("""async()=> (await ThongKeHoc.tongHop(await Hoc.danhMuc())).dem
         .filter(d=>d.ma==='toan-12').map(d=>d.x.b.nhan.split(' · ').at(-1))""")==(
         '2.1.1 2.1.2 2.4 2.1.2 3.2 4.2 4.3 5.2 5.2 5.3 5.3 5.4 6.3 6.4 6.4 6.4 6.4 7.2 8.1 8.2'.split())
+    # Câu ghi sẵn [Bài ...] thì trỏ đúng bài đó, không đoán theo từ khóa.
+    p.evaluate("""()=>localStorage.setItem('ontap.mon.hoa-hoc-12',JSON.stringify({de:{1:{daCham:true}}}))""")
+    assert p.evaluate("""async()=>(await ThongKeHoc.tongHop(await Hoc.danhMuc())).dem
+        .filter(d=>d.ma==='hoa-hoc-12').map(d=>d.x.b.nhan.split(' · ').at(-1))""")==(
+        '1.2c 1.2b 2.2 2.3b 1.2a 1.2d 1.4a 2.4 3.2 1.3d 1.3c 2.6 2.6 1.5 1.3b'.split())
+    p.evaluate("localStorage.removeItem('ontap.mon.hoa-hoc-12')")
     a=p.locator('.on-yeu a').first
     h=a.get_attribute('href')
     a.click()

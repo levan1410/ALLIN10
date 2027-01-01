@@ -22,6 +22,7 @@ from playwright.sync_api import sync_playwright, expect
 GOC = Path(__file__).resolve().parents[2]
 THU = Path(__file__).resolve().parent
 sys.dont_write_bytecode = True
+LAU = ('test_14', 'test_00', 'test_18', 'test_10', 'test_23')
 
 
 class Tinh(SimpleHTTPRequestHandler):
@@ -99,6 +100,10 @@ def mot_lo_trinh(i, p):
           location.hash = link;
         })""", link)
         bo_cuc(p)
+        # Trả lời hết câu hỏi nhanh để lời giải cũng được kiểm bố cục.
+        if p.evaluate("""() => { const o=document.querySelectorAll('[data-cau-nhanh]');
+            o.forEach(n => n.querySelector('[data-dap="0"]').click()); return o.length; }"""):
+            bo_cuc(p)
         dem += 1
     if h.endswith('--nen'):
         return f'{dem} bài'
@@ -114,9 +119,18 @@ def mot_lo_trinh(i, p):
         mo(p, h+'--meo', '#oMeo')
         bo_cuc(p)
     if de:
+        # Xóa câu hỏi nhanh vừa làm sai ở trên để xem sổ lúc trống, rồi chấm mọi đề để xem sổ lúc đầy.
+        p.evaluate("localStorage.removeItem('ontap.sai-nhanh')")
         mo(p, h+'--cau-sai', '#clearMistakesWrap')
         bo_cuc(p)
         mo(p, h+'--on-sai', '.trong h2')
+        bo_cuc(p)
+        for so in de:
+            mo(p, h+'--de-'+so, '.exam-pill.current[data-so="'+so+'"]')
+            p.locator('[data-v="cham"]:visible').first.click()
+            p.wait_for_selector('.score-banner')
+            bo_cuc(p)
+        mo(p, h+'--cau-sai', '[data-v="xoasai"]')
         bo_cuc(p)
     return f'{dem} bài'
 
@@ -196,7 +210,8 @@ if __name__ == '__main__':
     tat_ca = cac_ca()
     ca = [x for x in tat_ca if not chon.ca or any(c in x[0] for c in chon.ca)]
     viec, kq, khoa = SimpleQueue(), [], Lock()
-    for ten, thu in ca:
+    # Giao ca lâu nhất trước, để cuối buổi không phải chờ một Chrome làm nốt.
+    for ten, thu in sorted(ca, key=lambda x: not x[0].startswith(LAU)):
         for w in (390, 1440):
             viec.put((w, ten, thu))
     with May(('127.0.0.1', 0), partial(Tinh, directory=str(GOC))) as may:

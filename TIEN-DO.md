@@ -133,3 +133,15 @@ Lần chạy web cuối bằng `python cong-cu/kiem-thu/chay.py` đạt 22/22 l�
 ### Bàn học Focus
 
 Đã đồng bộ main e5cee16 trước khi sửa. Giữ lộ trình ở giữa, thêm thanh công cụ, danh sách việc hôm nay, ngày mai, ưu tiên, đã xong và đồng hồ tròn dùng chung phiên học. Điện thoại dùng bố cục dọc. Không kết nối kho dữ liệu của tiện ích. Khóa ontap.viec được sao lưu. Chrome 390 và 1440 px đạt 23/23 lượt mỗi cỡ trong 87,3 giây gồm test_21_ban_hoc, thử ngoại tuyến 133 tệp, không tràn trang, không lỗi console. Xem ảnh và lan-cuoi.txt trong cong-cu/kiem-thu.
+
+### Gói 1 · Giữ tiến độ và biến câu đọc thành câu tự chấm
+
+Mở đầu kế hoạch ôn ba kì thi 2027, từ main 1ebcaa2.
+
+- **Nội dung:** 165 câu tự luyện chỉ để đọc của Hóa, Văn, V-ACT nay web chấm được: 130 câu hỏi nhanh ở cuối 26 bài, 20 câu từ vựng và 15 câu Hóa thành hai bài luyện mới. Đã đọc soát lại 165 đáp án và tính lại các câu số của Hóa. Một chương trình riêng so từng câu với main: đề, lựa chọn, đáp án, lời giải khớp hết, trừ một đề Văn cố ý viết lại cho rõ. Ở Văn, đáp án cũ dồn vào B (24/40) và không câu nào D, nên đã chia đều vị trí. Câu có lời giải nhắc chữ A, B, C, D thì giữ chỗ cũ.
+- **Sổ câu sai:** câu hỏi nhanh làm sai được ghi vào `ontap.sai-nhanh`, hiện chung với câu trong đề ở trang chủ, sổ của môn và đề ôn. Chỉ ôn lại đúng trong sổ mới gỡ.
+- **Chống mất tiến độ:** xin trình duyệt giữ dữ liệu từ lần học đầu tiên. Nhắc sao lưu từ ngày học thứ hai, rồi mỗi 7 ngày có học thêm. Ngày sao lưu nằm ở `ontap.sao-luu` và đi theo tệp. Trang Học ngoại tuyến dặn sao lưu trước khi cài trên iPhone.
+- **Sửa kèm:** công thức dài trong lựa chọn và lời giải làm trang tràn ngang trên điện thoại, nay cuộn trong khung. Bộ duyệt trang giờ xem cả lúc lời giải đã mở.
+- **Công cụ:** `node cong-cu/dong-dau.js` đổi dấu `?v=`, `kiem-tra.js` báo lỗi khi quên. Ca kiểm thử chạy song song trên bốn Chrome.
+
+`kiem-tra.js` không lỗi. Chrome 159.0.8154.113 đạt 64/64 lượt ở 390 và 1440 px trong 72,8 giây, gồm `test_22_sai_nhanh`, `test_23_nhac_sao_luu`. Chưa thử trên iPhone và Android thật.

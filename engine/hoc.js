@@ -79,12 +79,17 @@
     };
   }
 
+  // Năm câu mới sai nhất, gồm câu trong đề và câu hỏi nhanh.
   // Chỉ tải các đề thực sự có câu sai. Bỏ qua tham chiếu cũ tới câu đã rút.
-  async function namCau() {
+  async function namCau(choBai = danhMuc()) {
+    const nhanh = Nhanh.dsSai((await choBai).flatMap(x => x.ds))
+      .map(x => ({ ma: x.bai.ma, ten: x.bai.ten, luc: x.luc, nhanh: x, p: Nhanh.PHAN, c: x.c }));
     const nguon = cacMon.flatMap(({ ma, mon }) => Object.entries(docTt(ma).sai)
-      .map(([key, s]) => ({ ma, ten: mon.tenNgan, key, luc: s.luc }))).sort((a,b) => b.luc - a.luc);
+      .map(([key, s]) => ({ ma, ten: mon.tenNgan, key, luc: s.luc }))).concat(nhanh).sort((a,b) => b.luc - a.luc);
     const ds = [], de = new Map();
     for (const x of nguon) {
+      if (ds.length === 5) break;
+      if (x.nhanh) { ds.push(x); continue; }
       const [so, pi, ci] = x.key.split('-').map(Number), id = x.ma + '/' + so;
       if (!de.has(id)) {
         const raw = await K.layChu(K.goc(x.ma) + 'de/' + K.tenDe(so), true).catch(() => null);
@@ -93,7 +98,6 @@
       }
       const p = de.get(id)?.phan[pi], c = p?.cau[ci];
       if (c && p.loai !== 'tl') ds.push({ ...x, so, p, c });
-      if (ds.length === 5) break;
     }
     return ds;
   }
@@ -102,7 +106,8 @@
     thoat(loai) + '</small><strong>' + trongDong(ten) + '</strong><span>' + trongDong(chu) +
     '</span></span><span aria-hidden="true">→</span></a>';
   async function trangChu(o) {
-    const [ds, sai] = await Promise.all([danhMuc(), namCau()]);
+    const choBai = danhMuc();
+    const [ds, sai] = await Promise.all([choBai, namCau(choBai)]);
     if (!o.isConnected) return;
     const kh = keHoach();
     const uuTien = ds.filter(x => x.ma === kh?.mon);
@@ -215,6 +220,15 @@
     H.veTex(o);
   }
 
+  // Kết quả ôn lại một câu trong đề
+  function ghiDe(ma, key, v, dat) {
+    const tt = docTt(ma);
+    ThongKeHoc.luyen(ma,key,dat);
+    if (dat) delete tt.sai[key];
+    else tt.sai[key] = { luc: Date.now(), v };
+    try { localStorage.setItem(window.SaoLuu.MON + ma, JSON.stringify(tt)); return true; }
+    catch { return false; }
+  }
   trang.set('on-sai', async o => {
     const ds = await namCau();
     o.innerHTML = '<div class="hom-dau"><h1>Ôn câu sai hôm nay</h1><a href="#">Về trang chủ</a></div>' +
@@ -229,8 +243,9 @@
       const tl = { 0: {} };
       let da = false;
       function ve() {
-        vung.innerHTML = '<a class="bai-nhan" href="#' + ma + '--cau-sai">' + thoat(x.ten) + ' · Đề ' +
-          H.hai(x.so) + ' · Phần ' + p.so + '</a>' +
+        vung.innerHTML = '<a class="bai-nhan" href="#' + ma + '--cau-sai">' + thoat(x.ten) + (x.nhanh
+          ? ' · Câu hỏi nhanh' + (x.nhanh.bai.b.nhan ? ' · ' + trongDong(x.nhanh.bai.b.nhan) : '')
+          : ' · Đề ' + H.hai(x.so) + ' · Phần ' + p.so) + '</a>' +
           H.veCau(p, 0, c, i, { tl, mo: () => da, khoa: da, hinh: H.taoHinh(hinh), cheDo: 'practice' });
         if (vung.isConnected) H.veTex(vung);
       }
@@ -241,15 +256,12 @@
           o.querySelector('[role=status]').textContent = 'Em chọn đủ các ý hoặc nhập đáp số trước nhé.';
           return;
         }
-        const tt = docTt(ma);
-        ThongKeHoc.luyen(ma,key,D.chamCau(p,c,v).dung);
-        da = true; xong++; DongHoHoc.ghiNgay();
-        if (D.chamCau(p,c,v).dung) { dung++; delete tt.sai[key]; }
-        else tt.sai[key] = { luc: Date.now(), v };
+        const dat = D.chamCau(p,c,v).dung;
+        da = true; xong++; if (dat) dung++;
+        DongHoHoc.ghiNgay();
         const kq = o.querySelector('[role=status]');
         kq.textContent = 'Đã làm ' + xong + '/' + ds.length + ' · Đúng ' + dung + ' câu.';
-        try { localStorage.setItem(window.SaoLuu.MON + ma, JSON.stringify(tt)); }
-        catch { kq.textContent += ' Trình duyệt chưa lưu được.'; }
+        if (!(x.nhanh ? Nhanh.onLai(x.nhanh,v) : ghiDe(ma,key,v,dat))) kq.textContent += ' Trình duyệt chưa lưu được.';
         ve();
       }
       vung.addEventListener('input', e => { e.stopPropagation(); tl[0][i] = e.target.value; });

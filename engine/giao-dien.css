@@ -1220,7 +1220,7 @@ td code.ma, th code.ma { overflow-wrap: break-word; }
   .topbar-inner:has(.nav-tab ~ .nav-tab ~ .nav-tab ~ .nav-tab) { flex-wrap: wrap; }
 }
 .tex-khoi { display: block; overflow-x: auto; margin: 6px 0; }
-.opt-btn > span:last-child, .tf-row > div:first-child { min-width: 0; overflow-wrap: break-word; }
+.options-list > *, .opt-btn > span:last-child, .tf-row > div:first-child { min-width: 0; overflow-wrap: break-word; }
 .opt-btn .tex, .q-stem .tex { max-width: 100%; }
 .opt-btn:disabled, .tf-btn:disabled { cursor: default; }
 
@@ -1582,7 +1582,8 @@ body .lt-dai { color: var(--ink); }
 
 /* Giữ vùng cuộn riêng cho bảng và biểu thức dài hơn thân bài. */
 .split-panel > *, .tricks-grid > *, .nap-luoi > *, .truong { min-width: 0; }
-.guide-text .tex:not(.tex-khoi), .guide-list .tex:not(.tex-khoi), .q-stem .tex:not(.tex-khoi) {
+.guide-text .tex:not(.tex-khoi), .guide-list .tex:not(.tex-khoi), .q-stem .tex:not(.tex-khoi),
+.opt-btn .tex:not(.tex-khoi), .tf-row .tex:not(.tex-khoi), .explain-box .tex:not(.tex-khoi) {
   display: inline-block;
   max-width: 100%;
   overflow-x: auto;
@@ -1612,6 +1613,8 @@ body a.viec:hover { border-color:var(--terracotta); background:var(--card-hover)
 }
 .nhac-on { flex-wrap:wrap; gap:10px; }
 .nhac-on > span { flex:1 1 200px; }
+.trang-cai p + p { margin-top:10px; }
+.trang-cai h2:not(:first-child) { margin-top:24px; }
 .cong-cu-hoc { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); margin:-6px 0 24px; gap:8px; }
 .cong-cu-hoc .btn { justify-content:flex-start; gap:10px; padding:10px 16px; }
 .cong-cu-hoc .btn svg { color:var(--terracotta-strong); flex:none; }

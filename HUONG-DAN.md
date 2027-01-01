@@ -130,6 +130,7 @@ Câu 1. Nội dung
 ```
 
 - **Số phần, số câu, số điểm** do bạn ghi trong đề. Trang chia đều điểm của phần cho các câu. Phần Đúng/Sai tính theo thang 0,1 · 0,25 · 0,5 · 1.
+- **Bài cần ôn:** ghi nhãn bài trong ngoặc vuông đầu câu, ví dụ `[Bài 1.2c | Hiểu]`, thì trang Thống kê chỉ đúng bài đó khi làm sai. `node cong-cu/kiem-tra.js` báo lỗi nếu môn không có bài ấy.
 - **Công thức:** viết LaTeX giữa hai dấu `$`, ví dụ `$\frac{a}{b}$`, `$\int_0^1 x\,dx$`, `$\vec{u}$`. Công thức hóa học: `$\ce{H2SO4}$`.
 - **Chữ:** `**đậm**`, `//nghiêng//`, `x_{1}`, `10^{-3}`, `<u>gạch chân</u>`.
 - **Mã lệnh trong dòng:** đặt giữa hai cặp dấu huyền, ví dụ ``` ``<a href="#top">`` ```. Chữ bên trong hiện nguyên từng kí tự, thẻ HTML không chạy.
@@ -142,11 +143,11 @@ Có đề Word hay PDF nhiều công thức thì bấm **Chép câu lệnh nhờ
 
 ## 6. Các nút giúp học
 
-- **Sao lưu tiến độ** ở cuối trang tải một tệp `.json` về máy. Tệp có bài đã học, bài làm, sổ câu sai, việc trong lịch thi, lịch ôn, kế hoạch, đồng hồ, ngày học, thẻ, câu hỏi nhanh, ghi chú, điểm, mốc và cả đường dẫn em lưu. Cất tệp ở nơi riêng tư.
+- **Sao lưu tiến độ** ở cuối trang tải một tệp `.json` về máy. Tệp có bài đã học, bài làm, sổ câu sai, việc trong lịch thi, lịch ôn, kế hoạch, đồng hồ, ngày học, thẻ, câu hỏi nhanh, ghi chú, điểm, mốc và cả đường dẫn em lưu. Cất tệp ở nơi riêng tư. Tiến độ chỉ nằm trong trình duyệt của máy đang dùng, nên từ ngày học thứ hai, rồi cứ 7 ngày có học thêm, đầu trang chủ hiện dòng nhắc. Bấm **Sao lưu ngay** hoặc **Để mai**.
 - **Khôi phục** cho phép chọn cả tệp cũ. Chọn **Gộp** để kết hợp với tiến độ hiện có. Dùng **Thay hẳn** khi muốn lấy dữ liệu trong tệp thay cho dữ liệu trên máy. Trước khi thay, hãy tải một bản sao của tiến độ hiện tại. Web không tự gửi dữ liệu giữa các máy.
 - **Che công thức** (đầu mỗi bài có công thức, phím `H`): công thức phần lý thuyết bị làm mờ để tự nhớ lại, bấm từng ô để so. Ví dụ, bài tập và gợi ý không bị che.
 - **Gạch bỏ phương án** khi làm đề: bấm dấu ✕ ở cuối phương án, hoặc bấm chuột phải.
-- **Luyện lại câu sai**: mở **Sổ Tay Câu Sai**, bấm **Luyện lại**. Làm đúng thì câu đó tự rời khỏi sổ tay, bỏ dấu tích nếu muốn giữ.
+- **Luyện lại câu sai**: sổ gom cả câu trong đề lẫn câu hỏi nhanh cuối bài. Mở **Sổ Tay Câu Sai**, bấm **Luyện lại**. Làm đúng thì câu đó tự rời khỏi sổ tay, bỏ dấu tích nếu muốn giữ.
 
 ## 7. Khi có gì đó chưa đúng
 
@@ -181,7 +182,7 @@ Có đề Word hay PDF nhiều công thức thì bấm **Chép câu lệnh nhờ
 
 ## 10. Ôn kiến thức
 
-**Câu hỏi nhanh.** Cuối bài có câu hỏi, bấm một đáp án để xem kết quả kèm lời giải. Bấm **Làm lại câu hỏi nhanh** để tự thử lần nữa. Nếu bài chưa có câu hỏi, trang không hiện khung này.
+**Câu hỏi nhanh.** Cuối bài có câu hỏi, bấm một đáp án để xem kết quả kèm lời giải. Câu sai tự vào sổ câu sai của môn và vào mục **Sổ câu sai** ở trang chủ. Bấm **Làm lại câu hỏi nhanh** để tự thử lần nữa. Làm lại đúng ngay trong bài chưa gỡ câu khỏi sổ, vì vừa xem lời giải xong thì chưa chắc đã nhớ. Ôn lại đúng trong sổ mới gỡ. Nếu bài chưa có câu hỏi, trang không hiện khung này.
 
 Người soạn xem [mẫu cẩm nang](mau/cam-nang-mau.txt). Đặt một dòng `[CÂU HỎI NHANH]` sau bài và ví dụ, trước bài tiếp theo. Viết từ 3 đến 5 câu, đánh số liên tiếp từ `Câu 1.`. Mỗi câu có bốn lựa chọn A, B, C, D khác nhau, đánh dấu * ngay trước chữ cái đúng và kết thúc bằng dòng `Lời giải:` kèm giải thích. Chọn **Nạp thêm nội dung → Kiến thức** để kiểm tra và bấm thử. Bấm trong bản xem trước không ghi tiến độ.
 
@@ -195,7 +196,7 @@ Người soạn xem [mẫu cẩm nang](mau/cam-nang-mau.txt). Đặt một dòng
 
 ## 11. Theo dõi tiến bộ
 
-**Thống kê.** Chọn **Thống kê** trên trang chủ, chọn một môn để xem theo chương và dạng bài. Bấm vào một trong ba bài có tỉ lệ sai cao nhất để đọc lại. Nếu bằng nhau, bài sai nhiều câu hơn được ưu tiên. Kết quả luyện lại thay cho kết quả trước của câu đó. Bài nền và câu hỏi nhanh tính theo lần kiểm tra còn lưu. Liên kết ôn tập được gợi ý theo nhãn chương và từ khóa của câu hỏi.
+**Thống kê.** Chọn **Thống kê** trên trang chủ, chọn một môn để xem theo chương và dạng bài. Bấm vào một trong ba bài có tỉ lệ sai cao nhất để đọc lại. Nếu bằng nhau, bài sai nhiều câu hơn được ưu tiên. Kết quả luyện lại thay cho kết quả trước của câu đó. Bài nền và câu hỏi nhanh tính theo lần kiểm tra còn lưu. Liên kết ôn tập lấy theo bài ghi sẵn trong câu, ví dụ `[Bài 1.2c | Hiểu]`. Câu không ghi bài thì được gợi ý theo nhãn chương và từ khóa.
 
 **Sổ điểm thi thử.** Trên trang chủ chọn **Sổ điểm thi thử**, chọn môn, ngày thi rồi nhập điểm theo thang 10 và bấm **Lưu điểm**. Mỗi môn lưu một điểm mỗi ngày. Dùng **Sửa** để thay điểm ngày đó, **Xóa** để bỏ. Muốn so sánh, nhập mốc của riêng em và bấm **Lưu mốc**. Đường nét đứt biểu thị mốc, các chấm biểu thị từng ngày thi. Dùng **Bỏ mốc** khi không cần nữa. Chỉ nhập điểm của em trên thiết bị riêng và giữ kín tệp sao lưu.
 
@@ -203,4 +204,4 @@ Người soạn xem [mẫu cẩm nang](mau/cam-nang-mau.txt). Đặt một dòng
 
 ## 12. Học khi mất mạng
 
-**Cài và học ngoại tuyến.** Khi có mạng, chọn **Học ngoại tuyến** trên trang chủ. Trên Android, dùng **Cài ứng dụng** nếu có hoặc chọn **Thêm vào màn hình chính** trong trình đơn Chrome. Trên iPhone, vào Safari → Chia sẻ → Thêm vào MH chính. Mở bằng biểu tượng mới, chọn **Tải để học ngoại tuyến** và đợi thông báo đã tải xong. Thử tắt mạng và mở một bài. Khi có mạng, mở lại web để nhận bản mới. Tải lại các bài trước khi đi học nếu có thêm nội dung. Video và lớp học bên ngoài cần kết nối. Nếu xóa dữ liệu trang hoặc máy tự dọn bộ nhớ, cần tải lại. Nhớ sao lưu tiến độ thường xuyên.
+**Cài và học ngoại tuyến.** Khi có mạng, chọn **Học ngoại tuyến** trên trang chủ. Trên Android, dùng **Cài ứng dụng** nếu có hoặc chọn **Thêm vào màn hình chính** trong trình đơn Chrome. Trên iPhone, sao lưu tiến độ trong Safari trước, vì ứng dụng vừa cài bắt đầu trống, rồi vào Safari → Chia sẻ → Thêm vào MH chính. Cài xong thì mở ứng dụng, bấm **Khôi phục** và chọn tệp vừa tải. Mở bằng biểu tượng mới, chọn **Tải để học ngoại tuyến** và đợi thông báo đã tải xong. Thử tắt mạng và mở một bài. Khi có mạng, mở lại web để nhận bản mới. Tải lại các bài trước khi đi học nếu có thêm nội dung. Video và lớp học bên ngoài cần kết nối. Nếu xóa dữ liệu trang hoặc máy tự dọn bộ nhớ, cần tải lại. Nhớ sao lưu tiến độ thường xuyên.

@@ -48,11 +48,16 @@
     if (!navigator.onLine || !await kho.match(goc+'du-lieu/trang-web.txt')) throw Error();
   }
   Hoc.trang.set('cai',async o=>{
-    o.innerHTML='<div class="hom-dau"><h1>Học ngoại tuyến</h1></div><section class="editorial-card">' +
+    o.innerHTML='<div class="hom-dau"><h1>Học ngoại tuyến</h1></div><section class="editorial-card trang-cai">' +
       '<h2>1. Lưu bài trên máy</h2><p>Khi có mạng, tải bài, hình và đề trước. Tải lại sau khi có bài mới. Video và lớp online vẫn cần mạng.</p>' +
       '<button class="btn btn-primary" data-tai-bai>Tải để học ngoại tuyến</button><p role="status"></p>' +
-      '<h2>2. Thêm vào màn hình chính</h2><p>Android mở trình đơn Chrome, chọn Cài đặt ứng dụng hoặc Thêm vào màn hình chính. Trên iPhone mở Safari, bấm Chia sẻ rồi Thêm vào MH chính. Mở từ biểu tượng và tải bài trong ứng dụng vừa cài.</p>' +
-      '<button class="btn" data-cai>Cài ứng dụng</button></section>';
+      '<h2>2. Thêm vào màn hình chính</h2><p><strong>Đã học trên trình duyệt rồi thì sao lưu trước khi cài.</strong> Ứng dụng trên iPhone không lấy được tiến độ đang có trong Safari. Cài xong, mở ứng dụng rồi bấm Khôi phục ở cuối trang và chọn file vừa tải.</p><p>Android mở trình đơn Chrome, chọn Cài đặt ứng dụng hoặc Thêm vào màn hình chính. Trên iPhone mở Safari, bấm Chia sẻ rồi Thêm vào MH chính. Mở từ biểu tượng và tải bài trong ứng dụng vừa cài.</p>' +
+      '<button class="btn" data-cai>Cài ứng dụng</button>' +
+      '<h2>3. Giữ tiến độ không bị mất</h2><p data-giu></p></section>';
+    o.querySelector('[data-giu]').textContent = (await SaoLuu.giuLau(false)
+      ? 'Trình duyệt đã nhận giữ tiến độ, không tự xóa khi máy đầy.'
+      : 'Trình duyệt chưa hứa giữ tiến độ lâu dài. Safari có thể xóa dữ liệu của trang sau bảy ngày không mở.') +
+      ' Xóa dữ liệu duyệt web hoặc mất máy thì vẫn mất, nên mỗi tuần hãy bấm Sao lưu tiến độ ở cuối trang một lần.';
     const cai=o.querySelector('[data-cai]'), nut=o.querySelector('[data-tai-bai]'), bao=o.querySelector('[role=status]');
     cai.hidden=!loiMoi;
     cai.onclick=async()=>{await loiMoi.prompt(); loiMoi=null; cai.hidden=true;};
