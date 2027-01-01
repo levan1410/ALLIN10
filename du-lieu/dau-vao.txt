@@ -1,0 +1,352 @@
+# Bài kiểm tra đầu vào ALLIN10 (tự soạn, 4 phần, mỗi phần 12 câu, 15 phút)
+# Thẻ [mã kĩ năng | mức độ] gắn câu với du-lieu/ban-do.txt.
+
+PHẦN I. Toán gốc (15 phút)
+
+Câu 1. [T-01 | Rất dễ] Giá trị của biểu thức $8 - (13 - 5) + (-4)$ bằng bao nhiêu?
+A. $-14$
+*B. $-4$
+C. $4$
+D. $14$
+Lời giải: Bỏ ngoặc trước có dấu trừ phải đổi dấu tất cả số hạng bên trong: $8 - 13 + 5 - 4 = -5 + 5 - 4 = -4$. A sai do quên đổi dấu $-5$ thành $+5$; C và D sai dấu.
+
+Câu 2. [T-02 | Rất dễ] Giá trị của biểu thức $(-4)^2 - (-2)^3$ bằng bao nhiêu?
+*A. $24$
+B. $8$
+C. $-8$
+D. $-24$
+Lời giải: $(-4)^2 = 16$ (có ngoặc, mũ chẵn ra dương) và $(-2)^3 = -8$ (mũ lẻ ra âm). Vậy $16 - (-8) = 16 + 8 = 24$. B sai do tính $16 - 8$; C sai do nhầm $(-4)^2 = -16$.
+
+Câu 3. [T-03 | Dễ] Kết quả rút gọn của phép tính $\frac{3}{4} - \frac{5}{6}$ là
+A. $-\frac{1}{2}$
+B. $\frac{1}{12}$
+*C. $-\frac{1}{12}$
+D. $-\frac{2}{10}$
+Lời giải: Mẫu chung nhỏ nhất của $4$ và $6$ là $12$. Quy đồng: $\frac{3}{4} = \frac{9}{12}$, $\frac{5}{6} = \frac{10}{12}$. Hiệu là $\frac{9 - 10}{12} = -\frac{1}{12}$. D sai do trừ tử với tử, mẫu với mẫu.
+
+Câu 4. [T-04 | Dễ] Rút gọn biểu thức $A = (x - 3)^2 - x(x - 6)$ ta được
+A. $-9$
+B. $6x + 9$
+C. $9 - 12x$
+*D. $9$
+Lời giải: Khai triển $(x - 3)^2 = x^2 - 6x + 9$ và $-x(x - 6) = -x^2 + 6x$. Cộng lại: $(x^2 - x^2) + (-6x + 6x) + 9 = 9$. C sai do quên đổi dấu khi nhân $-x$ với $-6$.
+
+Câu 5. [T-05 | Rất dễ] Nghiệm của phương trình $3(x - 2) = x + 4$ là
+*A. $x = 5$
+B. $x = 3$
+C. $x = -1$
+D. $x = 1$
+Lời giải: Khai triển: $3x - 6 = x + 4$. Chuyển vế đổi dấu: $3x - x = 4 + 6 \Rightarrow 2x = 10 \Rightarrow x = 5$. B sai do không nhân $3$ với $-2$; D sai do chuyển $-6$ sang phải không đổi dấu.
+
+Câu 6. [T-06 | Dễ] Tổng hai nghiệm của phương trình $2x^2 - 6x + 4 = 0$ là
+A. $2$
+*B. $3$
+C. $-3$
+D. $6$
+Lời giải: Tính $\Delta = (-6)^2 - 4 \cdot 2 \cdot 4 = 36 - 32 = 4 > 0$, nên $x_1 = \frac{6 - 2}{4} = 1$, $x_2 = \frac{6 + 2}{4} = 2$. Tổng $x_1 + x_2 = 1 + 2 = 3$. C sai dấu; D quên chia cho $a = 2$.
+
+Câu 7. [T-07 | Dễ] Tập xác định của hàm số $y = \frac{\sqrt{x - 2}}{x - 5}$ là
+A. $[2; +\infty)$
+B. $(2; +\infty) \setminus \{5\}$
+*C. $[2; +\infty) \setminus \{5\}$
+D. $\mathbb{R} \setminus \{5\}$
+Lời giải: Biểu thức dưới căn cần $x - 2 \ge 0 \Leftrightarrow x \ge 2$ (lấy cả $2$, dùng ngoặc vuông); mẫu khác $0$ cần $x - 5 \ne 0 \Leftrightarrow x \ne 5$. Kết hợp được $[2; +\infty) \setminus \{5\}$.
+
+Câu 8. [T-08 | Dễ] Biểu thức $f(x) = x^2 - 5x + 6$ nhận giá trị **âm** khi và chỉ khi
+A. $x < 2$ hoặc $x > 3$
+B. $2 \le x \le 3$
+C. $-3 < x < -2$
+*D. $2 < x < 3$
+Lời giải: $f(x) = (x - 2)(x - 3) = 0$ khi $x = 2$ hoặc $x = 3$. Hệ số $a = 1 > 0$ nên $f(x)$ âm trong khoảng hai nghiệm: $2 < x < 3$. B sai vì tại $x = 2, 3$ thì $f(x) = 0$.
+
+Câu 9. [T-09 | Rất dễ] Đồ thị hàm số $y = 2x^2 - 4x + 1$ cắt trục tung $Oy$ tại điểm nào?
+*A. $(0; 1)$
+B. $(1; 0)$
+C. $(0; -1)$
+D. $(2; 1)$
+Lời giải: Mọi điểm trên trục tung $Oy$ đều có hoành độ $x = 0$. Thay $x = 0$ được $y = 2 \cdot 0^2 - 4 \cdot 0 + 1 = 1$. Giao điểm là $(0; 1)$.
+
+Câu 10. [T-10 | Dễ] Giá trị giới hạn $\lim_{x \to +\infty} \frac{6x - 1}{2x + 3}$ bằng
+A. $0$
+*B. $3$
+C. $-3$
+D. $+\infty$
+Lời giải: Chia cả tử và mẫu cho $x$: $\frac{6 - 1/x}{2 + 3/x}$. Khi $x \to +\infty$, $1/x \to 0$ và $3/x \to 0$, nên giới hạn bằng $\frac{6}{2} = 3$.
+
+Câu 11. [T-11 | Dễ] Đạo hàm của hàm số $y = x^3 - 3x^2 + 5x - 7$ là
+A. $y' = 3x^2 - 3x + 5$
+B. $y' = 3x^2 - 6x - 7$
+*C. $y' = 3x^2 - 6x + 5$
+D. $y' = x^2 - 6x + 5$
+Lời giải: Dùng $(x^n)' = n x^{n-1}$ và đạo hàm hằng số bằng $0$: $(x^3)' = 3x^2$, $(-3x^2)' = -6x$, $(5x)' = 5$, $(-7)' = 0$. Vậy $y' = 3x^2 - 6x + 5$.
+
+Câu 12. [T-13 | Vừa] Cho hàm số $y = f(x)$ có đạo hàm $f'(x) = x(x - 2)$. Hàm số đã cho nghịch biến trên khoảng nào?
+A. $(-\infty; 0)$
+B. $(2; +\infty)$
+C. $(-\infty; 2)$
+*D. $(0; 2)$
+Lời giải: $f'(x) = 0$ tại $x = 0$ và $x = 2$. Hệ số bậc hai dương ($1 > 0$) nên $f'(x) < 0$ trên $(0; 2)$, tức là hàm số nghịch biến trên $(0; 2)$.
+
+PHẦN II. Lí và Hóa (15 phút)
+
+Câu 1. [L-02 | Rất dễ] Quá trình chất chuyển trực tiếp từ thể **lỏng** sang thể **rắn** gọi là
+*A. sự đông đặc
+B. sự nóng chảy
+C. sự bay hơi
+D. sự ngưng tụ
+Lời giải: Lỏng sang rắn là đông đặc. Nóng chảy là rắn sang lỏng; bay hơi là lỏng sang khí; ngưng tụ là khí sang lỏng.
+
+Câu 2. [L-03 | Rất dễ] Nhiệt độ $27\text{ }^\circ\text{C}$ tương ứng với bao nhiêu kelvin ($\text{K}$)?
+A. $246\text{ K}$
+*B. $300\text{ K}$
+C. $273\text{ K}$
+D. $327\text{ K}$
+Lời giải: Dùng công thức $T(\text{K}) = t(^\circ\text{C}) + 273 = 27 + 273 = 300\text{ K}$. A sai do lấy $273 - 27$.
+
+Câu 3. [L-04 | Dễ] Một lượng khí nhận nhiệt lượng $Q = 120\text{ J}$ và thực hiện công $A' = 50\text{ J}$ đẩy pít-tông. Theo quy ước $\Delta U = Q + A$, độ biến thiên nội năng $\Delta U$ của khí là
+A. $170\text{ J}$
+B. $-70\text{ J}$
+*C. $70\text{ J}$
+D. $-170\text{ J}$
+Lời giải: Khí nhận nhiệt nên $Q = +120\text{ J}$; khí thực hiện công (tỏa ra ngoài) nên $A = -A' = -50\text{ J}$. Vậy $\Delta U = 120 + (-50) = 70\text{ J}$.
+
+Câu 4. [L-05 | Dễ] Nhiệt lượng cần truyền để làm tăng nhiệt độ của $2\text{ kg}$ nước (nhiệt dung riêng $c = 4200\text{ J/(kg}\cdot\text{K)}$) thêm $10\text{ }^\circ\text{C}$ là
+A. $42\text{ kJ}$
+B. $8,4\text{ kJ}$
+C. $420\text{ kJ}$
+*D. $84\text{ kJ}$
+Lời giải: Áp dụng $Q = mc\Delta t = 2 \cdot 4200 \cdot 10 = 84\,000\text{ J} = 84\text{ kJ}$.
+
+Câu 5. [L-09 | Dễ] Một lượng khí lí tưởng xác định giữ nhiệt độ không đổi. Nếu nén thể tích giảm đi một nửa thì áp suất của khí sẽ
+*A. tăng gấp đôi
+B. giảm đi một nửa
+C. không đổi
+D. tăng gấp bốn lần
+Lời giải: Theo định luật Boyle ($pV = \text{hằng số}$ khi $T$ không đổi), áp suất tỉ lệ nghịch với thể tích. Thể tích giảm 2 lần thì áp suất tăng 2 lần.
+
+Câu 6. [L-19 | Dễ] Hạt nhân nguyên tử ${}_{11}^{23}\text{Na}$ có số neutron bằng bao nhiêu?
+A. $11$
+*B. $12$
+C. $23$
+D. $34$
+Lời giải: Số khối $A = 23$, số proton $Z = 11$. Số neutron $N = A - Z = 23 - 11 = 12$.
+
+Câu 7. [H-01 | Rất dễ] Tên gọi đúng theo danh pháp IUPAC của ester $\ce{CH3COOCH3}$ là
+A. ethyl formate
+B. methyl formate
+*C. methyl acetate
+D. ethyl acetate
+Lời giải: Gốc alcohol là $-\ce{CH3}$ (methyl), gốc carboxylic acid là $\ce{CH3COO}-$ (acetate), nên tên là methyl acetate.
+
+Câu 8. [H-03 | Dễ] Thủy phân hoàn toàn $0,1\text{ mol}$ ester đơn chức no, mạch hở $\ce{CH3COOC2H5}$ bằng dung dịch $\ce{NaOH}$ vừa đủ thu được bao nhiêu gam muối $\ce{CH3COONa}$? (Cho $M_{\ce{CH3COONa}} = 82\text{ g/mol}$)
+A. $4,1\text{ g}$
+B. $16,4\text{ g}$
+C. $82\text{ g}$
+*D. $8,2\text{ g}$
+Lời giải: Phương trình $\ce{CH3COOC2H5 + NaOH -> CH3COONa + C2H5OH}$. Tỉ lệ mol 1:1 nên $n_{\text{muối}} = 0,1\text{ mol}$, khối lượng $m = 0,1 \cdot 82 = 8,2\text{ g}$.
+
+Câu 9. [H-05 | Rất dễ] Carbohydrate nào sau đây có nhiều trong mật ong và còn được gọi là đường trái cây?
+*A. Fructose
+B. Tinh bột
+C. Cellulose
+D. Saccharose
+Lời giải: Fructose là đồng phân của glucose, có vị ngọt đậm và có nhiều trong mật ong, trái cây chín.
+
+Câu 10. [H-07 | Dễ] Dung dịch chất nào sau đây làm quỳ tím chuyển sang màu xanh?
+A. $\ce{CH3COOH}$
+*B. $\ce{CH3NH2}$
+C. $\ce{C2H5OH}$
+D. $\ce{CH3COOC2H5}$
+Lời giải: $\ce{CH3NH2}$ (methylamine) là amine mạch hở có tính base yếu nên làm quỳ tím hóa xanh. Acetic acid hóa đỏ; ethanol và ethyl acetate không đổi màu quỳ.
+
+Câu 11. [H-09 | Rất dễ] Polymer nào sau đây được điều chế bằng phản ứng trùng ngưng?
+A. Poly(vinyl chloride) (PVC)
+B. Polyethylene (PE)
+*C. Nylon-6,6
+D. Polystyrene (PS)
+Lời giải: PE, PVC, PS điều chế bằng phản ứng trùng hợp từ các alkene. Nylon-6,6 được tạo bằng phản ứng trùng ngưng giữa hexamethylenediamine và adipic acid (tách ra $\ce{H2O}$).
+
+Câu 12. [H-11 | Dễ] Trong pin Galvani $\ce{Zn - Cu}$, thanh kim loại nào đóng vai trò cực âm (anode) và xảy ra quá trình gì?
+A. Thanh $\ce{Cu}$, xảy ra sự oxi hóa
+B. Thanh $\ce{Zn}$, xảy ra sự khử
+C. Thanh $\ce{Cu}$, xảy ra sự khử
+*D. Thanh $\ce{Zn}$, xảy ra sự oxi hóa
+Lời giải: Kẽm hoạt động mạnh hơn đồng ($E^\circ_{\ce{Zn^{2+}/Zn}} < E^\circ_{\ce{Cu^{2+}/Cu}}$) nên thanh $\ce{Zn}$ là anode (cực âm), bị oxi hóa: $\ce{Zn -> Zn^{2+} + 2e-}$.
+
+PHẦN III. Văn và tiếng Việt (15 phút)
+
+Ngữ liệu: Sương sớm còn vương trên ngọn cỏ ven đồi. Dòng suối nhỏ len lỏi qua khe đá, reo lên từng tiếng trong trẻo như lời mời gọi của một ngày mới. Người nông dân gùi chiếc sọt tre bước chậm trên lối mòn quen thuộc, đôi mắt hiền hòa dõi về phía ruộng bậc thang đang ửng vàng ánh nắng.
+
+Câu 1. [V-01 | Rất dễ] Ý chính của đoạn văn trên là gì?
+*A. Miêu tả cảnh buổi sáng yên bình nơi vùng đồi núi và nhịp sống lao động giản dị
+B. Kể lại một cuộc phiêu lưu mạo hiểm trên núi cao
+C. Phê phán việc khai thác đất đồi làm ruộng bậc thang
+D. Giải thích sự hình thành sương sớm ở vùng núi
+Lời giải: Đoạn văn gợi không khí trong lành (sương sớm, suối reo, nắng vàng) cùng hình ảnh người nông dân bước ra đồng, không có xung đột hay giải thích khoa học.
+
+Câu 2. [V-02 | Rất dễ] Câu "Dòng suối nhỏ len lỏi qua khe đá, reo lên từng tiếng trong trẻo như lời mời gọi của một ngày mới." sử dụng những biện pháp tu từ nào?
+A. Điệp ngữ và nói quá
+*B. Nhân hóa và so sánh
+C. Ẩn dụ và hoán dụ
+D. Câu hỏi tu từ và tương phản
+Lời giải: Suối "len lỏi", "reo lên" là nhân hóa; cụm "như lời mời gọi của một ngày mới" dùng từ "như" là so sánh.
+
+Câu 3. [V-03 | Dễ] Trong truyện ngắn, người kể chuyện biết rõ mọi suy nghĩ, cảm xúc thầm kín của tất cả các nhân vật nhưng không trực tiếp xuất hiện trong câu chuyện thì dùng ngôi kể nào?
+A. Ngôi thứ nhất
+B. Ngôi thứ hai
+*C. Ngôi thứ ba toàn tri
+D. Ngôi thứ ba hạn tri
+Lời giải: Người kể giấu mình là ngôi thứ ba; biết hết suy nghĩ mọi nhân vật gọi là toàn tri. Hạn tri chỉ đi theo nhận thức của một hoặc vài nhân vật.
+
+Câu 4. [V-05 | Dễ] Đặc điểm nổi bật nhất của **văn bản thông tin** là gì?
+A. Tập trung bộc lộ cảm xúc chủ quan bằng vần điệu
+B. Luôn xây dựng tình huống kịch tính và lời thoại nhân vật
+C. Ưu tiên miêu tả hư cấu để tạo sự bất ngờ
+*D. Cung cấp dữ kiện, số liệu, sự kiện khách quan một cách rõ ràng
+Lời giải: Văn bản thông tin nhằm truyền đạt kiến thức, sự kiện, số liệu đáng tin cậy về thế giới thực.
+
+Câu 5. [V-09 | Rất dễ] Dòng nào dưới đây viết **đúng** chính tả tất cả các từ?
+*A. chắt chiu, trăn trở, súc tích, giấu giếm
+B. chắc chiu, trăn trở, xúc tích, dấu giếm
+C. chắt chiu, chăn trở, súc tích, giấu diếm
+D. chắc chiu, trăn trở, xúc tích, giấu giếm
+Lời giải: Viết đúng là "chắt chiu" (tiết kiệm từng chút), "trăn trở", "súc tích" (cô đọng, giàu ý), "giấu giếm".
+
+Câu 6. [V-09 | Dễ] Từ nào sau đây dùng **sai** nghĩa trong câu: "Cô ấy là người rất **bảo thủ** nên luôn cởi mở đón nhận ý kiến mới"?
+A. cởi mở
+*B. bảo thủ
+C. đón nhận
+D. ý kiến mới
+Lời giải: "Bảo thủ" nghĩa là giữ khăng khăng lối cũ, ngại thay đổi — trái ngược với "cởi mở đón nhận ý kiến mới".
+
+Câu 7. [V-10 | Dễ] Trong từ Hán Việt **đồng tâm**, yếu tố **đồng** có nghĩa là gì?
+A. Trẻ em
+B. Kim loại đồng
+*C. Cùng, giống nhau
+D. Cánh đồng
+Lời giải: "Đồng tâm" nghĩa là cùng một lòng, chung ý chí (như đồng lòng, đồng hương).
+
+Câu 8. [V-10 | Dễ] Cặp từ nào dưới đây dễ bị dùng nhầm vì gần âm và **có nghĩa đúng**?
+A. Bàng quan (thờ ơ) – bàng quang (sự ngạc nhiên)
+B. Tham quan (muốn quyền lực) – tham lam (đi xem)
+C. Sát nhập (gộp lại) – sáp nhập (đánh nhau)
+*D. Xử lí (giải quyết) – xử trí (giải quyết theo tình huống)
+Lời giải: Đúng phải là: bàng quang là cơ quan trong cơ thể (ngạc nhiên là bàng hoàng); tham quan là đi xem nơi nào đó; sáp nhập là gộp lại. D đúng nghĩa cả hai từ.
+
+Câu 9. [V-11 | Dễ] Câu nào dưới đây mắc lỗi **thiếu chủ ngữ**?
+*A. Qua bài học này đã giúp em hiểu sâu hơn về tinh thần tự học.
+B. Em đã hiểu sâu hơn về tinh thần tự học qua bài học này.
+C. Bài học này đã giúp em hiểu sâu hơn về tinh thần tự học.
+D. Nhờ có bài học này, em hiểu sâu hơn về tinh thần tự học.
+Lời giải: Trong câu A, cụm "Qua bài học này" là trạng ngữ chỉ phương tiện, còn phía sau bắt đầu bằng vị ngữ "đã giúp em..." nên thiếu chủ ngữ.
+
+Câu 10. [V-11 | Vừa] Câu nào dưới đây mắc lỗi **mơ hồ** (có thể hiểu theo hai nghĩa khác nhau)?
+A. Nam đặt cuốn sách giáo khoa màu xanh lên bàn học.
+*B. Mẹ bảo em mang áo của mình đi giặt.
+C. Hôm nay cả lớp đi lao động trồng cây xanh.
+D. Chiếc đồng hồ treo tường chạy rất chính xác.
+Lời giải: Trong câu B, từ "mình" có thể hiểu là áo của mẹ hoặc áo của em, gây hai cách hiểu nên mắc lỗi mơ hồ.
+
+Câu 11. [V-12 | Dễ] Để liên kết câu sau với câu trước trong đoạn: "Trời đổ mưa rất to. ______, chúng em vẫn đến trường đúng giờ.", nên điền từ nối nào?
+A. Vì vậy
+B. Hơn nữa
+*C. Tuy nhiên
+D. Do đó
+Lời giải: Hai vế có quan hệ tương phản (mưa to nhưng vẫn đi đúng giờ) nên dùng quan hệ từ "Tuy nhiên".
+
+Câu 12. [V-12 | Dễ] Trong câu ca dao "Bầu ơi thương lấy bí cùng / Tuy rằng khác giống nhưng chung một giàn", cặp từ "bầu – bí" có tác dụng gì?
+A. Nói giảm nói tránh chuyện buồn
+B. Mô tả thuần túy kĩ thuật trồng trọt
+C. Liệt kê hai loại quả đắt tiền
+*D. Ẩn dụ chỉ con người tuy khác hoàn cảnh nhưng cần yêu thương, đùm bọc nhau
+Lời giải: "Bầu" và "bí" được dùng theo lối ẩn dụ để nhắn nhủ tình đoàn kết, tương thân tương ái giữa người với người.
+
+PHẦN IV. Tiếng Anh và lô gích (15 phút)
+
+Câu 1. [A-01 | Rất dễ] Chọn từ đúng: //Lan ______ to school by bicycle every morning.//
+*A. goes
+B. go
+C. going
+D. went
+Lời giải: Dấu hiệu "every morning" chỉ thói quen ở hiện tại đơn. Chủ ngữ ngôi thứ ba số ít "Lan" cần động từ thêm -es: "goes".
+
+Câu 2. [A-01 | Dễ] Chọn từ loại đúng: //We need a ______ plan before starting the group project.//
+A. clearly
+*B. clear
+C. clarity
+D. clearness
+Lời giải: Trước danh từ "plan" cần một tính từ bổ nghĩa: "clear" (rõ ràng). A là trạng từ, C và D là danh từ.
+
+Câu 3. [A-02 | Dễ] Chuyển sang bị động: //The students cleaned the classroom yesterday.//
+A. The classroom cleans by the students yesterday.
+B. The classroom is cleaned by the students yesterday.
+*C. The classroom was cleaned by the students yesterday.
+D. The classroom were cleaned by the students yesterday.
+Lời giải: "Yesterday" là quá khứ đơn, "the classroom" là danh từ số ít nên dùng cấu trúc bị động quá khứ đơn: "was + V3/ed" → "was cleaned".
+
+Câu 4. [A-02 | Dễ] Chọn động từ hòa hợp đúng với chủ ngữ: //Each of the books on the table ______ a different cover.//
+A. are
+B. have
+C. were
+*D. has
+Lời giải: Chủ ngữ chính là "Each" (mỗi) — luôn chia động từ số ít. Trong 4 đáp án chỉ "has" (cùng nghĩa sở hữu) đúng ngôi số ít.
+
+Câu 5. [A-03 | Dễ] Chọn liên từ phù hợp: //______ it was raining heavily, the match continued on schedule.//
+*A. Although
+B. Because
+C. Therefore
+D. Despite
+Lời giải: Sau chỗ trống là một mệnh đề ("it was raining heavily") và hai vế đối lập nghĩa (mưa to nhưng trận đấu vẫn tiếp tục) nên dùng "Although". "Despite" cần cụm danh từ hoặc V-ing.
+
+Câu 6. [A-04 | Dễ] Chọn cụm từ cố định đúng: //You should ______ notes during the lecture so you can review later.//
+A. do
+*B. take
+C. make
+D. give
+Lời giải: Cụm cố định trong tiếng Anh là "take notes" (ghi chép), không dùng do/make/give.
+
+Câu 7. [A-07 | Dễ] Biết rằng: "Nếu trời mưa thì đường trơn." Hôm nay người ta thấy **đường không trơn**. Kết luận nào sau đây chắc chắn đúng?
+A. Hôm nay trời mưa
+B. Hôm nay trời có thể mưa hoặc không
+*C. Hôm nay trời không mưa
+D. Không thể rút ra kết luận gì
+Lời giải: Từ mệnh đề "Nếu $P$ thì $Q$", nếu $Q$ sai thì chắc chắn $P$ sai (phủ định kéo theo). Đường không trơn ⇒ trời không mưa.
+
+Câu 8. [A-07 | Vừa] Có ba học sinh An, Bình, Chi mang đúng ba màu áo khác nhau: đỏ, xanh, vàng. Biết: (1) An không mặc áo đỏ; (2) Bình mặc áo xanh. Hỏi Chi mặc áo màu gì?
+A. Xanh
+B. Vàng
+C. Không xác định được
+*D. Đỏ
+Lời giải: Bình đã mặc áo xanh. Còn hai màu đỏ và vàng cho An và Chi. Vì An không mặc đỏ nên An mặc vàng, suy ra Chi chắc chắn mặc áo đỏ.
+
+Câu 9. [A-08 | Dễ] Bốn bạn P, Q, R, S xếp thành một hàng dọc từ trước ra sau (vị trí 1 đến 4). Biết: P đứng ngay trước Q; R đứng đầu hàng (vị trí 1); S không đứng vị trí 2. Ai đứng cuối hàng (vị trí 4)?
+*A. S
+B. P
+C. Q
+D. R
+Lời giải: R ở vị trí 1. S không ở vị trí 2 nên cặp liền kề (P, Q) chỉ có thể đứng ở (2, 3) (vì nếu đứng ở (3, 4) thì S phải ở 2, mâu thuẫn). Vậy thứ tự duy nhất là R - P - Q - S, người đứng cuối là S.
+
+Câu 10. [A-08 | Vừa] Bốn môn Toán, Lí, Hóa, Văn xếp vào 4 tiết 1, 2, 3, 4 (mỗi môn một tiết). Biết: Toán học trước Lí; Hóa học ngay sau Lí; Văn học tiết 1. Môn nào học ở tiết 3?
+A. Toán
+*B. Lí
+C. Hóa
+D. Văn
+Lời giải: Văn ở tiết 1. Còn lại tiết 2, 3, 4 cho Toán, Lí, Hóa. Vì Toán trước Lí và Hóa ngay sau Lí nên thứ tự bắt buộc là Toán (2), Lí (3), Hóa (4). Vậy tiết 3 là Lí.
+
+Câu 11. [A-09 | Dễ] Dựa vào bảng số liệu minh họa doanh thu của một cửa hàng sách:
+| Tháng | Tháng 1 | Tháng 2 | Tháng 3 | Tháng 4 |
+|---|---|---|---|---|
+| Doanh thu (triệu đồng) | 40 | 50 | 45 | 65 |
+Tổng doanh thu cả 4 tháng là bao nhiêu triệu đồng?
+A. $180$
+B. $190$
+*C. $200$
+D. $210$
+Lời giải: Cộng cả 4 tháng: $40 + 50 + 45 + 65 = 90 + 110 = 200$ triệu đồng.
+
+Câu 12. [A-10 | Dễ] Với bảng số liệu ở Câu 11 (Tháng 1: 40 triệu đồng; Tháng 2: 50 triệu đồng), doanh thu Tháng 2 tăng bao nhiêu phần trăm so với Tháng 1?
+A. $10\%$
+B. $20\%$
+C. $50\%$
+*D. $25\%$
+Lời giải: Mức tăng là $50 - 40 = 10$ triệu đồng. Tỉ lệ tăng so với Tháng 1 là $\frac{10}{40} \cdot 100\% = 25\%$. B sai do chia nhầm cho $50$ (Tháng 2).

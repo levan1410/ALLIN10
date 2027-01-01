@@ -12,7 +12,7 @@
     const kho = await caches.open('allin10:'+goc);
     const ds = new Set(['index.html','nap-de.html','manifest.webmanifest','engine/icon-192.png','engine/icon-512.png',
       'engine/katex/katex.min.js','engine/katex/mhchem.min.js','engine/katex/katex.min.css',
-      'mau/mon-mau.txt','mau/nen-mau.txt','mau/de-mau.txt','mau/cam-nang-mau.txt','du-lieu/lich-thi.txt']);
+      'mau/mon-mau.txt','mau/nen-mau.txt','mau/de-mau.txt','mau/cam-nang-mau.txt','du-lieu/lich-thi.txt','du-lieu/ban-do.txt','du-lieu/dau-vao.txt']);
     for (const file of ['index.html','nap-de.html']) {
       const doc = new DOMParser().parseFromString(await (await fetch(file)).text(),'text/html');
       for (const n of doc.querySelectorAll('script[src],link[rel=stylesheet]')) ds.add(n.getAttribute('src')||n.getAttribute('href'));
