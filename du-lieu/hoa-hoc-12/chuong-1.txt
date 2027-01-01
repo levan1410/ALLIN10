@@ -379,57 +379,7 @@ Tiêu đề: Các bẫy thường gặp trong đề thi ở Bài 1
 [BÀI HỌC]
 Nhãn: 1.9
 Tiêu đề: Câu hỏi tự kiểm tra Bài 1
-Tự làm ra giấy trước, xong mới mở lời giải từng câu để so.
-
-[VÍ DỤ]
-Nhãn: CÂU 1
-Tiêu đề: Trắc nghiệm 4 lựa chọn · Mức Biết/Hiểu
-Cho ba hợp chất hữu cơ có cùng phân tử khối ($M = 74$): methyl acetate (X), butan-1-ol (Y) và propanoic acid (Z). Thứ tự sắp xếp các chất theo chiều **tăng dần** nhiệt độ sôi là:
-
-A. Z < Y < X.
-B. X < Y < Z.
-C. Y < X < Z.
-D. X < Z < Y.
-Lời giải:
-**Đáp án B.** Ở cùng $M = 74$, methyl acetate ($t_s$ = 57 °C) không có liên kết hydrogen liên phân tử nên sôi thấp nhất; butan-1-ol ($t_s$ = 118 °C) có liên kết hydrogen liên phân tử; propanoic acid ($t_s$ = 141 °C) có liên kết hydrogen dimer bền nhất nên sôi cao nhất.
-
-[VÍ DỤ]
-Nhãn: CÂU 2
-Tiêu đề: Trắc nghiệm 4 lựa chọn · Mức Hiểu
-Phát biểu nào sau đây **đúng** về acid béo và chất béo?
-
-A. Linoleic acid ($\ce{CH3[CH2]4CH=CHCH2CH=CH[CH2]7COOH}$) thuộc nhóm acid béo omega-3.
-B. Ở 25 °C, tristearin và tripalmitin ở trạng thái lỏng, không tan trong nước.
-C. Dầu mỡ để lâu trong không khí bị ôi là do liên kết đôi $\ce{C=C}$ trong gốc acid béo không no bị oxi hóa chậm bởi oxygen không khí tạo chất có mùi khó chịu.
-D. Phân tử triolein chứa tổng cộng 3 liên kết $\pi$ và làm mất màu tối đa 3 phân tử $\ce{Br2}$.
-Lời giải:
-**Đáp án C.** Phương án A sai vì liên kết đôi đầu tiên tính từ đuôi $\ce{-CH3}$ của linoleic acid nằm ở C số 6 nên là **omega-6**; B sai vì tristearin và tripalmitin chứa gốc acid béo no nên ở trạng thái **rắn** ở 25 °C; D sai vì triolein có tổng cộng **6 liên kết $\pi$** (3 $\ce{C=C}$ và 3 $\ce{C=O}$); chỉ C đúng.
-
-[VÍ DỤ]
-Nhãn: CÂU 3
-Tiêu đề: Trắc nghiệm Đúng/Sai · Chuẩn Phần II TN THPT
-Một học sinh tiến hành thí nghiệm thủy phân ethyl acetate theo đúng quy trình SGK Hóa học 12 KNTT: cho 1,0 mL ethyl acetate vào hai ống nghiệm (1) và (2); thêm 2 mL dung dịch $\ce{H2SO4}$ 20% vào ống (1) và 2 mL dung dịch $\ce{NaOH}$ 30% vào ống (2); sau đó đun cách thủy hai ống nghiệm ở 60–70 °C trong vài phút. Xác định tính **Đúng (Đ)** hay **Sai (S)** của từng nhận định:
-
-a) Trước khi đun nóng, chất lỏng trong cả hai ống nghiệm tách thành hai lớp và ethyl acetate nằm ở lớp dưới.
-b) Sau khi đun cách thủy một thời gian, chất lỏng trong ống nghiệm (2) trở thành hỗn hợp đồng nhất.
-c) Đun cách thủy ở 60–70 °C nhằm cung cấp nhiệt cho phản ứng mà vẫn hạn chế sự bay hơi của ethyl acetate (sôi ở 77,1 °C).
-d) Thí nghiệm chứng tỏ thủy phân ester trong môi trường acid xảy ra hoàn toàn hơn so với trong môi trường kiềm.
-Lời giải:
-**Đáp án: a) Sai | b) Đúng | c) Đúng | d) Sai.** Ý (a) sai vì ethyl acetate (d = 0,902 g/cm³) nhẹ hơn nước và dung dịch acid/kiềm nên nổi ở **lớp trên**; ý (b) đúng vì phản ứng xà phòng hóa trong $\ce{NaOH}$ diễn ra một chiều tạo $\ce{CH3COONa}$ và $\ce{C2H5OH}$ đều tan tốt trong nước; ý (c) đúng vì nhiệt độ 60–70 °C thấp hơn điểm sôi 77,1 °C của ester giúp hạn chế thất thoát hơi; ý (d) sai vì thủy phân trong môi trường **kiềm** (một chiều) hoàn toàn và tốt hơn trong môi trường acid (thuận nghịch).
-
-[VÍ DỤ]
-Nhãn: CÂU 4
-Tiêu đề: Trả lời ngắn · Chuẩn Phần III TN THPT
-Dầu chuối (isoamyl acetate) được điều chế bằng cách đun nóng hỗn hợp gồm 30,0 g acetic acid và 35,2 g isoamyl alcohol ($\ce{(CH3)2CHCH2CH2OH}$) có xúc tác $\ce{H2SO4}$ đặc. Biết hiệu suất phản ứng đạt 75%. Tính khối lượng (gam) isoamyl acetate thu được.
-Lời giải:
-**Đáp án: 39.** Ta có $n_{\ce{CH3COOH}} = 30,0 / 60 = 0,5\text{ mol}$ và $n_{\text{isoamyl alcohol}} = 35,2 / 88 = 0,4\text{ mol}$. Vì 0,4 < 0,5 nên hiệu suất tính theo isoamyl alcohol, suy ra khối lượng isoamyl acetate ($\ce{C7H14O2}$, $M = 130$) là $m = 0,4 \times 75\% \times 130 = 39\text{ g}$.
-
-[VÍ DỤ]
-Nhãn: CÂU 5
-Tiêu đề: Điền đáp án số nguyên · Chuẩn bài thi QDA mã QĐ01
-Hydrogen hóa hoàn toàn hỗn hợp gồm 176,8 g triolein và 87,8 g trilinolein (xúc tác Ni, $t^\circ, p$) thu được $m$ gam tristearin. Giá trị của $m$ là bao nhiêu? //(Quy cách QĐ01: chỉ nhập số nguyên, không ghi đơn vị).//
-Lời giải:
-**Đáp án: 267.** Ta có $n_{\text{triolein}} = 176,8 / 884 = 0,2\text{ mol}$ và $n_{\text{trilinolein}} = 87,8 / 878 = 0,1\text{ mol}$. Khi hydrogen hóa hoàn toàn, cả hai chất đều chuyển về tristearin ($M = 890$) với tổng số mol bảo toàn là $0,2 + 0,1 = 0,3\text{ mol}$, suy ra $m = 0,3 \times 890 = 267\text{ g}$. //(Kiểm chứng BTKL: $n_{\ce{H2}} = 0,2 \times 3 + 0,1 \times 6 = 1,2\text{ mol} \implies m = 176,8 + 87,8 + 1,2 \times 2 = 267\text{ g}$).//
+Năm câu tự kiểm tra của phần này nằm trong Đề 01, mục **Làm đề**: Phần I câu 1 và 2, Phần II câu 1, Phần III câu 1 và 2. Làm ra giấy trước rồi mới nhập đáp án. Web chấm, hiện lời giải và giữ câu sai trong sổ câu sai.
 
 [CHƯƠNG]
 Nhãn: CHƯƠNG 1 · ESTER – LIPID
@@ -648,57 +598,7 @@ Tiêu đề: Các bẫy thường gặp trong đề thi ở Bài 2
 [BÀI HỌC]
 Nhãn: 2.9
 Tiêu đề: Câu hỏi tự kiểm tra Bài 2
-Tự làm ra giấy trước, xong mới mở lời giải từng câu để so.
-
-[VÍ DỤ]
-Nhãn: CÂU 1
-Tiêu đề: Trắc nghiệm 4 lựa chọn · Mức Biết
-Chất nào sau đây là thành phần chính của **xà phòng**?
-
-A. $\ce{CH3COONa}$.
-B. $\ce{CH3[CH2]11OSO3Na}$.
-C. $\ce{C15H31COONa}$.
-D. $\ce{CH3[CH2]11C6H4SO3Na}$.
-Lời giải:
-**Đáp án C.** $\ce{C15H31COONa}$ (sodium palmitate) là muối sodium của acid béo nên là thành phần chính của xà phòng. $\ce{CH3COONa}$ là muối acid mạch ngắn (không phải xà phòng); B và D là chất giặt rửa tổng hợp.
-
-[VÍ DỤ]
-Nhãn: CÂU 2
-Tiêu đề: Trắc nghiệm 4 lựa chọn · Mức Hiểu
-Phát biểu nào sau đây **sai** khi nói về xà phòng và chất giặt rửa?
-
-A. Xà phòng và chất giặt rửa tổng hợp đều có cấu tạo gồm phần phân cực (đầu ưa nước) và phần không phân cực (đuôi kị nước).
-B. Khi giặt rửa trong nước cứng nên dùng chất giặt rửa tổng hợp thay vì xà phòng.
-C. Nước quả bồ kết, vỏ quả bồ hòn chứa saponin là chất giặt rửa tự nhiên.
-D. Trong công nghiệp, dầu mỏ chuyển hóa trực tiếp thành $\ce{R-SO3H}$ hoặc $\ce{R-OSO3H}$ chỉ qua một giai đoạn duy nhất để làm chất giặt rửa tổng hợp.
-Lời giải:
-**Đáp án D.** Quá trình sản xuất chất giặt rửa tổng hợp từ dầu mỏ phải trải qua **nhiều giai đoạn** chế biến hóa dầu (tách phân đoạn, tạo alkylbenzene hoặc alcohol béo, sau đó sulfonate hóa/sulfate hóa) chứ không thể chuyển hóa trực tiếp trong một giai đoạn. Các phát biểu A, B, C đều đúng.
-
-[VÍ DỤ]
-Nhãn: CÂU 3
-Tiêu đề: Trắc nghiệm Đúng/Sai · Chuẩn Phần II TN THPT
-Tiến hành thí nghiệm điều chế xà phòng theo quy trình SGK Hóa học 12 KNTT: Bước 1 cho khoảng 2 g dầu thực vật và 4 mL dung dịch $\ce{NaOH}$ 40% vào bát sứ; Bước 2 đun sôi nhẹ hỗn hợp khoảng 10 phút, khuấy liên tục bằng đũa thủy tinh và thỉnh thoảng thêm vài giọt nước cất; Bước 3 đổ hỗn hợp vào cốc chứa khoảng 30 mL dung dịch $\ce{NaCl}$ bão hòa, khuấy nhẹ rồi để nguội. Xác định tính **Đúng (Đ)** hay **Sai (S)** của từng nhận định:
-
-a) Ở bước 2, việc thêm nước cất nhằm giữ thể tích hỗn hợp không đổi để phản ứng thủy phân diễn ra liên tục và tránh cháy khét.
-b) Sau bước 3, lớp chất rắn màu trắng nổi lên trên bề mặt dung dịch là glycerol.
-c) Có thể thay dung dịch $\ce{NaCl}$ bão hòa ở bước 3 bằng dung dịch $\ce{HCl}$ bão hòa để tách xà phòng nhanh hơn.
-d) Phần dung dịch còn lại sau khi tách hết lớp rắn nổi lên ở bước 3 có khả năng hòa tan $\ce{Cu(OH)2}$ tạo dung dịch màu xanh lam thẫm.
-Lời giải:
-**Đáp án: a) Đúng | b) Sai | c) Sai | d) Đúng.** Ý (a) đúng; ý (b) sai vì lớp chất rắn trắng nổi lên là **xà phòng (muối sodium của acid béo)**, còn glycerol tan trong dung dịch phía dưới; ý (c) sai vì $\ce{HCl}$ phản ứng với muối xà phòng chuyển hết thành acid béo tự do $\ce{RCOOH}\downarrow$; ý (d) đúng vì dung dịch dưới chứa glycerol ($\ce{C3H5(OH)3}$) có các nhóm $\ce{-OH}$ liền kề nên hòa tan $\ce{Cu(OH)2}$ tạo dung dịch phức xanh lam thẫm.
-
-[VÍ DỤ]
-Nhãn: CÂU 4
-Tiêu đề: Trả lời ngắn · Chuẩn Phần III TN THPT
-Chỉ số xà phòng hóa là số miligam $\ce{KOH}$ cần để xà phòng hóa hết triglyceride và trung hòa hết acid béo tự do trong 1 g chất béo. Một mẫu chất béo chứa 80,6% tripalmitin và 6,4% palmitic acid tự do về khối lượng, phần còn lại là tạp chất trơ không phản ứng với $\ce{KOH}$. Tính chỉ số xà phòng hóa của mẫu chất béo này.
-Lời giải:
-**Đáp án: 182.** Xét 1 g mẫu chất béo: có 0,806 g tripalmitin ($0,806 / 806 = 0,001\text{ mol} \implies$ cần 0,003 mol $\ce{KOH}$) và 0,064 g palmitic acid ($0,064 / 256 = 0,00025\text{ mol} \implies$ cần 0,00025 mol $\ce{KOH}$). Tổng $n_{\ce{KOH}} = 0,00325\text{ mol}$, suy ra chỉ số xà phòng hóa $I_x = 0,00325 \times 56 \times 1000 = 182\text{ mg KOH/g}$.
-
-[VÍ DỤ]
-Nhãn: CÂU 5
-Tiêu đề: Điền đáp án số nguyên · Chuẩn bài thi QDA mã QĐ01
-Xà phòng hóa 806 kg tripalmitin bằng dung dịch $\ce{NaOH}$ dư với hiệu suất toàn bộ quá trình đạt 90%. Đem toàn bộ lượng muối sodium palmitate thu được phối trộn phụ gia để đóng thành các bánh xà phòng loại 90 g chứa 75% sodium palmitate về khối lượng. Số bánh xà phòng thu được là bao nhiêu? //(Quy cách QĐ01: chỉ nhập số nguyên, không ghi đơn vị).//
-Lời giải:
-**Đáp án: 11120.** Ta có $n_{\text{tripalmitin}} = 806 / 806 = 1,0\text{ kmol}$. Với $H = 90\%$, lượng sodium palmitate ($M = 278$) thu được là $m = 3 \times 1,0 \times 90\% \times 278 = 750,6\text{ kg}$. Mỗi bánh 90 g (0,090 kg) chứa $0,090 \times 75\% = 0,0675\text{ kg}$ muối, suy ra số bánh là $750,6 / 0,0675 = 11\,120$ bánh.
+Năm câu tự kiểm tra của phần này nằm trong Đề 01, mục **Làm đề**: Phần I câu 3 và 4, Phần II câu 2, Phần III câu 3 và 4. Làm ra giấy trước rồi mới nhập đáp án. Web chấm, hiện lời giải và giữ câu sai trong sổ câu sai.
 
 [CHƯƠNG]
 Nhãn: CHƯƠNG 1 · ESTER – LIPID
@@ -868,64 +768,4 @@ Tiêu đề: Bảng tổng hợp các bẫy toàn Chương 1
 [BÀI HỌC]
 Nhãn: 3.8
 Tiêu đề: Câu hỏi tự kiểm tra tổng hợp Chương 1
-Tự làm ra giấy trước, xong mới mở lời giải từng câu để so.
-
-[VÍ DỤ]
-Nhãn: CÂU 1
-Tiêu đề: Trắc nghiệm 4 lựa chọn · Mức Hiểu
-Số đồng phân **cấu tạo** ester mạch hở ứng với công thức phân tử $\ce{C4H6O2}$ là:
-
-A. 4.
-B. 5.
-C. 6.
-D. 3.
-Lời giải:
-**Đáp án B.** Với $\ce{C4H6O2}$ ($k = 2$, gồm 1 nhóm $\ce{-COO-}$ và 1 liên kết $\ce{C=C}$), có **5 đồng phân cấu tạo** ester mạch hở là $\ce{HCOOCH=CH-CH3}$, $\ce{HCOOCH2-CH=CH2}$, $\ce{HCOOC(CH3)=CH2}$, $\ce{CH3COOCH=CH2}$ và $\ce{CH2=CH-COOCH3}$. //(Lưu ý: đề chỉ hỏi đồng phân **cấu tạo** nên không tách riêng cặp cis–trans của $\ce{HCOOCH=CH-CH3}$; nếu hỏi tổng số đồng phân cả hình học mới là 6).//
-
-[VÍ DỤ]
-Nhãn: CÂU 2
-Tiêu đề: Trắc nghiệm 4 lựa chọn · Mức Hiểu · Liên thông lớp 11
-Hợp chất hữu cơ đơn chức X có công thức phân tử $\ce{C3H6O2}$. Phổ hồng ngoại (IR) của X xuất hiện một mũi hấp thụ mạnh, nhọn ở số sóng 1740 cm⁻¹ và một tín hiệu ở 1240 cm⁻¹, nhưng **không** có bất kì vùng hấp thụ rộng nào trong khoảng 3650–2500 cm⁻¹. Biết X không phản ứng với thuốc thử Tollens. Tên gọi của X là:
-
-A. propanoic acid.
-B. ethyl formate.
-C. methyl acetate.
-D. hydroxyacetone.
-Lời giải:
-**Đáp án C.** Phổ IR có mũi mạnh $\ce{C=O}$ (1740 cm⁻¹) và $\ce{C-O}$ (1240 cm⁻¹), vắng hoàn toàn vùng $\ce{O-H}$ ở 3650–2500 cm⁻¹ nên X là **ester** $\ce{C3H6O2}$ (loại propanoic acid và hợp chất chứa $\ce{-OH}$). Vì X không tráng bạc với thuốc thử Tollens nên loại ethyl formate ($\ce{HCOOC2H5}$), suy ra X là **methyl acetate** ($\ce{CH3COOCH3}$).
-
-[VÍ DỤ]
-Nhãn: CÂU 3
-Tiêu đề: Trắc nghiệm Đúng/Sai · Chuẩn Phần II TN THPT
-Xác định tính **Đúng (Đ)** hay **Sai (S)** của mỗi nhận định tổng hợp sau:
-
-a) Aspirin ($o\text{-}\ce{CH3COO-C6H4-COOH}$) phản ứng tối đa với dung dịch $\ce{NaOH}$ đun nóng theo tỉ lệ mol 1:3.
-b) Saponin trong quả bồ kết, bồ hòn có phần kị nước là khung hydrocarbon đa vòng và phần ưa nước chứa nhiều nhóm $\ce{-OH}$, dùng tốt trong nước cứng và dễ bị phân hủy sinh học.
-c) Phản ứng thủy phân chất béo trong môi trường acid hoặc môi trường kiềm đều thu được glycerol và đều xảy ra một chiều.
-d) Nhiệt độ nóng chảy của elaidic acid (//trans//-9-octadecenoic acid) cao hơn oleic acid (//cis//-9-octadecenoic acid) do mạch carbon cấu hình //trans// thẳng hơn, xếp khít hơn làm tăng tương tác van der Waals.
-Lời giải:
-**Đáp án: a) Đúng | b) Đúng | c) Sai | d) Đúng.** Ý (a) đúng vì aspirin có 1 nhóm $\ce{-COOH}$ (tỉ lệ 1:1) và 1 nhóm ester của phenol $\ce{CH3COO-C6H4-}$ (tỉ lệ 1:2) → tổng tỉ lệ 1:3; ý (b) đúng; ý (c) sai vì thủy phân chất béo trong môi trường acid là **phản ứng thuận nghịch**; ý (d) đúng vì mạch dạng //trans// của elaidic acid ($t_{nc}$ khoảng 43–45 °C) xếp khít hơn mạch gập khúc dạng //cis// của oleic acid ($t_{nc}$ khoảng 13,4–16,3 °C).
-
-[VÍ DỤ]
-Nhãn: CÂU 4
-Tiêu đề: Trả lời ngắn · Chuẩn Phần III TN THPT
-Theo hệ số năng lượng thực phẩm Atwater của Tổ chức Lương thực và Nông nghiệp Liên Hợp Quốc (FAO), trung bình 1 g chất béo cung cấp khoảng 37 kJ năng lượng. Một khẩu phần ăn chứa 20 g dầu thực vật (coi là 100% chất béo) cung cấp khoảng bao nhiêu kilojoule (kJ) năng lượng từ lượng dầu đó?
-Lời giải:
-**Đáp án: 740.** Năng lượng từ 20 g chất béo theo hệ số Atwater FAO là $E = 20 \times 37 = 740\text{ kJ}$.
-
-[VÍ DỤ]
-Nhãn: CÂU 5
-Tiêu đề: Điền đáp án phân số tối giản · Chuẩn bài thi QDA mã QĐ01
-Đun nóng hỗn hợp gồm 0,10 mol vinyl acetate ($\ce{CH3COOCH=CH2}$) và 0,05 mol phenyl formate ($\ce{HCOOC6H5}$) với 250 mL dung dịch $\ce{NaOH}$ 1,0 M đến khi phản ứng hoàn toàn. Cô cạn cẩn thận dung dịch sau phản ứng (các sản phẩm hữu cơ dễ bay hơi đều bay hơi hết cùng nước) thu được $m$ gam chất rắn khan. Giá trị của $m$ là bao nhiêu? //(Quy cách QĐ01: nhập số nguyên hoặc phân số tối giản, không ghi đơn vị).//
-Lời giải:
-**Đáp án: 97/5.** Các phản ứng xảy ra hoàn toàn theo phương trình:
-
-$$\ce{CH3COOCH=CH2} + \ce{NaOH} \xrightarrow{t^\circ} \ce{CH3COONa} + \ce{CH3CHO}\uparrow$$
-
-$$\ce{HCOOC6H5} + 2\ce{NaOH} \xrightarrow{t^\circ} \ce{HCOONa} + \ce{C6H5ONa} + \ce{H2O}$$
-
-Ta có $n_{\ce{NaOH}\text{ bđ}} = 0,25\text{ mol}$, $n_{\ce{NaOH}\text{ pư}} = 0,10 + 2 \times 0,05 = 0,20\text{ mol} \implies n_{\ce{NaOH}\text{ dư}} = 0,05\text{ mol}$. Khi cô cạn, $\ce{CH3CHO}$ và $\ce{H2O}$ bay hơi hết, chất rắn khan gồm 0,10 mol $\ce{CH3COONa}$ ($M = 82$), 0,05 mol $\ce{HCOONa}$ ($M = 68$), 0,05 mol $\ce{C6H5ONa}$ ($M = 116$) và 0,05 mol $\ce{NaOH}$ dư ($M = 40$):
-
-$$m = 0,10 \times 82 + 0,05 \times 68 + 0,05 \times 116 + 0,05 \times 40 = 8,2 + 3,4 + 5,8 + 2,0 = 19,4\text{ g}$$
-
-//(Kiểm chứng BTKL: $m = (0,10 \times 86 + 0,05 \times 122 + 0,25 \times 40) - (0,10 \times 44 + 0,05 \times 18) = 24,7 - 5,3 = 19,4\text{ g}$).// Quy đổi sang phân số tối giản đúng quy cách QĐ01: $19,4 = 194/10 = \mathbf{97/5}$.
+Năm câu tự kiểm tra của phần này nằm trong Đề 01, mục **Làm đề**: Phần I câu 5 và 6, Phần II câu 3, Phần III câu 5 và 6. Làm ra giấy trước rồi mới nhập đáp án. Web chấm, hiện lời giải và giữ câu sai trong sổ câu sai.

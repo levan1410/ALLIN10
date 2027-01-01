@@ -83,67 +83,43 @@ Tiêu đề: Các bẫy thường gặp và câu hỏi luyện tập
 - **Bẫy "đánh tráo từ tuyệt đối" trong phương án nhiễu QDA:** Các đáp án sai hay cài từ cực đoan (//chỉ có, hoàn toàn, duy nhất, tất cả, luôn luôn, không bao giờ//), trong khi văn bản gốc dùng cách diễn đạt chừng mực (//phần lớn, thường, góp phần, có thể//). //Cách gỡ:// Gặp từ tuyệt đối phải kiểm tra chéo ngay lập tức với văn bản gốc.
 - **Bẫy mất cân đối thời gian:** Ở bài thi THPT, sa đà quá lâu vào phần Đọc hiểu làm bài Nghị luận bị "đầu voi đuôi chuột" hoặc không kịp kết bài. Ở bài thi QDA, dừng quá 2 phút cho một câu đơn sẽ khiến thí sinh thiếu giờ ở các chùm đọc hiểu cuối. //Chiến thuật phân bổ khuyến nghị cho QDA:// Hoàn thành 25 câu đơn trong khoảng 15–17 phút (khoảng 35–40 giây/câu), dành khoảng 35–37 phút cho 5 chùm đọc hiểu (trung bình khoảng 7 phút/chùm) và 2–3 phút cuối rà soát câu phân vân.
 
-Làm 5 câu dưới đây trước, xong mới mở đáp án từng câu để so.
+Làm câu hỏi nhanh ở cuối bài này, mỗi câu tự nghĩ xong mới bấm. Bấm vào là web chấm ngay và hiện lời giải. Câu sai tự vào sổ câu sai để hôm sau làm lại.
 
-[VÍ DỤ]
-Nhãn: CÂU 1
-Tiêu đề: Chọn đáp án đúng
-Theo cấu trúc định dạng đề thi môn Ngữ văn Kỳ thi Tốt nghiệp THPT từ năm 2025 (ban hành theo Quyết định 764/QĐ-BGDĐT), hình thức thi, thời gian và tỉ lệ điểm được quy định như thế nào?
-
+[CÂU HỎI NHANH]
+Câu 1. Theo cấu trúc định dạng đề thi môn Ngữ văn Kỳ thi Tốt nghiệp THPT từ năm 2025 (ban hành theo Quyết định 764/QĐ-BGDĐT), hình thức thi, thời gian và tỉ lệ điểm được quy định như thế nào?
 A. Trắc nghiệm kết hợp tự luận trong 90 phút; Đọc hiểu 4,0 điểm, Viết 6,0 điểm.
-B. Tự luận hoàn toàn trong 120 phút; Đọc hiểu 4,0 điểm, Viết 6,0 điểm.
+*B. Tự luận hoàn toàn trong 120 phút; Đọc hiểu 4,0 điểm, Viết 6,0 điểm.
 C. Tự luận hoàn toàn trong 120 phút; Đọc hiểu 3,0 điểm, Viết 7,0 điểm.
 D. Tự luận hoàn toàn trong 150 phút; Đọc hiểu 4,0 điểm, Viết 6,0 điểm.
-Lời giải:
-**Đáp án: B.** Theo Quyết định 764/QĐ-BGDĐT, môn Ngữ văn thi theo hình thức tự luận trong 120 phút, gồm Phần I – Đọc hiểu (4,0 điểm) và Phần II – Viết (6,0 điểm). Các phương án A, C, D sai về hình thức, thời gian hoặc phân bổ điểm.
+Lời giải: Theo Quyết định 764/QĐ-BGDĐT, môn Ngữ văn thi theo hình thức tự luận trong 120 phút, gồm Phần I – Đọc hiểu (4,0 điểm) và Phần II – Viết (6,0 điểm). Các phương án A, C, D sai về hình thức, thời gian hoặc phân bổ điểm.
 
-[VÍ DỤ]
-Nhãn: CÂU 2
-Tiêu đề: Chọn đáp án đúng
-Trong bài thi Đánh giá năng lực Quân đội (QDA), Phần 2 (Văn học – Ngôn ngữ) gồm 50 câu làm trong 55 phút. Nhận định nào sau đây mô tả ĐÚNG về cấu trúc phần thi này?
-
-A. Gồm 25 câu đơn và 5 chùm câu hỏi (mỗi chùm 5 câu chung một ngữ liệu); kiến thức phân bổ theo chương trình THPT khoảng 60% lớp 12, 30% lớp 11, 10% lớp 10.
+Câu 2. Trong bài thi Đánh giá năng lực Quân đội (QDA), Phần 2 (Văn học – Ngôn ngữ) gồm 50 câu làm trong 55 phút. Nhận định nào sau đây mô tả ĐÚNG về cấu trúc phần thi này?
+*A. Gồm 25 câu đơn và 5 chùm câu hỏi (mỗi chùm 5 câu chung một ngữ liệu); kiến thức phân bổ theo chương trình THPT khoảng 60% lớp 12, 30% lớp 11, 10% lớp 10.
 B. Gồm 30 câu đơn và 4 chùm câu hỏi; thí sinh trả lời sai sẽ bị trừ 0,25 điểm mỗi câu.
 C. Gồm 50 câu hỏi độc lập bám sát 100% các tác phẩm trong sách giáo khoa Ngữ văn 12.
 D. Gồm 25 câu trắc nghiệm 4 lựa chọn và 25 câu điền đáp án ngắn; tỉ lệ độ khó chia đều cho 3 cấp độ.
-Lời giải:
-**Đáp án: A.** Phần 2 bài thi QDA gồm 25 câu đơn và 5 chùm 5 câu, phân bổ chương trình khoảng 60% lớp 12, 30% lớp 11, 10% lớp 10. Phương án B sai vì sai không bị trừ điểm; C sai vì ngữ liệu mở rộng ngoài SGK; D sai vì toàn bộ 50 câu đều là trắc nghiệm 4 lựa chọn và tỉ lệ độ khó là 20% – 60% – 20%.
+Lời giải: Phần 2 bài thi QDA gồm 25 câu đơn và 5 chùm 5 câu, phân bổ chương trình khoảng 60% lớp 12, 30% lớp 11, 10% lớp 10. Phương án B sai vì sai không bị trừ điểm; C sai vì ngữ liệu mở rộng ngoài SGK; D sai vì toàn bộ 50 câu đều là trắc nghiệm 4 lựa chọn và tỉ lệ độ khó là 20% – 60% – 20%.
 
-[VÍ DỤ]
-Nhãn: CÂU 3
-Tiêu đề: Chọn đáp án đúng
-Một tác phẩm văn học miêu tả đời sống theo lối chi tiết "như thật", chú trọng lí giải mối quan hệ giữa hoàn cảnh xã hội với sự hình thành tính cách con người và loại trừ sự "tô vẽ", lí tưởng hóa. Đặc điểm này thuộc phong cách sáng tác nào?
-
+Câu 3. Một tác phẩm văn học miêu tả đời sống theo lối chi tiết "như thật", chú trọng lí giải mối quan hệ giữa hoàn cảnh xã hội với sự hình thành tính cách con người và loại trừ sự "tô vẽ", lí tưởng hóa. Đặc điểm này thuộc phong cách sáng tác nào?
 A. Phong cách cổ điển.
 B. Phong cách lãng mạn.
-C. Phong cách hiện thực.
-D. Phong cách siêu thực.
-Lời giải:
-**Đáp án: C.** Đây là định nghĩa cốt lõi của phong cách hiện thực trong //Tri thức ngữ văn// Bài 1, phân biệt với phong cách cổ điển (tính quy phạm, mẫu hình lí tưởng) và phong cách lãng mạn (cảm nhận chủ quan, lí tưởng hóa, tương phản).
+C. Phong cách siêu thực.
+*D. Phong cách hiện thực.
+Lời giải: Đây là định nghĩa cốt lõi của phong cách hiện thực trong //Tri thức ngữ văn// Bài 1, phân biệt với phong cách cổ điển (tính quy phạm, mẫu hình lí tưởng) và phong cách lãng mạn (cảm nhận chủ quan, lí tưởng hóa, tương phản).
 
-[VÍ DỤ]
-Nhãn: CÂU 4
-Tiêu đề: Chọn đáp án đúng
-Theo hệ thống tri thức Ngữ văn 12 (bộ //Kết nối tri thức với cuộc sống//), **tư tưởng** của tác phẩm văn học được biểu hiện qua hai bình diện nào?
-
+Câu 4. Theo hệ thống tri thức Ngữ văn 12 (bộ //Kết nối tri thức với cuộc sống//), **tư tưởng** của tác phẩm văn học được biểu hiện qua hai bình diện nào?
 A. Đề tài và hệ thống nhân vật.
 B. Cốt truyện và kết cấu nghệ thuật.
-C. Sự lí giải chủ đề và cảm hứng.
+*C. Sự lí giải chủ đề và cảm hứng.
 D. Giá trị nhận thức và giá trị văn hóa.
-Lời giải:
-**Đáp án: C.** Theo //Tri thức ngữ văn// Bài 9 (KNTT), tư tưởng của tác phẩm văn học biểu hiện qua hai bình diện là sự lí giải chủ đề (lập trường, quan điểm cắt nghĩa) và cảm hứng (cảm xúc mãnh liệt thúc đẩy sáng tạo).
+Lời giải: Theo //Tri thức ngữ văn// Bài 9 (KNTT), tư tưởng của tác phẩm văn học biểu hiện qua hai bình diện là sự lí giải chủ đề (lập trường, quan điểm cắt nghĩa) và cảm hứng (cảm xúc mãnh liệt thúc đẩy sáng tạo).
 
-[VÍ DỤ]
-Nhãn: CÂU 5
-Tiêu đề: Chọn đáp án đúng
-Đọc nhận định sau: //"Văn học không chỉ giúp người đọc hiểu phong tục, lối sống, lời ăn tiếng nói của một cộng đồng mà còn góp phần bảo tồn truyền thống và sáng tạo nên những nếp sống, quan niệm mới."// Nhận định trên đề cập trực tiếp đến giá trị nào của tác phẩm văn học?
-
-A. Giá trị văn hóa.
-B. Giá trị thẩm mĩ.
-C. Giá trị giải trí.
+Câu 5. Đọc nhận định sau: //"Văn học không chỉ giúp người đọc hiểu phong tục, lối sống, lời ăn tiếng nói của một cộng đồng mà còn góp phần bảo tồn truyền thống và sáng tạo nên những nếp sống, quan niệm mới."// Nhận định trên đề cập trực tiếp đến giá trị nào của tác phẩm văn học?
+A. Giá trị thẩm mĩ.
+B. Giá trị giải trí.
+*C. Giá trị văn hóa.
 D. Giá trị dự báo.
-Lời giải:
-**Đáp án: A.** Việc phản ánh lời ăn tiếng nói, lối sống, phong tục, bảo tồn và sáng tạo bản sắc cộng đồng là biểu hiện đặc trưng của giá trị văn hóa của văn học.
+Lời giải: Việc phản ánh lời ăn tiếng nói, lối sống, phong tục, bảo tồn và sáng tạo bản sắc cộng đồng là biểu hiện đặc trưng của giá trị văn hóa của văn học.
 
 [CHƯƠNG]
 Nhãn: PHẦN 1 · ĐỌC HIỂU
@@ -235,79 +211,55 @@ Tiêu đề: Các bẫy thường gặp và câu hỏi luyện tập
 - **Bẫy kể lại cốt truyện khi đề hỏi diễn biến tâm lí:** Thay vì gọi tên các trạng thái cảm xúc bên trong và lí do chuyển biến, thí sinh lại tóm tắt nhân vật đi đâu, làm gì.
 - **Bẫy bỏ sót nguyên lí "tảng băng trôi" ở tự sự hiện đại:** Với những đoạn trích lời văn giản dị, ít bình luận trực tiếp như //Trở về// (trích //Ông già và biển cả// – Ernest Hemingway) — chỉ kể ông lão Santiago vác cột buồm ngã trên đỉnh dốc rồi phải ngồi xuống nghỉ năm lần mới về tới lán, nằm sấp dang hai cánh tay trên đống báo mà ngủ, và mơ về những con sư tử — nếu đọc bề mặt sẽ tưởng chỉ là chuyện đi câu thất bại. Phải giải mã phần chìm của "tảng băng trôi": tư thế dang tay gợi liên tưởng Chúa Giê-su trên cây thập giá biểu tượng cho sự hi sinh và nghị lực cao cả, còn giấc mơ sư tử biểu tượng cho sức mạnh tinh thần, khát vọng và niềm tin bền bỉ của con người.
 
-Làm 5 câu dưới đây trước, xong mới mở đáp án từng câu để so.
+Làm câu hỏi nhanh ở cuối bài này, mỗi câu tự nghĩ xong mới bấm. Bấm vào là web chấm ngay và hiện lời giải. Câu sai tự vào sổ câu sai để hôm sau làm lại.
 
-[VÍ DỤ]
-Nhãn: CÂU 1
-Tiêu đề: Chọn đáp án đúng
-**Đọc đoạn trích**
+[CÂU HỎI NHANH]
+Câu 1. **Đọc đoạn trích**
 
 //(Đoạn trích này có trong SGK Ngữ văn 12 tập một, Bài 1, ở những sách in đợt đầu. Dưới đây là phần tóm ý.)// Người kể chuyện xưng "tôi" kể rằng "nhà văn của phường chúng tôi" đã lặng lẽ bỏ khu phố đi, để lại chồng bản thảo. "Tôi" cố sắp xếp các trang theo một trình tự quen thuộc để đọc nhưng "hoài công": những cận cảnh chiến trận, những chi tiết đời lính và gương mặt đồng đội cứ hiện lên ngắn ngủi, thoáng lướt. Cuối cùng "tôi" nhận ra mình và người viết có chung một nỗi buồn chiến tranh mênh mang. (Bảo Ninh, //Nỗi buồn chiến tranh//)
 
 Đoạn trích trên sử dụng ngôi kể nào và vai trò của người kể chuyện ở đây là gì?
-
 A. Ngôi thứ ba; người kể chuyện toàn tri đứng hoàn toàn ngoài câu chuyện.
-B. Ngôi thứ nhất; người kể chuyện xưng "tôi" đóng vai người đọc bản thảo, đồng cảm và bình luận về tác phẩm của Kiên.
+*B. Ngôi thứ nhất; người kể chuyện xưng "tôi" đóng vai người đọc bản thảo, đồng cảm và bình luận về tác phẩm của Kiên.
 C. Ngôi thứ nhất; người kể chuyện chính là nhân vật Kiên tự kể về mình.
 D. Ngôi thứ hai; người kể chuyện trực tiếp đối thoại với độc giả.
-Lời giải:
-**Đáp án: B.** Người kể chuyện xưng "tôi" (ngôi thứ nhất), gọi Kiên là "anh ta" / "nhà văn của phường chúng tôi" và kể lại quá trình đọc chồng bản thảo Kiên để lại. Phương án A sai vì có đại từ xưng "tôi"; C sai vì "tôi" không phải Kiên; D sai ngôi kể.
+Lời giải: Người kể chuyện xưng "tôi" (ngôi thứ nhất), gọi Kiên là "anh ta" / "nhà văn của phường chúng tôi" và kể lại quá trình đọc chồng bản thảo Kiên để lại. Phương án A sai vì có đại từ xưng "tôi"; C sai vì "tôi" không phải Kiên; D sai ngôi kể.
 
-[VÍ DỤ]
-Nhãn: CÂU 2
-Tiêu đề: Chọn đáp án đúng
-**Đọc đoạn trích**
+Câu 2. **Đọc đoạn trích**
 
 //(Đoạn trích này có trong SGK Ngữ văn 12 tập một, Bài 1, ở những sách in đợt đầu. Dưới đây là phần tóm ý.)// Người kể chuyện xưng "tôi" kể rằng "nhà văn của phường chúng tôi" đã lặng lẽ bỏ khu phố đi, để lại chồng bản thảo. "Tôi" cố sắp xếp các trang theo một trình tự quen thuộc để đọc nhưng "hoài công": những cận cảnh chiến trận, những chi tiết đời lính và gương mặt đồng đội cứ hiện lên ngắn ngủi, thoáng lướt. Cuối cùng "tôi" nhận ra mình và người viết có chung một nỗi buồn chiến tranh mênh mang. (Bảo Ninh, //Nỗi buồn chiến tranh//)
 
 Chi tiết người kể chuyện cố sắp xếp bản thảo theo một trình tự quen thuộc nhưng //"hoài công"// phản ánh đặc trưng nổi bật nào của tiểu thuyết hiện đại?
-
-A. Kết cấu tuyến tính chặt chẽ theo trình tự thời gian lịch sử.
-B. Lối viết đề cao tính quy phạm và mẫu hình lí tưởng của phong cách cổ điển.
-C. Kết cấu phi tuyến tính, phá vỡ trật tự thời gian thông thường để tái hiện dòng kí ức rối bời, đứt gãy.
+*A. Kết cấu phi tuyến tính, phá vỡ trật tự thời gian thông thường để tái hiện dòng kí ức rối bời, đứt gãy.
+B. Kết cấu tuyến tính chặt chẽ theo trình tự thời gian lịch sử.
+C. Lối viết đề cao tính quy phạm và mẫu hình lí tưởng của phong cách cổ điển.
 D. Bút pháp trào phúng phóng đại nhằm chế giễu sự bất lực của người đọc.
-Lời giải:
-**Đáp án: C.** Việc không thể sắp xếp bản thảo theo trình tự quen thuộc thể hiện trực tiếp đặc trưng kết cấu phi tuyến tính, mạch truyện đứt gãy theo dòng tâm tưởng của tiểu thuyết hiện đại.
+Lời giải: Việc không thể sắp xếp bản thảo theo trình tự quen thuộc thể hiện trực tiếp đặc trưng kết cấu phi tuyến tính, mạch truyện đứt gãy theo dòng tâm tưởng của tiểu thuyết hiện đại.
 
-[VÍ DỤ]
-Nhãn: CÂU 3
-Tiêu đề: Chọn đáp án đúng
-**Đọc đoạn trích**
+Câu 3. **Đọc đoạn trích**
 
 //(Đoạn trích này có trong SGK Ngữ văn 12 tập một, Bài 1, ở những sách in đợt đầu. Dưới đây là phần tóm ý.)// Người kể chuyện xưng "tôi" kể rằng "nhà văn của phường chúng tôi" đã lặng lẽ bỏ khu phố đi, để lại chồng bản thảo. "Tôi" cố sắp xếp các trang theo một trình tự quen thuộc để đọc nhưng "hoài công": những cận cảnh chiến trận, những chi tiết đời lính và gương mặt đồng đội cứ hiện lên ngắn ngủi, thoáng lướt. Cuối cùng "tôi" nhận ra mình và người viết có chung một nỗi buồn chiến tranh mênh mang. (Bảo Ninh, //Nỗi buồn chiến tranh//)
 
-Cụm từ //"nỗi buồn cao cả, cao hơn hạnh phúc và vượt trên đau khổ"// trong đoạn trích giúp người đọc nhận ra tầng ý nghĩa sâu sắc nhất nào về tư tưởng của tác phẩm?
-
+Trong nguyên văn, nỗi buồn chung ấy được gọi là //"nỗi buồn cao cả, cao hơn hạnh phúc và vượt trên đau khổ"//. Cụm từ này giúp người đọc nhận ra tầng ý nghĩa sâu sắc nhất nào về tư tưởng của tác phẩm?
 A. Chiến tranh chỉ mang lại cảm giác bi quan, tuyệt vọng không lối thoát.
-B. Nỗi buồn chiến tranh không phải sự yếu đuối cá nhân mà là một chiều sâu nhân bản, sự thức tỉnh lương tri và lòng trân trọng những đồng đội đã khuất.
+*B. Nỗi buồn chiến tranh không phải sự yếu đuối cá nhân mà là một chiều sâu nhân bản, sự thức tỉnh lương tri và lòng trân trọng những đồng đội đã khuất.
 C. Người kể chuyện muốn phủ nhận hoàn toàn ý nghĩa của hạnh phúc trong đời sống hòa bình.
 D. Nỗi buồn chiến tranh là cảm xúc hoàn toàn giống hệt nhau ở mọi cá nhân không có sự khác biệt.
-Lời giải:
-**Đáp án: B.** Cụm từ nâng "nỗi buồn chiến tranh" lên tầm cao nhân văn ("cao cả", "vượt trên đau khổ"), gắn với sự xúc động trước các địa danh mặt trận và gương mặt đồng đội. A và C suy diễn cực đoan; D sai vì phần kế tiếp trong tác phẩm còn phân biệt mức độ nặng nề giữa nỗi buồn của Kiên và của "tôi".
+Lời giải: Cụm từ nâng "nỗi buồn chiến tranh" lên tầm cao nhân văn ("cao cả", "vượt trên đau khổ"), gắn với sự xúc động trước các địa danh mặt trận và gương mặt đồng đội. A và C suy diễn cực đoan; D sai vì phần kế tiếp trong tác phẩm còn phân biệt mức độ nặng nề giữa nỗi buồn của Kiên và của "tôi".
 
-[VÍ DỤ]
-Nhãn: CÂU 4
-Tiêu đề: Chọn đáp án đúng
-Trong đoạn trích //Xuân Tóc Đỏ cứu quốc// (trích //Số đỏ// – Vũ Trọng Phụng), tiếng hô của đám đông //"Xuân Tóc Đỏ vạn tuế! Sự đại bại vạn tuế!"// thể hiện rõ nhất sự kết hợp giữa hai biện pháp tu từ nào?
-
+Câu 4. Trong đoạn trích //Xuân Tóc Đỏ cứu quốc// (trích //Số đỏ// – Vũ Trọng Phụng), tiếng hô của đám đông //"Xuân Tóc Đỏ vạn tuế! Sự đại bại vạn tuế!"// thể hiện rõ nhất sự kết hợp giữa hai biện pháp tu từ nào?
 A. Nhân hóa và ẩn dụ chuyển đổi cảm giác.
 B. Hoán dụ và nói giảm nói tránh.
-C. Nghịch ngữ và nói mỉa.
-D. Điệp vòng và câu hỏi tu từ.
-Lời giải:
-**Đáp án: C.** "Sự đại bại" (thua thảm hại) ghép với "vạn tuế" (tung hô vinh quang) là nghịch ngữ tiêu biểu, làm phương tiện trực tiếp tạo nên hiệu quả nói mỉa châm biếm sự đảo lộn giá trị và tâm lí mù quáng của đám đông.
+C. Điệp vòng và câu hỏi tu từ.
+*D. Nghịch ngữ và nói mỉa.
+Lời giải: "Sự đại bại" (thua thảm hại) ghép với "vạn tuế" (tung hô vinh quang) là nghịch ngữ tiêu biểu, làm phương tiện trực tiếp tạo nên hiệu quả nói mỉa châm biếm sự đảo lộn giá trị và tâm lí mù quáng của đám đông.
 
-[VÍ DỤ]
-Nhãn: CÂU 5
-Tiêu đề: Chọn đáp án đúng
-Nhận định nào sau đây nêu KHÔNG ĐÚNG về khái niệm **lời nửa trực tiếp** trong văn bản tự sự hiện đại?
-
-A. Có hình thức ngữ pháp thuộc lời của người kể chuyện (thường ở ngôi thứ ba).
-B. Tái hiện trực tiếp ý thức, cảm xúc và giọng điệu riêng của nhân vật.
-C. Luôn phải đặt trong dấu ngoặc kép hoặc tách dòng sau dấu gạch ngang.
+Câu 5. Nhận định nào sau đây nêu KHÔNG ĐÚNG về khái niệm **lời nửa trực tiếp** trong văn bản tự sự hiện đại?
+*A. Luôn phải đặt trong dấu ngoặc kép hoặc tách dòng sau dấu gạch ngang.
+B. Có hình thức ngữ pháp thuộc lời của người kể chuyện (thường ở ngôi thứ ba).
+C. Tái hiện trực tiếp ý thức, cảm xúc và giọng điệu riêng của nhân vật.
 D. Thể hiện sự giao thoa, cộng hưởng giữa lời người kể chuyện và lời nhân vật.
-Lời giải:
-**Đáp án: C.** Lời đặt trong dấu ngoặc kép hoặc sau gạch đầu dòng là lời trực tiếp của nhân vật, không phải dấu hiệu bắt buộc của lời nửa trực tiếp. Lời nửa trực tiếp hòa vào mạch văn trần thuật của người kể chuyện nhưng mang giọng điệu và ý thức nhân vật.
+Lời giải: Lời đặt trong dấu ngoặc kép hoặc sau gạch đầu dòng là lời trực tiếp của nhân vật, không phải dấu hiệu bắt buộc của lời nửa trực tiếp. Lời nửa trực tiếp hòa vào mạch văn trần thuật của người kể chuyện nhưng mang giọng điệu và ý thức nhân vật.
 
 [CHƯƠNG]
 Nhãn: PHẦN 1 · ĐỌC HIỂU
@@ -385,75 +337,51 @@ Tiêu đề: Các bẫy thường gặp và câu hỏi luyện tập
 - **Bẫy cắt nghĩa một chiều yếu tố thần linh:** Khi đọc //Hải khẩu linh từ// (Đoàn Thị Điểm), học sinh dễ quy kết đơn giản rằng truyện "tuyên truyền mê tín". Thực chất, việc Bích Châu hiển linh giúp vua Lê Thánh Tông rồi được lập đền thờ là cách nghệ thuật hóa đạo lí "uống nước nhớ nguồn" và niềm tin rằng người xả thân vì nghĩa lớn sẽ hóa thân bất tử vào lịch sử dân tộc.
 - **Bẫy bỏ qua lời bình cuối truyện truyền kì:** Trong nhiều đề trắc nghiệm QDA, đáp án về thái độ, tư tưởng tác giả nằm trực tiếp ở lời bình cuối truyện; đọc lướt bỏ qua phần này rất dễ chọn nhầm phương án suy đoán.
 
-Làm 5 câu dưới đây trước, xong mới mở đáp án từng câu để so.
+Làm câu hỏi nhanh ở cuối bài này, mỗi câu tự nghĩ xong mới bấm. Bấm vào là web chấm ngay và hiện lời giải. Câu sai tự vào sổ câu sai để hôm sau làm lại.
 
-[VÍ DỤ]
-Nhãn: CÂU 1
-Tiêu đề: Chọn đáp án đúng
-Đặc điểm ngôn ngữ nào sau đây là dấu hiệu nhận diện tiêu biểu của thể loại truyện truyền kì trung đại?
-
+[CÂU HỎI NHANH]
+Câu 1. Đặc điểm ngôn ngữ nào sau đây là dấu hiệu nhận diện tiêu biểu của thể loại truyện truyền kì trung đại?
 A. Thuần túy sử dụng khẩu ngữ đời thường, tránh mọi hình thức khoa trương, ước lệ.
-B. Đan xen tản văn với biền văn và vận văn; chuộng ngôn từ hoa mĩ, dùng nhiều điển cố và hình ảnh biểu trưng.
-C. Chỉ sử dụng lời đối thoại kịch tính giữa các nhân vật, hoàn toàn lược bỏ lời kể.
-D. Sử dụng chủ yếu thuật ngữ khoa học và số liệu thống kê để đảm bảo tính khách quan.
-Lời giải:
-**Đáp án: B.** Theo //Tri thức ngữ văn// Bài 4 (KNTT), truyện truyền kì đan xen tản văn – biền văn – vận văn, ưa hoa mĩ, khoa trương, dùng nhiều điển cố và hình ảnh biểu trưng.
+B. Chỉ sử dụng lời đối thoại kịch tính giữa các nhân vật, hoàn toàn lược bỏ lời kể.
+C. Sử dụng chủ yếu thuật ngữ khoa học và số liệu thống kê để đảm bảo tính khách quan.
+*D. Đan xen tản văn với biền văn và vận văn; chuộng ngôn từ hoa mĩ, dùng nhiều điển cố và hình ảnh biểu trưng.
+Lời giải: Theo //Tri thức ngữ văn// Bài 4 (KNTT), truyện truyền kì đan xen tản văn – biền văn – vận văn, ưa hoa mĩ, khoa trương, dùng nhiều điển cố và hình ảnh biểu trưng.
 
-[VÍ DỤ]
-Nhãn: CÂU 2
-Tiêu đề: Chọn đáp án đúng
-Yếu tố nào dưới đây được xem là thủ pháp nghệ thuật quan trọng bậc nhất để tạo nên thế giới phức hợp của truyện truyền kì?
-
+Câu 2. Yếu tố nào dưới đây được xem là thủ pháp nghệ thuật quan trọng bậc nhất để tạo nên thế giới phức hợp của truyện truyền kì?
 A. Loại bỏ hoàn toàn yếu tố lịch sử có thực để xây dựng thế giới hoàn toàn hư cấu.
-B. Kết hợp linh hoạt giữa yếu tố kì ảo với yếu tố thực, hòa trộn không gian các cõi và thời gian thực – mộng.
-C. Kể chuyện hoàn toàn theo dòng ý thức phi tuyến tính từ ngôi kể thứ nhất.
+B. Kể chuyện hoàn toàn theo dòng ý thức phi tuyến tính từ ngôi kể thứ nhất.
+*C. Kết hợp linh hoạt giữa yếu tố kì ảo với yếu tố thực, hòa trộn không gian các cõi và thời gian thực – mộng.
 D. Dùng thủ pháp nói mỉa và nghịch ngữ làm phương tiện trào phúng chủ đạo.
-Lời giải:
-**Đáp án: B.** Thủ pháp cốt lõi của truyện truyền kì là sự kết hợp linh hoạt giữa cái kì ảo và cái thực, hòa trộn không gian (tiên – trần – âm phủ) và thời gian (thực – mộng).
+Lời giải: Thủ pháp cốt lõi của truyện truyền kì là sự kết hợp linh hoạt giữa cái kì ảo và cái thực, hòa trộn không gian (tiên – trần – âm phủ) và thời gian (thực – mộng).
 
-[VÍ DỤ]
-Nhãn: CÂU 3
-Tiêu đề: Chọn đáp án đúng
-**Đọc đoạn trích lời bình cuối //Chuyện chức phán sự đền Tản Viên// (Nguyễn Dữ)**
+Câu 3. **Đọc đoạn trích lời bình cuối //Chuyện chức phán sự đền Tản Viên// (Nguyễn Dữ)**
 
 //"Than ôi! Người ta thường nói: ‘Cứng quá thì gãy’. Kẻ sĩ chỉ lo không cứng cỏi được, còn gãy hay không là việc của trời. Sao lại đoán trước là sẽ gãy mà đổi cứng ra mềm? […] Vậy kẻ sĩ, không nên kiêng sợ sự cứng cỏi."//
 
 Tác giả Nguyễn Dữ đưa ra câu tục ngữ //"Cứng quá thì gãy"// trong đoạn lời bình nhằm mục đích lập luận nào?
-
-A. Đồng tình hoàn toàn với lời khuyên sống mềm dẻo để bảo toàn tính mạng.
-B. Làm cơ sở để bác bỏ tâm lí cầu an, thỏa hiệp với cái ác, từ đó khẳng định bản lĩnh cương trực của kẻ sĩ.
+*A. Làm cơ sở để bác bỏ tâm lí cầu an, thỏa hiệp với cái ác, từ đó khẳng định bản lĩnh cương trực của kẻ sĩ.
+B. Đồng tình hoàn toàn với lời khuyên sống mềm dẻo để bảo toàn tính mạng.
 C. Chứng minh rằng mọi kẻ sĩ cứng cỏi trong lịch sử đều chắc chắn thất bại.
 D. Giải thích nguyên nhân dẫn đến cái chết của nhân vật Ngô Tử Văn.
-Lời giải:
-**Đáp án: B.** Nguyễn Dữ dẫn quan niệm phổ biến //"Cứng quá thì gãy"// để đối thoại và phản bác tâm lí sợ hãi, đổi cứng ra mềm trước cái ác, qua đó đề cao khí phách kẻ sĩ.
+Lời giải: Nguyễn Dữ dẫn quan niệm phổ biến //"Cứng quá thì gãy"// để đối thoại và phản bác tâm lí sợ hãi, đổi cứng ra mềm trước cái ác, qua đó đề cao khí phách kẻ sĩ.
 
-[VÍ DỤ]
-Nhãn: CÂU 4
-Tiêu đề: Chọn đáp án đúng
-**Đọc đoạn trích lời bình cuối //Chuyện chức phán sự đền Tản Viên// (Nguyễn Dữ)**
+Câu 4. **Đọc đoạn trích lời bình cuối //Chuyện chức phán sự đền Tản Viên// (Nguyễn Dữ)**
 
 //"Than ôi! Người ta thường nói: ‘Cứng quá thì gãy’. Kẻ sĩ chỉ lo không cứng cỏi được, còn gãy hay không là việc của trời. Sao lại đoán trước là sẽ gãy mà đổi cứng ra mềm? […] Vậy kẻ sĩ, không nên kiêng sợ sự cứng cỏi."//
 
 Câu hỏi //"Sao lại đoán trước là sẽ gãy mà đổi cứng ra mềm?"// thuộc biện pháp tu từ nào và có tác dụng gì?
-
-A. Câu hỏi tu từ; nhấn mạnh thái độ phê phán sự hèn nhát, vị kỉ và khẳng định dứt khoát lẽ sống kiên trung của người trí thức.
-B. Câu nghi vấn thông thường; thể hiện sự hoang mang, phân vân của tác giả trước lẽ sống ở đời.
-C. Nói mỉa; chế giễu sự ngây thơ của những người quá cứng nhắc.
+A. Câu nghi vấn thông thường; thể hiện sự hoang mang, phân vân của tác giả trước lẽ sống ở đời.
+B. Nói mỉa; chế giễu sự ngây thơ của những người quá cứng nhắc.
+*C. Câu hỏi tu từ; nhấn mạnh thái độ phê phán sự hèn nhát, vị kỉ và khẳng định dứt khoát lẽ sống kiên trung của người trí thức.
 D. Phép điệp cấu trúc; miêu tả sự biến đổi tuần hoàn của vạn vật.
-Lời giải:
-**Đáp án: A.** Câu hỏi không nhằm tìm câu trả lời mà là câu hỏi tu từ mang sắc thái khẳng định mạnh mẽ và chất vấn những kẻ dễ thỏa hiệp vì sợ tổn hại bản thân.
+Lời giải: Câu hỏi không nhằm tìm câu trả lời mà là câu hỏi tu từ mang sắc thái khẳng định mạnh mẽ và chất vấn những kẻ dễ thỏa hiệp vì sợ tổn hại bản thân.
 
-[VÍ DỤ]
-Nhãn: CÂU 5
-Tiêu đề: Chọn đáp án đúng
-Điểm khác biệt cơ bản nhất về chức năng của yếu tố kì ảo trong //Muối của rừng// (Nguyễn Huy Thiệp) so với //Hải khẩu linh từ// (Đoàn Thị Điểm) là gì?
-
-A. //Muối của rừng// hoàn toàn không có chi tiết siêu nhiên, còn //Hải khẩu linh từ// hoàn toàn không có chi tiết hiện thực.
-B. //Muối của rừng// dùng yếu tố kì ảo (như hoa tử huyền) gắn với tâm lí tự thức tỉnh và quan hệ con người – tự nhiên; //Hải khẩu linh từ// dùng yếu tố kì ảo (thần linh, hiển linh) gắn với tín ngưỡng lịch sử để tôn vinh mẫu hình trung liệt vì nước.
+Câu 5. Điểm khác biệt cơ bản nhất về chức năng của yếu tố kì ảo trong //Muối của rừng// (Nguyễn Huy Thiệp) so với //Hải khẩu linh từ// (Đoàn Thị Điểm) là gì?
+*A. //Muối của rừng// dùng yếu tố kì ảo (như hoa tử huyền) gắn với tâm lí tự thức tỉnh và quan hệ con người – tự nhiên; //Hải khẩu linh từ// dùng yếu tố kì ảo (thần linh, hiển linh) gắn với tín ngưỡng lịch sử để tôn vinh mẫu hình trung liệt vì nước.
+B. //Muối của rừng// hoàn toàn không có chi tiết siêu nhiên, còn //Hải khẩu linh từ// hoàn toàn không có chi tiết hiện thực.
 C. //Muối của rừng// dùng yếu tố kì ảo để gây cười trào phúng, còn //Hải khẩu linh từ// dùng để hù dọa người đọc.
 D. Cả hai tác phẩm đều kết thúc bằng lời bình đạo đức trực tiếp của tác giả trung đại.
-Lời giải:
-**Đáp án: B.** Đối chiếu chuẩn xác bản chất yếu tố kì ảo hiện đại ở //Muối của rừng// (triết lí sinh thái, tự phán xét và cứu rỗi lương tri cá nhân) với truyện truyền kì trung đại ở //Hải khẩu linh từ// (tín ngưỡng đền thờ, hiển linh lịch sử ca ngợi gương trung trinh vì quốc gia).
+Lời giải: Đối chiếu chuẩn xác bản chất yếu tố kì ảo hiện đại ở //Muối của rừng// (triết lí sinh thái, tự phán xét và cứu rỗi lương tri cá nhân) với truyện truyền kì trung đại ở //Hải khẩu linh từ// (tín ngưỡng đền thờ, hiển linh lịch sử ca ngợi gương trung trinh vì quốc gia).
 
 [CHƯƠNG]
 Nhãn: PHẦN 1 · ĐỌC HIỂU
@@ -538,71 +466,47 @@ Tiêu đề: Các bẫy thường gặp và câu hỏi luyện tập
 - **Bẫy nhầm lẫn nhân hóa hay cảnh mờ ảo với yếu tố siêu thực:** Không phải cứ thấy thiên nhiên có tâm trạng hay sương khói bảng lảng là kết luận "thơ siêu thực". Yếu tố siêu thực phải phá vỡ logic thực tại thông thường, tạo ra những lắp ghép kì lạ xuất phát từ vô thức, chiêm bao — như //"tiếng ghi-ta ròng ròng máu chảy"// (//Đàn ghi ta của Lor-ca// – Thanh Thảo) hay //"Anh cắn vỡ lời thơ"// (//Anh điên// – Hàn Mặc Tử).
 - **Bẫy bỏ qua bản phiên âm và dịch nghĩa khi đọc thơ chữ Hán:** Chỉ đọc bản dịch thơ dễ làm rơi các nhãn tự đắt giá của nguyên tác — ví dụ trong //Mộ// (Hồ Chí Minh), bản dịch thơ Nam Trân thêm chữ "tối" (//"Cô em xóm núi xay ngô tối"//), trong khi nguyên tác //"Sơn thôn thiếu nữ ma bao túc / Bao túc ma hoàn, lô dĩ hồng"// hoàn toàn không dùng chữ "tối", mà để nhãn tự //"hồng"// của lò than tự làm bừng sáng bức tranh chuyển dịch từ chiều sang đêm.
 
-Làm 5 câu dưới đây trước, xong mới mở đáp án từng câu để so.
+Làm câu hỏi nhanh ở cuối bài này, mỗi câu tự nghĩ xong mới bấm. Bấm vào là web chấm ngay và hiện lời giải. Câu sai tự vào sổ câu sai để hôm sau làm lại.
 
-[VÍ DỤ]
-Nhãn: CÂU 1
-Tiêu đề: Chọn đáp án đúng
-**Mở bài //Tây Tiến// (Quang Dũng), SGK Ngữ văn 12 tập một, Bài 2, đọc bốn câu từ //"Dốc lên khúc khuỷu"// đến //"mưa xa khơi"//**
+[CÂU HỎI NHANH]
+Câu 1. **Mở bài //Tây Tiến// (Quang Dũng), SGK Ngữ văn 12 tập một, Bài 2, đọc bốn câu từ //"Dốc lên khúc khuỷu"// đến //"mưa xa khơi"//**
 
 Hiệu quả nghệ thuật nổi bật nhất của sự đối lập thanh điệu giữa ba câu thơ đầu và câu thơ thứ tư là gì?
-
 A. Tạo âm điệu êm ái, đều đặn xuyên suốt cả bốn dòng thơ.
-B. Chuyển đột ngột từ cảm giác gập ghềnh, căng thẳng, hiểm trở (nhiều thanh trắc, nhịp gấp) sang cảm giác nhẹ nhàng, thanh bình, mở rộng tầm mắt (toàn thanh bằng).
-C. Thể hiện nỗi sợ hãi, chùn bước của người lính trước thiên nhiên miền Tây.
-D. Nhấn mạnh vẻ đẹp cổ điển tuân thủ nghiêm ngặt luật bằng trắc Đường luật.
-Lời giải:
-**Đáp án: B.** Ba câu đầu phối nhiều thanh trắc (đặc biệt câu 1: //dốc, khúc, khuỷu, dốc, thẳm//), nhịp gãy khúc dựng lên vách núi hiểm trở; câu 4 cả bảy tiếng đều là thanh bằng, mở ra khoảng không thung lũng mờ mưa đầy thư thái.
+B. Thể hiện nỗi sợ hãi, chùn bước của người lính trước thiên nhiên miền Tây.
+C. Nhấn mạnh vẻ đẹp cổ điển tuân thủ nghiêm ngặt luật bằng trắc Đường luật.
+*D. Chuyển đột ngột từ cảm giác gập ghềnh, căng thẳng, hiểm trở (nhiều thanh trắc, nhịp gấp) sang cảm giác nhẹ nhàng, thanh bình, mở rộng tầm mắt (toàn thanh bằng).
+Lời giải: Ba câu đầu phối nhiều thanh trắc (đặc biệt câu 1: //dốc, khúc, khuỷu, dốc, thẳm//), nhịp gãy khúc dựng lên vách núi hiểm trở; câu 4 cả bảy tiếng đều là thanh bằng, mở ra khoảng không thung lũng mờ mưa đầy thư thái.
 
-[VÍ DỤ]
-Nhãn: CÂU 2
-Tiêu đề: Chọn đáp án đúng
-**Mở bài //Tây Tiến// (Quang Dũng), SGK Ngữ văn 12 tập một, Bài 2, đọc bốn câu từ //"Dốc lên khúc khuỷu"// đến //"mưa xa khơi"//**
+Câu 2. **Mở bài //Tây Tiến// (Quang Dũng), SGK Ngữ văn 12 tập một, Bài 2, đọc bốn câu từ //"Dốc lên khúc khuỷu"// đến //"mưa xa khơi"//**
 
 Cụm từ //"súng ngửi trời"// sử dụng biện pháp tu từ nào và thể hiện vẻ đẹp gì của người lính Tây Tiến?
-
 A. Hoán dụ kết hợp nói giảm; thể hiện sự mệt mỏi kiệt sức trên đường hành quân.
-B. Nhân hóa kết hợp phóng đại; vừa khắc họa độ cao ngất trời của đỉnh đèo, vừa thể hiện tâm hồn tinh nghịch, lạc quan, ngang tàng của người lính.
+*B. Nhân hóa kết hợp phóng đại; vừa khắc họa độ cao ngất trời của đỉnh đèo, vừa thể hiện tâm hồn tinh nghịch, lạc quan, ngang tàng của người lính.
 C. So sánh ngang bằng; miêu tả hình dáng vũ khí thô sơ của đoàn quân.
 D. Nói mỉa; châm biếm sự gian khổ phi lí của cuộc hành quân.
-Lời giải:
-**Đáp án: B.** Nhân hóa cây súng biết "ngửi" trời kết hợp phóng đại độ cao đỉnh núi chạm mây, thể hiện nét tài hoa, hóm hỉnh và khí thế làm chủ gian khổ của người lính Tây Tiến.
+Lời giải: Nhân hóa cây súng biết "ngửi" trời kết hợp phóng đại độ cao đỉnh núi chạm mây, thể hiện nét tài hoa, hóm hỉnh và khí thế làm chủ gian khổ của người lính Tây Tiến.
 
-[VÍ DỤ]
-Nhãn: CÂU 3
-Tiêu đề: Chọn đáp án đúng
-Trong bài thơ //Cảm hoài// (Đặng Dung), cặp câu luận //"Trí chúa hữu hoài phù địa trục, / Tẩy binh vô lộ vãn thiên hà"// (Dịch nghĩa: //Giúp chúa, những muốn xoay trục đất, / Rửa binh khí, tiếc không có lối kéo sông Ngân xuống//) thể hiện rõ nhất đặc điểm nào của phong cách cổ điển?
-
+Câu 3. Trong bài thơ //Cảm hoài// (Đặng Dung), cặp câu luận //"Trí chúa hữu hoài phù địa trục, / Tẩy binh vô lộ vãn thiên hà"// (Dịch nghĩa: //Giúp chúa, những muốn xoay trục đất, / Rửa binh khí, tiếc không có lối kéo sông Ngân xuống//) thể hiện rõ nhất đặc điểm nào của phong cách cổ điển?
 A. Ngôn ngữ đời thường gần gũi với khẩu ngữ sinh hoạt hằng ngày.
-B. Hệ thống biểu tượng kì vĩ mang tầm vóc vũ trụ và điển cố sâu sắc để biểu đạt chí lớn phi thường của bậc tráng sĩ.
-C. Phá vỡ cấu trúc đối ngẫu và vần luật để thể hiện dòng vô thức hỗn độn.
-D. Miêu tả chi tiết hiện thực chiến trận theo bút pháp phóng sự khách quan.
-Lời giải:
-**Đáp án: B.** Hình tượng "phù địa trục" (nâng trục đất) và điển tích Đỗ Phủ "vãn thiên hà tẩy giáp binh" (kéo sông Ngân rửa binh khí) mang đậm tính quy phạm, cảm hứng cao cả, tầm vóc vũ trụ của phong cách cổ điển.
+B. Phá vỡ cấu trúc đối ngẫu và vần luật để thể hiện dòng vô thức hỗn độn.
+C. Miêu tả chi tiết hiện thực chiến trận theo bút pháp phóng sự khách quan.
+*D. Hệ thống biểu tượng kì vĩ mang tầm vóc vũ trụ và điển cố sâu sắc để biểu đạt chí lớn phi thường của bậc tráng sĩ.
+Lời giải: Hình tượng "phù địa trục" (nâng trục đất) và điển tích Đỗ Phủ "vãn thiên hà tẩy giáp binh" (kéo sông Ngân rửa binh khí) mang đậm tính quy phạm, cảm hứng cao cả, tầm vóc vũ trụ của phong cách cổ điển.
 
-[VÍ DỤ]
-Nhãn: CÂU 4
-Tiêu đề: Chọn đáp án đúng
-Dòng thơ nào sau đây thể hiện rõ nhất dấu ấn của **yếu tố siêu thực** trong thơ hiện đại?
-
+Câu 4. Dòng thơ nào sau đây thể hiện rõ nhất dấu ấn của **yếu tố siêu thực** trong thơ hiện đại?
 A. //"Vườn ai mướt quá xanh như ngọc / Lá trúc che ngang mặt chữ điền."// (Hàn Mặc Tử, //Đây thôn Vĩ Dạ//)
 B. //"Chim mỏi về rừng tìm chốn ngủ / Chòm mây trôi nhẹ giữa tầng không"// (Hồ Chí Minh, //Mộ// – bản dịch Nam Trân)
-C. //"tiếng ghi-ta ròng ròng / máu chảy"// (Thanh Thảo, //Đàn ghi ta của Lor-ca//)
+*C. //"tiếng ghi-ta ròng ròng / máu chảy"// (Thanh Thảo, //Đàn ghi ta của Lor-ca//)
 D. Hình ảnh ong bướm trong //"tuần tháng mật"// (Xuân Diệu, //Vội vàng//)
-Lời giải:
-**Đáp án: C.** Sự kết hợp kì lạ, vượt logic thực tế giữa âm thanh "tiếng ghi-ta" với "bọt nước vỡ tan" và "ròng ròng máu chảy" là biểu hiện điển hình của yếu tố tượng trưng – siêu thực. Các câu A, B, D chủ yếu là hình ảnh lãng mạn hoặc cổ điển có logic cảm giác gần gũi đời thực.
+Lời giải: Sự kết hợp kì lạ, vượt logic thực tế giữa âm thanh "tiếng ghi-ta" với "bọt nước vỡ tan" và "ròng ròng máu chảy" là biểu hiện điển hình của yếu tố tượng trưng – siêu thực. Các câu A, B, D chủ yếu là hình ảnh lãng mạn hoặc cổ điển có logic cảm giác gần gũi đời thực.
 
-[VÍ DỤ]
-Nhãn: CÂU 5
-Tiêu đề: Chọn đáp án đúng
-Nhận định nào sau đây phân biệt ĐÚNG giữa **biểu tượng** và **hình ảnh tả thực thông thường** trong thơ?
-
+Câu 5. Nhận định nào sau đây phân biệt ĐÚNG giữa **biểu tượng** và **hình ảnh tả thực thông thường** trong thơ?
 A. Biểu tượng chỉ xuất hiện trong thơ trung đại, còn hình ảnh tả thực chỉ xuất hiện trong thơ hiện đại.
-B. Biểu tượng luôn mang tính ngụ ý, đa tầng nghĩa, có khả năng khái quát bản chất hiện tượng và quan niệm triết lí phổ quát, thậm chí "sống" ngoài phạm vi một văn bản.
+*B. Biểu tượng luôn mang tính ngụ ý, đa tầng nghĩa, có khả năng khái quát bản chất hiện tượng và quan niệm triết lí phổ quát, thậm chí "sống" ngoài phạm vi một văn bản.
 C. Biểu tượng nhất thiết phải là những hình ảnh phi lí, không có thật ngoài tự nhiên.
 D. Biểu tượng không chịu ảnh hưởng của yếu tố tâm lí hay văn hóa dân tộc.
-Lời giải:
-**Đáp án: B.** Trích đúng định nghĩa cốt lõi về biểu tượng trong //Tri thức ngữ văn// Bài 2 (KNTT). A sai vì biểu tượng có ở mọi thời kì; C sai vì nhiều biểu tượng bắt nguồn từ vật có thật (trăng, lửa, cây đàn); D sai vì biểu tượng chịu sự chi phối mạnh mẽ của tâm lí và văn hóa dân tộc.
+Lời giải: Trích đúng định nghĩa cốt lõi về biểu tượng trong //Tri thức ngữ văn// Bài 2 (KNTT). A sai vì biểu tượng có ở mọi thời kì; C sai vì nhiều biểu tượng bắt nguồn từ vật có thật (trăng, lửa, cây đàn); D sai vì biểu tượng chịu sự chi phối mạnh mẽ của tâm lí và văn hóa dân tộc.
 
 [CHƯƠNG]
 Nhãn: PHẦN 1 · ĐỌC HIỂU
@@ -685,69 +589,45 @@ Tiêu đề: Các bẫy thường gặp và câu hỏi luyện tập
 - **Bẫy hiểu sai bản chất nhân vật hài kịch:** Nhiều thí sinh chọn nhầm phương án "nhân vật hài kịch luôn là kẻ độc ác tàn bạo bị trừng trị bằng cái chết". Thực tế, nhân vật hài kịch hiếm khi cùng hung cực ác mà phổ biến là người mang khiếm khuyết, thói tật đáng cười, và kết cục của hài kịch là sự sụp đổ của ảo tưởng chứ không phải thảm cảnh bi đát.
 - **Bẫy nhìn phiến diện kết thúc bi kịch và kịch triết lí:** Khi Vũ Như Tô chết theo Cửu Trùng Đài tan tành (//Vũ Như Tô// – Nguyễn Huy Tưởng) hay Trương Ba chọn cái chết để trả xác cho anh hàng thịt và nhường sự sống cho cu Tị (//Hồn Trương Ba, da hàng thịt// – Lưu Quang Vũ), học sinh dễ hiểu sai là "sự thất bại bi quan, buông xuôi". Trong bi kịch và kịch triết lí, cái chết thể xác ấy lại là **chiến thắng của tinh thần và phẩm giá**, tạo hiệu ứng thanh lọc nâng đỡ nhân cách người xem.
 
-Làm 5 câu dưới đây trước, xong mới mở đáp án từng câu để so.
+Làm câu hỏi nhanh ở cuối bài này, mỗi câu tự nghĩ xong mới bấm. Bấm vào là web chấm ngay và hiện lời giải. Câu sai tự vào sổ câu sai để hôm sau làm lại.
 
-[VÍ DỤ]
-Nhãn: CÂU 1
-Tiêu đề: Chọn đáp án đúng
-Điểm khác biệt cơ bản giữa **hành động trong hài kịch** và **hành động trong bi kịch** là gì?
-
-A. Hài kịch chỉ có hành động bên trong (độc thoại nội tâm), còn bi kịch chỉ có hành động bên ngoài.
-B. Hài kịch chủ yếu tập trung vào hành động bên ngoài (mọi toan tính, mưu mô bộc lộ hết ra lời và cử chỉ để tô đậm nét đáng cười), ít nhấn mạnh trăn trở nội tâm sâu kín như bi kịch.
+[CÂU HỎI NHANH]
+Câu 1. Điểm khác biệt cơ bản giữa **hành động trong hài kịch** và **hành động trong bi kịch** là gì?
+*A. Hài kịch chủ yếu tập trung vào hành động bên ngoài (mọi toan tính, mưu mô bộc lộ hết ra lời và cử chỉ để tô đậm nét đáng cười), ít nhấn mạnh trăn trở nội tâm sâu kín như bi kịch.
+B. Hài kịch chỉ có hành động bên trong (độc thoại nội tâm), còn bi kịch chỉ có hành động bên ngoài.
 C. Hài kịch không cần hành động kịch mà chỉ cần lời kể chuyện của tác giả.
 D. Cả hài kịch và bi kịch đều không sử dụng chỉ dẫn sân khấu.
-Lời giải:
-**Đáp án: B.** Theo //Tri thức ngữ văn// Bài 5 (KNTT), hành động hài kịch chủ yếu là hành động bên ngoài, mọi toan tính, mưu mô bộc lộ hết ra lời chứ không nhấn mạnh trăn trở nội tâm như bi kịch.
+Lời giải: Theo //Tri thức ngữ văn// Bài 5 (KNTT), hành động hài kịch chủ yếu là hành động bên ngoài, mọi toan tính, mưu mô bộc lộ hết ra lời chứ không nhấn mạnh trăn trở nội tâm như bi kịch.
 
-[VÍ DỤ]
-Nhãn: CÂU 2
-Tiêu đề: Chọn đáp án đúng
-Đọc phần mở đầu đoạn trích //Giấu của// (trích //Quẫn// – Lộng Chương), SGK Ngữ văn 12 tập một, Bài 5: sân khấu tối đen, chỉ nghe tiếng đồng hồ tích tắc, tiếng bước chân thận trọng, tiếng cánh cửa "két" nhẹ. Rồi ông Đại Cát lo rằng để của trong két thì con gái biết hết, đến lúc khai vốn sẽ khai ra.
+Câu 2. Đọc phần mở đầu đoạn trích //Giấu của// (trích //Quẫn// – Lộng Chương), SGK Ngữ văn 12 tập một, Bài 5: sân khấu tối đen, chỉ nghe tiếng đồng hồ tích tắc, tiếng bước chân thận trọng, tiếng cánh cửa "két" nhẹ. Rồi ông Đại Cát lo rằng để của trong két thì con gái biết hết, đến lúc khai vốn sẽ khai ra.
 
 Các dòng chữ miêu tả bóng tối, tiếng đồng hồ và tiếng cửa mở ở đầu đoạn trích thuộc thành phần nào của văn bản kịch và có tác dụng gì?
-
 A. Lời người kể chuyện toàn tri; giải thích nguyên nhân cuộc cải tạo công thương nghiệp.
 B. Lời bàng thoại; cho thấy ông Đại Cát đang nói chuyện trực tiếp với khán giả.
-C. Chỉ dẫn sân khấu; gợi không khí lén lút, căng thẳng, lố bịch cho hành động giấu giếm tài sản của hai vợ chồng ông Đại Cát.
-D. Lời độc thoại nội tâm; ca ngợi sự cẩn trọng, tiết kiệm của tầng lớp tư sản.
-Lời giải:
-**Đáp án: C.** Phần miêu tả bóng tối, tiếng đồng hồ, tiếng bước chân là chỉ dẫn sân khấu, tạo không gian ám ảnh, lén lút như kẻ trộm ngay trong nhà mình, làm nổi bật trạng thái "quẫn" đầy mỉa mai của hai nhân vật.
+C. Lời độc thoại nội tâm; ca ngợi sự cẩn trọng, tiết kiệm của tầng lớp tư sản.
+*D. Chỉ dẫn sân khấu; gợi không khí lén lút, căng thẳng, lố bịch cho hành động giấu giếm tài sản của hai vợ chồng ông Đại Cát.
+Lời giải: Phần miêu tả bóng tối, tiếng đồng hồ, tiếng bước chân là chỉ dẫn sân khấu, tạo không gian ám ảnh, lén lút như kẻ trộm ngay trong nhà mình, làm nổi bật trạng thái "quẫn" đầy mỉa mai của hai nhân vật.
 
-[VÍ DỤ]
-Nhãn: CÂU 3
-Tiêu đề: Chọn đáp án đúng
-Trong đoạn trích //Hồn Trương Ba, da hàng thịt// (Lưu Quang Vũ), lời khẳng định của Hồn Trương Ba với Đế Thích rằng mình muốn //"được là tôi toàn vẹn"//, không chấp nhận bên trong một đằng, bên ngoài một nẻo, trực tiếp bác bỏ quan niệm sống nào của Đế Thích?
-
+Câu 3. Trong đoạn trích //Hồn Trương Ba, da hàng thịt// (Lưu Quang Vũ), lời khẳng định của Hồn Trương Ba với Đế Thích rằng mình muốn //"được là tôi toàn vẹn"//, không chấp nhận bên trong một đằng, bên ngoài một nẻo, trực tiếp bác bỏ quan niệm sống nào của Đế Thích?
 A. Quan niệm sống phải biết hi sinh lợi ích cá nhân vì người khác.
-B. Quan niệm đơn giản, thực dụng cho rằng chỉ cần duy trì sự tồn tại sinh học là đủ, bất chấp phải sống vay mượn, thỏa hiệp và đánh mất bản thân.
-C. Quan niệm đề cao sự hài hòa giữa thể xác và tâm hồn con người.
-D. Quan niệm cho rằng cái chết có thể chấm dứt mọi bi kịch nhân sinh.
-Lời giải:
-**Đáp án: B.** Đế Thích cho rằng miễn được sống là tốt và ai trên đời cũng chẳng toàn vẹn, còn Trương Ba kiên quyết khẳng định sự sống chỉ có ý nghĩa khi được sống đúng là mình, không vay mượn, thỏa hiệp.
+B. Quan niệm đề cao sự hài hòa giữa thể xác và tâm hồn con người.
+C. Quan niệm cho rằng cái chết có thể chấm dứt mọi bi kịch nhân sinh.
+*D. Quan niệm đơn giản, thực dụng cho rằng chỉ cần duy trì sự tồn tại sinh học là đủ, bất chấp phải sống vay mượn, thỏa hiệp và đánh mất bản thân.
+Lời giải: Đế Thích cho rằng miễn được sống là tốt và ai trên đời cũng chẳng toàn vẹn, còn Trương Ba kiên quyết khẳng định sự sống chỉ có ý nghĩa khi được sống đúng là mình, không vay mượn, thỏa hiệp.
 
-[VÍ DỤ]
-Nhãn: CÂU 4
-Tiêu đề: Chọn đáp án đúng
-Đối thoại hài kịch được triển khai theo kiểu //"ông nói gà, bà nói vịt"// phản ánh hiện tượng nghệ thuật nào?
-
+Câu 4. Đối thoại hài kịch được triển khai theo kiểu //"ông nói gà, bà nói vịt"// phản ánh hiện tượng nghệ thuật nào?
 A. Sự đồng điệu tuyệt đối về tư tưởng giữa các nhân vật.
-B. Sự lệch kênh về ý thức, hiểu lầm hoặc cố tình đánh trống lảng nhằm bật lên tiếng cười trào phúng.
+*B. Sự lệch kênh về ý thức, hiểu lầm hoặc cố tình đánh trống lảng nhằm bật lên tiếng cười trào phúng.
 C. Hình thức tranh luận khoa học chặt chẽ để tìm ra chân lí.
 D. Biện pháp nói giảm nói tránh nhằm xoa dịu nỗi đau bi kịch.
-Lời giải:
-**Đáp án: B.** Theo //Tri thức ngữ văn// Bài 5 (KNTT), đối thoại "ông nói gà, bà nói vịt" thể hiện sự lệch kênh về ý thức, tạo ra tiếng cười trào phúng.
+Lời giải: Theo //Tri thức ngữ văn// Bài 5 (KNTT), đối thoại "ông nói gà, bà nói vịt" thể hiện sự lệch kênh về ý thức, tạo ra tiếng cười trào phúng.
 
-[VÍ DỤ]
-Nhãn: CÂU 5
-Tiêu đề: Chọn đáp án đúng
-Nhận định nào sau đây nói ĐÚNG về kết thúc của thể loại **hài kịch** theo tri thức Ngữ văn 12 (KNTT)?
-
+Câu 5. Nhận định nào sau đây nói ĐÚNG về kết thúc của thể loại **hài kịch** theo tri thức Ngữ văn 12 (KNTT)?
 A. Hài kịch thường kết thúc bằng cái chết bi thảm của nhân vật chính để khơi gợi nỗi thương cảm.
 B. Hài kịch phải kết thúc mở không giải quyết xung đột để người xem tự suy đoán.
-C. Hài kịch hướng tới sự sụp đổ của những toan tính, ảo tưởng đáng cười, khẳng định cái tốt đẹp, lẽ phải và mang lại kết cục sáng tỏ, vui vẻ đối với người đọc, người xem.
+*C. Hài kịch hướng tới sự sụp đổ của những toan tính, ảo tưởng đáng cười, khẳng định cái tốt đẹp, lẽ phải và mang lại kết cục sáng tỏ, vui vẻ đối với người đọc, người xem.
 D. Hài kịch luôn kết thúc bằng chiến thắng cuối cùng của nhân vật tham lam, giả dối để tố cáo xã hội.
-Lời giải:
-**Đáp án: C.** Hài kịch phủ nhận "những thiếu sót không nên có" để khẳng định lẽ phải và tiến bộ xã hội, nên kết thúc bằng sự sụp đổ của những toan tính, ảo tưởng đáng cười và tạo kết cục vui vẻ, có hậu với người đọc, người xem.
+Lời giải: Hài kịch phủ nhận "những thiếu sót không nên có" để khẳng định lẽ phải và tiến bộ xã hội, nên kết thúc bằng sự sụp đổ của những toan tính, ảo tưởng đáng cười và tạo kết cục vui vẻ, có hậu với người đọc, người xem.
 
 [CHƯƠNG]
 Nhãn: PHẦN 1 · ĐỌC HIỂU
@@ -821,75 +701,51 @@ Tiêu đề: Các bẫy thường gặp và câu hỏi luyện tập
 - **Bẫy nhầm lẫn giữa Kí với Truyện ngắn kể ngôi thứ nhất:** Truyện ngắn ngôi thứ nhất kể về nhân vật "tôi" hư cấu; còn trong kí, "tôi" chính là tác giả ngoài đời thực, gắn với các "thành phần xác định" kiểm chứng được trong lịch sử – xã hội.
 - **Bẫy đánh giá sai ngôn ngữ thân mật trong tác phẩm kí:** Lời thoại dân dã, khẩu ngữ hoặc từ địa phương trong phóng sự, hồi kí không phải "lỗi dùng từ thiếu chuẩn mực", mà là phương tiện tái hiện chân thực môi trường sống và bản sắc nhân vật.
 
-Làm 5 câu dưới đây trước, xong mới mở đáp án từng câu để so.
+Làm câu hỏi nhanh ở cuối bài này, mỗi câu tự nghĩ xong mới bấm. Bấm vào là web chấm ngay và hiện lời giải. Câu sai tự vào sổ câu sai để hôm sau làm lại.
 
-[VÍ DỤ]
-Nhãn: CÂU 1
-Tiêu đề: Chọn đáp án đúng
-Yêu cầu cốt lõi hàng đầu giúp phân biệt nhóm thể loại kí với tiểu thuyết và truyện ngắn là gì?
-
+[CÂU HỎI NHANH]
+Câu 1. Yêu cầu cốt lõi hàng đầu giúp phân biệt nhóm thể loại kí với tiểu thuyết và truyện ngắn là gì?
 A. Luôn viết bằng văn vần để dễ truyền miệng.
-B. Đề cao tính phi hư cấu, tôn trọng tính xác thực của con người, sự kiện, thời gian, địa điểm có thực trong đời sống.
+*B. Đề cao tính phi hư cấu, tôn trọng tính xác thực của con người, sự kiện, thời gian, địa điểm có thực trong đời sống.
 C. Chỉ sử dụng ngôn ngữ khoa học khách quan, không bộc lộ cảm xúc tác giả.
 D. Nhất thiết phải có cốt truyện li kì với nhiều yếu tố kì ảo, siêu nhiên.
-Lời giải:
-**Đáp án: B.** Đặc trưng nền tảng của loại hình kí là tính phi hư cấu, bảo đảm tính xác thực về người thật, việc thật.
+Lời giải: Đặc trưng nền tảng của loại hình kí là tính phi hư cấu, bảo đảm tính xác thực về người thật, việc thật.
 
-[VÍ DỤ]
-Nhãn: CÂU 2
-Tiêu đề: Chọn đáp án đúng
-**Đọc đoạn trích sau trong //Vĩ tuyến 17// (trích hồi kí //Gánh gánh… gồng gồng…// – Xuân Phượng)**
+Câu 2. **Đọc đoạn trích sau trong //Vĩ tuyến 17// (trích hồi kí //Gánh gánh… gồng gồng…// – Xuân Phượng)**
 
 //(SGK Ngữ văn 12 tập hai, Bài 7. Dưới đây là phần tóm ý.)// Một ngày tháng Năm năm 1967, "tôi" (tác giả Xuân Phượng) đang ngủ mê mệt thì tiếng nổ làm bừng tỉnh. Quay phim Đào Lê Bình hét lên báo có bom bi. Ông I-ven gọi "tôi" hãy bình tĩnh, săn sóc gấp cho Bình đang bị thương. Rồi viên bi tròn còn nóng máu người rơi xuống lòng bàn tay "tôi".
 
 Những chi tiết nào trong đoạn trích thể hiện trực tiếp **tính phi hư cấu** của thể loại hồi kí?
-
 A. Cảm giác mệt nhoài và tiếng hét hoảng hốt chung chung không rõ thời điểm.
-B. Mốc thời gian cụ thể ("tháng Năm năm 1967"), nhân vật có thật (quay phim Đào Lê Bình, ông Ivens, tác giả Xuân Phượng) và trải nghiệm cấp cứu trực tiếp giữa trận bom bi.
-C. Những hình ảnh so sánh phóng đại mang tính huyền thoại, siêu thực.
+B. Những hình ảnh so sánh phóng đại mang tính huyền thoại, siêu thực.
+*C. Mốc thời gian cụ thể ("tháng Năm năm 1967"), nhân vật có thật (quay phim Đào Lê Bình, ông Ivens, tác giả Xuân Phượng) và trải nghiệm cấp cứu trực tiếp giữa trận bom bi.
 D. Lời bình luận triết học về lịch sử chiến tranh thế giới.
-Lời giải:
-**Đáp án: B.** Các "thành phần xác định" kiểm chứng được (mốc thời gian tháng 5/1967, tên nhân vật có thật, sự kiện chiến trường có thật) là biểu hiện cốt lõi của tính phi hư cấu.
+Lời giải: Các "thành phần xác định" kiểm chứng được (mốc thời gian tháng 5/1967, tên nhân vật có thật, sự kiện chiến trường có thật) là biểu hiện cốt lõi của tính phi hư cấu.
 
-[VÍ DỤ]
-Nhãn: CÂU 3
-Tiêu đề: Chọn đáp án đúng
-**Đọc đoạn trích sau trong //Vĩ tuyến 17// (trích hồi kí //Gánh gánh… gồng gồng…// – Xuân Phượng)**
+Câu 3. **Đọc đoạn trích sau trong //Vĩ tuyến 17// (trích hồi kí //Gánh gánh… gồng gồng…// – Xuân Phượng)**
 
 //(SGK Ngữ văn 12 tập hai, Bài 7. Dưới đây là phần tóm ý.)// Một ngày tháng Năm năm 1967, "tôi" (tác giả Xuân Phượng) đang ngủ mê mệt thì tiếng nổ làm bừng tỉnh. Quay phim Đào Lê Bình hét lên báo có bom bi. Ông I-ven gọi "tôi" hãy bình tĩnh, săn sóc gấp cho Bình đang bị thương. Rồi viên bi tròn còn nóng máu người rơi xuống lòng bàn tay "tôi".
 
 Việc sử dụng người kể chuyện ngôi thứ nhất (xưng "tôi") trong đoạn trích trên mang lại hiệu quả nghệ thuật chủ yếu nào?
-
-A. Tạo cảm giác xa cách, lạnh lùng như một báo cáo kỹ thuật.
-B. Tăng độ tin cậy của nhân chứng trực tiếp, đồng thời truyền tải sinh động sự căng thẳng sinh tử và bản lĩnh bình tĩnh, dũng cảm của con người nơi tuyến lửa.
+*A. Tăng độ tin cậy của nhân chứng trực tiếp, đồng thời truyền tải sinh động sự căng thẳng sinh tử và bản lĩnh bình tĩnh, dũng cảm của con người nơi tuyến lửa.
+B. Tạo cảm giác xa cách, lạnh lùng như một báo cáo kỹ thuật.
 C. Giúp tác giả dễ dàng bịa đặt thêm nhiều tình tiết không có thật.
 D. Che giấu hoàn toàn cảm xúc và trải nghiệm cá nhân của người viết.
-Lời giải:
-**Đáp án: B.** Trong hồi kí, tác giả là người kể ngôi thứ nhất với tư cách nhân chứng trực tiếp trải nghiệm, giúp câu chuyện vừa có giá trị tư liệu chân thực vừa lay động cảm xúc.
+Lời giải: Trong hồi kí, tác giả là người kể ngôi thứ nhất với tư cách nhân chứng trực tiếp trải nghiệm, giúp câu chuyện vừa có giá trị tư liệu chân thực vừa lay động cảm xúc.
 
-[VÍ DỤ]
-Nhãn: CÂU 4
-Tiêu đề: Chọn đáp án đúng
-Đặc điểm nào sau đây giúp phân biệt rõ nhất **phóng sự** với **hồi kí**?
-
+Câu 4. Đặc điểm nào sau đây giúp phân biệt rõ nhất **phóng sự** với **hồi kí**?
 A. Phóng sự luôn kể ở ngôi thứ ba, còn hồi kí luôn kể ở ngôi thứ nhất.
-B. Phóng sự tập trung ghi chép sự việc có tính thời sự đương thời bằng nghiệp vụ báo chí (điều tra, phỏng vấn, ghi chép tại chỗ) với tính chiến đấu cao; hồi kí kể lại sự kiện quá khứ qua lăng kính trí nhớ của người chứng kiến.
-C. Phóng sự hoàn toàn hư cấu, còn hồi kí hoàn toàn phi hư cấu.
-D. Phóng sự chỉ xuất hiện trong văn học trung đại, còn hồi kí chỉ xuất hiện trong văn học hiện đại.
-Lời giải:
-**Đáp án: B.** Phân biệt chuẩn xác theo //Tri thức ngữ văn// Bài 7 (KNTT 12): phóng sự gắn với báo chí, tính thời sự, nghiệp vụ điều tra/ghi chép tại chỗ; hồi kí gắn với sự kiện quá khứ và quy luật trí nhớ chủ quan.
+B. Phóng sự hoàn toàn hư cấu, còn hồi kí hoàn toàn phi hư cấu.
+C. Phóng sự chỉ xuất hiện trong văn học trung đại, còn hồi kí chỉ xuất hiện trong văn học hiện đại.
+*D. Phóng sự tập trung ghi chép sự việc có tính thời sự đương thời bằng nghiệp vụ báo chí (điều tra, phỏng vấn, ghi chép tại chỗ) với tính chiến đấu cao; hồi kí kể lại sự kiện quá khứ qua lăng kính trí nhớ của người chứng kiến.
+Lời giải: Phân biệt chuẩn xác theo //Tri thức ngữ văn// Bài 7 (KNTT 12): phóng sự gắn với báo chí, tính thời sự, nghiệp vụ điều tra/ghi chép tại chỗ; hồi kí gắn với sự kiện quá khứ và quy luật trí nhớ chủ quan.
 
-[VÍ DỤ]
-Nhãn: CÂU 5
-Tiêu đề: Chọn đáp án đúng
-Nhận định nào sau đây mô tả ĐÚNG về **tùy bút** (liên hệ kiến thức lớp 11 KNTT)?
-
-A. Tiểu loại kí có tính tự do cao, bố cục linh hoạt, nghiêng hẳn về tính trữ tình với điểm tựa là cái tôi tác giả; kể và tả chủ yếu làm cái cớ để giãi bày cảm xúc, suy tưởng.
+Câu 5. Nhận định nào sau đây mô tả ĐÚNG về **tùy bút** (liên hệ kiến thức lớp 11 KNTT)?
+*A. Tiểu loại kí có tính tự do cao, bố cục linh hoạt, nghiêng hẳn về tính trữ tình với điểm tựa là cái tôi tác giả; kể và tả chủ yếu làm cái cớ để giãi bày cảm xúc, suy tưởng.
 B. Tiểu loại kí bắt buộc ghi theo ngày tháng năm, phản ánh sự việc vừa mới diễn ra hằng ngày.
 C. Tiểu loại kí thuần túy cung cấp số liệu thống kê khoa học và sơ đồ kỹ thuật.
 D. Tiểu loại kí có cốt truyện chặt chẽ như tiểu thuyết cổ điển và không để lộ cái tôi người viết.
-Lời giải:
-**Đáp án: A.** Đúng theo //Tri thức ngữ văn// lớp 11 KNTT về tùy bút. Phương án B là đặc điểm của nhật kí; C là văn bản thông tin; D trái ngược hoàn toàn bản chất tùy bút.
+Lời giải: Đúng theo //Tri thức ngữ văn// lớp 11 KNTT về tùy bút. Phương án B là đặc điểm của nhật kí; C là văn bản thông tin; D trái ngược hoàn toàn bản chất tùy bút.
 
 [CHƯƠNG]
 Nhãn: PHẦN 1 · ĐỌC HIỂU
@@ -971,75 +827,51 @@ Tiêu đề: Các bẫy thường gặp và câu hỏi luyện tập
 - **Bẫy hiểu phiến diện thái độ khách quan nhiều chiều:** Khi đọc //Nhìn về vốn văn hóa dân tộc// (Trần Đình Hượu), thấy tác giả viết //"chúng ta không thể tự hào là nền văn hóa của ta đồ sộ…"//, nhiều học sinh chọn nhầm phương án "tác giả chê bai, phủ nhận văn hóa dân tộc". Thực tế, Trần Đình Hượu nhìn nhận **khách quan, nghiêm túc, hai chiều** (chỉ rõ cả hạn chế lịch sử lẫn thế mạnh thiết thực, linh hoạt, dung hòa, giàu tính nhân bản) nhằm phát huy điểm mạnh và khắc phục điểm yếu khi hiện đại hóa đất nước.
 - **Bẫy nhầm thao tác "Bác bỏ" với "Phân tích":** Hễ thấy tác giả nêu quan niệm của người khác rồi dùng từ chuyển ý đối lập (//"Nhưng đâu phải như vậy"//, //"Thế mà…"//) để chỉ ra sự phiến diện, đó chính là dấu hiệu đặc trưng của thao tác **bác bỏ**.
 
-Làm 5 câu dưới đây trước, xong mới mở đáp án từng câu để so.
+Làm câu hỏi nhanh ở cuối bài này, mỗi câu tự nghĩ xong mới bấm. Bấm vào là web chấm ngay và hiện lời giải. Câu sai tự vào sổ câu sai để hôm sau làm lại.
 
-[VÍ DỤ]
-Nhãn: CÂU 1
-Tiêu đề: Chọn đáp án đúng
-**Đọc đoạn trích sau trong //Mấy ý nghĩ về thơ// (Nguyễn Đình Thi)**
+[CÂU HỎI NHANH]
+Câu 1. **Đọc đoạn trích sau trong //Mấy ý nghĩ về thơ// (Nguyễn Đình Thi)**
 
 //(SGK Ngữ văn 12 tập một, Bài 3. Dưới đây là phần tóm ý.)// Tác giả nhắc ý của những người cho rằng thơ là những lời đẹp, rồi đáp ngay: //"Nhưng đâu phải như vậy"//. Tiếp đó tác giả dẫn Hồ Xuân Hương: dưới ngòi bút của bà, những chữ nôm na của lời nói hằng ngày vẫn thành lời thơ được truyền tụng mãi.
 
 Thao tác lập luận nổi bật nhất được tác giả sử dụng trong đoạn trích trên là gì?
-
 A. Giải thích kết hợp miêu tả.
-B. Bác bỏ kết hợp chứng minh.
-C. So sánh kết hợp tự sự.
-D. Bình luận thuần túy không dùng bằng chứng.
-Lời giải:
-**Đáp án: B.** Tác giả nêu quan niệm cũ (//"Có người nghĩ rằng…"//) rồi phủ nhận trực tiếp (//"Nhưng đâu phải như vậy"//) — đó là **bác bỏ**; sau đó đưa dẫn chứng từ sáng tác Hồ Xuân Hương — đó là **chứng minh**.
+B. So sánh kết hợp tự sự.
+C. Bình luận thuần túy không dùng bằng chứng.
+*D. Bác bỏ kết hợp chứng minh.
+Lời giải: Tác giả nêu quan niệm cũ (//"Có người nghĩ rằng…"//) rồi phủ nhận trực tiếp (//"Nhưng đâu phải như vậy"//) — đó là **bác bỏ**; sau đó đưa dẫn chứng từ sáng tác Hồ Xuân Hương — đó là **chứng minh**.
 
-[VÍ DỤ]
-Nhãn: CÂU 2
-Tiêu đề: Chọn đáp án đúng
-**Đọc đoạn trích sau trong //Mấy ý nghĩ về thơ// (Nguyễn Đình Thi)**
+Câu 2. **Đọc đoạn trích sau trong //Mấy ý nghĩ về thơ// (Nguyễn Đình Thi)**
 
 //(SGK Ngữ văn 12 tập một, Bài 3. Dưới đây là phần tóm ý.)// Tác giả nhắc ý của những người cho rằng thơ là những lời đẹp, rồi đáp ngay: //"Nhưng đâu phải như vậy"//. Tiếp đó tác giả dẫn Hồ Xuân Hương: dưới ngòi bút của bà, những chữ nôm na của lời nói hằng ngày vẫn thành lời thơ được truyền tụng mãi.
 
 Việc tác giả dẫn tên tuổi và nghệ thuật dùng chữ của Hồ Xuân Hương giữ vai trò gì trong cấu trúc lập luận của đoạn văn?
-
 A. Luận đề bao trùm toàn bộ bài tiểu luận.
 B. Yếu tố biểu cảm nhằm bộc lộ nỗi buồn cá nhân.
-C. Bằng chứng văn học xác thực, thuyết phục để phủ định quan niệm phiến diện "thơ chỉ là những lời đẹp".
-D. Lời thuyết minh về tiểu sử các nhà thơ trung đại Việt Nam.
-Lời giải:
-**Đáp án: C.** Tên tác giả và đặc điểm ngôn ngữ thơ Hồ Xuân Hương là **bằng chứng** văn học xác đáng nhằm chứng minh cho lí lẽ phản bác quan niệm phiến diện về ngôn ngữ thơ.
+C. Lời thuyết minh về tiểu sử các nhà thơ trung đại Việt Nam.
+*D. Bằng chứng văn học xác thực, thuyết phục để phủ định quan niệm phiến diện "thơ chỉ là những lời đẹp".
+Lời giải: Tên tác giả và đặc điểm ngôn ngữ thơ Hồ Xuân Hương là **bằng chứng** văn học xác đáng nhằm chứng minh cho lí lẽ phản bác quan niệm phiến diện về ngôn ngữ thơ.
 
-[VÍ DỤ]
-Nhãn: CÂU 3
-Tiêu đề: Chọn đáp án đúng
-Trong //Tuyên ngôn Độc lập// (Hồ Chí Minh), đoạn văn mở đầu dẫn lời bất hủ trong Tuyên ngôn Độc lập năm 1776 của nước Mỹ (//"Tất cả mọi người đều sinh ra có quyền bình đẳng…"//) rồi khẳng định //"Đó là những lẽ phải không ai chối cãi được"// có tác dụng lập luận sâu sắc nhất là gì?
-
-A. Chứng tỏ nước Việt Nam muốn sao chép nguyên vẹn thể chế chính trị của phương Tây.
-B. Tạo cơ sở pháp lí vững chắc, bất khả bác bỏ bằng chính chân lí nhân quyền mà phương Tây công nhận, qua đó đặt nền tảng khẳng định quyền độc lập tự do của dân tộc Việt Nam.
+Câu 3. Trong //Tuyên ngôn Độc lập// (Hồ Chí Minh), đoạn văn mở đầu dẫn lời bất hủ trong Tuyên ngôn Độc lập năm 1776 của nước Mỹ (//"Tất cả mọi người đều sinh ra có quyền bình đẳng…"//) rồi khẳng định //"Đó là những lẽ phải không ai chối cãi được"// có tác dụng lập luận sâu sắc nhất là gì?
+*A. Tạo cơ sở pháp lí vững chắc, bất khả bác bỏ bằng chính chân lí nhân quyền mà phương Tây công nhận, qua đó đặt nền tảng khẳng định quyền độc lập tự do của dân tộc Việt Nam.
+B. Chứng tỏ nước Việt Nam muốn sao chép nguyên vẹn thể chế chính trị của phương Tây.
 C. Kể lại lịch sử hình thành nước Mỹ thế kỉ XVIII để bổ sung thông tin địa lí – lịch sử.
 D. Tạo yếu tố hài hước, mỉa mai ngay từ phần mở đầu bản tuyên ngôn.
-Lời giải:
-**Đáp án: B.** Hồ Chí Minh sử dụng chiến thuật lập luận sắc sảo: lấy chính chân lí bất hủ của Tuyên ngôn Mỹ (và Tuyên ngôn Nhân quyền và Dân quyền Pháp) làm cơ sở pháp lí không ai chối cãi được để khẳng định quyền độc lập dân tộc.
+Lời giải: Hồ Chí Minh sử dụng chiến thuật lập luận sắc sảo: lấy chính chân lí bất hủ của Tuyên ngôn Mỹ (và Tuyên ngôn Nhân quyền và Dân quyền Pháp) làm cơ sở pháp lí không ai chối cãi được để khẳng định quyền độc lập dân tộc.
 
-[VÍ DỤ]
-Nhãn: CÂU 4
-Tiêu đề: Chọn đáp án đúng
-Yếu tố **tự sự** khi được đưa vào làm yếu tố bổ trợ trong văn bản nghị luận có chức năng chủ yếu là gì?
-
+Câu 4. Yếu tố **tự sự** khi được đưa vào làm yếu tố bổ trợ trong văn bản nghị luận có chức năng chủ yếu là gì?
 A. Thay thế hoàn toàn vai trò của luận điểm và lí lẽ trong bài văn.
-B. Kể lại một câu chuyện có thật hoặc tiêu biểu để làm bằng chứng sinh động, thuyết phục cho luận điểm mà người viết nêu lên.
+*B. Kể lại một câu chuyện có thật hoặc tiêu biểu để làm bằng chứng sinh động, thuyết phục cho luận điểm mà người viết nêu lên.
 C. Định nghĩa tường minh các thuật ngữ chuyên ngành khoa học.
 D. Đưa văn bản nghị luận trở thành một truyện ngắn hư cấu.
-Lời giải:
-**Đáp án: B.** Theo //Tri thức ngữ văn// lớp 11 KNTT, tự sự trong văn bản nghị luận đảm nhiệm việc kể câu chuyện làm bằng chứng cho luận điểm.
+Lời giải: Theo //Tri thức ngữ văn// lớp 11 KNTT, tự sự trong văn bản nghị luận đảm nhiệm việc kể câu chuyện làm bằng chứng cho luận điểm.
 
-[VÍ DỤ]
-Nhãn: CÂU 5
-Tiêu đề: Chọn đáp án đúng
-Nhận định nào sau đây nêu ĐÚNG thái độ của tác giả Trần Đình Hượu trong văn bản //Nhìn về vốn văn hóa dân tộc//?
-
+Câu 5. Nhận định nào sau đây nêu ĐÚNG thái độ của tác giả Trần Đình Hượu trong văn bản //Nhìn về vốn văn hóa dân tộc//?
 A. Ca ngợi tuyệt đối văn hóa truyền thống Việt Nam là nền văn hóa đồ sộ, tráng lệ nhất thế giới.
 B. Phủ nhận hoàn toàn mọi giá trị của văn hóa dân tộc để đòi hỏi phương Tây hóa triệt để.
-C. Nhìn nhận khách quan, khoa học, thẳng thắn chỉ ra cả những hạn chế lịch sử lẫn nét đẹp thiết thực, linh hoạt, dung hòa và bản lĩnh đồng hóa tinh hoa bên ngoài của văn hóa Việt Nam.
+*C. Nhìn nhận khách quan, khoa học, thẳng thắn chỉ ra cả những hạn chế lịch sử lẫn nét đẹp thiết thực, linh hoạt, dung hòa và bản lĩnh đồng hóa tinh hoa bên ngoài của văn hóa Việt Nam.
 D. Thờ ơ, bàng quan, không đưa ra bất kì nhận xét hay đánh giá nào về văn hóa dân tộc.
-Lời giải:
-**Đáp án: C.** Trần Đình Hượu giữ thái độ nghiên cứu nghiêm túc, khách quan, đa chiều, không khen hay chê cực đoan mà phân tích cả hạn chế lẫn thế mạnh và bản lĩnh tiếp biến văn hóa của dân tộc.
+Lời giải: Trần Đình Hượu giữ thái độ nghiên cứu nghiêm túc, khách quan, đa chiều, không khen hay chê cực đoan mà phân tích cả hạn chế lẫn thế mạnh và bản lĩnh tiếp biến văn hóa của dân tộc.
 
 [CHƯƠNG]
 Nhãn: PHẦN 1 · ĐỌC HIỂU
@@ -1138,78 +970,54 @@ Tiêu đề: Các bẫy thường gặp và câu hỏi luyện tập
 - **Bẫy nêu tác dụng chung chung của phương tiện phi ngôn ngữ:** Nếu chỉ viết //"hình ảnh/số liệu giúp văn bản sinh động, hấp dẫn hơn"// mà không nói rõ nó minh họa hay chứng minh trực tiếp cho **thông tin cụ thể nào**, học sinh sẽ không đạt trọn điểm câu thông hiểu.
 - **Bẫy bỏ qua cước chú và xuất xứ:** Trong văn bản thông tin, xuất xứ (tên tạp chí, nhà xuất bản, năm công bố) và cước chú là cơ sở bắt buộc để trả lời các câu hỏi về độ tin cậy, tính cập nhật và giải nghĩa thuật ngữ.
 
-Làm 5 câu dưới đây trước, xong mới mở đáp án từng câu để so.
+Làm câu hỏi nhanh ở cuối bài này, mỗi câu tự nghĩ xong mới bấm. Bấm vào là web chấm ngay và hiện lời giải. Câu sai tự vào sổ câu sai để hôm sau làm lại.
 
-[VÍ DỤ]
-Nhãn: CÂU 1
-Tiêu đề: Chọn đáp án đúng
-**Đọc đoạn trích sau trong //Đời muối// (trích //Đời muối: Lịch sử thế giới// – Mark Kurlansky)**
+[CÂU HỎI NHANH]
+Câu 1. **Đọc đoạn trích sau trong //Đời muối// (trích //Đời muối: Lịch sử thế giới// – Mark Kurlansky)**
 
 //(SGK Ngữ văn 12 tập hai, Bài 8. Dưới đây là phần tóm ý.)// Khoảng năm 11 000 trước Công nguyên, sau khi Kỉ Băng Hà kết thúc, những tảng băng khổng lồ thu hẹp và tan dần. Khi sông băng tan chảy, những cánh đồng ngũ cốc hoang dã xuất hiện. Về sau, nhiều chính quyền như Trung Quốc, La Mã, Pháp, Vê-nê-xi-a (Venezia), Háp-xbớt (Habsburg) đánh thuế muối để lấy tiền cho chiến tranh. Có khi binh lính và người lao động được trả lương bằng muối, và muối còn được dùng như tiền tệ.
 
 Loại dữ liệu chủ yếu được tác giả Mark Kurlansky huy động trong đoạn trích trên là gì?
-
 A. Dữ liệu sơ cấp thu thập từ phỏng vấn trực tiếp người dân thời Kỉ Băng Hà.
-B. Dữ liệu thứ cấp khai thác từ các tư liệu địa chất, khảo cổ và lịch sử thế giới đã có trước.
-C. Dữ liệu hư cấu do nhà văn tưởng tượng hoàn toàn theo lối truyện truyền kì.
+B. Dữ liệu hư cấu do nhà văn tưởng tượng hoàn toàn theo lối truyện truyền kì.
+*C. Dữ liệu thứ cấp khai thác từ các tư liệu địa chất, khảo cổ và lịch sử thế giới đã có trước.
 D. Dữ liệu thực nghiệm thu được từ phòng thí nghiệm hóa học đương đại.
-Lời giải:
-**Đáp án: B.** Mọi thông tin về Kỉ Băng Hà (11 000 năm TCN) cũng như chính sách thuế muối của Trung Quốc, La Mã, Pháp, Venezia… đều là tư liệu lịch sử – khảo cổ được tác giả khai thác gián tiếp từ các nguồn nghiên cứu có trước, nên là **dữ liệu thứ cấp**.
+Lời giải: Mọi thông tin về Kỉ Băng Hà (11 000 năm TCN) cũng như chính sách thuế muối của Trung Quốc, La Mã, Pháp, Venezia… đều là tư liệu lịch sử – khảo cổ được tác giả khai thác gián tiếp từ các nguồn nghiên cứu có trước, nên là **dữ liệu thứ cấp**.
 
-[VÍ DỤ]
-Nhãn: CÂU 2
-Tiêu đề: Chọn đáp án đúng
-**Đọc đoạn trích sau trong //Đời muối// (trích //Đời muối: Lịch sử thế giới// – Mark Kurlansky)**
+Câu 2. **Đọc đoạn trích sau trong //Đời muối// (trích //Đời muối: Lịch sử thế giới// – Mark Kurlansky)**
 
 //(SGK Ngữ văn 12 tập hai, Bài 8. Dưới đây là phần tóm ý.)// Khoảng năm 11 000 trước Công nguyên, sau khi Kỉ Băng Hà kết thúc, những tảng băng khổng lồ thu hẹp và tan dần. Khi sông băng tan chảy, những cánh đồng ngũ cốc hoang dã xuất hiện. Về sau, nhiều chính quyền như Trung Quốc, La Mã, Pháp, Vê-nê-xi-a (Venezia), Háp-xbớt (Habsburg) đánh thuế muối để lấy tiền cho chiến tranh. Có khi binh lính và người lao động được trả lương bằng muối, và muối còn được dùng như tiền tệ.
 
 Cách triển khai thông tin chủ yếu ở phần đầu đoạn trích (từ mốc khoảng năm 11 000 trước Công nguyên, sông băng tan chảy dẫn đến sự xuất hiện của các cánh đồng ngũ cốc hoang dã) là sự kết hợp giữa những trình tự nào?
-
-A. Trật tự không gian và phân loại đối tượng.
-B. Trật tự thời gian và quan hệ nhân quả.
+*A. Trật tự thời gian và quan hệ nhân quả.
+B. Trật tự không gian và phân loại đối tượng.
 C. Mức độ quan trọng và đối thoại kịch tính.
 D. So sánh – đối chiếu và bác bỏ quan niệm cũ.
-Lời giải:
-**Đáp án: B.** Đoạn văn đặt mốc thời gian (khoảng năm 11 000 TCN, sau khi Kỉ Băng Hà kết thúc → trật tự thời gian) đồng thời nêu quan hệ nguyên nhân – hệ quả (sông băng tan chảy → xuất hiện các cánh đồng ngũ cốc hoang dã → quan hệ nhân quả).
+Lời giải: Đoạn văn đặt mốc thời gian (khoảng năm 11 000 TCN, sau khi Kỉ Băng Hà kết thúc → trật tự thời gian) đồng thời nêu quan hệ nguyên nhân – hệ quả (sông băng tan chảy → xuất hiện các cánh đồng ngũ cốc hoang dã → quan hệ nhân quả).
 
-[VÍ DỤ]
-Nhãn: CÂU 3
-Tiêu đề: Chọn đáp án đúng
-Đọc hai phát biểu sau, tóm lại từ văn bản //Sách thay đổi lịch sử loài người// (Vũ Đức Liêm):
+Câu 3. Đọc hai phát biểu sau, tóm lại từ văn bản //Sách thay đổi lịch sử loài người// (Vũ Đức Liêm):
 
 (1) Ở thế kỉ XIX, các thư viện công theo chuẩn chung đã được lập trên khắp nước Anh và nước Đức.
 
 (2) Sách đã thay đổi lịch sử loài người nhiều hơn chúng ta vẫn tưởng.
 
 Nhận xét nào sau đây phân loại ĐÚNG bản chất hai phát biểu trên?
-
 A. Cả (1) và (2) đều là dữ liệu sơ cấp do tác giả tự khảo sát thực địa.
-B. (1) là ý kiến chủ quan, còn (2) là sự thật lịch sử đo lường được.
-C. (1) là sự thật lịch sử khách quan có thể kiểm chứng, còn (2) là ý kiến, nhận định đánh giá của tác giả.
+*B. (1) là sự thật lịch sử khách quan có thể kiểm chứng, còn (2) là ý kiến, nhận định đánh giá của tác giả.
+C. (1) là ý kiến chủ quan, còn (2) là sự thật lịch sử đo lường được.
 D. Cả (1) và (2) đều thể hiện thiên kiến cảm xúc cực đoan thiếu căn cứ.
-Lời giải:
-**Đáp án: C.** Câu (1) nêu một sự kiện lịch sử cụ thể về thời gian, địa điểm có thể kiểm chứng (sự thật); câu (2) là lời tổng kết, đánh giá giàu tính khái quát thể hiện nhận định chủ quan của tác giả (ý kiến).
+Lời giải: Câu (1) nêu một sự kiện lịch sử cụ thể về thời gian, địa điểm có thể kiểm chứng (sự thật); câu (2) là lời tổng kết, đánh giá giàu tính khái quát thể hiện nhận định chủ quan của tác giả (ý kiến).
 
-[VÍ DỤ]
-Nhãn: CÂU 4
-Tiêu đề: Chọn đáp án đúng
-Trong các thao tác sau đây, thao tác nào KHÔNG thuộc nhóm tiêu chí thẩm định tính cập nhật và độ tin cậy của dữ liệu trong văn bản thông tin?
-
+Câu 4. Trong các thao tác sau đây, thao tác nào KHÔNG thuộc nhóm tiêu chí thẩm định tính cập nhật và độ tin cậy của dữ liệu trong văn bản thông tin?
 A. Thẩm định uy tín, thẩm quyền của nguồn cung cấp và thời điểm công bố.
 B. Đối chiếu, so sánh chéo với các dữ liệu tương tự ở những văn bản đáng tin cậy khác.
-C. Kiểm tra xem văn bản có sử dụng nhiều biện pháp tu từ hoa mĩ và điển cố trung đại hay không.
+*C. Kiểm tra xem văn bản có sử dụng nhiều biện pháp tu từ hoa mĩ và điển cố trung đại hay không.
 D. Phát hiện dấu hiệu thiên kiến (cảm xúc thái quá, giản lược hóa hoặc cường điệu một chiều).
-Lời giải:
-**Đáp án: C.** Văn bản thông tin không lấy độ "hoa mĩ, nhiều điển cố" làm tiêu chuẩn đánh giá độ tin cậy; ba phương án A, B, D đều là các thao tác thẩm định chuẩn trong //Tri thức ngữ văn// Bài 8 (KNTT 12).
+Lời giải: Văn bản thông tin không lấy độ "hoa mĩ, nhiều điển cố" làm tiêu chuẩn đánh giá độ tin cậy; ba phương án A, B, D đều là các thao tác thẩm định chuẩn trong //Tri thức ngữ văn// Bài 8 (KNTT 12).
 
-[VÍ DỤ]
-Nhãn: CÂU 5
-Tiêu đề: Chọn đáp án đúng
-Việc trích dẫn nguyên văn một số liệu nghiên cứu hoặc hình ảnh từ công trình của người khác mà không ghi rõ tên tác giả và nguồn xuất xứ vi phạm trực tiếp nguyên tắc nào trong học tập và nghiên cứu?
-
+Câu 5. Việc trích dẫn nguyên văn một số liệu nghiên cứu hoặc hình ảnh từ công trình của người khác mà không ghi rõ tên tác giả và nguồn xuất xứ vi phạm trực tiếp nguyên tắc nào trong học tập và nghiên cứu?
 A. Nguyên tắc kết hợp đa phương thức biểu đạt.
-B. Nguyên tắc tôn trọng và bảo vệ quyền sở hữu trí tuệ.
+*B. Nguyên tắc tôn trọng và bảo vệ quyền sở hữu trí tuệ.
 C. Nguyên tắc triển khai thông tin theo trình tự thời gian.
 D. Nguyên tắc phân biệt ngôn ngữ trang trọng và ngôn ngữ thân mật.
-Lời giải:
-**Đáp án: B.** Sử dụng kết quả lao động sáng tạo của người khác mà không ghi nguồn là xâm phạm quyền sở hữu trí tuệ và thiếu trung thực trong học thuật.
+Lời giải: Sử dụng kết quả lao động sáng tạo của người khác mà không ghi nguồn là xâm phạm quyền sở hữu trí tuệ và thiếu trung thực trong học thuật.

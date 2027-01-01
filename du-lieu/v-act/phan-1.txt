@@ -131,64 +131,45 @@ Tiêu đề: Các bẫy thường gặp và bài tự luyện
 - **Bẫy 3: Nhầm giữa Hiện tại hoàn thành và Quá khứ đơn khi có khoảng thời gian //for//.** Từ //for// không thuộc riêng Hiện tại hoàn thành: nếu hành động đã chấm dứt hoàn toàn trong quá khứ (//He lived in Hue for five years before moving to Da Nang//), bắt buộc dùng Quá khứ đơn.
 - **Bẫy 4: Dùng thì tiếp diễn cho động từ trạng thái** như //know, belong, consist, own, seem, contain// dù trong câu xuất hiện trạng từ //now// hoặc //at present//.
 
-Làm 5 câu dưới đây ra giấy trước, xong mới mở đáp án từng câu để so.
+Làm câu hỏi nhanh ở cuối bài này, mỗi câu tự nghĩ xong mới bấm. Bấm vào là web chấm ngay và hiện lời giải. Câu sai tự vào sổ câu sai để hôm sau làm lại.
 
-[VÍ DỤ]
-Nhãn: CÂU 1
-Tiêu đề: Chọn đáp án
-//By the time the rescue helicopter reached the remote island, the storm ______ most of the coastal huts.//
-
+[CÂU HỎI NHANH]
+Câu 1. //By the time the rescue helicopter reached the remote island, the storm ______ most of the coastal huts.//
 A. destroys
 B. has destroyed
-C. had destroyed
-D. will have destroyed
-Lời giải:
-**Đáp án: C.** Cấu trúc $\text{By the time} + \text{QKĐ (reached)}, \text{QKHT (had destroyed)}$ diễn tả cơn bão đã phá hủy xong trước lúc trực thăng tới nơi.
+C. will have destroyed
+*D. had destroyed
+Lời giải: Cấu trúc $\text{By the time} + \text{QKĐ (reached)}, \text{QKHT (had destroyed)}$ diễn tả cơn bão đã phá hủy xong trước lúc trực thăng tới nơi.
 
-[VÍ DỤ]
-Nhãn: CÂU 2
-Tiêu đề: Chọn đáp án
-//Since the municipal government launched the electric bus network in 2023, air quality in the downtown area ______ noticeably.//
-
+Câu 2. //Since the municipal government launched the electric bus network in 2023, air quality in the downtown area ______ noticeably.//
 A. improved
-B. has improved
+*B. has improved
 C. had improved
 D. improves
-Lời giải:
-**Đáp án: B.** Cấu trúc $\text{Since} + \text{QKĐ (launched)}, \text{HTHT (has improved)}$ diễn tả sự cải thiện kéo dài từ năm 2023 đến hiện tại.
+Lời giải: Cấu trúc $\text{Since} + \text{QKĐ (launched)}, \text{HTHT (has improved)}$ diễn tả sự cải thiện kéo dài từ năm 2023 đến hiện tại.
 
-[VÍ DỤ]
-Nhãn: CÂU 3
-Tiêu đề: Chọn đáp án
-//Wait a few minutes before calling him; he ______ his lunch with the visiting engineers right now.//
-
+Câu 3. //Wait a few minutes before calling him; he ______ his lunch with the visiting engineers right now.//
 A. has
-B. had
-C. is having
+*B. is having
+C. had
 D. has had
-Lời giải:
-**Đáp án: C.** Ở đây //have lunch// mang nghĩa hành động ("ăn trưa"), không phải sở hữu, kết hợp với //right now// nên chia Hiện tại tiếp diễn (//is having//).
+Lời giải: Ở đây //have lunch// mang nghĩa hành động ("ăn trưa"), không phải sở hữu, kết hợp với //right now// nên chia Hiện tại tiếp diễn (//is having//).
 
-[VÍ DỤ]
-Nhãn: CÂU 4
-Tiêu đề: Tìm lỗi sai
-//Each of the following sentences has one error (A, B, C, or D). Find it.//
+Câu 4. //Each of the following sentences has one error (A, B, C, or D). Find it.//
 
 //When the museum (A) <u>will reopen</u> next month, visitors (B) <u>will be able</u> to explore three new galleries (C) <u>that</u> (D) <u>have been renovated</u> over the past year.//
-Lời giải:
-**Đáp án: A.** Mệnh đề thời gian bắt đầu bằng //When// chỉ tương lai không dùng //will//; phải sửa //will reopen// thành //reopens//.
+*A. //will reopen//
+B. //will be able//
+C. //that//
+D. //have been renovated//
+Lời giải: Mệnh đề thời gian bắt đầu bằng //When// chỉ tương lai không dùng //will//; phải sửa //will reopen// thành //reopens//.
 
-[VÍ DỤ]
-Nhãn: CÂU 5
-Tiêu đề: Chọn đáp án
-//At 9 p.m. last night, while my sister was reviewing her biology notes, my brother ______ a documentary about deep-sea ecosystems.//
-
+Câu 5. //At 9 p.m. last night, while my sister was reviewing her biology notes, my brother ______ a documentary about deep-sea ecosystems.//
 A. watched
-B. was watching
-C. had watched
-D. has been watching
-Lời giải:
-**Đáp án: B.** Hai hành động diễn ra song song tại thời điểm xác định trong quá khứ (//At 9 p.m. last night, while...//) nên cả hai đều chia Quá khứ tiếp diễn (//was watching//).
+B. had watched
+C. has been watching
+*D. was watching
+Lời giải: Hai hành động diễn ra song song tại thời điểm xác định trong quá khứ (//At 9 p.m. last night, while...//) nên cả hai đều chia Quá khứ tiếp diễn (//was watching//).
 
 [CHƯƠNG]
 Nhãn: PHẦN 1 · NGỮ PHÁP TIẾNG ANH
@@ -280,66 +261,47 @@ Tiêu đề: Các bẫy thường gặp và bài tự luyện
 - **Bẫy 3: Quên phân biệt //have sb do// với //get sb to do//.** Cả hai đều là sai khiến chủ động nhưng //have// đi với $\text{V}_{\text{bare}}$ còn //get// đi với $\text{to V}$.
 - **Bẫy 4: Thiếu //be// hoặc //been// trong bị động hoàn thành và bị động tiếp diễn** (viết nhầm //has built// thay vì //has been built//, hoặc //is building// thay vì //is being built//).
 
-Làm 5 câu dưới đây ra giấy trước, xong mới mở đáp án từng câu để so.
+Làm câu hỏi nhanh ở cuối bài này, mỗi câu tự nghĩ xong mới bấm. Bấm vào là web chấm ngay và hiện lời giải. Câu sai tự vào sổ câu sai để hôm sau làm lại.
 
-[VÍ DỤ]
-Nhãn: CÂU 1
-Tiêu đề: Chọn đáp án
-//Over the past decade, several endangered wetlands along the Mekong Delta ______ into protected nature reserves.//
-
+[CÂU HỎI NHANH]
+Câu 1. //Over the past decade, several endangered wetlands along the Mekong Delta ______ into protected nature reserves.//
 A. have converted
-B. have been converted
-C. were converting
+B. were converting
+*C. have been converted
 D. had converted
-Lời giải:
-**Đáp án: B.** Có dấu hiệu //Over the past decade// (Hiện tại hoàn thành) và chủ ngữ //wetlands// chịu tác động chuyển đổi thành khu bảo tồn nên dùng //have been converted//.
+Lời giải: Có dấu hiệu //Over the past decade// (Hiện tại hoàn thành) và chủ ngữ //wetlands// chịu tác động chuyển đổi thành khu bảo tồn nên dùng //have been converted//.
 
-[VÍ DỤ]
-Nhãn: CÂU 2
-Tiêu đề: Chọn đáp án
-//Because the printer broke down right before the seminar, the coordinator had an IT assistant ______ the backup machine immediately.//
-
-A. install
-B. to install
+Câu 2. //Because the printer broke down right before the seminar, the coordinator had an IT assistant ______ the backup machine immediately.//
+A. to install
+*B. install
 C. installed
 D. installing
-Lời giải:
-**Đáp án: A.** Cấu trúc sai khiến chủ động với //have//: $\text{have} + \text{O}_{\text{người (an IT assistant)}} + \text{V}_{\text{bare}}$ (//install//).
+Lời giải: Cấu trúc sai khiến chủ động với //have//: $\text{have} + \text{O}_{\text{người (an IT assistant)}} + \text{V}_{\text{bare}}$ (//install//).
 
-[VÍ DỤ]
-Nhãn: CÂU 3
-Tiêu đề: Viết lại câu
-//Which of the following best restates the given sentence?//
+Câu 3. //Which of the following best restates the given sentence?//
 
 //People expect that the new metro line will ease traffic congestion across the eastern district.//
-
 A. The new metro line is expected that it will ease traffic congestion across the eastern district.
 B. The new metro line is expected to have eased traffic congestion across the eastern district.
-C. The new metro line is expected to ease traffic congestion across the eastern district.
+*C. The new metro line is expected to ease traffic congestion across the eastern district.
 D. It expects that the new metro line will ease traffic congestion across the eastern district.
-Lời giải:
-**Đáp án: C.** Bị động tường thuật: //expect// ở hiện tại, //will ease// ở tương lai (sau thời điểm tường thuật) nên dùng $\text{is expected} + \text{to V}_{\text{bare}}$ (//to ease//). Phương án A sai cấu trúc, B sai thì (//to have eased// dùng cho quá khứ), D sai thể chủ động (//It expects//).
+Lời giải: Bị động tường thuật: //expect// ở hiện tại, //will ease// ở tương lai (sau thời điểm tường thuật) nên dùng $\text{is expected} + \text{to V}_{\text{bare}}$ (//to ease//). Phương án A sai cấu trúc, B sai thì (//to have eased// dùng cho quá khứ), D sai thể chủ động (//It expects//).
 
-[VÍ DỤ]
-Nhãn: CÂU 4
-Tiêu đề: Tìm lỗi sai
-//Each of the following sentences has one error (A, B, C, or D). Find it.//
+Câu 4. //Each of the following sentences has one error (A, B, C, or D). Find it.//
 
 //All passengers (A) <u>were made</u> (B) <u>remove</u> their laptops from their carry-on bags (C) <u>before passing</u> through the airport (D) <u>security checkpoint</u>.//
-Lời giải:
-**Đáp án: B.** Khi chuyển //make sb do sth// sang bị động phải trả lại //to//: sửa //remove// thành //to remove//.
+A. //were made//
+*B. //remove//
+C. //before passing//
+D. //security checkpoint//
+Lời giải: Khi chuyển //make sb do sth// sang bị động phải trả lại //to//: sửa //remove// thành //to remove//.
 
-[VÍ DỤ]
-Nhãn: CÂU 5
-Tiêu đề: Chọn đáp án
-//The laboratory equipment is outdated and urgently needs ______ before the national chemistry contest begins.//
-
-A. calibrate
-B. to calibrate
-C. calibrating
+Câu 5. //The laboratory equipment is outdated and urgently needs ______ before the national chemistry contest begins.//
+*A. calibrating
+B. calibrate
+C. to calibrate
 D. calibrated
-Lời giải:
-**Đáp án: C.** Chủ ngữ chỉ vật (//The laboratory equipment//) đi với //need// mang nghĩa bị động dùng $\text{need} + \text{V}_{\text{ing}}$ (//calibrating//) hoặc $\text{need} + \text{to be} + \text{V}_{3/\text{ed}}$ (//to be calibrated//).
+Lời giải: Chủ ngữ chỉ vật (//The laboratory equipment//) đi với //need// mang nghĩa bị động dùng $\text{need} + \text{V}_{\text{ing}}$ (//calibrating//) hoặc $\text{need} + \text{to be} + \text{V}_{3/\text{ed}}$ (//to be calibrated//).
 
 [CHƯƠNG]
 Nhãn: PHẦN 1 · NGỮ PHÁP TIẾNG ANH
@@ -430,69 +392,45 @@ Tiêu đề: Các bẫy thường gặp và bài tự luyện
 - **Bẫy 3: Quên yếu tố //now / today// trong câu điều kiện hỗn hợp.** Thấy //had + V3// ở vế //If//, thí sinh phản xạ chọn ngay //would have + V3// mà bỏ sót từ //now// ở cuối câu.
 - **Bẫy 4: Chia động từ //is/are/V-s// sau //It is essential/vital that...//.** Trong thức giả định, //be// giữ nguyên là //be// và động từ thường giữ nguyên $\text{V}_{\text{bare}}$.
 
-Làm 5 câu dưới đây ra giấy trước, xong mới mở đáp án từng câu để so.
+Làm câu hỏi nhanh ở cuối bài này, mỗi câu tự nghĩ xong mới bấm. Bấm vào là web chấm ngay và hiện lời giải. Câu sai tự vào sổ câu sai để hôm sau làm lại.
 
-[VÍ DỤ]
-Nhãn: CÂU 1
-Tiêu đề: Chọn đáp án
-//But for the timely intervention of the local volunteers, the coastal forest fire ______ dozens of homes last month.//
-
+[CÂU HỎI NHANH]
+Câu 1. //But for the timely intervention of the local volunteers, the coastal forest fire ______ dozens of homes last month.//
 A. would destroy
-B. would have destroyed
-C. will destroy
-D. had destroyed
-Lời giải:
-**Đáp án: B.** //But for// + danh từ kết hợp mốc quá khứ //last month// tương đương câu điều kiện Loại 3, mệnh đề chính chia $\text{would have} + \text{V}_{3/\text{ed}}$ (//would have destroyed//).
+B. will destroy
+C. had destroyed
+*D. would have destroyed
+Lời giải: //But for// + danh từ kết hợp mốc quá khứ //last month// tương đương câu điều kiện Loại 3, mệnh đề chính chia $\text{would have} + \text{V}_{3/\text{ed}}$ (//would have destroyed//).
 
-[VÍ DỤ]
-Nhãn: CÂU 2
-Tiêu đề: Chọn đáp án
-//We should bring an extra power bank ______ the electricity goes out during the field trip.//
-
-A. unless
-B. provided that
-C. in case
+Câu 2. //We should bring an extra power bank ______ the electricity goes out during the field trip.//
+*A. in case
+B. unless
+C. provided that
 D. even if
-Lời giải:
-**Đáp án: C.** //in case// ("phòng khi") diễn tả hành động chuẩn bị trước (mang sạc dự phòng) để ứng phó với khả năng mất điện.
+Lời giải: //in case// ("phòng khi") diễn tả hành động chuẩn bị trước (mang sạc dự phòng) để ứng phó với khả năng mất điện.
 
-[VÍ DỤ]
-Nhãn: CÂU 3
-Tiêu đề: Viết lại câu
-//Which of the following best restates the given sentence?//
+Câu 3. //Which of the following best restates the given sentence?//
 
 //She didn't back up her dissertation files, so she is frantically rewriting two chapters tonight.//
-
 A. If she had backed up her dissertation files, she wouldn't have rewritten two chapters tonight.
-B. If she had backed up her dissertation files, she wouldn't be frantically rewriting two chapters tonight.
-C. Unless she backed up her dissertation files, she wouldn't be rewriting two chapters tonight.
-D. If she backed up her dissertation files, she wouldn't rewrite two chapters tonight.
-Lời giải:
-**Đáp án: B.** Nguyên nhân ở quá khứ (//didn't back up//) dẫn đến kết quả đang diễn ra ở hiện tại (//is rewriting ... tonight//) → Điều kiện hỗn hợp 3–2 (kết hợp tiếp diễn //wouldn't be rewriting//).
+B. Unless she backed up her dissertation files, she wouldn't be rewriting two chapters tonight.
+C. If she backed up her dissertation files, she wouldn't rewrite two chapters tonight.
+*D. If she had backed up her dissertation files, she wouldn't be frantically rewriting two chapters tonight.
+Lời giải: Nguyên nhân ở quá khứ (//didn't back up//) dẫn đến kết quả đang diễn ra ở hiện tại (//is rewriting ... tonight//) → Điều kiện hỗn hợp 3–2 (kết hợp tiếp diễn //wouldn't be rewriting//).
 
-[VÍ DỤ]
-Nhãn: CÂU 4
-Tiêu đề: Chọn đáp án
-//It is imperative that all personal data collected in the survey ______ strictly confidential.//
-
+Câu 4. //It is imperative that all personal data collected in the survey ______ strictly confidential.//
 A. is kept
-B. be kept
-C. was kept
+B. was kept
+*C. be kept
 D. keeping
-Lời giải:
-**Đáp án: B.** Thức giả định bị động sau //It is imperative that//: $\text{be} + \text{V}_{3/\text{ed}}$ (//be kept//).
+Lời giải: Thức giả định bị động sau //It is imperative that//: $\text{be} + \text{V}_{3/\text{ed}}$ (//be kept//).
 
-[VÍ DỤ]
-Nhãn: CÂU 5
-Tiêu đề: Chọn đáp án
-//I wish I ______ more attention to the statistics lectures last semester; now I struggle to analyze these datasets.//
-
+Câu 5. //I wish I ______ more attention to the statistics lectures last semester; now I struggle to analyze these datasets.//
 A. paid
-B. would pay
-C. had paid
+*B. had paid
+C. would pay
 D. have paid
-Lời giải:
-**Đáp án: C.** Ước trái sự thật trong quá khứ (//last semester//) dùng $\text{wish} + \text{QKHT}$ (//had paid//).
+Lời giải: Ước trái sự thật trong quá khứ (//last semester//) dùng $\text{wish} + \text{QKHT}$ (//had paid//).
 
 [CHƯƠNG]
 Nhãn: PHẦN 1 · NGỮ PHÁP TIẾNG ANH
@@ -582,64 +520,45 @@ Tiêu đề: Các bẫy thường gặp và bài tự luyện
 - **Bẫy 3: Lỗi nối hai mệnh đề độc lập bằng dấu phẩy với //of them//.** Ví dụ sai: //He interviewed ten experts, three of them disagreed// ❌. Nếu không có liên từ //and//, bắt buộc dùng đại từ quan hệ //three of whom disagreed// ✅.
 - **Bẫy 4: Nhầm động từ chia thì quá khứ đơn (//V-ed//) với rút gọn bị động (//V3/ed//).** Trong câu //The bridge built in 1990 connects two islands//, //built// là phân từ rút gọn bị động, còn //connects// mới là động từ chính của câu.
 
-Làm 5 câu dưới đây ra giấy trước, xong mới mở đáp án từng câu để so.
+Làm câu hỏi nhanh ở cuối bài này, mỗi câu tự nghĩ xong mới bấm. Bấm vào là web chấm ngay và hiện lời giải. Câu sai tự vào sổ câu sai để hôm sau làm lại.
 
-[VÍ DỤ]
-Nhãn: CÂU 1
-Tiêu đề: Chọn đáp án
-//______ thoroughly in three independent laboratories, the new vaccine was finally approved for public distribution.//
-
+[CÂU HỎI NHANH]
+Câu 1. //______ thoroughly in three independent laboratories, the new vaccine was finally approved for public distribution.//
 A. Testing
 B. Having tested
-C. Having been tested
-D. To test
-Lời giải:
-**Đáp án: C.** Chủ ngữ sau dấu phẩy là //the new vaccine// (chịu tác động bị động "được thử nghiệm") và hành động thử nghiệm xảy ra xong trước khi được phê duyệt (//was approved//) → //Having been tested//.
+C. To test
+*D. Having been tested
+Lời giải: Chủ ngữ sau dấu phẩy là //the new vaccine// (chịu tác động bị động "được thử nghiệm") và hành động thử nghiệm xảy ra xong trước khi được phê duyệt (//was approved//) → //Having been tested//.
 
-[VÍ DỤ]
-Nhãn: CÂU 2
-Tiêu đề: Chọn đáp án
-//The committee shortlisted twelve startup proposals, half of ______ focused on biodegradable packaging.//
+Câu 2. //The committee shortlisted twelve startup proposals, half of ______ focused on biodegradable packaging.//
+*A. which
+B. them
+C. that
+D. whom
+Lời giải: Hai mệnh đề nối bằng dấu phẩy không có //and//, thay cho vật (//proposals//), đứng sau giới từ //of// → //half of which//.
 
-A. them
-B. that
-C. whom
-D. which
-Lời giải:
-**Đáp án: D.** Hai mệnh đề nối bằng dấu phẩy không có //and//, thay cho vật (//proposals//), đứng sau giới từ //of// → //half of which//.
-
-[VÍ DỤ]
-Nhãn: CÂU 3
-Tiêu đề: Chọn đáp án
-//Marie Curie was the first scientist ______ two Nobel Prizes in two different scientific fields.//
-
+Câu 3. //Marie Curie was the first scientist ______ two Nobel Prizes in two different scientific fields.//
 A. winning
-B. to win
+*B. to win
 C. won
 D. who winning
-Lời giải:
-**Đáp án: B.** Rút gọn mệnh đề quan hệ sau số thứ tự //the first// ở thể chủ động dùng $\text{to V}$ (//to win//).
+Lời giải: Rút gọn mệnh đề quan hệ sau số thứ tự //the first// ở thể chủ động dùng $\text{to V}$ (//to win//).
 
-[VÍ DỤ]
-Nhãn: CÂU 4
-Tiêu đề: Tìm lỗi sai
-//Each of the following sentences has one error (A, B, C, or D). Find it.//
+Câu 4. //Each of the following sentences has one error (A, B, C, or D). Find it.//
 
 //More high school students (A) <u>are now participating</u> in community science projects, (B) <u>that</u> helps (C) <u>them</u> develop practical (D) <u>problem-solving skills</u>.//
-Lời giải:
-**Đáp án: B.** Mệnh đề quan hệ ám chỉ cả mệnh đề đứng trước luôn đứng sau dấu phẩy và chỉ dùng //which//, không dùng //that//; sửa //that// thành //which//.
+A. //are now participating//
+*B. //that//
+C. //them//
+D. //problem-solving skills//
+Lời giải: Mệnh đề quan hệ ám chỉ cả mệnh đề đứng trước luôn đứng sau dấu phẩy và chỉ dùng //which//, không dùng //that//; sửa //that// thành //which//.
 
-[VÍ DỤ]
-Nhãn: CÂU 5
-Tiêu đề: Chọn đáp án
-//The coastal village ______ my grandparents grew up has transformed into a bustling eco-tourism hub.//
-
-A. which
-B. that
-C. where
+Câu 5. //The coastal village ______ my grandparents grew up has transformed into a bustling eco-tourism hub.//
+*A. where
+B. which
+C. that
 D. whose
-Lời giải:
-**Đáp án: C.** Động từ //grew up// là nội động từ, mệnh đề sau đã đầy đủ S–V (//my grandparents grew up//), thiếu trạng ngữ chỉ nơi chốn (//in the village//) → dùng //where//.
+Lời giải: Động từ //grew up// là nội động từ, mệnh đề sau đã đầy đủ S–V (//my grandparents grew up//), thiếu trạng ngữ chỉ nơi chốn (//in the village//) → dùng //where//.
 
 [CHƯƠNG]
 Nhãn: PHẦN 1 · NGỮ PHÁP TIẾNG ANH
@@ -731,64 +650,45 @@ Tiêu đề: Các bẫy thường gặp và bài tự luyện
 - **Bẫy 3: Chia động từ chính ở số nhiều** khi bên trong mệnh đề danh ngữ làm chủ ngữ có danh từ số nhiều đứng ngay trước động từ chính (//What these surveys reveal **is**...//, không phải //are//).
 - **Bẫy 4: Nhầm //that// với //what// sau //the fact//.** Cấu trúc chuẩn là //the fact that// + mệnh đề đầy đủ (mệnh đề đồng vị – appositive clause), không bao giờ dùng //the fact what// hay //the fact which//.
 
-Làm 5 câu dưới đây ra giấy trước, xong mới mở đáp án từng câu để so.
+Làm câu hỏi nhanh ở cuối bài này, mỗi câu tự nghĩ xong mới bấm. Bấm vào là web chấm ngay và hiện lời giải. Câu sai tự vào sổ câu sai để hôm sau làm lại.
 
-[VÍ DỤ]
-Nhãn: CÂU 1
-Tiêu đề: Chọn đáp án
-//______ the new renewable energy tariff will lower household electricity bills remains a subject of intense debate.//
-
+[CÂU HỎI NHANH]
+Câu 1. //______ the new renewable energy tariff will lower household electricity bills remains a subject of intense debate.//
 A. If
-B. Whether
-C. What
+B. What
+*C. Whether
 D. Which
-Lời giải:
-**Đáp án: B.** Đứng đầu câu làm chủ ngữ với nghĩa "Liệu biểu giá năng lượng tái tạo mới có làm giảm hóa đơn điện hay không", bắt buộc dùng //Whether// (không dùng //If//).
+Lời giải: Đứng đầu câu làm chủ ngữ với nghĩa "Liệu biểu giá năng lượng tái tạo mới có làm giảm hóa đơn điện hay không", bắt buộc dùng //Whether// (không dùng //If//).
 
-[VÍ DỤ]
-Nhãn: CÂU 2
-Tiêu đề: Chọn đáp án
-//The fact ______ rapid urbanization strains drainage infrastructure has been documented in numerous hydrological studies.//
-
+Câu 2. //The fact ______ rapid urbanization strains drainage infrastructure has been documented in numerous hydrological studies.//
 A. what
-B. which
-C. that
+*B. that
+C. which
 D. where
-Lời giải:
-**Đáp án: C.** Sau //the fact// là mệnh đề danh ngữ đồng vị đầy đủ S–V–O nên dùng //that//.
+Lời giải: Sau //the fact// là mệnh đề danh ngữ đồng vị đầy đủ S–V–O nên dùng //that//.
 
-[VÍ DỤ]
-Nhãn: CÂU 3
-Tiêu đề: Chọn đáp án
-//Before signing the internship contract, Lan asked the manager ______.//
-
+Câu 3. //Before signing the internship contract, Lan asked the manager ______.//
 A. how many hours would she have to work each week
-B. how many hours she would have to work each week
+*B. how many hours she would have to work each week
 C. that how many hours she would have to work each week
 D. how many hours did she have to work each week
-Lời giải:
-**Đáp án: B.** Mệnh đề danh ngữ làm tân ngữ sau //asked// giữ trật tự khẳng định $\text{Wh-} + \text{S} + \text{V}$ (//how many hours she would have to work...//). Phương án A và D sai đảo ngữ; C thừa //that//.
+Lời giải: Mệnh đề danh ngữ làm tân ngữ sau //asked// giữ trật tự khẳng định $\text{Wh-} + \text{S} + \text{V}$ (//how many hours she would have to work...//). Phương án A và D sai đảo ngữ; C thừa //that//.
 
-[VÍ DỤ]
-Nhãn: CÂU 4
-Tiêu đề: Tìm lỗi sai
-//Each of the following sentences has one error (A, B, C, or D). Find it.//
+Câu 4. //Each of the following sentences has one error (A, B, C, or D). Find it.//
 
 //After listening to both sides of the argument, the jury could not decide (A) <u>if</u> (B) <u>to accept</u> the digital recording (C) <u>as</u> (D) <u>valid evidence</u>.//
-Lời giải:
-**Đáp án: A.** Đứng ngay trước $\text{to V}$ (//to accept//), chỉ được dùng //whether//, không dùng //if//; sửa //if// thành //whether//.
+*A. //if//
+B. //to accept//
+C. //as//
+D. //valid evidence//
+Lời giải: Đứng ngay trước $\text{to V}$ (//to accept//), chỉ được dùng //whether//, không dùng //if//; sửa //if// thành //whether//.
 
-[VÍ DỤ]
-Nhãn: CÂU 5
-Tiêu đề: Chọn đáp án
-//What most employers value in recent graduates ______ the ability to learn independently and adapt quickly.//
-
+Câu 5. //What most employers value in recent graduates ______ the ability to learn independently and adapt quickly.//
 A. are
 B. were
-C. is
+*C. is
 D. have been
-Lời giải:
-**Đáp án: C.** Chủ ngữ là cả mệnh đề danh ngữ //What most employers value in recent graduates// (không phải danh từ //graduates// đứng kề), nên động từ chính chia số ít (//is//).
+Lời giải: Chủ ngữ là cả mệnh đề danh ngữ //What most employers value in recent graduates// (không phải danh từ //graduates// đứng kề), nên động từ chính chia số ít (//is//).
 
 [CHƯƠNG]
 Nhãn: PHẦN 1 · NGỮ PHÁP TIẾNG ANH
@@ -875,69 +775,45 @@ Tiêu đề: Các bẫy thường gặp và bài tự luyện
 - **Bẫy 3: Lẫn lộn giữa //Not until... did S V// và //It was not until... that S V//.** Khi câu bắt đầu bằng //It was not until...//, phía sau là //that// + mệnh đề bình thường (không đảo ngữ); chỉ khi //Not until// đứng đầu câu trần mới đảo ngữ ở mệnh đề chính.
 - **Bẫy 4: Đảo ngữ sai ở vế sau //but also//.** Trong //Not only... but also//, chỉ đảo ngữ vế //Not only//; vế sau //but// giữ nguyên trật tự $\text{S} + (\text{also}) + \text{V}$.
 
-Làm 5 câu dưới đây ra giấy trước, xong mới mở đáp án từng câu để so.
+Làm câu hỏi nhanh ở cuối bài này, mỗi câu tự nghĩ xong mới bấm. Bấm vào là web chấm ngay và hiện lời giải. Câu sai tự vào sổ câu sai để hôm sau làm lại.
 
-[VÍ DỤ]
-Nhãn: CÂU 1
-Tiêu đề: Chọn đáp án
-//Little ______ that his small neighborhood recycling project would eventually inspire a nationwide campaign.//
-
+[CÂU HỎI NHANH]
+Câu 1. //Little ______ that his small neighborhood recycling project would eventually inspire a nationwide campaign.//
 A. he knew
-B. did he know
-C. did he knew
-D. he had known
-Lời giải:
-**Đáp án: B.** Trạng từ phủ định //Little// ở đầu câu kích hoạt đảo ngữ; quá khứ đơn mượn //did// + chủ ngữ //he// + động từ nguyên mẫu //know//.
+B. did he knew
+C. he had known
+*D. did he know
+Lời giải: Trạng từ phủ định //Little// ở đầu câu kích hoạt đảo ngữ; quá khứ đơn mượn //did// + chủ ngữ //he// + động từ nguyên mẫu //know//.
 
-[VÍ DỤ]
-Nhãn: CÂU 2
-Tiêu đề: Chọn đáp án
-//Hardly had the conference keynote speaker stepped onto the stage ______ the projection system malfunctioned.//
-
-A. than
-B. that
-C. when
+Câu 2. //Hardly had the conference keynote speaker stepped onto the stage ______ the projection system malfunctioned.//
+*A. when
+B. than
+C. that
 D. until
-Lời giải:
-**Đáp án: C.** Cặp cố định $\text{Hardly} + \text{had} + \text{S} + \text{V}_3 + \text{when} + \text{S} + \text{V}_2$.
+Lời giải: Cặp cố định $\text{Hardly} + \text{had} + \text{S} + \text{V}_3 + \text{when} + \text{S} + \text{V}_2$.
 
-[VÍ DỤ]
-Nhãn: CÂU 3
-Tiêu đề: Chọn đáp án
-//______ any unexpected technical issues arise during the online registration, please contact the admissions hotline immediately.//
-
+Câu 3. //______ any unexpected technical issues arise during the online registration, please contact the admissions hotline immediately.//
 A. Were
 B. Had
-C. Should
+*C. Should
 D. Did
-Lời giải:
-**Đáp án: C.** Đảo ngữ câu điều kiện Loại 1: $\text{Should} + \text{S} + \text{V}_{\text{bare}}$ (//arise//) tương đương //If any unexpected technical issues arise//, khớp với câu mệnh lệnh //please contact// ở vế chính.
+Lời giải: Đảo ngữ câu điều kiện Loại 1: $\text{Should} + \text{S} + \text{V}_{\text{bare}}$ (//arise//) tương đương //If any unexpected technical issues arise//, khớp với câu mệnh lệnh //please contact// ở vế chính.
 
-[VÍ DỤ]
-Nhãn: CÂU 4
-Tiêu đề: Chọn đáp án
-//Only by combining strict enforcement with public education ______ illegal wildlife trade effectively.//
-
+Câu 4. //Only by combining strict enforcement with public education ______ illegal wildlife trade effectively.//
 A. authorities can curb
-B. can authorities curb
-C. do authorities can curb
-D. authorities curb
-Lời giải:
-**Đáp án: B.** //Only by + V-ing// ở đầu câu yêu cầu đảo ngữ ở mệnh đề chính ($\text{can} + \text{S} + \text{V}_{\text{bare}}$).
+B. do authorities can curb
+C. authorities curb
+*D. can authorities curb
+Lời giải: //Only by + V-ing// ở đầu câu yêu cầu đảo ngữ ở mệnh đề chính ($\text{can} + \text{S} + \text{V}_{\text{bare}}$).
 
-[VÍ DỤ]
-Nhãn: CÂU 5
-Tiêu đề: Chọn đáp án
-//Which of the following best emphasizes the underlined phrase in the sentence?//
+Câu 5. //Which of the following best emphasizes the underlined phrase in the sentence?//
 
 //Vietnamese astronomers discovered the rare comet <u>in the autumn of 2024</u>.//
-
 A. It was in the autumn of 2024 when Vietnamese astronomers discovered the rare comet.
-B. It is in the autumn of 2024 that Vietnamese astronomers discovered the rare comet.
-C. It was in the autumn of 2024 that Vietnamese astronomers discovered the rare comet.
+*B. It was in the autumn of 2024 that Vietnamese astronomers discovered the rare comet.
+C. It is in the autumn of 2024 that Vietnamese astronomers discovered the rare comet.
 D. It was Vietnamese astronomers that discovered the rare comet in the autumn of 2024.
-Lời giải:
-**Đáp án: C.** Câu chẻ ở quá khứ (//discovered// → //It was//), nhấn mạnh cụm trạng ngữ thời gian //in the autumn of 2024// và dùng //that// (không dùng //when//).
+Lời giải: Câu chẻ ở quá khứ (//discovered// → //It was//), nhấn mạnh cụm trạng ngữ thời gian //in the autumn of 2024// và dùng //that// (không dùng //when//).
 
 [CHƯƠNG]
 Nhãn: PHẦN 1 · NGỮ PHÁP TIẾNG ANH
@@ -1026,66 +902,47 @@ Tiêu đề: Các bẫy thường gặp và bài tự luyện
 - **Bẫy 3: Dùng //twice more than// thay cho //twice as much/many as//.** Sau số bội (//half, twice, three times//), chuẩn khảo thí yêu cầu dùng $\text{as} + \text{Adj/Adv/much/many} + \text{as}$.
 - **Bẫy 4: Dùng //any other// + danh từ số nhiều** (//faster than any other runners// ❌ → //faster than any other runner// ✅).
 
-Làm 5 câu dưới đây ra giấy trước, xong mới mở đáp án từng câu để so.
+Làm câu hỏi nhanh ở cuối bài này, mỗi câu tự nghĩ xong mới bấm. Bấm vào là web chấm ngay và hiện lời giải. Câu sai tự vào sổ câu sai để hôm sau làm lại.
 
-[VÍ DỤ]
-Nhãn: CÂU 1
-Tiêu đề: Chọn đáp án
-//This semester's physics exam was ______ than the practice test we took last month.//
-
+[CÂU HỎI NHANH]
+Câu 1. //This semester's physics exam was ______ than the practice test we took last month.//
 A. much difficult
 B. more easier
-C. far more challenging
+*C. far more challenging
 D. very harder
-Lời giải:
-**Đáp án: C.** //far// nhấn mạnh cho so sánh hơn //more challenging//. Phương án A sai vì //much// đi với tính từ nguyên thể; B sai so sánh kép thừa (//more easier//); D sai vì không dùng //very// trước so sánh hơn.
+Lời giải: //far// nhấn mạnh cho so sánh hơn //more challenging//. Phương án A sai vì //much// đi với tính từ nguyên thể; B sai so sánh kép thừa (//more easier//); D sai vì không dùng //very// trước so sánh hơn.
 
-[VÍ DỤ]
-Nhãn: CÂU 2
-Tiêu đề: Chọn đáp án
-//Of the two research proposals submitted to the faculty board, the second one is clearly ______.//
+Câu 2. //Of the two research proposals submitted to the faculty board, the second one is clearly ______.//
+A. the most feasible
+B. more feasible
+C. feasible
+*D. the more feasible
+Lời giải: Cấu trúc so sánh giữa 2 đối tượng (//Of the two...//) bắt buộc có //the// + so sánh hơn (//the more feasible//).
 
-A. the more feasible
-B. the most feasible
-C. more feasible
-D. feasible
-Lời giải:
-**Đáp án: A.** Cấu trúc so sánh giữa 2 đối tượng (//Of the two...//) bắt buộc có //the// + so sánh hơn (//the more feasible//).
-
-[VÍ DỤ]
-Nhãn: CÂU 3
-Tiêu đề: Chọn đáp án
-//The new factory consumes only half ______ water ______ the older facility did five years ago.//
-
+Câu 3. //The new factory consumes only half ______ water ______ the older facility did five years ago.//
 A. as many / as
-B. as much / as
-C. more / than
+B. more / than
+*C. as much / as
 D. less / than
-Lời giải:
-**Đáp án: B.** So sánh bội số với //half// dùng //as ... as//, và //water// là danh từ không đếm được nên dùng //as much water as//.
+Lời giải: So sánh bội số với //half// dùng //as ... as//, và //water// là danh từ không đếm được nên dùng //as much water as//.
 
-[VÍ DỤ]
-Nhãn: CÂU 4
-Tiêu đề: Tìm lỗi sai
-//Each of the following sentences has one error (A, B, C, or D). Find it.//
+Câu 4. //Each of the following sentences has one error (A, B, C, or D). Find it.//
 
 //The average winter temperatures in northern mountainous regions are (A) <u>considerably</u> lower than (B) <u>that</u> of the (C) <u>central coastal</u> (D) <u>provinces</u>.//
-Lời giải:
-**Đáp án: B.** Danh từ được thay thế ở vế đầu là //temperatures// (số nhiều) nên phải sửa //that// thành //those//.
+A. //considerably//
+*B. //that//
+C. //central coastal//
+D. //provinces//
+Lời giải: Danh từ được thay thế ở vế đầu là //temperatures// (số nhiều) nên phải sửa //that// thành //those//.
 
-[VÍ DỤ]
-Nhãn: CÂU 5
-Tiêu đề: Viết lại câu
-//Which of the following best restates the given sentence?//
+Câu 5. //Which of the following best restates the given sentence?//
 
 //No other student in the robotics club writes code as efficiently as Quang does.//
-
-A. Quang writes code less efficiently than any other student in the robotics club.
-B. Quang is the most efficient coder among all students in the robotics club.
+*A. Quang is the most efficient coder among all students in the robotics club.
+B. Quang writes code less efficiently than any other student in the robotics club.
 C. Every student in the robotics club writes code more efficiently than Quang does.
 D. Quang writes code as efficiently as most other students in the robotics club.
-Lời giải:
-**Đáp án: B.** Quy đổi chuẩn từ //No other ... as efficiently as Quang// sang so sánh nhất (//the most efficient coder//).
+Lời giải: Quy đổi chuẩn từ //No other ... as efficiently as Quang// sang so sánh nhất (//the most efficient coder//).
 
 [CHƯƠNG]
 Nhãn: PHẦN 1 · NGỮ PHÁP TIẾNG ANH
@@ -1174,64 +1031,45 @@ Tiêu đề: Các bẫy thường gặp và bài tự luyện
 - **Bẫy 3: Nhầm //made of// và //made from//.** //Made of// dùng khi chất liệu không biến đổi bản chất vật lý (//a table made of wood//); //made from// dùng khi nguyên liệu đã biến đổi hóa học hoặc cấu trúc (//paper made from wood, wine made from grapes//).
 - **Bẫy 4: Nhầm //in time// và //on time//.** //On time// là đúng giờ theo lịch trình cố định; //in time// là kịp lúc trước khi quá muộn (//arrive just in time to catch the train//).
 
-Làm 5 câu dưới đây ra giấy trước, xong mới mở đáp án từng câu để so.
+Làm câu hỏi nhanh ở cuối bài này, mỗi câu tự nghĩ xong mới bấm. Bấm vào là web chấm ngay và hiện lời giải. Câu sai tự vào sổ câu sai để hôm sau làm lại.
 
-[VÍ DỤ]
-Nhãn: CÂU 1
-Tiêu đề: Chọn đáp án
-//All scholarship applications must be uploaded to the portal ______ 5:00 p.m. on Friday; late submissions will not be considered.//
-
-A. until
-B. by
+[CÂU HỎI NHANH]
+Câu 1. //All scholarship applications must be uploaded to the portal ______ 5:00 p.m. on Friday; late submissions will not be considered.//
+*A. by
+B. until
 C. during
 D. since
-Lời giải:
-**Đáp án: B.** Diễn tả hạn chót ("chậm nhất là trước 5 giờ chiều thứ Sáu") phải dùng //by//, không dùng //until//.
+Lời giải: Diễn tả hạn chót ("chậm nhất là trước 5 giờ chiều thứ Sáu") phải dùng //by//, không dùng //until//.
 
-[VÍ DỤ]
-Nhãn: CÂU 2
-Tiêu đề: Chọn đáp án
-//Young graduates must continually update their digital skills to adapt ______ rapid changes in the labor market.//
-
+Câu 2. //Young graduates must continually update their digital skills to adapt ______ rapid changes in the labor market.//
 A. with
-B. for
-C. to
+*B. to
+C. for
 D. in
-Lời giải:
-**Đáp án: C.** Cấu trúc cố định $\text{adapt to something}$ (thích nghi với cái gì).
+Lời giải: Cấu trúc cố định $\text{adapt to something}$ (thích nghi với cái gì).
 
-[VÍ DỤ]
-Nhãn: CÂU 3
-Tiêu đề: Chọn đáp án
-//The coastal city has invested heavily ______ flood-barrier infrastructure to protect residential areas from rising sea levels.//
-
+Câu 3. //The coastal city has invested heavily ______ flood-barrier infrastructure to protect residential areas from rising sea levels.//
 A. on
 B. for
-C. in
-D. with
-Lời giải:
-**Đáp án: C.** Cấu trúc cố định $\text{invest in something}$ (đầu tư vào cái gì).
+C. with
+*D. in
+Lời giải: Cấu trúc cố định $\text{invest in something}$ (đầu tư vào cái gì).
 
-[VÍ DỤ]
-Nhãn: CÂU 4
-Tiêu đề: Tìm lỗi sai
-//Each of the following sentences has one error (A, B, C, or D). Find it.//
+Câu 4. //Each of the following sentences has one error (A, B, C, or D). Find it.//
 
 //In tomorrow's seminar, our faculty will (A) <u>discuss about</u> how artificial intelligence (B) <u>can assist</u> teachers (C) <u>in</u> personalizing (D) <u>lesson plans</u>.//
-Lời giải:
-**Đáp án: A.** //discuss// là ngoại động từ trực tiếp mang nghĩa "thảo luận về", không đi với giới từ //about//; sửa //discuss about// thành //discuss//.
+*A. //discuss about//
+B. //can assist//
+C. //in//
+D. //lesson plans//
+Lời giải: //discuss// là ngoại động từ trực tiếp mang nghĩa "thảo luận về", không đi với giới từ //about//; sửa //discuss about// thành //discuss//.
 
-[VÍ DỤ]
-Nhãn: CÂU 5
-Tiêu đề: Chọn đáp án
-//The new training curriculum consists ______ four core modules and a six-week supervised internship.//
-
+Câu 5. //The new training curriculum consists ______ four core modules and a six-week supervised internship.//
 A. in
 B. with
-C. of
-D. from
-Lời giải:
-**Đáp án: C.** //consist of// nghĩa là "bao gồm các thành phần cấu tạo nên" (còn //consist in// nghĩa là "nằm ở bản chất").
+C. from
+*D. of
+Lời giải: //consist of// nghĩa là "bao gồm các thành phần cấu tạo nên" (còn //consist in// nghĩa là "nằm ở bản chất").
 
 [CHƯƠNG]
 Nhãn: PHẦN 1 · NGỮ PHÁP TIẾNG ANH
@@ -1313,64 +1151,45 @@ Tiêu đề: Các bẫy thường gặp và bài tự luyện
 - **Bẫy 3: Chọn //a/an// theo mặt chữ cái thay vì âm đọc.** Các từ hay bẫy nhất: //an hour, an honor, an heir, an honest, an X-ray, an NGO// đối lập với //a university, a union, a unique, a useful, a European, a one-hour flight//.
 - **Bẫy 4: Dùng //the// trước bữa ăn, môn học, thể thao nói chung** (//play the football// ❌, //have the breakfast// ❌ — chỉ dùng //the// khi bữa ăn được xác định cụ thể: //The breakfast we had at that resort was delicious// ✅).
 
-Làm 5 câu dưới đây ra giấy trước, xong mới mở đáp án từng câu để so.
+Làm câu hỏi nhanh ở cuối bài này, mỗi câu tự nghĩ xong mới bấm. Bấm vào là web chấm ngay và hiện lời giải. Câu sai tự vào sổ câu sai để hôm sau làm lại.
 
-[VÍ DỤ]
-Nhãn: CÂU 1
-Tiêu đề: Chọn đáp án
-//Learning to play ______ violin requires patience, while playing ______ chess sharpens strategic thinking.//
-
-A. the / the
-B. $\varnothing$ / $\varnothing$
-C. the / $\varnothing$
+[CÂU HỎI NHANH]
+Câu 1. //Learning to play ______ violin requires patience, while playing ______ chess sharpens strategic thinking.//
+*A. the / $\varnothing$
+B. the / the
+C. $\varnothing$ / $\varnothing$
 D. a / the
-Lời giải:
-**Đáp án: C.** Nhạc cụ dùng //the// (//play the violin//); môn thể thao/trò chơi dùng $\varnothing$ (//play chess//).
+Lời giải: Nhạc cụ dùng //the// (//play the violin//); môn thể thao/trò chơi dùng $\varnothing$ (//play chess//).
 
-[VÍ DỤ]
-Nhãn: CÂU 2
-Tiêu đề: Chọn đáp án
-//She delivered ______ honest assessment of the project's risks during ______ one-hour briefing with investors.//
-
+Câu 2. //She delivered ______ honest assessment of the project's risks during ______ one-hour briefing with investors.//
 A. a / an
-B. an / a
-C. an / an
-D. a / a
-Lời giải:
-**Đáp án: B.** //honest// có âm //h// câm (/ˈɒnɪst/) nên dùng //an//; //one-hour// phát âm bắt đầu bằng âm /w/ (/wʌn/) nên dùng //a//.
+B. an / an
+C. a / a
+*D. an / a
+Lời giải: //honest// có âm //h// câm (/ˈɒnɪst/) nên dùng //an//; //one-hour// phát âm bắt đầu bằng âm /w/ (/wʌn/) nên dùng //a//.
 
-[VÍ DỤ]
-Nhãn: CÂU 3
-Tiêu đề: Chọn đáp án
-//______ elderly often face greater barriers when accessing digital public services without community support.//
-
+Câu 3. //______ elderly often face greater barriers when accessing digital public services without community support.//
 A. An
 B. $\varnothing$
-C. A
-D. The
-Lời giải:
-**Đáp án: D.** Cấu trúc $\text{The} + \text{Adj}$ (//The elderly//) chỉ cả một nhóm người trong xã hội.
+*C. The
+D. A
+Lời giải: Cấu trúc $\text{The} + \text{Adj}$ (//The elderly//) chỉ cả một nhóm người trong xã hội.
 
-[VÍ DỤ]
-Nhãn: CÂU 4
-Tiêu đề: Tìm lỗi sai
-//Each of the following sentences has one error (A, B, C, or D). Find it.//
+Câu 4. //Each of the following sentences has one error (A, B, C, or D). Find it.//
 
 //After her brother (A) <u>was hospitalized</u> with dengue fever, Lan went to (B) <u>hospital</u> every evening (C) <u>to bring</u> him (D) <u>home-cooked meals</u>.//
-Lời giải:
-**Đáp án: B.** Theo quy chuẩn ngữ pháp Anh–Anh trong chương trình THPT, //go to hospital// dùng cho bệnh nhân nằm viện chữa bệnh, còn Lan đến bệnh viện để **thăm và mang cơm** nên phải dùng mạo từ xác định; sửa //hospital// thành //the hospital//.
+A. //was hospitalized//
+*B. //hospital//
+C. //to bring//
+D. //home-cooked meals//
+Lời giải: Theo quy chuẩn ngữ pháp Anh–Anh trong chương trình THPT, //go to hospital// dùng cho bệnh nhân nằm viện chữa bệnh, còn Lan đến bệnh viện để **thăm và mang cơm** nên phải dùng mạo từ xác định; sửa //hospital// thành //the hospital//.
 
-[VÍ DỤ]
-Nhãn: CÂU 5
-Tiêu đề: Chọn đáp án
-//Last summer, our biology club conducted a biodiversity survey in ______ Philippines before traveling to ______ Lake Ba Be.//
-
+Câu 5. //Last summer, our biology club conducted a biodiversity survey in ______ Philippines before traveling to ______ Lake Ba Be.//
 A. the / the
 B. $\varnothing$ / $\varnothing$
-C. the / $\varnothing$
-D. $\varnothing$ / the
-Lời giải:
-**Đáp án: C.** Quốc gia có tên dạng số nhiều/quần đảo dùng //the// (//the Philippines//); hồ đơn lẻ có chữ //Lake// đứng trước dùng $\varnothing$ (//Lake Ba Be//).
+C. $\varnothing$ / the
+*D. the / $\varnothing$
+Lời giải: Quốc gia có tên dạng số nhiều/quần đảo dùng //the// (//the Philippines//); hồ đơn lẻ có chữ //Lake// đứng trước dùng $\varnothing$ (//Lake Ba Be//).
 
 [CHƯƠNG]
 Nhãn: PHẦN 1 · NGỮ PHÁP TIẾNG ANH
@@ -1458,64 +1277,45 @@ Tiêu đề: Các bẫy thường gặp và bài tự luyện
 - **Bẫy 3: Viết nhầm //Despite of//** ❌. Chỉ có //Despite// + $\text{N/V}_{\text{ing}}$ hoặc //In spite of// + $\text{N/V}_{\text{ing}}$.
 - **Bẫy 4: Dùng //such// với //much / many / few / little//.** Nhớ quy tắc: //so many / so much / so few / so little// + $\text{N}$ + //that//, không dùng //such// (riêng //such a lot of// + $\text{N}$ + //that// vẫn đúng).
 
-Làm 5 câu dưới đây ra giấy trước, xong mới mở đáp án từng câu để so.
+Làm câu hỏi nhanh ở cuối bài này, mỗi câu tự nghĩ xong mới bấm. Bấm vào là web chấm ngay và hiện lời giải. Câu sai tự vào sổ câu sai để hôm sau làm lại.
 
-[VÍ DỤ]
-Nhãn: CÂU 1
-Tiêu đề: Chọn đáp án
-//The research paper received strong praise from reviewers; ______, it still required minor statistical revisions before publication.//
-
+[CÂU HỎI NHANH]
+Câu 1. //The research paper received strong praise from reviewers; ______, it still required minor statistical revisions before publication.//
 A. although
-B. despite
-C. nevertheless
+*B. nevertheless
+C. despite
 D. therefore
-Lời giải:
-**Đáp án: C.** Trước chỗ trống là dấu chấm phẩy ``;`` và sau chỗ trống là dấu phẩy ``,`` → bắt buộc chọn trạng từ liên kết; hai vế mang nghĩa tương phản (được khen nhưng vẫn cần chỉnh sửa) → //nevertheless//.
+Lời giải: Trước chỗ trống là dấu chấm phẩy ``;`` và sau chỗ trống là dấu phẩy ``,`` → bắt buộc chọn trạng từ liên kết; hai vế mang nghĩa tương phản (được khen nhưng vẫn cần chỉnh sửa) → //nevertheless//.
 
-[VÍ DỤ]
-Nhãn: CÂU 2
-Tiêu đề: Chọn đáp án
-//There were ______ errors in the initial dataset that the analysts had to rerun the entire survey.//
-
+Câu 2. //There were ______ errors in the initial dataset that the analysts had to rerun the entire survey.//
 A. such many
-B. so many
-C. too many
-D. such a lot
-Lời giải:
-**Đáp án: B.** Trước //many// + $\text{N}$ + //that//, phải dùng //so many//.
+B. too many
+C. such a lot
+*D. so many
+Lời giải: Trước //many// + $\text{N}$ + //that//, phải dùng //so many//.
 
-[VÍ DỤ]
-Nhãn: CÂU 3
-Tiêu đề: Chọn đáp án
-//______ her tight rehearsal schedule, Linh never misses a single physics tutorial.//
-
-A. Even though
-B. In spite of
+Câu 3. //______ her tight rehearsal schedule, Linh never misses a single physics tutorial.//
+*A. In spite of
+B. Even though
 C. Because of
 D. Whereas
-Lời giải:
-**Đáp án: B.** Sau chỗ trống là cụm danh từ (//her tight rehearsal schedule//) và hai vế đối lập nghĩa (lịch tập dày nhưng không nghỉ buổi học nào) → //In spite of//.
+Lời giải: Sau chỗ trống là cụm danh từ (//her tight rehearsal schedule//) và hai vế đối lập nghĩa (lịch tập dày nhưng không nghỉ buổi học nào) → //In spite of//.
 
-[VÍ DỤ]
-Nhãn: CÂU 4
-Tiêu đề: Tìm lỗi sai
-//Each of the following sentences has one error (A, B, C, or D). Find it.//
+Câu 4. //Each of the following sentences has one error (A, B, C, or D). Find it.//
 
 //The new electric scooters are (A) <u>such</u> quiet (B) <u>that</u> pedestrians often fail (C) <u>to hear</u> them (D) <u>approaching</u> from behind.//
-Lời giải:
-**Đáp án: A.** Phía sau //such// chỉ có tính từ //quiet// (không có danh từ), nên phải sửa //such// thành //so//.
+*A. //such//
+B. //that//
+C. //to hear//
+D. //approaching//
+Lời giải: Phía sau //such// chỉ có tính từ //quiet// (không có danh từ), nên phải sửa //such// thành //so//.
 
-[VÍ DỤ]
-Nhãn: CÂU 5
-Tiêu đề: Chọn đáp án
-//Please back up all project slides onto the shared drive ______ we can access them if your laptop fails.//
-
+Câu 5. //Please back up all project slides onto the shared drive ______ we can access them if your laptop fails.//
 A. in order to
 B. due to
-C. so that
-D. so as to
-Lời giải:
-**Đáp án: C.** Sau chỗ trống là một mệnh đề đầy đủ (//we can access them//) chỉ mục đích → //so that// (còn //in order to / so as to// chỉ đi với $\text{V}_{\text{bare}}$).
+C. so as to
+*D. so that
+Lời giải: Sau chỗ trống là một mệnh đề đầy đủ (//we can access them//) chỉ mục đích → //so that// (còn //in order to / so as to// chỉ đi với $\text{V}_{\text{bare}}$).
 
 [CHƯƠNG]
 Nhãn: PHẦN 1 · NGỮ PHÁP TIẾNG ANH
@@ -1598,64 +1398,45 @@ Tiêu đề: Các bẫy thường gặp và bài tự luyện
 - **Bẫy 3: Quên quy tắc đảo ngữ vẫn phải hòa hợp chủ–vị.** Trong câu đảo ngữ nơi chốn //On the top shelf **sit** three dusty encyclopedias//, chủ ngữ thật nằm **sau** động từ (//three dusty encyclopedias// – số nhiều), không phải //the top shelf//.
 - **Bẫy 4: Dùng //data// và //criteria / phenomena//.** //Phenomena// (số ít: //phenomenon//) và //criteria// (số ít: //criterion//) là danh từ số nhiều gốc Hy Lạp nên đi với động từ số nhiều (//These criteria are strict//). Với //data// (số ít gốc Latin: //datum//), văn viết khoa học truyền thống dùng số nhiều nhưng tiếng Anh hiện đại chấp nhận cả số ít như danh từ không đếm được — khi làm bài nên bám theo từ hạn định đi kèm (//this data is// vs. //these data are//).
 
-Làm 5 câu dưới đây ra giấy trước, xong mới mở đáp án từng câu để so.
+Làm câu hỏi nhanh ở cuối bài này, mỗi câu tự nghĩ xong mới bấm. Bấm vào là web chấm ngay và hiện lời giải. Câu sai tự vào sổ câu sai để hôm sau làm lại.
 
-[VÍ DỤ]
-Nhãn: CÂU 1
-Tiêu đề: Chọn đáp án
-//Not only the lead researcher but also the two junior analysts ______ responsible for verifying the lab measurements.//
-
+[CÂU HỎI NHANH]
+Câu 1. //Not only the lead researcher but also the two junior analysts ______ responsible for verifying the lab measurements.//
 A. is
 B. was
-C. are
+*C. are
 D. has been
-Lời giải:
-**Đáp án: C.** Cấu trúc //Not only A but also B// chia động từ theo chủ ngữ gần nhất là //the two junior analysts// (số nhiều) → //are//.
+Lời giải: Cấu trúc //Not only A but also B// chia động từ theo chủ ngữ gần nhất là //the two junior analysts// (số nhiều) → //are//.
 
-[VÍ DỤ]
-Nhãn: CÂU 2
-Tiêu đề: Chọn đáp án
-//Nearly two-thirds of the freshly harvested coffee ______ exported to European markets every year.//
-
+Câu 2. //Nearly two-thirds of the freshly harvested coffee ______ exported to European markets every year.//
 A. are
-B. is
+*B. is
 C. were
 D. have been
-Lời giải:
-**Đáp án: B.** Phân số //two-thirds of// chia theo danh từ sau //of//; //coffee// là danh từ không đếm được, kết hợp //every year// (Hiện tại đơn) → //is//.
+Lời giải: Phân số //two-thirds of// chia theo danh từ sau //of//; //coffee// là danh từ không đếm được, kết hợp //every year// (Hiện tại đơn) → //is//.
 
-[VÍ DỤ]
-Nhãn: CÂU 3
-Tiêu đề: Chọn đáp án
-//The director, accompanied by several regional managers, ______ the new assembly line in Binh Duong tomorrow morning.//
-
+Câu 3. //The director, accompanied by several regional managers, ______ the new assembly line in Binh Duong tomorrow morning.//
 A. inspect
 B. are inspecting
-C. is inspecting
+*C. is inspecting
 D. have inspected
-Lời giải:
-**Đáp án: C.** Cụm //accompanied by...// là thành phần phụ, động từ chia theo chủ ngữ chính //The director// (số ít); kế hoạch đã định cho sáng mai dùng Hiện tại tiếp diễn (//is inspecting//).
+Lời giải: Cụm //accompanied by...// là thành phần phụ, động từ chia theo chủ ngữ chính //The director// (số ít); kế hoạch đã định cho sáng mai dùng Hiện tại tiếp diễn (//is inspecting//).
 
-[VÍ DỤ]
-Nhãn: CÂU 4
-Tiêu đề: Tìm lỗi sai
-//Each of the following sentences has one error (A, B, C, or D). Find it.//
+Câu 4. //Each of the following sentences has one error (A, B, C, or D). Find it.//
 
 //Building resilient flood barriers along densely populated riverbanks (A) <u>require</u> sustained financial investment (B) <u>and</u> close coordination (C) <u>among</u> neighboring (D) <u>municipalities</u>.//
-Lời giải:
-**Đáp án: A.** Chủ ngữ là cụm danh động từ //Building resilient flood barriers...// (số ít), không phải //riverbanks//; sửa //require// thành //requires//.
+*A. //require//
+B. //and//
+C. //among//
+D. //municipalities//
+Lời giải: Chủ ngữ là cụm danh động từ //Building resilient flood barriers...// (số ít), không phải //riverbanks//; sửa //require// thành //requires//.
 
-[VÍ DỤ]
-Nhãn: CÂU 5
-Tiêu đề: Chọn đáp án
-//Every one of the safety protocols listed in the handbook ______ strictly enforced during laboratory sessions.//
-
+Câu 5. //Every one of the safety protocols listed in the handbook ______ strictly enforced during laboratory sessions.//
 A. have been
 B. are
 C. were
-D. is
-Lời giải:
-**Đáp án: D.** Chủ ngữ trung tâm là //Every one// (số ít), còn //of the safety protocols// là cụm giới từ bổ nghĩa; //is// là phương án số ít duy nhất.
+*D. is
+Lời giải: Chủ ngữ trung tâm là //Every one// (số ít), còn //of the safety protocols// là cụm giới từ bổ nghĩa; //is// là phương án số ít duy nhất.
 
 [CHƯƠNG]
 Nhãn: PHẦN 1 · NGỮ PHÁP TIẾNG ANH
@@ -1752,66 +1533,47 @@ Tiêu đề: Các bẫy thường gặp và bài tự luyện
 - **Bẫy 3: Dùng động từ nguyên mẫu trần làm chủ ngữ** (//Have a balanced diet is vital// ❌ → //Having a balanced diet is vital// ✅).
 - **Bẫy 4: Quên dạng bị động của $\text{V}_{\text{ing}}$ và $\text{to V}$.** Trong câu //She avoids being photographed// (Cô ấy tránh bị chụp ảnh), không thể viết //avoids photographing//.
 
-Làm 5 câu dưới đây ra giấy trước, xong mới mở đáp án từng câu để so.
+Làm câu hỏi nhanh ở cuối bài này, mỗi câu tự nghĩ xong mới bấm. Bấm vào là web chấm ngay và hiện lời giải. Câu sai tự vào sổ câu sai để hôm sau làm lại.
 
-[VÍ DỤ]
-Nhãn: CÂU 1
-Tiêu đề: Chọn đáp án
-//The streets are completely dry this morning, so it ______ heavily overnight as the weather app predicted.//
-
+[CÂU HỎI NHANH]
+Câu 1. //The streets are completely dry this morning, so it ______ heavily overnight as the weather app predicted.//
 A. mustn't have rained
-B. can't have rained
-C. shouldn't have rained
+B. shouldn't have rained
+*C. can't have rained
 D. needn't have rained
-Lời giải:
-**Đáp án: B.** Mặt đường khô cong là bằng chứng chắc chắn cho suy đoán phủ định trong quá khứ → //can't have rained//.
+Lời giải: Mặt đường khô cong là bằng chứng chắc chắn cho suy đoán phủ định trong quá khứ → //can't have rained//.
 
-[VÍ DỤ]
-Nhãn: CÂU 2
-Tiêu đề: Chọn đáp án
-//On the way to the national park, the bus driver stopped ______ the fuel tank before entering the mountain pass.//
-
-A. refilling
-B. refill
-C. to refill
+Câu 2. //On the way to the national park, the bus driver stopped ______ the fuel tank before entering the mountain pass.//
+*A. to refill
+B. refilling
+C. refill
 D. refilled
-Lời giải:
-**Đáp án: C.** //stop// + $\text{to V}$ nghĩa là dừng xe lại **để** đổ xăng (mục đích).
+Lời giải: //stop// + $\text{to V}$ nghĩa là dừng xe lại **để** đổ xăng (mục đích).
 
-[VÍ DỤ]
-Nhãn: CÂU 3
-Tiêu đề: Chọn đáp án
-//The former official strongly denied ______ confidential bidding documents to outside contractors.//
-
-A. to leak
-B. having leaked
+Câu 3. //The former official strongly denied ______ confidential bidding documents to outside contractors.//
+*A. having leaked
+B. to leak
 C. leak
 D. to have leaked
-Lời giải:
-**Đáp án: B.** Động từ //deny// đi với $\text{V}_{\text{ing}}$; dùng danh động từ hoàn thành //having leaked// nhấn mạnh hành động đã xảy ra trước lúc phủ nhận.
+Lời giải: Động từ //deny// đi với $\text{V}_{\text{ing}}$; dùng danh động từ hoàn thành //having leaked// nhấn mạnh hành động đã xảy ra trước lúc phủ nhận.
 
-[VÍ DỤ]
-Nhãn: CÂU 4
-Tiêu đề: Tìm lỗi sai
-//Each of the following sentences has one error (A, B, C, or D). Find it.//
+Câu 4. //Each of the following sentences has one error (A, B, C, or D). Find it.//
 
 //The science museum encourages visitors (A) <u>to touch</u> the interactive models, (B) <u>letting</u> children (C) <u>to experience</u> basic physical principles (D) <u>firsthand</u>.//
-Lời giải:
-**Đáp án: C.** Cấu trúc $\text{let} + \text{O} + \text{V}_{\text{bare}}$; sửa //to experience// thành //experience//.
+A. //to touch//
+B. //letting//
+*C. //to experience//
+D. //firsthand//
+Lời giải: Cấu trúc $\text{let} + \text{O} + \text{V}_{\text{bare}}$; sửa //to experience// thành //experience//.
 
-[VÍ DỤ]
-Nhãn: CÂU 5
-Tiêu đề: Viết lại câu
-//Which of the following best restates the given sentence?//
+Câu 5. //Which of the following best restates the given sentence?//
 
 //It was careless of Minh to leave the laboratory microscope uncovered overnight.//
-
 A. Minh might not have left the laboratory microscope uncovered overnight.
-B. Minh needn't have left the laboratory microscope uncovered overnight.
-C. Minh shouldn't have left the laboratory microscope uncovered overnight.
+*B. Minh shouldn't have left the laboratory microscope uncovered overnight.
+C. Minh needn't have left the laboratory microscope uncovered overnight.
 D. Minh can't have left the laboratory microscope uncovered overnight.
-Lời giải:
-**Đáp án: C.** Chê trách hành động bất cẩn đã làm trong quá khứ (//It was careless of sb to...//) tương đương $\text{shouldn't have} + \text{V}_3$ (//shouldn't have left//).
+Lời giải: Chê trách hành động bất cẩn đã làm trong quá khứ (//It was careless of sb to...//) tương đương $\text{shouldn't have} + \text{V}_3$ (//shouldn't have left//).
 
 [CHƯƠNG]
 Nhãn: PHẦN 1 · NGỮ PHÁP TIẾNG ANH
@@ -1912,64 +1674,45 @@ Tiêu đề: Các bẫy thường gặp và bài tự luyện
 - **Bẫy 3: Viết //others// + danh từ hoặc //another// + danh từ số nhiều (không có số đếm).** Nhớ quy tắc: //others// không bao giờ đứng trước danh từ; trước danh từ số nhiều dùng //other//.
 - **Bẫy 4: Dùng nhầm //hers / theirs / ours// làm tân ngữ** (//asked hers to join// ❌ → //asked her to join// ✅) hoặc nhầm //its// (tính từ sở hữu) với //it's// ($= \text{it is / it has}$).
 
-Làm 5 câu dưới đây ra giấy trước, xong mới mở đáp án từng câu để so.
+Làm câu hỏi nhanh ở cuối bài này, mỗi câu tự nghĩ xong mới bấm. Bấm vào là web chấm ngay và hiện lời giải. Câu sai tự vào sổ câu sai để hôm sau làm lại.
 
-[VÍ DỤ]
-Nhãn: CÂU 1
-Tiêu đề: Chọn đáp án
-//Because the coastal region experienced ______ rainfall in October, several low-lying rice paddies were submerged for days.//
-
+[CÂU HỎI NHANH]
+Câu 1. //Because the coastal region experienced ______ rainfall in October, several low-lying rice paddies were submerged for days.//
 A. too many
-B. too much
-C. a large number of
-D. several
-Lời giải:
-**Đáp án: B.** //rainfall// (lượng mưa) là danh từ không đếm được nên chỉ dùng //too much//.
+B. a large number of
+C. several
+*D. too much
+Lời giải: //rainfall// (lượng mưa) là danh từ không đếm được nên chỉ dùng //too much//.
 
-[VÍ DỤ]
-Nhãn: CÂU 2
-Tiêu đề: Chọn đáp án
-//Some students thrive in competitive group projects, whereas ______ perform better when working independently.//
-
+Câu 2. //Some students thrive in competitive group projects, whereas ______ perform better when working independently.//
 A. other
 B. another
-C. others
+*C. others
 D. the other
-Lời giải:
-**Đáp án: C.** Cần một đại từ số nhiều không xác định đứng một mình làm chủ ngữ cho động từ số nhiều //perform// → //others//.
+Lời giải: Cần một đại từ số nhiều không xác định đứng một mình làm chủ ngữ cho động từ số nhiều //perform// → //others//.
 
-[VÍ DỤ]
-Nhãn: CÂU 3
-Tiêu đề: Chọn đáp án
-//The architecture exhibition showcases an ______ designed by Vietnamese graduates.//
-
+Câu 3. //The architecture exhibition showcases an ______ designed by Vietnamese graduates.//
 A. bamboo impressive modern pavilion
-B. impressive modern bamboo pavilion
-C. pavilion impressive modern bamboo
-D. modern bamboo impressive pavilion
-Lời giải:
-**Đáp án: B.** Theo đúng trật tự OSASCOMP: //impressive// (Opinion – quan điểm) → //modern// (Age – tuổi/phong cách) → //bamboo// (Material – chất liệu) → //pavilion// (Danh từ chính).
+B. pavilion impressive modern bamboo
+C. modern bamboo impressive pavilion
+*D. impressive modern bamboo pavilion
+Lời giải: Theo đúng trật tự OSASCOMP: //impressive// (Opinion – quan điểm) → //modern// (Age – tuổi/phong cách) → //bamboo// (Material – chất liệu) → //pavilion// (Danh từ chính).
 
-[VÍ DỤ]
-Nhãn: CÂU 4
-Tiêu đề: Tìm lỗi sai
-//Each of the following sentences has one error (A, B, C, or D). Find it.//
+Câu 4. //Each of the following sentences has one error (A, B, C, or D). Find it.//
 
 //After reviewing the draft, the supervisor asked (A) <u>him</u> to revise two tables and (B) <u>send</u> the updated file back to (C) <u>hers</u> before (D) <u>noon</u>.//
-Lời giải:
-**Đáp án: C.** Đứng sau giới từ //to// cần đại từ tân ngữ (//her//), không phải đại từ sở hữu (//hers//).
+A. //him//
+B. //send//
+*C. //hers//
+D. //noon//
+Lời giải: Đứng sau giới từ //to// cần đại từ tân ngữ (//her//), không phải đại từ sở hữu (//hers//).
 
-[VÍ DỤ]
-Nhãn: CÂU 5
-Tiêu đề: Chọn đáp án
-//Although the expedition team received ______ valuable advice from local guides, they still needed ______ extra compasses.//
-
-A. a few / a little
-B. much / a few
+Câu 5. //Although the expedition team received ______ valuable advice from local guides, they still needed ______ extra compasses.//
+*A. much / a few
+B. a few / a little
 C. many / a little
 D. a number of / much
-Lời giải:
-**Đáp án: B.** //advice// là danh từ không đếm được → đi với //much//; //compasses// là danh từ đếm được số nhiều → đi với //a few//.
+Lời giải: //advice// là danh từ không đếm được → đi với //much//; //compasses// là danh từ đếm được số nhiều → đi với //a few//.
 
 [CHƯƠNG]
 Nhãn: PHẦN 1 · NGỮ PHÁP TIẾNG ANH
@@ -2061,70 +1804,51 @@ Tiêu đề: Các bẫy thường gặp và bài tự luyện
 - **Bẫy 3: Quên giới từ //to// sau //say// và //apologize//, hoặc thừa //to// sau //tell//.** Quy tắc cố định: //say **(to sb)** that//, //apologize **(to sb)** for//, nhưng //tell **sb** that// (không viết //tell to sb// ❌).
 - **Bẫy 4: Nhầm giữa //offer// và //invite//.** //"Shall I help you with the bags?"// là đề nghị tự làm giúp → //offer to help//; //"Would you like to join us for dinner?"// là lời mời → //invite sb to join//.
 
-Làm 5 câu dưới đây ra giấy trước, xong mới mở đáp án từng câu để so.
+Làm câu hỏi nhanh ở cuối bài này, mỗi câu tự nghĩ xong mới bấm. Bấm vào là web chấm ngay và hiện lời giải. Câu sai tự vào sổ câu sai để hôm sau làm lại.
 
-[VÍ DỤ]
-Nhãn: CÂU 1
-Tiêu đề: Viết lại câu
-//Which of the following best restates the given sentence?//
+[CÂU HỎI NHANH]
+Câu 1. //Which of the following best restates the given sentence?//
 
 //"Why don't we organize a charity book swap next Saturday?" Minh said to his classmates.//
-
 A. Minh suggested to organize a charity book swap the following Saturday.
-B. Minh suggested organizing a charity book swap the following Saturday.
+*B. Minh suggested organizing a charity book swap the following Saturday.
 C. Minh advised his classmates organizing a charity book swap next Saturday.
 D. Minh ordered his classmates to organize a charity book swap the next Saturday.
-Lời giải:
-**Đáp án: B.** Câu đề xuất //"Why don't we..."// tường thuật bằng $\text{suggest} + \text{V}_{\text{ing}}$ và đổi //next Saturday// → //the following Saturday//. (Không dùng //suggest to V// ở A).
+Lời giải: Câu đề xuất //"Why don't we..."// tường thuật bằng $\text{suggest} + \text{V}_{\text{ing}}$ và đổi //next Saturday// → //the following Saturday//. (Không dùng //suggest to V// ở A).
 
-[VÍ DỤ]
-Nhãn: CÂU 2
-Tiêu đề: Viết lại câu
-//Which of the following best restates the given sentence?//
+Câu 2. //Which of the following best restates the given sentence?//
 
 //"If I were you, I would apply for the engineering scholarship early," the counselor told Linh.//
-
-A. The counselor advised Linh to apply for the engineering scholarship early.
-B. The counselor promised Linh to apply for the engineering scholarship early.
-C. The counselor reminded Linh applying for the engineering scholarship early.
+A. The counselor promised Linh to apply for the engineering scholarship early.
+B. The counselor reminded Linh applying for the engineering scholarship early.
+*C. The counselor advised Linh to apply for the engineering scholarship early.
 D. The counselor warned Linh not to apply for the engineering scholarship early.
-Lời giải:
-**Đáp án: A.** Mẫu lời khuyên //"If I were you, I would..."// chuyển chuẩn xác sang $\text{advise} + \text{O} + \text{to V}$.
+Lời giải: Mẫu lời khuyên //"If I were you, I would..."// chuyển chuẩn xác sang $\text{advise} + \text{O} + \text{to V}$.
 
-[VÍ DỤ]
-Nhãn: CÂU 3
-Tiêu đề: Chọn đáp án
-//The inspector asked the factory manager how long the wastewater treatment system ______ out of order.//
-
+Câu 3. //The inspector asked the factory manager how long the wastewater treatment system ______ out of order.//
 A. has been
-B. had been
+*B. had been
 C. was it
 D. had it been
-Lời giải:
-**Đáp án: B.** Câu hỏi gián tiếp giữ trật tự khẳng định $\text{S} + \text{V}$ (loại C, D) và lùi thì từ Hiện tại hoàn thành sang Quá khứ hoàn thành (//had been//).
+Lời giải: Câu hỏi gián tiếp giữ trật tự khẳng định $\text{S} + \text{V}$ (loại C, D) và lùi thì từ Hiện tại hoàn thành sang Quá khứ hoàn thành (//had been//).
 
-[VÍ DỤ]
-Nhãn: CÂU 4
-Tiêu đề: Tìm lỗi sai
-//Each of the following sentences has one error (A, B, C, or D). Find it.//
+Câu 4. //Each of the following sentences has one error (A, B, C, or D). Find it.//
 
 //The journalist accused the local company (A) <u>for</u> (B) <u>discharging</u> untreated chemicals (C) <u>into</u> the river (D) <u>the previous month</u>.//
-Lời giải:
-**Đáp án: A.** Cấu trúc cố định là $\text{accuse sb of V}_{\text{ing}}$ (buộc tội ai làm gì); sửa //for// thành //of//.
+*A. //for//
+B. //discharging//
+C. //into//
+D. //the previous month//
+Lời giải: Cấu trúc cố định là $\text{accuse sb of V}_{\text{ing}}$ (buộc tội ai làm gì); sửa //for// thành //of//.
 
-[VÍ DỤ]
-Nhãn: CÂU 5
-Tiêu đề: Viết lại câu
-//Which of the following best restates the given sentence?//
+Câu 5. //Which of the following best restates the given sentence?//
 
 //"Congratulations! You won first prize in the national robotics competition," Mai said to Tuan.//
-
 A. Mai thanked Tuan for winning first prize in the national robotics competition.
-B. Mai congratulated Tuan on winning first prize in the national robotics competition.
-C. Mai congratulated Tuan to win first prize in the national robotics competition.
+B. Mai congratulated Tuan to win first prize in the national robotics competition.
+*C. Mai congratulated Tuan on winning first prize in the national robotics competition.
 D. Mai encouraged Tuan to win first prize in the national robotics competition.
-Lời giải:
-**Đáp án: B.** Cấu trúc cố định $\text{congratulate sb on V}_{\text{ing}}$ (chúc mừng ai về việc gì).
+Lời giải: Cấu trúc cố định $\text{congratulate sb on V}_{\text{ing}}$ (chúc mừng ai về việc gì).
 
 [BÀI HỌC]
 Nhãn: 14.4
@@ -2139,4 +1863,4 @@ Trước khi chuyển sang Phần 2, em hãy đối chiếu 5 tiêu chuẩn th�
 | Diệt lỗi chuyển di tiếng Việt | Không mắc lỗi thiếu mạo từ nghề nghiệp, thừa //but/so//, sai sở hữu cách //students'//, sai //other/another// | Rà soát mục "Các bẫy thường gặp" ở Bài 8, 9, 10, 11, 13 |
 | Độ chính xác bài tập tự luyện | Đạt tối thiểu 60/70 câu đúng (trên 85%) ở bộ 70 câu tự luyện cuối 14 bài của Phần 1 | Lập sổ tay phân tích nguyên nhân gốc của từng câu sai trước khi học phần mới |
 
-//Đã hoàn thành trọn vẹn **Phần 1. Ngữ pháp tiếng Anh từ gốc** (11 bài cốt lõi + 3 bài bổ sung trọng tâm V-ACT 1.000+ và Tốt nghiệp THPT GDPT 2018). Khi em sẵn sàng học tiếp **Phần 2. Từ vựng và đọc hiểu tiếng Anh**, hãy nhắn **"tiếp"** nhé.//
+//Hết **Phần 1. Ngữ pháp tiếng Anh từ gốc** (11 bài cốt lõi và 3 bài bổ sung). Học tiếp **Phần 2. Từ vựng và đọc hiểu tiếng Anh** ngay bên dưới.//
