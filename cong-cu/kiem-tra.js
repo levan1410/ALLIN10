@@ -9,6 +9,7 @@ global.katex = katex;
 new Function('module', 'exports', 'require', fs.readFileSync(path.join(__dirname, '../engine/katex/mhchem.min.js'), 'utf8'))({ exports: {} }, {}, () => katex);
 const GOC = path.join(__dirname, '..', 'du-lieu');
 let soLoi = 0, soDe = 0;
+require('./dong-dau.js').cu().forEach((f) => { soLoi++; console.log('LỖI   ' + f + ': dấu ?v= đã cũ so với engine. Chạy: node cong-cu/dong-dau.js'); });
 
 const doc = (f) => D.giaiMa(fs.readFileSync(f));
 function bao(f, kq) {
@@ -60,12 +61,14 @@ web.web.mon.forEach((mon) => {
   });
   if (coNen.length > 1) N.doc(coNen.map(doc)).loi.filter((x) => /hai lần/.test(x.chu)).forEach((x) => { soLoi++; console.log('LỖI   ' + mon + ', phần nền: ' + x.chu); });
   fs.readdirSync(path.join(GOC, mon)).filter((f) => /^nen\b.*\.(txt|md)$/.test(f) && !thongTin.mon.fileNen.includes(f)).forEach((f) => console.log('Nhắc  du-lieu/' + mon + '/' + f + ': chưa ghi ở dòng "File phần nền" trong mon.txt nên chưa hiện lên web.'));
+  const nhanBai = new Set();
   [...new Set([...thongTin.mon.fileCn, 'meo-lam-de.txt'])].forEach((ten) => {
     const fCn = path.join(GOC, mon, ten);
     if (!fs.existsSync(fCn)) return;
     const chu = doc(fCn), kq = D.docCamNang(chu);
     kq.loi.push(...soatTex(chu), ...kiemHinh(mon, D.hinhCamNang(kq.muc)));
     bao(fCn, kq);
+    D.chiaLoTrinh(kq.muc).bai.forEach((b) => nhanBai.add(b.nhan.split(' · ').at(-1)));
     const nhanh = kq.muc.filter(m => m.loai === 'nhanh');
     if (nhanh.length) console.log(mon + '/' + ten + ': ' + nhanh.reduce((s,m)=>s+m.cau.length,0) + ' câu hỏi nhanh.');
   });
@@ -76,6 +79,11 @@ web.web.mon.forEach((mon) => {
     if (!/^de-\d{2,}\.txt$/.test(f)) { console.log('Nhắc  du-lieu/' + mon + '/de/' + f + ': trang web chỉ nhận tên dạng de-01.txt.'); return; }
     const chu = doc(path.join(tm, f)), kq = D.docDe(chu);
     kq.loi.push(...soatTex(chu), ...kiemHinh(mon, D.hinhTrongDe(kq.de)));
+    // [Bài 1.2c | ...] chỉ cho người học bài cần ôn, nên bài đó phải có thật
+    kq.de.phan.forEach((p) => p.cau.forEach((c) => c.the.forEach((t) => {
+      const m = t.match(/^bài (\S+)$/iu);
+      if (m && !nhanBai.has(m[1])) kq.loi.push({ dong: c.dong, chu: 'Câu ' + c.so + ' phần ' + p.so + ' ghi [' + t + '] nhưng môn này không có bài ' + m[1] + '.' });
+    })));
     bao(path.join(tm, f), kq);
     soDe++; cau += kq.de.phan.reduce((s, p) => s + p.cau.length, 0);
   });

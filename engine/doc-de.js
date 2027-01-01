@@ -512,7 +512,7 @@
             const so = docSo(c.dapAnChu);
             c.dapAn = Number.isNaN(so) ? null : so;
             if (c.dapAn === null && c.saiSo !== null) themCanhBao(c.dongDapAn, ten + ': đáp án là chữ nên dòng Sai số không dùng tới.');
-            if (c.dapAn === null && /^[+\-−]?\d/.test(c.dapAnChu)) themCanhBao(c.dongDapAn, ten + ': đáp án "' + c.dapAnChu + '" không phải số thuần nên học sinh phải gõ y hệt. Nếu có đơn vị, chuyển đơn vị sang dòng "Đơn vị: ..."');
+            if (c.dapAn === null && /^[+\-−]?\d/.test(c.dapAnChu) && !c.dapAnChu.split('|').every((x) => /^\s*[+\-−]?\d+(?:[,.]\d+|\/\d+)?\s*$/.test(x))) themCanhBao(c.dongDapAn, ten + ': đáp án "' + c.dapAnChu + '" không phải số thuần nên học sinh phải gõ y hệt. Nếu có đơn vị, chuyển đơn vị sang dòng "Đơn vị: ..."');
           }
         }
         ['nguonDung', 'dayDung', 'dongDapAn'].forEach((k) => delete c[k]);
