@@ -85,6 +85,42 @@ Cho hàm số $y = f(x)$ xác định trên tập $K$ (một khoảng, đoạn h
 
 **Bẫy ký hiệu hay gặp ở Phần II:** dùng dấu hợp ($\cup$) khi kết luận khoảng đơn điệu. Chẳng hạn với hàm $y = -\frac{1}{x}$, ta có $y' = \frac{1}{x^2} > 0$ trên từng khoảng $(-\infty; 0)$ và $(0; +\infty)$, nhưng kết luận "hàm số đồng biến trên $(-\infty; 0) \cup (0; +\infty)$" là **sai**, bởi với $x_1 = -1 < x_2 = 1$ ta lại thu được $f(-1) = 1 > f(1) = -1$. Cách phát biểu đúng duy nhất là //"hàm số đồng biến trên từng khoảng $(-\infty; 0)$ và $(0; +\infty)$"//.
 
+[CÂU HỎI NHANH]
+Câu 1. Hàm số $y = x^3 - 3x^2 - 9x + 2$ nghịch biến trên khoảng nào dưới đây?
+A. $(-\infty; -1)$
+B. $(3; +\infty)$
+*C. $(-1; 3)$
+D. $(-3; 1)$
+Lời giải: Tính đạo hàm $y' = 3x^2 - 6x - 9 = 3(x + 1)(x - 3)$. Giải $y' = 0$ được $x = -1$ và $x = 3$. Vì hệ số bậc hai là $3 > 0$, nên $y' < 0$ khi $-1 < x < 3$. Do đó hàm số nghịch biến trên khoảng $(-1; 3)$.
+
+Câu 2. Cho hàm số $y = \frac{2x + 1}{x - 1}$ có đạo hàm $y' = \frac{-3}{(x - 1)^2} < 0$ với mọi $x \ne 1$. Kết luận nào dưới đây đúng?
+*A. Hàm số nghịch biến trên từng khoảng $(-\infty; 1)$ và $(1; +\infty)$.
+B. Hàm số nghịch biến trên $(-\infty; 1) \cup (1; +\infty)$.
+C. Hàm số nghịch biến trên $\mathbb{R}$.
+D. Hàm số đồng biến trên từng khoảng $(-\infty; 1)$ và $(1; +\infty)$.
+Lời giải: Không được dùng dấu hợp $\cup$ khi kết luận khoảng đơn điệu cho hàm gián đoạn tại $x = 1$. Chẳng hạn $x_1 = 0 < x_2 = 2$ nhưng $y(0) = -1 < y(2) = 5$, trái với định nghĩa nghịch biến. Cách viết đúng là hàm số nghịch biến trên từng khoảng $(-\infty; 1)$ và $(1; +\infty)$.
+
+Câu 3. Tìm tất cả giá trị thực của tham số $m$ để hàm số $y = x^3 + mx^2 + 3x - 5$ đồng biến trên $\mathbb{R}$.
+A. $-3 < m < 3$
+B. $m \ge 3$ hoặc $m \le -3$
+C. $-9 \le m \le 9$
+*D. $-3 \le m \le 3$
+Lời giải: Đạo hàm là $y' = 3x^2 + 2mx + 3$. Theo định lý mở rộng, hàm bậc ba đồng biến trên $\mathbb{R}$ khi và chỉ khi $y' \ge 0$ với mọi $x \in \mathbb{R}$. Vì hệ số $a = 3 > 0$, ta cần $\Delta' = m^2 - 3 \cdot 3 \le 0 \iff m^2 \le 9 \iff -3 \le m \le 3$. Khi $m = \pm 3$, $y' = 0$ chỉ tại một điểm nên hàm vẫn đồng biến trên $\mathbb{R}$.
+
+Câu 4. Tìm tất cả giá trị thực của tham số $m$ để hàm số $y = \frac{x + m}{x - 2}$ nghịch biến trên khoảng $(2; +\infty)$.
+A. $m \ge -2$
+*B. $m > -2$
+C. $m < -2$
+D. $m \le -2$
+Lời giải: Tập xác định $D = \mathbb{R} \setminus \{2\}$, điểm gián đoạn $x = 2$ không thuộc khoảng mở $(2; +\infty)$ nên điều kiện miền luôn thỏa mãn. Đạo hàm $y' = \frac{1 \cdot (-2) - m \cdot 1}{(x - 2)^2} = \frac{-2 - m}{(x - 2)^2}$. Hàm phân thức bậc nhất trên bậc nhất không lấy dấu bằng (khi $m = -2$ hàm thành hàm hằng $y = 1$), do đó cần $-2 - m < 0 \iff m > -2$.
+
+Câu 5. Tìm tất cả giá trị thực của tham số $m$ để hàm số $y = \frac{x + m}{x - m}$ nghịch biến trên khoảng $(-\infty; 2)$.
+*A. $m \ge 2$
+B. $m > 2$
+C. $m > 0$
+D. $0 < m \le 2$
+Lời giải: Tập xác định $D = \mathbb{R} \setminus \{m\}$ và đạo hàm $y' = \frac{1 \cdot (-m) - m \cdot 1}{(x - m)^2} = \frac{-2m}{(x - m)^2}$. Hàm nghịch biến trên $(-\infty; 2)$ khi và chỉ khi $-2m < 0$ (tức $m > 0$) đồng thời điểm gián đoạn $m \notin (-\infty; 2)$ (tức $m \ge 2$, giá trị $m = 2$ vẫn hợp lệ vì $2$ không nằm trong khoảng mở). Giao hai điều kiện được $m \ge 2$.
+
 [BÀI HỌC]
 Nhãn: BÀI 1 · 2.1.2
 Tiêu đề: Bản chất cực trị, các định lý nhận diện và kỹ năng đọc đồ thị đạo hàm
@@ -119,6 +155,42 @@ Lời giải:
 3. Giải hệ điều kiện: $m^2 - 4 > 0 \iff m < -2$ hoặc $m > 2$; và $-m \ge 1 \iff m \le -1$ (giá trị $-m = 1$ vẫn được phép vì $1$ không thuộc khoảng mở $(-\infty; 1)$).
 4. Giao hai miền nghiệm ta được kết quả duy nhất **$m < -2$**. Kiểm chứng nhanh với $m = -3$: hàm số $y = \frac{-3x + 4}{x - 3}$ có $x = 3 \notin (-\infty; 1)$ và $y' = \frac{5}{(x - 3)^2} > 0$, hoàn toàn chính xác.
 
+[CÂU HỎI NHANH]
+Câu 1. Giá trị cực tiểu của hàm số $y = x^3 - 3x^2 + 4$ là bao nhiêu?
+A. $2$
+*B. $0$
+C. $4$
+D. $-2$
+Lời giải: Tính $y' = 3x^2 - 6x = 3x(x - 2) = 0 \iff x = 0$ hoặc $x = 2$. Qua $x = 0$, $y'$ đổi dấu từ dương sang âm (cực đại, $y(0) = 4$). Qua $x = 2$, $y'$ đổi dấu từ âm sang dương (cực tiểu). Giá trị cực tiểu là tung độ $y(2) = 2^3 - 3 \cdot 2^2 + 4 = 0$, không phải hoành độ $x = 2$.
+
+Câu 2. Hàm số $f(x)$ liên tục trên $\mathbb{R}$ có đạo hàm $f'(x) = x(x - 1)^2(x + 2)$. Hàm số $f(x)$ có bao nhiêu điểm cực trị?
+A. $3$
+B. $1$
+C. $4$
+*D. $2$
+Lời giải: Phương trình $f'(x) = 0$ có ba nghiệm $x = -2$, $x = 0$, $x = 1$. Khi đi qua nghiệm đơn $x = -2$ và $x = 0$, $f'(x)$ đều đổi dấu. Khi đi qua nghiệm bội chẵn $x = 1$, nhân tử $(x - 1)^2 \ge 0$ không đổi dấu nên $f'(x)$ không đổi dấu. Vậy hàm số chỉ có $2$ điểm cực trị.
+
+Câu 3. Xét hàm số $y = |x - 3|$ trên $\mathbb{R}$. Khẳng định nào dưới đây đúng?
+*A. Hàm số đạt cực tiểu tại $x = 3$ dù không có đạo hàm tại đó.
+B. Hàm số không có cực trị vì không có đạo hàm tại $x = 3$.
+C. Hàm số đạt cực đại tại $x = 3$.
+D. Hàm số đạt cực tiểu tại $x = 0$.
+Lời giải: Hàm số $y = |x - 3|$ liên tục tại $x = 3$. Khi $x < 3$, $y = 3 - x$ nên $y' = -1 < 0$ (giảm); khi $x > 3$, $y = x - 3$ nên $y' = 1 > 0$ (tăng). Dù đạo hàm không tồn tại tại $x = 3$, đạo hàm vẫn đổi dấu từ âm sang dương quanh $x = 3$ nên hàm đạt cực tiểu tại $x = 3$ với giá trị bằng $0$.
+
+Câu 4. Một hàm số $f(x)$ liên tục trên $\mathbb{R}$ có $f'(x) = 0$ tại $x = -1, 2, 5$. Biết $f'(x) < 0$ trên $(-\infty; -1)$ và $(5; +\infty)$, còn $f'(x) > 0$ trên $(-1; 2)$ và $(2; 5)$. Hàm số $f(x)$ đạt cực đại tại điểm nào?
+A. $x = -1$
+*B. $x = 5$
+C. $x = 2$
+D. $x = -1$ và $x = 5$
+Lời giải: Xét sự đổi dấu của $f'(x)$: qua $x = -1$ đổi từ âm sang dương (cực tiểu); qua $x = 2$ giữ nguyên dấu dương (không phải cực trị); qua $x = 5$ đổi từ dương sang âm (cực đại). Vì vậy điểm cực đại duy nhất là $x = 5$.
+
+Câu 5. Tìm giá trị thực của tham số $m$ để hàm số $y = x^3 - 3mx^2 + 3(m^2 - 1)x$ đạt cực đại tại $x = 1$.
+A. $m = 0$
+B. $m = 0$ hoặc $m = 2$
+*C. $m = 2$
+D. $m = -2$
+Lời giải: Có $y' = 3x^2 - 6mx + 3(m^2 - 1)$ và $y'' = 6x - 6m$. Điều kiện $y'(1) = 0$ cho $3 - 6m + 3m^2 - 3 = 0 \iff 3m(m - 2) = 0 \iff m = 0$ hoặc $m = 2$. Dùng dấu hiệu 2: với $m = 0$, $y''(1) = 6 > 0$ (cực tiểu, loại); với $m = 2$, $y''(1) = -6 < 0$ (cực đại, nhận). Vậy $m = 2$.
+
 [BÀI HỌC]
 Nhãn: BÀI 2 · 2.2
 Tiêu đề: Giá trị lớn nhất (GTLN) và giá trị nhỏ nhất (GTNN)
@@ -136,6 +208,42 @@ Quy trình tìm GTLN – GTNN phải phân tách rõ theo loại miền $D$.
 3. Số lớn nhất là GTLN, số nhỏ nhất là GTNN.
 
 **Nếu $D$ là khoảng mở $(a; b)$ hoặc nửa khoảng**, bạn bắt buộc lập bảng biến thiên và tính giới hạn tại các đầu mút mở. Nếu cận trên/cận dưới chỉ tiến tới ở giới hạn mở mà không có điểm $x_0 \in D$ đạt dấu bằng (ví dụ $f(x) = x$ trên $(0; 1)$), hàm số **không có** GTLN hoặc GTNN trên khoảng đó.
+
+[CÂU HỎI NHANH]
+Câu 1. Giá trị lớn nhất của hàm số $y = x^3 - 3x + 5$ trên đoạn $[0; 2]$ là bao nhiêu?
+A. $5$
+B. $3$
+C. $2$
+*D. $7$
+Lời giải: Tính $y' = 3x^2 - 3 = 0 \iff x = 1$ hoặc $x = -1$. Trên khoảng $(0; 2)$ chỉ nhận $x = 1$. So sánh ba giá trị: $y(0) = 5$, $y(1) = 3$, $y(2) = 8 - 6 + 5 = 7$. Số lớn nhất là $7$ (đạt tại $x = 2$).
+
+Câu 2. Giá trị nhỏ nhất của hàm số $y = \frac{2x + 1}{x + 2}$ trên đoạn $[0; 4]$ bằng bao nhiêu?
+A. $\frac{3}{2}$
+B. $2$
+*C. $\frac{1}{2}$
+D. $0$
+Lời giải: Hàm số xác định và liên tục trên $[0; 4]$. Đạo hàm $y' = \frac{2 \cdot 2 - 1 \cdot 1}{(x + 2)^2} = \frac{3}{(x + 2)^2} > 0$, nên hàm số đồng biến trên $[0; 4]$. Vì vậy giá trị nhỏ nhất đạt tại đầu mút trái $x = 0$: $y(0) = \frac{1}{2}$ (còn $y(4) = \frac{9}{6} = \frac{3}{2}$ là giá trị lớn nhất).
+
+Câu 3. Xét hàm số $y = \frac{1}{x}$ trên khoảng mở $(0; 2)$. Khẳng định nào dưới đây đúng?
+A. Hàm số có giá trị nhỏ nhất bằng $\frac{1}{2}$, không có giá trị lớn nhất.
+*B. Hàm số không có cả giá trị lớn nhất lẫn giá trị nhỏ nhất trên $(0; 2)$.
+C. Hàm số có giá trị lớn nhất bằng $1$ và nhỏ nhất bằng $\frac{1}{2}$.
+D. Hàm số có giá trị lớn nhất bằng $2$, không có giá trị nhỏ nhất.
+Lời giải: Trên $(0; 2)$, $y' = -\frac{1}{x^2} < 0$ nên hàm giảm dần. Khi $x \to 0^+$, $y \to +\infty$ nên không có giá trị lớn nhất. Khi $x \to 2^-$, $y \to \frac{1}{2}$, nhưng $x = 2$ không thuộc khoảng mở $(0; 2)$ nên không có điểm nào đạt giá trị $\frac{1}{2}$. Vì vậy hàm không có cả hai.
+
+Câu 4. Giá trị lớn nhất của hàm số $y = x e^{-x}$ trên đoạn $[0; 3]$ bằng bao nhiêu?
+A. $0$
+B. $\frac{3}{e^3}$
+*C. $\frac{1}{e}$
+D. $e$
+Lời giải: Dùng quy tắc đạo hàm tích: $y' = e^{-x} - x e^{-x} = (1 - x)e^{-x}$. Vì $e^{-x} > 0$, $y' = 0 \iff x = 1 \in (0; 3)$. Tính tại ba điểm: $y(0) = 0$, $y(1) = \frac{1}{e} \approx 0,368$, $y(3) = \frac{3}{e^3} \approx 0,149$. Vậy giá trị lớn nhất là $\frac{1}{e}$.
+
+Câu 5. Giá trị nhỏ nhất của hàm số $y = x + \frac{4}{x}$ trên khoảng $(0; +\infty)$ bằng bao nhiêu?
+*A. $4$
+B. $2$
+C. $5$
+D. Không có giá trị nhỏ nhất
+Lời giải: Tính đạo hàm $y' = 1 - \frac{4}{x^2} = \frac{x^2 - 4}{x^2}$. Trên $(0; +\infty)$, $y' = 0 \iff x = 2$. Khi $0 < x < 2$ thì $y' < 0$ (giảm); khi $x > 2$ thì $y' > 0$ (tăng). Do đó hàm số đạt giá trị nhỏ nhất tại $x = 2$ với $y(2) = 2 + \frac{4}{2} = 4$.
 
 [BÀI HỌC]
 Nhãn: BÀI 3 & 4 · 2.3
@@ -179,6 +287,42 @@ Lời giải:
 
 Hình: ham-bac-hai-tren-bac-nhat.svg | Đồ thị hàm số với tiệm cận đứng x = 1, tiệm cận xiên y = x − 1, cực đại (0; −2), cực tiểu (2; 2)
 
+[CÂU HỎI NHANH]
+Câu 1. Đồ thị hàm số $y = \frac{x - 2}{x^2 - 4}$ có bao nhiêu đường tiệm cận đứng?
+*A. $1$
+B. $2$
+C. $0$
+D. $3$
+Lời giải: Phân tích mẫu số $x^2 - 4 = (x - 2)(x + 2)$, rút gọn với $x \ne 2$ được $y = \frac{1}{x + 2}$. Tại $x = 2$, giới hạn $\lim_{x \to 2} y = \frac{1}{4}$ hữu hạn nên $x = 2$ không phải tiệm cận đứng. Tại $x = -2$, $\lim_{x \to -2^+} y = +\infty$ nên $x = -2$ là đường tiệm cận đứng duy nhất.
+
+Câu 2. Đồ thị hàm số $y = \frac{\sqrt{x^2 + 3}}{x - 1}$ có các đường tiệm cận ngang nào?
+A. Chỉ $y = 1$
+B. Chỉ $y = -1$
+C. $y = 0$
+*D. $y = 1$ và $y = -1$
+Lời giải: Nhớ $\sqrt{x^2} = |x|$. Khi $x \to +\infty$, $|x| = x$ nên $\lim_{x \to +\infty} y = \lim_{x \to +\infty} \frac{\sqrt{1 + 3/x^2}}{1 - 1/x} = 1$. Khi $x \to -\infty$, $|x| = -x$ nên $\lim_{x \to -\infty} y = \lim_{x \to -\infty} \frac{-\sqrt{1 + 3/x^2}}{1 - 1/x} = -1$. Vậy đồ thị có hai tiệm cận ngang là $y = 1$ và $y = -1$.
+
+Câu 3. Đường tiệm cận xiên của đồ thị hàm số $y = \frac{2x^2 + x + 3}{x + 1}$ có phương trình là gì?
+A. $y = 2x + 1$
+B. $y = 2x + 3$
+*C. $y = 2x - 1$
+D. $y = x - 1$
+Lời giải: Chia đa thức tử cho mẫu: $2x^2 + x + 3 = (2x - 1)(x + 1) + 4$, nên viết lại được $y = 2x - 1 + \frac{4}{x + 1}$. Khi $x \to \pm\infty$, phần dư $\frac{4}{x + 1} \to 0$. Vậy đường tiệm cận xiên là $y = 2x - 1$.
+
+Câu 4. Tâm đối xứng của đồ thị hàm số $y = x^3 - 6x^2 + 9x + 1$ là điểm nào?
+A. $(2; 1)$
+B. $(-2; 3)$
+C. $(1; 5)$
+*D. $(2; 3)$
+Lời giải: Với hàm bậc ba, tâm đối xứng là điểm uốn (nghiệm của $y'' = 0$). Ta có $y' = 3x^2 - 12x + 9$, $y'' = 6x - 12 = 0 \iff x = 2$. Thay $x = 2$ vào hàm số được $y(2) = 8 - 24 + 18 + 1 = 3$. Vậy tâm đối xứng là $I(2; 3)$.
+
+Câu 5. Tâm đối xứng của đồ thị hàm số $y = \frac{3x - 1}{x + 2}$ là điểm nào?
+A. $(2; 3)$
+*B. $(-2; 3)$
+C. $(3; -2)$
+D. $\left(-2; -\frac{1}{2}\right)$
+Lời giải: Tiệm cận đứng là nghiệm của mẫu số: $x + 2 = 0 \iff x = -2$. Tiệm cận ngang là tỉ số hai hệ số của $x$: $y = \frac{3}{1} = 3$. Giao điểm hai tiệm cận là $I(-2; 3)$, đó chính là tâm đối xứng của đồ thị.
+
 [BÀI HỌC]
 Nhãn: BÀI 5 · 2.4
 Tiêu đề: Ứng dụng đạo hàm giải bài toán tối ưu thực tiễn
@@ -208,6 +352,42 @@ Lời giải:
 3. Tính đạo hàm: $P'(x) = -3x^2 + 24x + 60 = -3(x - 10)(x + 2)$.
 4. Trên $(0; 50)$, $P'(x) = 0 \iff x = 10$ (loại $x = -2$). Vì $P'(x) > 0$ trên $(0; 10)$ và $P'(x) < 0$ trên $(10; 50)$, lợi nhuận đạt GTLN tại $x = 10$ nghìn sản phẩm với **$P(10) = 700$ triệu đồng**.
 
+[CÂU HỎI NHANH]
+Câu 1. Một doanh nghiệp có hàm doanh thu $R(x)$ và hàm chi phí $C(x)$ cùng có đạo hàm trên khoảng $(0; M)$. Nếu lợi nhuận $P(x) = R(x) - C(x)$ đạt cực đại tại $x_0 \in (0; M)$ thì đẳng thức nào phải xảy ra?
+A. $R(x_0) = C(x_0)$
+B. $R'(x_0) = 0$
+C. $C'(x_0) = \frac{C(x_0)}{x_0}$
+*D. $R'(x_0) = C'(x_0)$
+Lời giải: Tại điểm cực đại trong khoảng mở $(0; M)$, đạo hàm lợi nhuận bằng $0$: $P'(x_0) = 0$. Do $P'(x) = R'(x) - C'(x)$, suy ra $R'(x_0) = C'(x_0)$, tức doanh thu biên bằng chi phí biên.
+
+Câu 2. Dùng $40\text{ m}$ lưới để rào ba mặt của một mảnh vườn hình chữ nhật dựa vào một bức tường thẳng (mặt sát tường không cần rào). Diện tích lớn nhất của mảnh vườn là bao nhiêu?
+*A. $200\text{ m}^2$
+B. $100\text{ m}^2$
+C. $400\text{ m}^2$
+D. $160\text{ m}^2$
+Lời giải: Gọi cạnh vuông góc với tường là $x$ ($0 < x < 20$), thì cạnh song song với tường là $40 - 2x$. Hàm diện tích là $S(x) = x(40 - 2x) = -2x^2 + 40x$. Tính $S'(x) = -4x + 40 = 0 \iff x = 10$. Vì $S''(x) = -4 < 0$, diện tích lớn nhất là $S(10) = 10 \cdot 20 = 200\text{ m}^2$.
+
+Câu 3. Tổng chi phí sản xuất $x$ sản phẩm ($x > 0$) là $C(x) = x^2 + 40x + 400$ (nghìn đồng). Cần sản xuất bao nhiêu sản phẩm để chi phí trung bình mỗi sản phẩm nhỏ nhất?
+A. $10$
+*B. $20$
+C. $40$
+D. $80$
+Lời giải: Hàm chi phí trung bình là $\bar{C}(x) = \frac{C(x)}{x} = x + 40 + \frac{400}{x}$ với $x > 0$. Đạo hàm $\bar{C}'(x) = 1 - \frac{400}{x^2} = 0 \iff x^2 = 400 \iff x = 20$ (vì $x > 0$). Qua $x = 20$, $\bar{C}'(x)$ đổi dấu từ âm sang dương nên chi phí trung bình nhỏ nhất tại $x = 20$.
+
+Câu 4. Từ một tấm bìa hình vuông cạnh $12\text{ cm}$, người ta cắt bỏ bốn hình vuông cạnh $x\text{ cm}$ ở bốn góc rồi gấp lên thành hộp chữ nhật không nắp. Giá trị $x$ nào để thể tích hộp lớn nhất?
+A. $3\text{ cm}$
+B. $4\text{ cm}$
+*C. $2\text{ cm}$
+D. $1\text{ cm}$
+Lời giải: Điều kiện $0 < x < 6$. Đáy hộp là hình vuông cạnh $12 - 2x$, chiều cao là $x$, nên thể tích là $V(x) = x(12 - 2x)^2 = 4(x^3 - 12x^2 + 36x)$. Đạo hàm $V'(x) = 4(3x^2 - 24x + 36) = 12(x - 2)(x - 6)$. Trên $(0; 6)$, $V'(x) = 0 \iff x = 2$; $V'$ đổi dấu từ dương sang âm qua $x = 2$ nên thể tích lớn nhất khi $x = 2\text{ cm}$.
+
+Câu 5. Một xưởng bán $x$ (trăm sản phẩm, $0 < x < 40$) với hàm cầu $p(x) = 80 - 2x$ (triệu đồng/trăm sản phẩm) và tổng chi phí $C(x) = 20x + 50$ (triệu đồng). Sản lượng $x$ bằng bao nhiêu để lợi nhuận lớn nhất?
+*A. $15$ trăm sản phẩm
+B. $20$ trăm sản phẩm
+C. $30$ trăm sản phẩm
+D. $400$ trăm sản phẩm
+Lời giải: Doanh thu $R(x) = x(80 - 2x) = 80x - 2x^2$. Lợi nhuận $P(x) = R(x) - C(x) = -2x^2 + 60x - 50$. Tính $P'(x) = -4x + 60 = 0 \iff x = 15 \in (0; 40)$. Đề hỏi sản lượng tối ưu $x$ nên đáp số là $15$ trăm sản phẩm (còn $400$ là giá trị lợi nhuận $P(15) = 400$ triệu đồng).
+
 [BÀI HỌC]
 Nhãn: MỤC TIÊU 10 · 2.5
 Tiêu đề: Ghép trục hàm hợp và hàm trị tuyệt đối
@@ -230,6 +410,42 @@ Hình: do-thi-bac-ba.svg | Đồ thị f(t) = t³ − 3t, cực đại tại t =
 - **Đồ thị $y = |f(x)|$** được tạo bằng cách giữ nguyên phần phía trên $Ox$ và lật đối xứng phần dưới $Ox$ lên trên, do đó tổng số điểm cực trị bằng $a + b$, trong đó $a$ là số điểm cực trị của $f(x)$ và $b$ là **số nghiệm bội lẻ** (giao điểm cắt ngang $Ox$, không tính tiếp xúc) của $f(x) = 0$. Ví dụ, để $y = |x^3 - 3x^2 + m|$ có đúng 5 điểm cực trị, vì $f(x) = x^3 - 3x^2 + m$ luôn có sẵn $a = 2$ cực trị tại $x = 0$ ($y = m$) và $x = 2$ ($y = m - 4$), ta cần $b = 3$ giao điểm cắt $Ox$, tức $y_{\text{CĐ}} \cdot y_{\text{CT}} < 0 \iff m(m - 4) < 0 \iff 0 < m < 4$.
 - **Đồ thị $y = f(|x|)$** bỏ nhánh trái $Oy$ và lấy đối xứng nhánh phải sang trái, nên tổng số điểm cực trị bằng $2k + 1$, với $k$ là số điểm cực trị dương ($x > 0$) của $f(x)$.
 
+[CÂU HỎI NHANH]
+Câu 1. Hàm số $f(x) = x^3 - 3x + 1$ có $2$ điểm cực trị và phương trình $f(x) = 0$ có $3$ nghiệm thực phân biệt (đều là nghiệm đơn). Hàm số $y = |f(x)|$ có bao nhiêu điểm cực trị?
+A. $3$
+B. $4$
+*C. $5$
+D. $2$
+Lời giải: Theo quy tắc đếm cực trị của $y = |f(x)|$, tổng số điểm cực trị bằng $a + b$, trong đó $a = 2$ là số điểm cực trị của $f(x)$ và $b = 3$ là số nghiệm bội lẻ (cắt ngang trục hoành) của $f(x) = 0$. Vậy $y = |f(x)|$ có $2 + 3 = 5$ điểm cực trị.
+
+Câu 2. Hàm số $f(x)$ liên tục trên $\mathbb{R}$ có đúng $2$ điểm cực trị dương ($x = 1$ và $x = 4$) cùng $1$ điểm cực trị âm ($x = -2$). Hàm số $y = f(|x|)$ có bao nhiêu điểm cực trị?
+A. $3$
+*B. $5$
+C. $7$
+D. $4$
+Lời giải: Đồ thị $y = f(|x|)$ bỏ nhánh bên trái trục $Oy$ (nên điểm cực trị âm $x = -2$ không tham gia) và lấy đối xứng nhánh bên phải sang trái. Số điểm cực trị bằng $2k + 1$, với $k = 2$ là số điểm cực trị dương: $2 \cdot 2 + 1 = 5$ (gồm $x = -4, -1, 0, 1, 4$).
+
+Câu 3. Tìm tất cả giá trị thực của tham số $m$ để hàm số $y = |x^3 - 3x + m|$ có đúng $5$ điểm cực trị.
+A. $-2 \le m \le 2$
+B. $m < -2$ hoặc $m > 2$
+C. $0 < m < 4$
+*D. $-2 < m < 2$
+Lời giải: Đặt $f(x) = x^3 - 3x + m$. Đạo hàm $f'(x) = 3x^2 - 3 = 0 \iff x = \pm 1$, nên $f(x)$ luôn có $a = 2$ điểm cực trị với $f(-1) = m + 2$ và $f(1) = m - 2$. Để $y = |f(x)|$ có $5$ điểm cực trị, cần $b = 3$ giao điểm cắt ngang $Ox$, tức $(m + 2)(m - 2) < 0 \iff -2 < m < 2$.
+
+Câu 4. Cho $f(t) = t^3 - 3t$ (cực đại tại $t = -1$, cực tiểu tại $t = 1$). Hàm số hợp $g(x) = f(x^2)$ có bao nhiêu điểm cực trị?
+*A. $3$
+B. $5$
+C. $1$
+D. $2$
+Lời giải: Dùng ghép trục với $u(x) = x^2$: khi $x$ đi từ $-\infty \to 0 \to +\infty$, biến $u$ đi từ $+\infty \searrow 0 \nearrow +\infty$. Trên $(0; +\infty)$, $f(t)$ chỉ có một điểm cực trị là $t = 1$ (không chạm $t = -1$). Chèn $1$ vào hai phía của $0$, ta được hàng $u$: $+\infty \searrow 1 \searrow 0 \nearrow 1 \nearrow +\infty$, dẫn đến hàng $f(u)$: $+\infty \searrow -2 \nearrow 0 \searrow -2 \nearrow +\infty$. Đồ thị đổi chiều $3$ lần nên có $3$ điểm cực trị (khớp với $g'(x) = 6x(x^2 - 1)(x^2 + 1)$).
+
+Câu 5. Cho $f(t) = t^3 - 3t$ (có $f(-1) = 2$, $f(1) = -2$, $f(2) = 2$). Phương trình $f(x^2 + 2) = 2$ có bao nhiêu nghiệm thực?
+A. $2$
+*B. $1$
+C. $0$
+D. $3$
+Lời giải: Đặt $u = x^2 + 2$, vì $x^2 \ge 0$ nên $u \ge 2$ với mọi $x \in \mathbb{R}$. Trên $[2; +\infty)$, $f'(t) = 3t^2 - 3 \ge 9 > 0$ nên $f(t)$ đồng biến từ $f(2) = 2$ lên $+\infty$. Do đó $f(u) = 2 \iff u = 2 \iff x^2 + 2 = 2 \iff x = 0$. Phương trình có đúng $1$ nghiệm thực.
+
 [CHƯƠNG]
 Nhãn: CHƯƠNG II
 Tiêu đề: Vectơ và hệ trục tọa độ trong không gian
@@ -246,6 +462,42 @@ Các phép toán cộng, trừ, nhân với số thực và tích vô hướng t
 Đối với hai vectơ $\vec{u}, \vec{v}$ khác $\vec{0}$, **tích vô hướng** được định nghĩa là $\vec{u} \cdot \vec{v} = |\vec{u}| \cdot |\vec{v}| \cdot \cos(\vec{u}, \vec{v})$ với góc $0^\circ \le (\vec{u}, \vec{v}) \le 180^\circ$, và điều kiện vuông góc là $\vec{u} \perp \vec{v} \iff \vec{u} \cdot \vec{v} = 0$.
 
 Trong hình học không gian tổng hợp, phân tích hai vectơ theo bộ ba vectơ cạnh gốc không đồng phẳng rồi tính tích vô hướng là công cụ gọn nhẹ để chứng minh vuông góc mà không cần dựng đường phụ.
+
+[CÂU HỎI NHANH]
+Câu 1. Cho hình hộp $ABCD.A'B'C'D'$. Hệ thức vectơ nào dưới đây đúng theo quy tắc hình hộp?
+A. $\overrightarrow{AC'} = \overrightarrow{AB} + \overrightarrow{AD} + \overrightarrow{A'A}$
+*B. $\overrightarrow{BD'} = \overrightarrow{BA} + \overrightarrow{BC} + \overrightarrow{BB'}$
+C. $\overrightarrow{BD'} = \overrightarrow{BA} + \overrightarrow{BC} + \overrightarrow{B'B}$
+D. $\overrightarrow{AC'} = \overrightarrow{AB} + \overrightarrow{CD} + \overrightarrow{AA'}$
+Lời giải: Theo quy tắc hình hộp, vectơ đường chéo xuất phát từ một đỉnh bằng tổng ba vectơ cạnh cùng xuất phát từ đỉnh đó. Tại đỉnh $B$, ba cạnh là $BA$, $BC$, $BB'$ và đường chéo là $BD'$, nên $\overrightarrow{BD'} = \overrightarrow{BA} + \overrightarrow{BC} + \overrightarrow{BB'}$. Các phương án còn lại bị ngược hướng ít nhất một vectơ cạnh.
+
+Câu 2. Cho tứ diện $ABCD$ có trọng tâm $G$ và điểm $O$ bất kì trong không gian. Đẳng thức nào dưới đây đúng?
+A. $\overrightarrow{OG} = \frac{1}{3}(\overrightarrow{OA} + \overrightarrow{OB} + \overrightarrow{OC} + \overrightarrow{OD})$
+B. $\overrightarrow{GA} + \overrightarrow{GB} + \overrightarrow{GC} + \overrightarrow{GD} = \overrightarrow{GO}$
+*C. $\overrightarrow{OG} = \frac{1}{4}(\overrightarrow{OA} + \overrightarrow{OB} + \overrightarrow{OC} + \overrightarrow{OD})$
+D. $\overrightarrow{OG} = \overrightarrow{OA} + \overrightarrow{OB} + \overrightarrow{OC} + \overrightarrow{OD}$
+Lời giải: Tứ diện có $4$ đỉnh nên trọng tâm $G$ thỏa mãn $\overrightarrow{GA} + \overrightarrow{GB} + \overrightarrow{GC} + \overrightarrow{GD} = \vec{0}$. Chèn điểm $O$ theo quy tắc hiệu ($\overrightarrow{GA} = \overrightarrow{OA} - \overrightarrow{OG}$, tương tự với $B, C, D$), ta thu được $\overrightarrow{OA} + \overrightarrow{OB} + \overrightarrow{OC} + \overrightarrow{OD} = 4\overrightarrow{OG}$. Chia hai vế cho $4$ được $\overrightarrow{OG} = \frac{1}{4}(\overrightarrow{OA} + \overrightarrow{OB} + \overrightarrow{OC} + \overrightarrow{OD})$.
+
+Câu 3. Hai vectơ $\vec{u}$ và $\vec{v}$ có $|\vec{u}| = 2$, $|\vec{v}| = 3$ và góc $(\vec{u}, \vec{v}) = 120^\circ$. Giá trị tích vô hướng $\vec{u} \cdot \vec{v}$ bằng bao nhiêu?
+A. $3$
+B. $3\sqrt{3}$
+C. $-3\sqrt{3}$
+*D. $-3$
+Lời giải: Áp dụng công thức $\vec{u} \cdot \vec{v} = |\vec{u}| \cdot |\vec{v}| \cdot \cos(\vec{u}, \vec{v})$. Vì $\cos 120^\circ = -\frac{1}{2}$, ta có $\vec{u} \cdot \vec{v} = 2 \cdot 3 \cdot \left(-\frac{1}{2}\right) = -3$.
+
+Câu 4. Cho hình lập phương $ABCD.A'B'C'D'$ có cạnh bằng $2$. Tích vô hướng $\overrightarrow{AB} \cdot \overrightarrow{BD}$ bằng bao nhiêu?
+*A. $-4$
+B. $4$
+C. $0$
+D. $-4\sqrt{2}$
+Lời giải: Phân tích $\overrightarrow{BD} = \overrightarrow{AD} - \overrightarrow{AB}$. Vì $AB \perp AD$ nên $\overrightarrow{AB} \cdot \overrightarrow{AD} = 0$. Do đó $\overrightarrow{AB} \cdot \overrightarrow{BD} = 0 - |\overrightarrow{AB}|^2$, bằng $-2^2 = -4$. (Dấu âm đúng vì góc giữa hai vectơ $\overrightarrow{AB}$ và $\overrightarrow{BD}$ là góc tù $135^\circ$.)
+
+Câu 5. Cho hình lập phương $ABCD.A'B'C'D'$ có cạnh bằng $1$. Góc giữa hai vectơ $\overrightarrow{AB'}$ và $\overrightarrow{AD'}$ bằng bao nhiêu?
+A. $90^\circ$
+B. $45^\circ$
+*C. $60^\circ$
+D. $120^\circ$
+Lời giải: Ba đoạn thẳng $AB'$, $AD'$, $B'D'$ đều là đường chéo các mặt vuông cạnh $1$ nên cùng có độ dài $\sqrt{2}$. Vì vậy tam giác $AB'D'$ đều, suy ra góc $\widehat{B'AD'} = 60^\circ$, tức $(\overrightarrow{AB'}, \overrightarrow{AD'}) = 60^\circ$.
 
 [BÀI HỌC]
 Nhãn: BÀI 7 & 8 · 3.2
@@ -273,6 +525,42 @@ Kiểm chứng ngược: $\overrightarrow{DC} = (4 - 2;\ 5 - 3;\ 3 - 4) = (2; 2;
 
 **Mô hình chuyển động 3D.** Trong các bài toán gắn hệ trục $Oxyz$ lên bản đồ thực tế (thường chọn mặt đất là $(Oxy)$ và độ cao là trục $Oz$, luôn kiểm tra kỹ quy ước hướng Đông/Tây/Nam/Bắc của từng đề), nếu một thiết bị bay thẳng đều từ $M_0(x_0; y_0; z_0)$ với vectơ vận tốc $\vec{v} = (v_x; v_y; v_z)$ thì vị trí sau thời gian $t$ là $M(t) = (x_0 + v_xt; y_0 + v_yt; z_0 + v_zt)$ và tốc độ bay bằng $|\vec{v}| = \sqrt{v_x^2 + v_y^2 + v_z^2}$.
 
+[CÂU HỎI NHANH]
+Câu 1. Trong không gian $Oxyz$, cho $M(1; -2; 4)$ và $N(3; 0; 3)$. Tọa độ vectơ $\overrightarrow{MN}$ và độ dài đoạn $MN$ lần lượt là gì?
+*A. $(2; 2; -1)$ và $3$
+B. $(-2; -2; 1)$ và $3$
+C. $(2; 2; -1)$ và $9$
+D. $(4; -2; 7)$ và $\sqrt{69}$
+Lời giải: Lấy tọa độ ngọn trừ gốc: $\overrightarrow{MN} = (3 - 1;\ 0 - (-2);\ 3 - 4) = (2; 2; -1)$. Độ dài đoạn thẳng là $MN = \sqrt{2^2 + 2^2 + (-1)^2}$, tức $\sqrt{9} = 3$.
+
+Câu 2. Trong không gian $Oxyz$, điểm đối xứng của điểm $P(2; -3; 5)$ qua trục $Oy$ là điểm nào?
+A. $(0; -3; 0)$
+B. $(2; 3; 5)$
+C. $(-2; 3; -5)$
+*D. $(-2; -3; -5)$
+Lời giải: Quy tắc đối xứng qua trục $Oy$: giữ nguyên tung độ ($y = -3$) và đổi dấu hai tọa độ vắng mặt ($x$ từ $2$ thành $-2$, $z$ từ $5$ thành $-5$). Vậy điểm đối xứng là $(-2; -3; -5)$. (Lưu ý $(0; -3; 0)$ là hình chiếu vuông góc lên $Oy$, không phải điểm đối xứng.)
+
+Câu 3. Trong không gian $Oxyz$, cho tam giác $ABC$ có $A(1; 2; -1)$, $B(3; -4; 5)$ và $C(2; 5; 2)$. Trọng tâm $G$ của tam giác $ABC$ có tọa độ là gì?
+A. $(3; 1; 2)$
+*B. $(2; 1; 2)$
+C. $(6; 3; 6)$
+D. $(2; -1; 2)$
+Lời giải: Trọng tâm tam giác là trung bình cộng tọa độ ba đỉnh: $x_G = \frac{1 + 3 + 2}{3} = 2$, $y_G = \frac{2 + (-4) + 5}{3} = 1$, $z_G = \frac{-1 + 5 + 2}{3} = 2$. Vậy $G(2; 1; 2)$.
+
+Câu 4. Trong không gian $Oxyz$, cho $\vec{u} = (1; 0; -1)$ và $\vec{v} = (-1; 1; 0)$. Góc giữa hai vectơ $\vec{u}$ và $\vec{v}$ bằng bao nhiêu?
+A. $60^\circ$
+B. $90^\circ$
+C. $150^\circ$
+*D. $120^\circ$
+Lời giải: Góc giữa hai vectơ không lấy trị tuyệt đối ở tử số. Tích vô hướng $\vec{u} \cdot \vec{v} = 1(-1) + 0(1) + (-1)(0) = -1$. Hai độ dài đều bằng $\sqrt{1^2 + 0^2 + 1^2} = \sqrt{2}$. Do đó $\cos(\vec{u}, \vec{v}) = \frac{-1}{\sqrt{2} \cdot \sqrt{2}} = -\frac{1}{2}$, suy ra góc là $120^\circ$.
+
+Câu 5. Trong không gian $Oxyz$, một thiết bị bay xuất phát lúc $t = 0$ từ $M_0(1; 2; 0)$ và bay thẳng đều với vectơ vận tốc $\vec{v} = (3; -4; 0)$ (m/s). Sau $t = 4$ giây, vị trí và tốc độ bay của thiết bị lần lượt là gì?
+A. $(13; -14; 0)$ và $7\text{ m/s}$
+B. $(4; -2; 0)$ và $5\text{ m/s}$
+*C. $(13; -14; 0)$ và $5\text{ m/s}$
+D. $(12; -16; 0)$ và $5\text{ m/s}$
+Lời giải: Áp dụng $M(t) = M_0 + t\vec{v}$ với $t = 4$: $M(4) = (1 + 4 \cdot 3;\ 2 + 4 \cdot (-4);\ 0) = (13; -14; 0)$. Tốc độ bay là độ lớn vectơ vận tốc: $|\vec{v}| = \sqrt{3^2 + (-4)^2 + 0^2} = \sqrt{25} = 5\text{ m/s}$.
+
 [CHƯƠNG]
 Nhãn: CHƯƠNG III
 Tiêu đề: Các số đặc trưng đo mức độ phân tán của mẫu số liệu ghép nhóm
@@ -288,6 +576,48 @@ Một mẫu số liệu ghép nhóm gồm $k$ nửa khoảng liên tiếp $[a_1;
 
 Một chi tiết nền lớp 11 rất dễ bị bỏ sót: nếu bảng số liệu được ghi dưới dạng các đoạn **rời rạc không liền cận** như $[10; 19]$, $[20; 29]$, $[30; 39]$, bạn phải **hiệu chỉnh về các nửa khoảng liên tiếp** bằng cách nới mỗi bên 0,5 đơn vị thành $[9,5; 19,5)$, $[19,5; 29,5)$, $[29,5; 39,5)$ trước khi áp dụng công thức tính khoảng biến thiên hay nội suy tứ phân vị.
 
+[CÂU HỎI NHANH]
+Câu 1. Trong một mẫu số liệu ghép nhóm, nhóm $[15; 25)$ có giá trị đại diện bằng bao nhiêu?
+A. $10$
+*B. $20$
+C. $15$
+D. $25$
+Lời giải: Giá trị đại diện của nhóm $[a_i; a_{i+1})$ là trung điểm hai đầu mút: $x_i = \frac{15 + 25}{2} = 20$. (Số $10 = 25 - 15$ là độ rộng nhóm, không phải giá trị đại diện.)
+
+Câu 2. Một bảng số liệu ghi các nhóm rời rạc $[20; 29]$, $[30; 39]$, $[40; 49]$. Khi hiệu chỉnh về các nửa khoảng liên tiếp, nhóm thứ nhất trở thành nhóm nào?
+*A. $[19,5; 29,5)$
+B. $[20; 30)$
+C. $[20,5; 29,5)$
+D. $[19; 29)$
+Lời giải: Quy tắc hiệu chỉnh cận rời rạc là nới mỗi bên ra ngoài $0,5$ đơn vị để các nhóm nối khít nhau. Do đó $[20; 29]$ thành $[19,5; 29,5)$, nhóm tiếp theo thành $[29,5; 39,5)$ và nhóm cuối thành $[39,5; 49,5)$.
+
+Câu 3. Cho bảng mẫu số liệu ghép nhóm dưới đây. Cỡ mẫu $n$ và độ rộng mỗi nhóm lần lượt là bao nhiêu?
+| Nhóm | $[0; 5)$ | $[5; 10)$ | $[10; 15)$ | $[15; 20)$ |
+|---|---|---|---|---|
+| **Tần số** | 3 | 7 | 6 | 4 |
+A. $n = 16$, độ rộng $5$
+B. $n = 20$, độ rộng $4$
+C. $n = 20$, độ rộng $20$
+*D. $n = 20$, độ rộng $5$
+Lời giải: Cỡ mẫu bằng tổng tần số: $n = 3 + 7 + 6 + 4 = 20$. Độ rộng mỗi nhóm là hiệu đầu mút phải trừ đầu mút trái: $5 - 0 = 5$ (các nhóm đều rộng $5$; số $4$ là số lượng nhóm).
+
+Câu 4. Cho bảng mẫu số liệu ghép nhóm ($n = 10$) dưới đây. Số trung bình $\bar{x}$ bằng bao nhiêu?
+| Nhóm | $[0; 10)$ | $[10; 20)$ | $[20; 30)$ |
+|---|---|---|---|
+| **Tần số** | 2 | 5 | 3 |
+*A. $16$
+B. $15$
+C. $14$
+D. $16,5$
+Lời giải: Các giá trị đại diện lần lượt là $5$, $15$, $25$. Tổng tích là $2 \cdot 5 + 5 \cdot 15 + 3 \cdot 25 = 160$. Do đó số trung bình là $\bar{x} = \frac{160}{10} = 16$.
+
+Câu 5. Sau khi hiệu chỉnh nhóm rời rạc $[10; 19]$ thành nửa khoảng liên tiếp $[9,5; 19,5)$, giá trị đại diện của nhóm đó là bao nhiêu?
+A. $14$
+B. $15$
+*C. $14,5$
+D. $19,5$
+Lời giải: Giá trị đại diện là trung bình cộng hai đầu mút sau hiệu chỉnh: $x_i = \frac{9,5 + 19,5}{2} = \frac{29}{2} = 14,5$.
+
 [BÀI HỌC]
 Nhãn: BÀI 9 · 4.2
 Tiêu đề: Khoảng biến thiên và khoảng tứ phân vị
@@ -300,6 +630,51 @@ $$Q_r = u_m + \frac{\frac{r \cdot n}{4} - C}{n_m} \cdot (u_{m+1} - u_m)$$
 với $[u_m; u_{m+1})$ là nhóm đầu tiên có tần số tích lũy lớn hơn hoặc bằng $\frac{rn}{4}$, $n_m$ là tần số của nhóm đó, và $C = m_1 + \dots + m_{m-1}$ là tổng tần số các nhóm đứng trước nó.
 
 Khoảng tứ phân vị hầu như không bị nhiễu bởi giá trị ngoại lệ và đồng thời được dùng làm chuẩn để phát hiện **giá trị ngoại lệ**: một giá trị $x$ bị coi là ngoại lệ nếu $x < Q_1 - 1,5\Delta_Q$ hoặc $x > Q_3 + 1,5\Delta_Q$.
+
+[CÂU HỎI NHANH]
+Câu 1. Cho bảng mẫu số liệu ghép nhóm dưới đây. Khoảng biến thiên $R$ bằng bao nhiêu?
+| Nhóm | $[0; 10)$ | $[10; 20)$ | $[20; 30)$ | $[30; 40)$ | $[40; 50)$ |
+|---|---|---|---|---|---|
+| **Tần số** | 0 | 5 | 8 | 3 | 0 |
+A. $50$
+B. $40$
+*C. $30$
+D. $20$
+Lời giải: Hai nhóm biên $[0; 10)$ và $[40; 50)$ có tần số bằng $0$ nên phải loại bỏ. Nhóm đầu tiên có dữ liệu là $[10; 20)$ và nhóm cuối cùng có dữ liệu là $[30; 40)$. Vậy $R = 40 - 10 = 30$.
+
+Câu 2. Cho mẫu số liệu ghép nhóm cỡ $n = 20$ dưới đây. Tứ phân vị thứ nhất $Q_1$ bằng bao nhiêu?
+| Nhóm | $[2; 6)$ | $[6; 10)$ | $[10; 14)$ | $[14; 18)$ |
+|---|---|---|---|---|
+| **Tần số** | 2 | 6 | 8 | 4 |
+A. $7,5$
+*B. $8$
+C. $8,5$
+D. $9$
+Lời giải: Tần số tích lũy lần lượt là $2$, $8$, $16$, $20$. Vị trí $\frac{n}{4} = \frac{20}{4} = 5$ rơi vào nhóm $[6; 10)$ (vì $2 < 5 \le 8$), với $C = 2$, $n_m = 6$, độ rộng $4$. Áp dụng công thức nội suy: $Q_1 = 6 + \frac{5 - 2}{6} \cdot 4 = 6 + 2 = 8$.
+
+Câu 3. Với mẫu số liệu ghép nhóm cỡ $n = 20$ dưới đây, khoảng tứ phân vị $\Delta_Q$ bằng bao nhiêu?
+| Nhóm | $[2; 6)$ | $[6; 10)$ | $[10; 14)$ | $[14; 18)$ |
+|---|---|---|---|---|
+| **Tần số** | 2 | 6 | 8 | 4 |
+*A. $5,5$
+B. $6$
+C. $13,5$
+D. $4,5$
+Lời giải: Tần số tích lũy là $2$, $8$, $16$, $20$. Có $Q_1 = 6 + \frac{5 - 2}{6} \cdot 4 = 8$. Vị trí $\frac{3n}{4} = 15$ rơi vào nhóm $[10; 14)$ ($C = 8$, $n_m = 8$, độ rộng $4$) nên $Q_3 = 10 + \frac{15 - 8}{8} \cdot 4 = 13,5$. Vậy $\Delta_Q = Q_3 - Q_1 = 13,5 - 8 = 5,5$.
+
+Câu 4. Một mẫu số liệu có $Q_1 = 20$ và $Q_3 = 32$. Theo quy tắc $1,5\Delta_Q$, giá trị nào dưới đây bị coi là giá trị ngoại lệ?
+A. $50$
+B. $2$
+C. $48$
+*D. $53$
+Lời giải: Khoảng tứ phân vị $\Delta_Q = 32 - 20 = 12$, suy ra $1,5\Delta_Q = 18$. Ngưỡng dưới là $20 - 18 = 2$, ngưỡng trên là $32 + 18 = 50$. Giá trị ngoại lệ phải nhỏ hơn hẳn $2$ hoặc lớn hơn hẳn $50$, nên chỉ có $53$ là ngoại lệ.
+
+Câu 5. Nhận định nào dưới đây đúng khi so sánh khoảng biến thiên $R$ và khoảng tứ phân vị $\Delta_Q$ của mẫu số liệu ghép nhóm?
+A. $R$ chỉ đo độ phân tán của $50\%$ dữ liệu nằm chính giữa mẫu.
+*B. $\Delta_Q$ ít bị ảnh hưởng bởi giá trị ngoại lệ hơn so với $R$.
+C. $R$ của mẫu ghép nhóm luôn nhỏ hơn $R$ của mẫu số liệu gốc.
+D. $\Delta_Q$ càng lớn thì dữ liệu càng tập trung gần số trung vị.
+Lời giải: Khoảng tứ phân vị $\Delta_Q = Q_3 - Q_1$ bỏ qua $25\%$ dữ liệu nhỏ nhất và $25\%$ dữ liệu lớn nhất nên hầu như không bị kéo lệch bởi giá trị ngoại lệ như $R$. Ngược lại, $R$ của mẫu ghép nhóm luôn lớn hơn hoặc bằng $R$ của mẫu gốc.
 
 [BÀI HỌC]
 Nhãn: BÀI 10 · 4.3
@@ -335,6 +710,48 @@ Lời giải:
 
 **Kiểm chứng máy:** trên Casio fx-580VNX hoặc fx-880BTG, nhớ **bật cột `Freq` trước khi nhập bảng** (bật sau sẽ làm máy xóa dữ liệu đang gõ) và đọc đúng dòng **$\sigma_x^2 = 124,75$**, **$\sigma_x \approx 11,169$**.
 
+[CÂU HỎI NHANH]
+Câu 1. Khi tìm độ lệch chuẩn $s$ của mẫu số liệu ghép nhóm theo công thức chuẩn trong đề thi tốt nghiệp THPT (mẫu số chia cho $n$) trên máy tính Casio fx-580VNX hoặc fx-880BTG, ta đọc dòng kết quả nào?
+A. $s_x$
+B. $s_x^2$
+C. $\bar{x}$
+*D. $\sigma_x$
+Lời giải: Trên máy Casio, dòng $\sigma_x$ chia cho $n$ (khớp với ký hiệu $s$ trong SGK và đề thi THPT), còn dòng $s_x$ chia cho $n - 1$ (chỉ dùng khi đề nêu đích danh phương sai/độ lệch chuẩn hiệu chỉnh $\hat{s}$).
+
+Câu 2. Một mẫu số liệu ghép nhóm đo chiều dài (đơn vị: cm) có phương sai $s^2 = 16$. Độ lệch chuẩn $s$ kèm đơn vị đúng là gì?
+A. $4\text{ cm}^2$
+B. $16\text{ cm}$
+*C. $4\text{ cm}$
+D. $256\text{ cm}$
+Lời giải: Độ lệch chuẩn là căn bậc hai số học của phương sai: $s = \sqrt{s^2} = \sqrt{16} = 4$. Điểm mạnh của độ lệch chuẩn là có cùng đơn vị đo với mẫu số liệu gốc nên đáp số đúng là $4\text{ cm}$.
+
+Câu 3. Cho bảng mẫu số liệu ghép nhóm cỡ $n = 10$ dưới đây. Phương sai $s^2$ (theo công thức chia $n$) bằng bao nhiêu?
+| Nhóm | $[0; 2)$ | $[2; 4)$ | $[4; 6)$ |
+|---|---|---|---|
+| **Tần số** | 2 | 6 | 2 |
+A. $1,78$
+*B. $1,6$
+C. $1,26$
+D. $3$
+Lời giải: Giá trị đại diện là $1$, $3$, $5$. Số trung bình $\bar{x} = \frac{2 \cdot 1 + 6 \cdot 3 + 2 \cdot 5}{10} = \frac{30}{10} = 3$. Phương sai $s^2 = \frac{2(1 - 3)^2 + 6(3 - 3)^2 + 2(5 - 3)^2}{10} = \frac{8 + 0 + 8}{10} = 1,6$. (Nếu chia nhầm cho $n - 1 = 9$ sẽ ra xấp xỉ $1,78$.)
+
+Câu 4. Cho bảng mẫu số liệu ghép nhóm cỡ $n = 10$ dưới đây. Độ lệch chuẩn $s$ bằng bao nhiêu?
+| Nhóm | $[0; 4)$ | $[4; 8)$ |
+|---|---|---|
+| **Tần số** | 5 | 5 |
+A. $4$
+B. $1$
+*C. $2$
+D. $\sqrt{2}$
+Lời giải: Giá trị đại diện là $2$ và $6$. Số trung bình $\bar{x} = \frac{5 \cdot 2 + 5 \cdot 6}{10} = 4$. Phương sai $s^2 = \frac{5(2 - 4)^2 + 5(6 - 4)^2}{10} = \frac{20 + 20}{10} = 4$. Độ lệch chuẩn là $s = \sqrt{4} = 2$.
+
+Câu 5. Hai mã cổ phiếu X và Y đều có lợi suất trung bình $10\%$/năm. Độ lệch chuẩn lợi suất của X là $3\%$ và của Y là $8\%$. Kết luận nào hợp lí nhất?
+*A. Cổ phiếu X ổn định hơn và có rủi ro biến động thấp hơn Y.
+B. Cổ phiếu Y ổn định hơn cổ phiếu X.
+C. Hai cổ phiếu có mức rủi ro như nhau vì cùng lợi suất trung bình.
+D. Không so sánh được vì dữ liệu tính theo phần trăm.
+Lời giải: Khi hai tập dữ liệu có cùng giá trị trung bình, tập nào có độ lệch chuẩn lớn hơn thì biến động càng mạnh và rủi ro càng cao. Vì $3\% < 8\%$, cổ phiếu X ổn định hơn và ít rủi ro hơn cổ phiếu Y.
+
 [CHƯƠNG]
 Nhãn: CHƯƠNG IV
 Tiêu đề: Nguyên hàm và tích phân
@@ -367,6 +784,42 @@ Tuyệt đối tránh lỗi sơ đẳng tách nguyên hàm của tích hoặc th
 
 **Bẫy tinh vi hay cài vào Phần II: hằng số $C$ trên tập không liên thông.** Định lý $\int f(x)\,dx = F(x) + C$ chỉ dùng một hằng số $C$ duy nhất trên **mỗi khoảng liên thông**. Khi tìm nguyên hàm $F(x)$ của $f(x) = \frac{1}{x}$ trên $\mathbb{R} \setminus \{0\}$ thỏa mãn đồng thời $F(1) = 2$ và $F(-1) = 5$, ta phải tách hai hằng số độc lập: $F(x) = \ln x + 2$ khi $x > 0$ và $F(x) = \ln(-x) + 5$ khi $x < 0$.
 
+[CÂU HỎI NHANH]
+Câu 1. Trên mỗi khoảng không chứa điểm $0$, họ tất cả các nguyên hàm của hàm số $f(x) = \frac{1}{x}$ là gì?
+*A. $\ln|x| + C$
+B. $\ln x + C$
+C. $-\frac{1}{x^2} + C$
+D. $\frac{1}{x^2} + C$
+Lời giải: Hàm $f(x) = \frac{1}{x}$ xác định cả khi $x < 0$ lẫn khi $x > 0$. Nếu viết thiếu dấu trị tuyệt đối thành $\ln x$ thì mất toàn bộ nhánh $x < 0$. Đạo hàm của $\ln|x|$ luôn bằng $\frac{1}{x}$ với mọi $x \ne 0$.
+
+Câu 2. Họ tất cả các nguyên hàm của hàm số $f(x) = 3^x$ trên $\mathbb{R}$ là gì?
+A. $3^x \ln 3 + C$
+B. $\frac{3^{x+1}}{x+1} + C$
+*C. $\frac{3^x}{\ln 3} + C$
+D. $3^x + C$
+Lời giải: Áp dụng công thức $\int a^x\,dx = \frac{a^x}{\ln a} + C$ với $a = 3$. Kiểm ngược lại bằng đạo hàm: $\left(\frac{3^x}{\ln 3}\right)' = \frac{3^x \ln 3}{\ln 3} = 3^x$ (nếu nhân $\ln 3$ sẽ bị dư $(\ln 3)^2$).
+
+Câu 3. Họ tất cả các nguyên hàm của hàm số $f(x) = \sin(2x - 1)$ là gì?
+A. $\frac{1}{2}\cos(2x - 1) + C$
+B. $-\cos(2x - 1) + C$
+C. $-2\cos(2x - 1) + C$
+*D. $-\frac{1}{2}\cos(2x - 1) + C$
+Lời giải: Áp dụng $\int \sin(ax + b)\,dx = -\frac{1}{a}\cos(ax + b) + C$ với $a = 2, b = -1$, thu được $-\frac{1}{2}\cos(2x - 1) + C$. Kiểm ngược lại bằng đạo hàm: $-\frac{1}{2} \cdot (-2\sin(2x - 1))$ đúng bằng $\sin(2x - 1)$.
+
+Câu 4. Biết $F(x)$ là một nguyên hàm của hàm số $f(x) = 2x + e^x$ trên $\mathbb{R}$ thỏa mãn $F(0) = 3$. Giá trị $F(1)$ bằng bao nhiêu?
+A. $e + 1$
+*B. $e + 3$
+C. $e + 2$
+D. $e + 4$
+Lời giải: Lấy nguyên hàm: $F(x) = x^2 + e^x + C$. Thay $x = 0$: $F(0) = 0 + e^0 + C = 1 + C = 3 \implies C = 2$. Vậy $F(x) = x^2 + e^x + 2$, suy ra $F(1) = 1 + e + 2 = e + 3$.
+
+Câu 5. Cho $F(x)$ là một nguyên hàm của $f(x) = \frac{1}{x}$ trên $\mathbb{R} \setminus \{0\}$, biết $F(1) = 2$ và $F(-1) = 5$. Giá trị $F(-e) + F(e)$ bằng bao nhiêu?
+A. $6$
+B. $2$
+C. $7$
+*D. $9$
+Lời giải: Vì $\mathbb{R} \setminus \{0\}$ gồm hai khoảng rời nhau $(-\infty; 0)$ và $(0; +\infty)$, ta phải tách hai hằng số độc lập. Với $x > 0$: $F(x) = \ln x + C_1$, từ $F(1) = 2$ suy ra $C_1 = 2$, nên $F(e) = \ln e + 2 = 3$. Với $x < 0$: $F(x) = \ln(-x) + C_2$, từ $F(-1) = 5$ suy ra $C_2 = 5$, nên $F(-e) = \ln e + 5 = 6$. Vậy $F(-e) + F(e) = 6 + 3 = 9$.
+
 [BÀI HỌC]
 Nhãn: BÀI 12 · 5.2
 Tiêu đề: Tích phân và ứng dụng động học, tích lũy thực tiễn
@@ -389,6 +842,42 @@ Các tính chất thực chiến cốt lõi:
 - **Tổng quãng đường thực đi được** là $S = \int_a^b |v(t)|\,dt$ (phải tìm mọi nghiệm $v(t) = 0$ trong $(a; b)$ để tách đoạn phá trị tuyệt đối).
 
 Với $v(t) = 3t^2 - 12t + 9$ m/s trên đoạn $[0; 4]$, vận tốc đổi dấu tại $t = 1$ và $t = 3$; vật đi tiến trên $[0; 1]$, lùi trên $[1; 3]$ rồi lại tiến trên $[3; 4]$, nên độ dịch chuyển chỉ bằng $\int_0^4 v(t)\,dt = 4$ m nhưng tổng quãng đường đi được lên tới $\int_0^1 v\,dt - \int_1^3 v\,dt + \int_3^4 v\,dt = 4 + 4 + 4 = 12$ m.
+
+[CÂU HỎI NHANH]
+Câu 1. Biết hàm số $f(x)$ liên tục trên $[0; 5]$ và thỏa mãn $\int_0^2 f(x)\,dx = 5$, $\int_2^5 f(x)\,dx = -2$. Giá trị $\int_5^0 f(x)\,dx$ bằng bao nhiêu?
+A. $3$
+*B. $-3$
+C. $7$
+D. $-7$
+Lời giải: Cộng đoạn tích phân: $\int_0^5 f(x)\,dx = \int_0^2 f(x)\,dx + \int_2^5 f(x)\,dx = 5 + (-2) = 3$. Khi đổi hai cận tích phân thì đổi dấu: $\int_5^0 f(x)\,dx = -\int_0^5 f(x)\,dx = -3$.
+
+Câu 2. Giá trị của tích phân $I = \int_{-1}^1 (x^3 + 3x^2)\,dx$ bằng bao nhiêu?
+A. $0$
+B. $1$
+C. $4$
+*D. $2$
+Lời giải: Đoạn lấy tích phân $[-1; 1]$ đối xứng quanh $0$. Hàm $x^3$ là hàm lẻ nên $\int_{-1}^1 x^3\,dx = 0$. Hàm $3x^2$ là hàm chẵn nên $\int_{-1}^1 3x^2\,dx = 2\int_0^1 3x^2\,dx = 2[x^3]_0^1 = 2$. Vậy $I = 0 + 2 = 2$.
+
+Câu 3. Một vật chuyển động thẳng với vận tốc $v(t) = 2t - 4$ (m/s). Tổng quãng đường vật đi được trong khoảng thời gian từ $t = 0$ đến $t = 3$ giây là bao nhiêu?
+*A. $5\text{ m}$
+B. $3\text{ m}$
+C. $-3\text{ m}$
+D. $4\text{ m}$
+Lời giải: Quãng đường bằng $S = \int_0^3 |2t - 4|\,dt$. Giải $2t - 4 = 0$ được $t = 2 \in (0; 3)$. Trên $[0; 2]$, $v(t) \le 0$ nên $\int_0^2 (2t - 4)\,dt = [t^2 - 4t]_0^2 = -4$. Trên $[2; 3]$, $v(t) \ge 0$ nên $\int_2^3 (2t - 4)\,dt = [t^2 - 4t]_2^3 = (-3) - (-4) = 1$. Cộng độ lớn hai chặng: $S = 4 + 1 = 5\text{ m}$ (chú ý độ dịch chuyển là $-3\text{ m}$).
+
+Câu 4. Nước chảy vào một bể chứa với tốc độ $r(t) = 4t + 1$ (lít/phút). Lượng nước chảy thêm vào bể từ phút $t = 1$ đến phút $t = 4$ là bao nhiêu lít?
+A. $36$ lít
+B. $30$ lít
+*C. $33$ lít
+D. $12$ lít
+Lời giải: Tổng lượng nước tích lũy là $V = \int_1^4 (4t + 1)\,dt$, bằng $[2t^2 + t]_1^4$. Thay hai cận: $(2 \cdot 16 + 4) - (2 \cdot 1 + 1) = 36 - 3 = 33$ lít.
+
+Câu 5. Cho hàm số $f(x)$ có đạo hàm $f'(x)$ liên tục trên $[0; 3]$, biết $\int_0^1 f'(x)\,dx = 4$ và $\int_1^3 f'(x)\,dx = -6$. Khẳng định nào dưới đây đúng?
+*A. $f(3) < f(0) < f(1)$
+B. $f(0) < f(1) < f(3)$
+C. $f(1) < f(0) < f(3)$
+D. $f(0) < f(3) < f(1)$
+Lời giải: Theo công thức Newton–Leibniz: $f(1) - f(0) = 4 \implies f(1) = f(0) + 4$, và $f(3) - f(1) = -6 \implies f(3) = f(1) - 6 = f(0) - 2$. So sánh ba biểu thức được $f(0) - 2 < f(0) < f(0) + 4$, tức $f(3) < f(0) < f(1)$.
 
 [BÀI HỌC]
 Nhãn: BÀI 13 · 5.3
@@ -435,6 +924,42 @@ Hình: cong-parabol.svg | Cổng parabol y = 4 − x², rộng 4 m, cao 4 m, di�
 
 **Mẹo kiểm nhanh cho mọi vòm parabol chuẩn:** diện tích bằng $\frac{2}{3}$ × rộng × cao, ở đây là $\frac{2}{3} \cdot 4 \cdot 4 = \frac{32}{3}$.
 
+[CÂU HỎI NHANH]
+Câu 1. Diện tích hình phẳng giới hạn bởi hai đường cong $y = x^2$ và $y = 2x$ bằng bao nhiêu?
+A. $\frac{8}{3}$
+B. $2$
+*C. $\frac{4}{3}$
+D. $\frac{2}{3}$
+Lời giải: Tìm hoành độ giao điểm: $x^2 = 2x \iff x(x - 2) = 0 \iff x = 0$ hoặc $x = 2$. Trên $[0; 2]$, $2x \ge x^2$ (thử $x = 1$: $2 > 1$). Do đó $S = \int_0^2 (2x - x^2)\,dx$, bằng $\left[x^2 - \frac{x^3}{3}\right]_0^2 = 4 - \frac{8}{3} = \frac{4}{3}$.
+
+Câu 2. Diện tích hình phẳng giới hạn bởi đồ thị $y = x^3 - x$, trục hoành $Ox$ và hai đường thẳng $x = -1$, $x = 1$ bằng bao nhiêu?
+*A. $\frac{1}{2}$
+B. $0$
+C. $\frac{1}{4}$
+D. $1$
+Lời giải: Nghiệm của $x^3 - x = 0$ trên $[-1; 1]$ là $x = -1, 0, 1$, nên phải tách tại $x = 0$. Trên $[-1; 0]$, $x^3 - x \ge 0$; trên $[0; 1]$, $x^3 - x \le 0$. Ta tách $S = \int_{-1}^0 (x^3 - x)\,dx - \int_0^1 (x^3 - x)\,dx$, cho kết quả $\frac{1}{4} - \left(-\frac{1}{4}\right) = \frac{1}{2}$. (Nếu quên dấu trị tuyệt đối sẽ ra sai bằng $0$.)
+
+Câu 3. Một vật thể có phần đáy nằm dọc trục $Ox$ từ $x = 0$ đến $x = 3$. Mỗi thiết diện vuông góc với trục $Ox$ tại hoành độ $x$ là một hình vuông cạnh $x$. Thể tích vật thể bằng bao nhiêu?
+A. $9\pi$
+*B. $9$
+C. $\frac{9}{2}$
+D. $27$
+Lời giải: Diện tích thiết diện hình vuông cạnh $x$ là $S(x) = x^2$. Vì đề cho thiết diện không phải hình tròn (không phải khối tròn xoay), ta không nhân thêm $\pi$. Thể tích là $V = \int_0^3 x^2\,dx = \left[\frac{x^3}{3}\right]_0^3 = 9$.
+
+Câu 4. Quay hình phẳng giới hạn bởi $y = 2$, $y = 1$, $x = 0$ và $x = 3$ quanh trục $Ox$ thu được một khối tròn xoay có thể tích bằng bao nhiêu?
+A. $3\pi$
+B. $9$
+C. $12\pi$
+*D. $9\pi$
+Lời giải: Hai đường $y = 2$ và $y = 1$ nằm cùng phía so với $Ox$. Áp dụng đúng công thức hình vành khăn: $V = \pi \int_0^3 (2^2 - 1^2)\,dx = \pi \int_0^3 3\,dx = 9\pi$. (Viết nhầm thành $\pi \int_0^3 (2 - 1)^2\,dx$ sẽ cho kết quả sai $3\pi$.)
+
+Câu 5. Quay hình phẳng giới hạn bởi đường cong $y = \sqrt{x}$, trục $Ox$, $x = 0$ và $x = 2$ quanh trục $Ox$ thu được khối tròn xoay có thể tích bằng bao nhiêu?
+A. $4\pi$
+*B. $2\pi$
+C. $\pi$
+D. $2$
+Lời giải: Áp dụng công thức khối tròn xoay một đường cong: $V = \pi \int_0^2 (\sqrt{x})^2\,dx = \pi \int_0^2 x\,dx$. Tính nguyên hàm được $\pi \left[\frac{x^2}{2}\right]_0^2 = 2\pi$.
+
 [BÀI HỌC]
 Nhãn: MỤC TIÊU 10 · 5.4
 Tiêu đề: Tích phân hàm ẩn bằng thừa số tích phân
@@ -455,6 +980,42 @@ Lời giải:
 1. Nhân hai vế với thừa số tích phân $e^{2x}$: $e^{2x}f'(x) + 2e^{2x}f(x) = 2x + 1 \iff \left[e^{2x}f(x)\right]' = 2x + 1$.
 2. Lấy nguyên hàm hai vế: $e^{2x}f(x) = x^2 + x + C$. Thay $x = 0$ và $f(0) = 1$ thu được $C = 1$, suy ra $e^{2x}f(x) = x^2 + x + 1$ hay $f(x) = (x^2 + x + 1)e^{-2x}$.
 3. Từ đó $f(1) = 3e^{-2}$ và $I = \int_0^1 (x^2 + x + 1)\,dx = \left(\frac{x^3}{3} + \frac{x^2}{2} + x\right)\Big|_0^1 = \frac{11}{6}$.
+
+[CÂU HỎI NHANH]
+Câu 1. Để gom vế trái của phương trình $f'(x) - 3f(x) = g(x)$ thành đạo hàm của một tích, ta nhân hai vế với thừa số tích phân nào?
+A. $e^{3x}$
+B. $e^{-x}$
+C. $-3e^{x}$
+*D. $e^{-3x}$
+Lời giải: Theo công thức $[e^{kx}f(x)]' = e^{kx}[f'(x) + kf(x)]$, ở đây $k = -3$ nên nhân hai vế với $e^{-3x}$ sẽ được $e^{-3x}f'(x) - 3e^{-3x}f(x) = [e^{-3x}f(x)]'$.
+
+Câu 2. Cho hàm số $f(x)$ có đạo hàm liên tục trên $\mathbb{R}$ thỏa mãn $f'(x) + f(x) = 2e^{-x}$ với mọi $x \in \mathbb{R}$ và $f(0) = 1$. Giá trị $f(2)$ bằng bao nhiêu?
+A. $4e^{-2}$
+*B. $5e^{-2}$
+C. $5e^{2}$
+D. $3e^{-2}$
+Lời giải: Nhân hai vế với $e^x$: $[e^x f(x)]' = 2$. Lấy nguyên hàm hai vế được $e^x f(x) = 2x + C$. Thay $x = 0$ và $f(0) = 1$ thu được $1 = 0 + C \implies C = 1$. Do đó $e^x f(x) = 2x + 1$, suy ra $f(2) = (2 \cdot 2 + 1)e^{-2} = 5e^{-2}$.
+
+Câu 3. Cho hàm số $f(x)$ có đạo hàm liên tục trên $(0; +\infty)$ thỏa mãn $xf'(x) + f(x) = 3x^2$ và $f(1) = 2$. Giá trị $f(2)$ bằng bao nhiêu?
+A. $9$
+B. $4$
+*C. $\frac{9}{2}$
+D. $\frac{7}{2}$
+Lời giải: Nhận diện vế trái là đạo hàm tích: $[xf(x)]' = xf'(x) + f(x) = 3x^2$. Lấy nguyên hàm được $xf(x) = x^3 + C$. Thay $x = 1$: $1 \cdot 2 = 1 + C \implies C = 1$. Với $x = 2$: $2f(2) = 2^3 + 1 = 9 \implies f(2) = \frac{9}{2}$.
+
+Câu 4. Cho hàm số $f(x)$ có đạo hàm liên tục trên $(0; +\infty)$ thỏa mãn $xf'(x) - f(x) = 2x^2$ và $f(1) = 3$. Giá trị $f(2)$ bằng bao nhiêu?
+*A. $10$
+B. $5$
+C. $8$
+D. $12$
+Lời giải: Chia cả hai vế cho $x^2 > 0$: $\frac{xf'(x) - f(x)}{x^2} = 2 \iff \left[\frac{f(x)}{x}\right]' = 2$. Lấy nguyên hàm thu được $\frac{f(x)}{x} = 2x + C$. Thay $x = 1$: $\frac{3}{1} = 2 + C \implies C = 1$. Khi $x = 2$: $\frac{f(2)}{2} = 4 + 1 = 5 \implies f(2) = 10$.
+
+Câu 5. Cho hàm số $f(x) > 0$ có đạo hàm liên tục trên $[0; 2]$ thỏa mãn $f'(x) \cdot f(x) = 2x$ và $f(0) = 1$. Giá trị $f(2)$ bằng bao nhiêu?
+A. $9$
+B. $\pm 3$
+*C. $3$
+D. $\sqrt{5}$
+Lời giải: Vế trái là đạo hàm của $\frac{1}{2}[f(x)]^2$. Lấy nguyên hàm hai vế được $\frac{1}{2}[f(x)]^2 = x^2 + C$, tức $[f(x)]^2 = 2x^2 + K$. Thay $x = 0$ và $f(0) = 1$ thu được $K = 1$, nên $[f(x)]^2 = 2x^2 + 1$. Tại $x = 2$, $[f(2)]^2 = 9$; vì giả thiết $f(x) > 0$ nên nhận duy nhất $f(2) = 3$.
 
 [CHƯƠNG]
 Nhãn: CHƯƠNG V
@@ -483,6 +1044,42 @@ $$d(M, (P)) = \frac{|Ax_0 + By_0 + Cz_0 + D|}{\sqrt{A^2 + B^2 + C^2}}$$
 
 và khoảng cách giữa hai mặt phẳng song song có cùng bộ hệ số $(A, B, C)$ là $\frac{|D_1 - D_2|}{\sqrt{A^2 + B^2 + C^2}}$.
 
+[CÂU HỎI NHANH]
+Câu 1. Trong không gian $Oxyz$, cho $\vec{u} = (1; 2; 0)$ và $\vec{v} = (0; 1; 3)$. Tích có hướng $[\vec{u}, \vec{v}]$ có tọa độ là gì?
+A. $(6; 3; 1)$
+B. $(-6; 3; -1)$
+C. $(6; -3; -1)$
+*D. $(6; -3; 1)$
+Lời giải: Tính lần lượt ba định thức cấp hai: hoành độ $2 \cdot 3 - 0 \cdot 1 = 6$, tung độ $0 \cdot 0 - 1 \cdot 3 = -3$, cao độ $1 \cdot 1 - 2 \cdot 0 = 1$. Kết quả là $(6; -3; 1)$. Kiểm tra lại: $(6; -3; 1) \cdot (1; 2; 0) = 0$ và $(6; -3; 1) \cdot (0; 1; 3) = 0$.
+
+Câu 2. Trong không gian $Oxyz$, cho $A(1; 0; 0)$, $B(1; 2; 0)$ và $C(1; 0; 3)$. Diện tích tam giác $ABC$ bằng bao nhiêu?
+*A. $3$
+B. $6$
+C. $\frac{5}{2}$
+D. $\frac{3}{2}$
+Lời giải: Ta có $\overrightarrow{AB} = (0; 2; 0)$ và $\overrightarrow{AC} = (0; 0; 3)$. Tích có hướng $[\overrightarrow{AB}, \overrightarrow{AC}] = (6; 0; 0)$ có độ dài bằng $6$. Diện tích tam giác bằng một nửa độ dài này: $S_{\triangle ABC} = \frac{1}{2} \cdot 6 = 3$ (đừng quên hệ số $\frac{1}{2}$, vì $6$ là diện tích hình bình hành).
+
+Câu 3. Mặt phẳng cắt ba trục tọa độ tại $A(2; 0; 0)$, $B(0; -3; 0)$ và $C(0; 0; 6)$ có phương trình là gì?
+A. $3x + 2y + z - 6 = 0$
+B. $2x - 3y + 6z - 1 = 0$
+*C. $3x - 2y + z - 6 = 0$
+D. $3x - 2y + z + 6 = 0$
+Lời giải: Viết phương trình đoạn chắn: $\frac{x}{2} + \frac{y}{-3} + \frac{z}{6} = 1$. Nhân cả hai vế với $6$ thu được $3x - 2y + z = 6$, hay $3x - 2y + z - 6 = 0$. Thay thử tọa độ cả ba điểm $A, B, C$ vào đều cho kết quả $0$.
+
+Câu 4. Khoảng cách từ điểm $M(2; 1; -1)$ đến mặt phẳng $(P): x + 2y - 2z + 4 = 0$ bằng bao nhiêu?
+A. $2$
+*B. $\frac{10}{3}$
+C. $\frac{10}{9}$
+D. $\frac{2}{3}$
+Lời giải: Thay tọa độ $M(2; 1; -1)$ vào mặt phẳng: tử số $|2 + 2(1) - 2(-1) + 4| = 10$, mẫu số $\sqrt{1^2 + 2^2 + (-2)^2} = 3$. Vậy $d(M, (P)) = \frac{10}{3}$.
+
+Câu 5. Khoảng cách giữa hai mặt phẳng song song $(P): 2x - 2y + z - 3 = 0$ và $(Q): 2x - 2y + z + 6 = 0$ bằng bao nhiêu?
+A. $9$
+B. $1$
+C. $\frac{3}{2}$
+*D. $3$
+Lời giải: Hai mặt phẳng cùng bộ hệ số $(2; -2; 1)$, nên tử số $|D_1 - D_2| = |-3 - 6| = 9$, mẫu số $\sqrt{2^2 + (-2)^2 + 1^2} = 3$. Vậy khoảng cách bằng $\frac{9}{3} = 3$.
+
 [BÀI HỌC]
 Nhãn: BÀI 15 & 16 · 6.2
 Tiêu đề: Đường thẳng, vị trí tương đối, góc và khoảng cách
@@ -510,6 +1107,42 @@ Tiêu đề: Đường thẳng, vị trí tương đối, góc và khoảng các
 | **Khoảng cách từ $M$ đến đường thẳng $\Delta$** (qua $M_0$, VTCP $\vec{u}$) | $d(M, \Delta) = \frac{\big|[\overrightarrow{M_0M}, \vec{u}]\big|}{|\vec{u}|}$ | Không dùng nhầm công thức khoảng cách tới mặt phẳng. |
 | **Khoảng cách hai đường thẳng chéo nhau** $d_1, d_2$ | $d(d_1, d_2) = \frac{\big|[\vec{u}_1, \vec{u}_2] \cdot \overrightarrow{M_1M_2}\big|}{\big|[\vec{u}_1, \vec{u}_2]\big|}$ | Nếu $d_1 \parallel d_2$ thì mẫu bằng 0; quy về $d(M_1, d_2)$. |
 
+[CÂU HỎI NHANH]
+Câu 1. Đường thẳng $\Delta: \frac{x - 2}{1} = \frac{y + 1}{-2} = \frac{z}{3}$ đi qua điểm nào và có vectơ chỉ phương nào?
+A. $(-2; 1; 0)$ và $(1; -2; 3)$
+B. $(2; -1; 0)$ và $(2; -1; 0)$
+*C. $(2; -1; 0)$ và $(1; -2; 3)$
+D. $(2; 1; 0)$ và $(1; -2; 3)$
+Lời giải: Từ phương trình chính tắc $\frac{x - x_0}{a} = \frac{y - y_0}{b} = \frac{z - z_0}{c}$, đọc ngược dấu ở tử số được điểm đi qua $M_0(2; -1; 0)$ (vì $y + 1 = y - (-1)$ và $z = z - 0$), còn bộ số ở mẫu là vectơ chỉ phương $\vec{u} = (1; -2; 3)$.
+
+Câu 2. Cho hai đường thẳng $d_1: x = t,\ y = 1 + t,\ z = 0$ và $d_2: x = 2,\ y = s,\ z = 1$ ($t, s \in \mathbb{R}$). Vị trí tương đối của $d_1$ và $d_2$ là gì?
+*A. Chéo nhau
+B. Cắt nhau
+C. Song song
+D. Trùng nhau
+Lời giải: Đường $d_1$ qua $M_1(0; 1; 0)$ với $\vec{u}_1 = (1; 1; 0)$; đường $d_2$ qua $M_2(2; 0; 1)$ với $\vec{u}_2 = (0; 1; 0)$. Ta có $[\vec{u}_1, \vec{u}_2] = (0; 0; 1) \ne \vec{0}$ (không song song, không trùng) và $\overrightarrow{M_1M_2} = (2; -1; 1)$. Tích hỗn tạp $[\vec{u}_1, \vec{u}_2] \cdot \overrightarrow{M_1M_2} = 1 \ne 0$, nên hai đường thẳng chéo nhau.
+
+Câu 3. Một đường thẳng $\Delta$ có vectơ chỉ phương $\vec{u} = (1; 0; 0)$ và mặt phẳng $(P)$ có vectơ pháp tuyến $\vec{n} = (1; \sqrt{3}; 0)$. Góc giữa $\Delta$ và $(P)$ bằng bao nhiêu?
+A. $60^\circ$
+*B. $30^\circ$
+C. $45^\circ$
+D. $90^\circ$
+Lời giải: Giữa đường thẳng (chỉ phương) và mặt phẳng (pháp tuyến) phải dùng hàm $\sin$. Ta có $\vec{u} \cdot \vec{n} = 1$, $|\vec{u}| = 1$, $|\vec{n}| = \sqrt{1 + 3} = 2$. Suy ra $\sin(\Delta, (P)) = \frac{1}{2}$, nên góc bằng $30^\circ$ vì $0^\circ \le \varphi \le 90^\circ$. (Nếu dùng nhầm $\cos$ sẽ ra $60^\circ$.)
+
+Câu 4. Hai đường thẳng $\Delta_1$ và $\Delta_2$ có vectơ chỉ phương lần lượt là $\vec{u}_1 = (1; 1; 0)$ và $\vec{u}_2 = (-1; 0; 1)$. Góc giữa $\Delta_1$ và $\Delta_2$ bằng bao nhiêu?
+A. $120^\circ$
+B. $45^\circ$
+C. $30^\circ$
+*D. $60^\circ$
+Lời giải: Góc giữa hai đường thẳng luôn nằm trong đoạn $[0^\circ; 90^\circ]$ nên bắt buộc lấy trị tuyệt đối ở tử số. Ta có $|\vec{u}_1 \cdot \vec{u}_2| = |-1| = 1$, $|\vec{u}_1| = |\vec{u}_2| = \sqrt{2}$. Do đó $\cos(\Delta_1, \Delta_2) = \frac{1}{2}$, suy ra góc bằng $60^\circ$ (bỏ trị tuyệt đối sẽ ra sai $120^\circ$).
+
+Câu 5. Trong không gian $Oxyz$, đường thẳng $\Delta$ đi qua $M_0(0; 1; 0)$ và có vectơ chỉ phương $\vec{u} = (1; 0; 0)$. Khoảng cách từ điểm $M(2; 4; 4)$ đến đường thẳng $\Delta$ bằng bao nhiêu?
+*A. $5$
+B. $\sqrt{29}$
+C. $3$
+D. $4$
+Lời giải: Tính $\overrightarrow{M_0M} = (2; 3; 4)$. Tích có hướng $[\overrightarrow{M_0M}, \vec{u}]$ lần lượt cho $3\cdot 0 - 4\cdot 0 = 0$, $4\cdot 1 - 2\cdot 0 = 4$, $2\cdot 0 - 3\cdot 1 = -3$, tức $(0; 4; -3)$. Độ dài là $\sqrt{0^2 + 4^2 + (-3)^2} = 5$, còn $|\vec{u}| = 1$. Do đó $d(M, \Delta) = \frac{5}{1} = 5$.
+
 [BÀI HỌC]
 Nhãn: BÀI 17 · 6.3
 Tiêu đề: Phương trình mặt cầu
@@ -525,6 +1158,42 @@ Khi xét vị trí tương đối với mặt phẳng $(P)$, tính $d = d(I, (P)
 - Nếu $d < R$ thì $(P)$ cắt $(S)$ theo giao tuyến là đường tròn tâm $H$, bán kính $r = \sqrt{R^2 - d^2}$.
 
 **Ví dụ:** mặt cầu $(x - 1)^2 + (y + 2)^2 + (z - 2)^2 = 25$ ($I(1; -2; 2), R = 5$) bị mặt phẳng $(P): 2x - y + 2z - 1 = 0$ cắt với $d(I, (P)) = \frac{7}{3} < 5$, cho bán kính đường tròn giao tuyến $r = \sqrt{25 - \frac{49}{9}} = \frac{4\sqrt{11}}{3}$.
+
+[CÂU HỎI NHANH]
+Câu 1. Mặt cầu $(x + 2)^2 + (y - 1)^2 + z^2 = 9$ có tâm $I$ và bán kính $R$ là gì?
+*A. $I(-2; 1; 0)$ và $R = 3$
+B. $I(2; -1; 0)$ và $R = 3$
+C. $I(-2; 1; 0)$ và $R = 9$
+D. $I(-2; 1; 1)$ và $R = 3$
+Lời giải: Đối chiếu dạng chính tắc $(x - a)^2 + (y - b)^2 + (z - c)^2 = R^2$: viết $x + 2 = x - (-2)$ và $z^2 = (z - 0)^2$, suy ra tâm $I(-2; 1; 0)$ và bán kính $R = \sqrt{9} = 3$.
+
+Câu 2. Mặt cầu có phương trình $x^2 + y^2 + z^2 - 4x + 2y - 6z + 5 = 0$ có tâm $I$ và bán kính $R$ là gì?
+A. $I(-2; 1; -3)$ và $R = 3$
+*B. $I(2; -1; 3)$ và $R = 3$
+C. $I(2; -1; 3)$ và $R = \sqrt{19}$
+D. $I(4; -2; 6)$ và $R = 3$
+Lời giải: Lấy hệ số của $x, y, z$ chia cho $-2$ thu được tâm $I(2; -1; 3)$, còn $d = 5$. Bán kính tính bởi $R = \sqrt{2^2 + (-1)^2 + 3^2 - 5}$, tức $\sqrt{4 + 1 + 9 - 5} = 3$.
+
+Câu 3. Tìm tất cả giá trị thực của tham số $m$ để $x^2 + y^2 + z^2 - 2x + 4y + 2z + m = 0$ là phương trình một mặt cầu.
+A. $m \le 6$
+B. $m > 6$
+C. $m < \sqrt{6}$
+*D. $m < 6$
+Lời giải: Chia hệ số của $x, y, z$ cho $-2$ được $a = 1$, $b = -2$, $c = -1$. Điều kiện tồn tại mặt cầu bán kính dương là $a^2 + b^2 + c^2 - m > 0 \iff 1 + 4 + 1 - m > 0 \iff m < 6$ (không lấy dấu bằng vì khi $m = 6$ phương trình chỉ còn một điểm).
+
+Câu 4. Cho mặt cầu $(S)$ tâm $I(0; 0; 2)$, bán kính $R = 3$ và mặt phẳng $(P): z = 5$. Vị trí tương đối của $(P)$ và $(S)$ là gì?
+A. Không cắt nhau
+B. Cắt nhau theo đường tròn bán kính $1$
+*C. Tiếp xúc nhau tại điểm $(0; 0; 5)$
+D. Mặt phẳng $(P)$ đi qua tâm $I$
+Lời giải: Phương trình $(P)$ là $z - 5 = 0$. Khoảng cách từ tâm $I(0; 0; 2)$ đến $(P)$ là $d = |2 - 5| = 3 = R$, nên $(P)$ tiếp xúc với $(S)$. Hình chiếu vuông góc của $I$ lên mặt phẳng $z = 5$ là điểm $(0; 0; 5)$, đó chính là tiếp điểm.
+
+Câu 5. Mặt cầu $x^2 + y^2 + z^2 = 25$ cắt mặt phẳng $(P): 2x + y + 2z - 9 = 0$ theo một đường tròn. Bán kính đường tròn giao tuyến bằng bao nhiêu?
+A. $3$
+*B. $4$
+C. $2$
+D. $\sqrt{34}$
+Lời giải: Mặt cầu có tâm $O(0; 0; 0)$ và bán kính $R = 5$. Khoảng cách từ tâm đến $(P)$ là $d = \frac{|-9|}{\sqrt{2^2 + 1^2 + 2^2}} = \frac{9}{3} = 3 < 5$. Áp dụng định lý Pythagoras: bán kính giao tuyến là $r = \sqrt{R^2 - d^2} = \sqrt{25 - 9} = \sqrt{16} = 4$.
 
 [BÀI HỌC]
 Nhãn: MỤC TIÊU 10 · 6.4
@@ -547,6 +1216,42 @@ Lời giải:
 
 **Mẹo chống sai số:** nếu $t_1, t_2 \ge 0$ là nghiệm của $at^2 + bt + c = 0$, tính thẳng $\Delta t = \frac{\sqrt{\Delta}}{a}$ rồi mới làm tròn ở bước cuối.
 
+[CÂU HỎI NHANH]
+Câu 1. Một UAV xuất phát lúc $t = 0$ từ điểm $A(1; 3; 2)$ và bay thẳng đều với vectơ vận tốc $\vec{v} = (2; -1; 4)$ (m/s). Vị trí của UAV tại thời điểm $t = 3$ giây là điểm nào?
+A. $(3; 2; 6)$
+*B. $(7; 0; 14)$
+C. $(6; -3; 12)$
+D. $(7; 6; 14)$
+Lời giải: Áp dụng công thức $M(t) = A + t\vec{v}$ với $t = 3$: $M(3) = (1 + 3 \cdot 2;\ 3 + 3 \cdot (-1);\ 2 + 3 \cdot 4) = (7; 0; 14)$.
+
+Câu 2. Một trạm radar đặt tại $I(2; 1; 0)$ có bán kính vùng phát hiện $R = 5$ đơn vị. Điểm nào dưới đây nằm chặt bên trong vùng phát hiện (khoảng cách tới $I$ nhỏ hơn hẳn $5$)?
+A. $(5; 5; 0)$
+B. $(6; 4; 2)$
+C. $(2; 1; 6)$
+*D. $(4; 3; 1)$
+Lời giải: Tính bình phương khoảng cách tới $I$ và so sánh với $R^2 = 25$: điểm $(5; 5; 0)$ cho $3^2 + 4^2 + 0^2 = 25$ (nằm trên biên); $(6; 4; 2)$ cho $4^2 + 3^2 + 2^2 = 29 > 25$ (bên ngoài); $(2; 1; 6)$ cho $0 + 0 + 36 = 36 > 25$ (bên ngoài); $(4; 3; 1)$ cho $2^2 + 2^2 + 1^2 = 9 < 25$ (nằm chặt bên trong).
+
+Câu 3. Trong hệ trục $Oxyz$, một trạm radar đặt tại $I(0; 3; 0)$, còn UAV bay thẳng đều theo $M(t) = (-4 + t;\ 0;\ 0)$ ($t \ge 0$, đơn vị/phút). Thời điểm UAV gần radar nhất và khoảng cách ngắn nhất lần lượt là gì?
+A. $t = 3$ phút và $4$ đơn vị
+B. $t = 4$ phút và $9$ đơn vị
+*C. $t = 4$ phút và $3$ đơn vị
+D. $t = 0$ phút và $5$ đơn vị
+Lời giải: Bình phương khoảng cách là $IM^2(t) = (-4 + t)^2 + (0 - 3)^2 + 0^2 = (t - 4)^2 + 9$. Vì $(t - 4)^2 \ge 0$, giá trị nhỏ nhất của $IM^2$ bằng $9$, đạt tại $t = 4$ phút. Lấy căn bậc hai được khoảng cách ngắn nhất $d_{\min} = \sqrt{9} = 3$ đơn vị (đừng quên khai căn số $9$).
+
+Câu 4. Một radar đặt tại $I(0; 0; 0)$ có bán kính phát hiện $R = 5$ đơn vị. Một UAV bay thẳng đều theo $M(t) = (-6 + 2t;\ 3;\ 0)$ ($t \ge 0$, đơn vị/phút). UAV nằm trong vùng phát hiện tổng cộng bao nhiêu phút?
+*A. $4$ phút
+B. $8$ phút
+C. $2$ phút
+D. $5$ phút
+Lời giải: Điều kiện nằm trong vùng phát hiện là $IM^2(t) \le R^2$, tức $(-6 + 2t)^2 + 3^2 \le 25$. Rút gọn được $(2t - 6)^2 \le 16$, tương đương $-4 \le 2t - 6 \le 4$, hay $2 \le 2t \le 10$, tức $1 \le t \le 5$. Tổng thời gian là $\Delta t = 5 - 1 = 4$ phút.
+
+Câu 5. Trong mô hình bản đồ gắn hệ trục $Oxyz$, quy ước $1$ đơn vị tọa độ ứng với $50\text{ m}$ thực tế. Nếu khoảng cách ngắn nhất tính trên hệ trục là $3,4$ đơn vị tọa độ thì khoảng cách thực tế bằng bao nhiêu mét?
+A. $34\text{ m}$
+B. $340\text{ m}$
+*C. $170\text{ m}$
+D. $1700\text{ m}$
+Lời giải: Nhân trực tiếp với hệ số quy đổi: $3,4 \times 50 = 170\text{ m}$. Ở các bài UAV thực tế luôn phải kiểm tra kỹ bước đổi đơn vị ở cuối bài.
+
 [BÀI HỌC]
 Nhãn: MỤC TIÊU 10 · 6.4
 Tiêu đề: Tuyệt kỹ 2: Tọa độ hóa hình học không gian cổ điển
@@ -564,6 +1269,42 @@ Gắn $A(0; 0; 0)$, $B(2; 0; 0)$, $C(2; 2; 0)$, $S(0; 0; 2)$, ta có $\overright
 
 Tích có hướng $[\overrightarrow{SB}, \overrightarrow{AC}] = (4; -4; 4)$ có độ dài $4\sqrt{3}$, suy ra ngay $d(SB, AC) = \frac{|(4; -4; 4) \cdot (0; 0; -2)|}{4\sqrt{3}} = \frac{2\sqrt{3}}{3}$.
 
+[CÂU HỎI NHANH]
+Câu 1. Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình chữ nhật và cạnh bên $SA \perp (ABCD)$. Để tọa độ hóa nhanh và gọn nhất, ta nên chọn hệ trục $Oxyz$ theo cách nào?
+A. Gốc $O$ tại $S$, các trục qua $A, B, C$.
+B. Gốc $O$ tại tâm đáy, trục $Ox$ dọc theo $AC$.
+C. Gốc $O$ tại $C$, tia $Cz$ song song $SA$.
+*D. Gốc $O$ tại $A$, ba trục dọc theo các tia $AB, AD, AS$.
+Lời giải: Tại đỉnh $A$, ba cạnh $AB$, $AD$ (đôi một vuông góc do đáy là hình chữ nhật) và $AS$ (vuông góc với đáy) tạo sẵn bộ ba tia vuông góc. Đặt gốc tại $A$ giúp tọa độ các đỉnh chứa nhiều số $0$ nhất và tính toán ít nhầm dấu.
+
+Câu 2. Cho hình chóp $S.ABC$ có $SA, AB, AC$ đôi một vuông góc tại $A$ và $SA = AB = AC = 3$. Khoảng cách từ $A$ đến mặt phẳng $(SBC)$ bằng bao nhiêu?
+A. $3$
+B. $\frac{3}{2}$
+*C. $\sqrt{3}$
+D. $3\sqrt{3}$
+Lời giải: Gắn $A(0; 0; 0)$, $B(3; 0; 0)$, $C(0; 3; 0)$, $S(0; 0; 3)$. Mặt phẳng đoạn chắn $(SBC)$ là $\frac{x}{3} + \frac{y}{3} + \frac{z}{3} = 1 \iff x + y + z - 3 = 0$. Khoảng cách từ $A(0; 0; 0)$ tới $(SBC)$ là $\frac{|-3|}{\sqrt{1^2 + 1^2 + 1^2}} = \frac{3}{\sqrt{3}} = \sqrt{3}$.
+
+Câu 3. Cho hình hộp chữ nhật $ABCD.A'B'C'D'$ có $AB = 3$, $AD = 4$, $AA' = 5$. Gắn $A(0; 0; 0)$, các tia $Ox, Oy, Oz$ lần lượt trùng với các tia $AB, AD, AA'$. Tọa độ đỉnh $C'$ và độ dài đường chéo $AC'$ lần lượt là gì?
+*A. $(3; 4; 5)$ và $5\sqrt{2}$
+B. $(3; 4; 0)$ và $5$
+C. $(3; 5; 4)$ và $5\sqrt{2}$
+D. $(4; 3; 5)$ và $12$
+Lời giải: Theo quy tắc hình hộp: $\overrightarrow{AC'} = \overrightarrow{AB} + \overrightarrow{AD} + \overrightarrow{AA'} = (3; 4; 5)$, nên $C'(3; 4; 5)$. Độ dài đường chéo là $AC' = \sqrt{3^2 + 4^2 + 5^2} = \sqrt{9 + 16 + 25} = \sqrt{50} = 5\sqrt{2}$.
+
+Câu 4. Cho hình lập phương $ABCD.A'B'C'D'$ cạnh bằng $2$. Khoảng cách giữa hai đường thẳng chéo nhau $AB$ và $B'C'$ bằng bao nhiêu?
+A. $\sqrt{2}$
+*B. $2$
+C. $2\sqrt{2}$
+D. $1$
+Lời giải: Gắn $A(0; 0; 0)$, $B(2; 0; 0)$, $B'(2; 0; 2)$, $C'(2; 2; 2)$. Đường $AB$ có $\vec{u}_1 = (1; 0; 0)$, đường $B'C'$ có $\vec{u}_2 = (0; 1; 0)$, suy ra $[\vec{u}_1, \vec{u}_2] = (0; 0; 1)$. Vectơ nối hai điểm là $\overrightarrow{AB'} = (2; 0; 2)$, nên $d(AB, B'C') = \frac{|(0; 0; 1) \cdot (2; 0; 2)|}{1} = 2$ (cũng chính là độ dài cạnh vuông góc chung $BB'$).
+
+Câu 5. Cho hình lập phương $ABCD.A'B'C'D'$ cạnh bằng $1$. Góc giữa hai đường thẳng $A'B$ và $B'C$ bằng bao nhiêu?
+A. $90^\circ$
+B. $45^\circ$
+C. $30^\circ$
+*D. $60^\circ$
+Lời giải: Gắn $A(0; 0; 0)$, $B(1; 0; 0)$, $C(1; 1; 0)$, $A'(0; 0; 1)$, $B'(1; 0; 1)$. Ta có $\overrightarrow{A'B} = (1; 0; -1)$ và $\overrightarrow{B'C} = (0; 1; -1)$. Tích vô hướng bằng $1$, hai độ dài đều là $\sqrt{2}$, nên $\cos(A'B, B'C) = \frac{1}{2}$, suy ra góc bằng $60^\circ$.
+
 [BÀI HỌC]
 Nhãn: MỤC TIÊU 10 · 6.4
 Tiêu đề: Tuyệt kỹ 3: Cực trị tâm tỉ cự và phản xạ quang học
@@ -577,6 +1318,42 @@ Chẳng hạn, cho $A(1; 2; 3)$, $B(3; 0; -1)$, $C(-1; 4; 1)$ và $(P): x + 2y -
 - Nếu **cùng phía** (tích dương), lấy điểm đối xứng $A'$ của $A$ qua $(P)$ để chuyển về $MA + MB = MA' + MB \ge A'B$, đạt tại $M = A'B \cap (P)$.
 
 Ví dụ, $A(1; 2; 3)$ và $B(5; 0; 1)$ nằm cùng phía trên $(Oxy): z = 0$; lấy $A'(1; 2; -3)$ ta có $\min(MA + MB) = A'B = 6$, đạt tại $M(4; 0,5; 0)$.
+
+[CÂU HỎI NHANH]
+Câu 1. Trong không gian $Oxyz$, cho $A(1; 3; 0)$ và $B(4; 0; 3)$. Điểm tâm tỉ cự $I$ thỏa mãn $2\overrightarrow{IA} + \overrightarrow{IB} = \vec{0}$ có tọa độ là gì?
+*A. $(2; 2; 1)$
+B. $(3; 1; 2)$
+C. $\left(\frac{5}{2}; \frac{3}{2}; \frac{3}{2}\right)$
+D. $(6; 6; 3)$
+Lời giải: Tổng hệ số là $k = 2 + 1 = 3$. Áp dụng công thức $I = \frac{2A + B}{3}$: $x_I = \frac{2 \cdot 1 + 4}{3} = 2$, $y_I = \frac{2 \cdot 3 + 0}{3} = 2$, $z_I = \frac{2 \cdot 0 + 3}{3} = 1$. Vậy $I(2; 2; 1)$. Kiểm lại: $2\overrightarrow{IA} + \overrightarrow{IB} = (-2; 2; -2) + (2; -2; 2) = \vec{0}$.
+
+Câu 2. Trong không gian $Oxyz$, cho $A(1; 2; 5)$, $B(3; 0; 1)$ và điểm $M$ di động trên mặt phẳng $(Oxy)$. Giá trị nhỏ nhất của $T = |\overrightarrow{MA} + \overrightarrow{MB}|$ bằng bao nhiêu?
+A. $3$
+B. $2\sqrt{14}$
+*C. $6$
+D. $12$
+Lời giải: Gọi $I$ là trung điểm $AB$ ($k = 1 + 1 = 2$), ta có $I(2; 1; 3)$. Chèn $I$: $\overrightarrow{MA} + \overrightarrow{MB} = 2\overrightarrow{MI}$, nên $T = 2MI$. Khoảng cách từ $I$ đến $(Oxy): z = 0$ bằng $|z_I| = 3$. Do đó $T_{\min} = 2 \cdot 3 = 6$ (đạt khi $M(2; 1; 0)$).
+
+Câu 3. Trong không gian $Oxyz$, cho $A(0; 0; 3)$, $B(2; 0; 1)$ và điểm $M$ di động trên mặt phẳng $(Oxy)$. Giá trị nhỏ nhất của $S = MA^2 + MB^2$ bằng bao nhiêu?
+A. $8$
+*B. $12$
+C. $10$
+D. $4$
+Lời giải: Gọi $I(1; 0; 2)$ là trung điểm $AB$. Chèn $I$ được $MA^2 + MB^2 = 2MI^2 + IA^2 + IB^2$. Tính $IA^2 = (0 - 1)^2 + 0^2 + (3 - 2)^2 = 2$ và $IB^2 = 2$. Khi $M$ là hình chiếu $H(1; 0; 0)$ của $I$ lên $(Oxy)$, $MI$ nhỏ nhất bằng $2$, nên $S_{\min} = 2 \cdot 2^2 + 2 + 2 = 12$.
+
+Câu 4. Trong không gian $Oxyz$, cho $A(1; 0; -2)$, $B(1; 3; 2)$ và điểm $M$ di động trên mặt phẳng $(Oxy): z = 0$. Giá trị nhỏ nhất của $MA + MB$ bằng bao nhiêu?
+A. $\sqrt{10}$
+B. $7$
+C. $3$
+*D. $5$
+Lời giải: Thay tọa độ vào vế trái phương trình $(Oxy)$: $z_A = -2$ và $z_B = 2$ có tích $z_A \cdot z_B = -4 < 0$, nên $A$ và $B$ nằm **khác phía** với $(Oxy)$. Theo bất đẳng thức tam giác, $MA + MB \ge AB = \sqrt{0^2 + 3^2 + 4^2} = 5$, dấu bằng đạt tại giao điểm của đoạn $AB$ với $(Oxy)$.
+
+Câu 5. Trong không gian $Oxyz$, cho $A(0; 1; 2)$, $B(0; 4; 2)$ và điểm $M$ di động trên mặt phẳng $(Oxy): z = 0$. Giá trị nhỏ nhất của $MA + MB$ bằng bao nhiêu?
+A. $3$
+*B. $5$
+C. $4$
+D. $7$
+Lời giải: Do $z_A \cdot z_B = 2 \cdot 2 = 4 > 0$, hai điểm $A$ và $B$ nằm **cùng phía** với $(Oxy)$ nên không thể lấy trực tiếp $AB = 3$. Lấy $A'(0; 1; -2)$ đối xứng với $A$ qua $(Oxy)$. Khi đó $MA + MB = MA' + MB \ge A'B$, với $A'B = \sqrt{0^2 + 3^2 + 4^2} = 5$.
 
 [CHƯƠNG]
 Nhãn: CHƯƠNG VI
@@ -594,6 +1371,42 @@ Với hai biến cố $A, B$ ($P(B) > 0$), xác suất của $A$ trong điều k
 - Hai biến cố **xung khắc** khi $A \cap B = \emptyset \implies P(AB) = 0$.
 
 Do đó, hai biến cố có xác suất dương mà xung khắc thì **không bao giờ độc lập** với nhau!
+
+[CÂU HỎI NHANH]
+Câu 1. Cho hai biến cố $A$ và $B$ thỏa mãn $P(B) = 0,5$ và $P(AB) = 0,2$. Xác suất có điều kiện $P(A \mid B)$ bằng bao nhiêu?
+A. $0,1$
+B. $0,3$
+*C. $0,4$
+D. $0,7$
+Lời giải: Áp dụng định nghĩa xác suất có điều kiện: $P(A \mid B) = \frac{P(AB)}{P(B)} = \frac{0,2}{0,5} = 0,4$. (Chú ý $0,1 = 0,5 \cdot 0,2$ là nhầm sang phép nhân.)
+
+Câu 2. Cho hai biến cố $A$ và $B$ với $P(A) = 0,6$ và $P(B \mid A) = 0,25$. Xác suất $P(AB)$ bằng bao nhiêu?
+*A. $0,15$
+B. $0,85$
+C. $0,42$
+D. $0,35$
+Lời giải: Áp dụng công thức nhân xác suất tổng quát: $P(AB) = P(A) \cdot P(B \mid A) = 0,6 \cdot 0,25 = 0,15$.
+
+Câu 3. Một hộp có $4$ viên bi xanh và $6$ viên bi đỏ. Lấy lần lượt ngẫu nhiên $2$ viên bi **không hoàn lại**. Xác suất để cả hai viên đều màu xanh bằng bao nhiêu?
+A. $\frac{4}{25}$
+B. $\frac{2}{5}$
+C. $\frac{1}{5}$
+*D. $\frac{2}{15}$
+Lời giải: Gọi $X_1$ là bi đầu xanh, $X_2$ là bi sau xanh. Xác suất $P(X_1) = \frac{4}{10}$. Vì không hoàn lại, hộp còn $9$ bi gồm $3$ bi xanh nên $P(X_2 \mid X_1) = \frac{3}{9}$. Theo công thức nhân: $P(X_1 X_2) = \frac{4}{10} \cdot \frac{3}{9} = \frac{12}{90} = \frac{2}{15}$. (Phân số $\frac{4}{25}$ là nhầm sang lấy có hoàn lại.)
+
+Câu 4. Một lớp có $40$ học sinh gồm $24$ nam và $16$ nữ; trong số nam có $9$ bạn đeo kính, trong số nữ có $8$ bạn đeo kính. Chọn ngẫu nhiên $1$ học sinh. Biết bạn đó đeo kính, xác suất để bạn đó là nữ bằng bao nhiêu?
+A. $\frac{1}{2}$
+*B. $\frac{8}{17}$
+C. $\frac{1}{5}$
+D. $\frac{9}{17}$
+Lời giải: Không gian mẫu thu hẹp lại chỉ còn các bạn đeo kính, tổng cộng $9 + 8 = 17$ bạn. Trong số đó có $8$ bạn nữ. Do vậy $P(\text{Nữ} \mid \text{Kính}) = \frac{8}{17}$. (Cẩn thận: $\frac{8}{16} = \frac{1}{2}$ là xác suất ngược $P(\text{Kính} \mid \text{Nữ})$.)
+
+Câu 5. Cho hai biến cố $A$ và $B$ đều có xác suất dương ($P(A) > 0$, $P(B) > 0$) và xung khắc với nhau ($A \cap B = \emptyset$). Khẳng định nào dưới đây đúng?
+*A. $A$ và $B$ không độc lập, vì $P(AB) = 0$ khác $P(A) \cdot P(B) > 0$.
+B. $A$ và $B$ luôn độc lập vì chúng không xảy ra đồng thời.
+C. $P(A \mid B) = P(A)$.
+D. $P(A \cup B) = P(A) \cdot P(B)$.
+Lời giải: Do xung khắc nên $P(AB) = 0$. Trong khi đó $P(A) > 0$ và $P(B) > 0$ nên tích $P(A) \cdot P(B) > 0$. Vì $P(AB) \ne P(A) \cdot P(B)$, hai biến cố này không thể độc lập với nhau.
 
 [BÀI HỌC]
 Nhãn: BÀI 19 · 7.2
@@ -634,6 +1447,42 @@ Lời giải:
 
 Hình: so-do-cay.svg | Sơ đồ cây hai tầng: tầng 1 là bi chuyển sang (3/10 đỏ, 7/10 đen), tầng 2 là bi lấy từ Hộp II
 
+[CÂU HỎI NHANH]
+Câu 1. Trong sàng lọc y khoa, gọi $B$ là biến cố "có bệnh", $+$ là "kết quả dương tính" và $-$ là "kết quả âm tính". Nếu độ đặc hiệu $P(- \mid \overline{B}) = 92\%$, thì tỉ lệ dương tính giả $P(+ \mid \overline{B})$ bằng bao nhiêu?
+A. $92\%$
+B. $4\%$
+C. $84\%$
+*D. $8\%$
+Lời giải: Với một người không mắc bệnh ($\overline{B}$), xét nghiệm chỉ có hai kết quả đối lập là âm tính hoặc dương tính. Do đó tỉ lệ dương tính giả là phần bù của độ đặc hiệu: $P(+ \mid \overline{B}) = 1 - P(- \mid \overline{B}) = 1 - 0,92 = 0,08 = 8\%$.
+
+Câu 2. Một xưởng có hai máy sản xuất: Máy I làm $60\%$ sản lượng với tỉ lệ lỗi $2\%$; Máy II làm $40\%$ sản lượng với tỉ lệ lỗi $5\%$. Chọn ngẫu nhiên $1$ sản phẩm của xưởng. Xác suất sản phẩm đó bị lỗi bằng bao nhiêu?
+A. $7\%$
+B. $3,5\%$
+*C. $3,2\%$
+D. $2,8\%$
+Lời giải: Áp dụng công thức xác suất toàn phần: $P(L) = 0,6 \cdot 0,02 + 0,4 \cdot 0,05 = 0,012 + 0,020 = 0,032 = 3,2\%$. (Không lấy trung bình cộng thô $\frac{2\% + 5\%}{2} = 3,5\%$ vì hai máy có tỉ trọng khác nhau.)
+
+Câu 3. Vẫn tại xưởng gồm Máy I làm $60\%$ sản lượng (tỉ lệ lỗi $2\%$) và Máy II làm $40\%$ sản lượng (tỉ lệ lỗi $5\%$). Biết $1$ sản phẩm chọn ngẫu nhiên bị lỗi, xác suất sản phẩm đó do Máy II sản xuất bằng bao nhiêu?
+*A. $\frac{5}{8}$
+B. $\frac{3}{8}$
+C. $\frac{2}{5}$
+D. $\frac{5}{7}$
+Lời giải: Xác suất toàn phần là $P(L) = 0,6 \cdot 0,02 + 0,4 \cdot 0,05 = 0,032$. Nhánh Máy II bị lỗi là $0,4 \cdot 0,05 = 0,020$. Theo công thức Bayes: $P(\text{II} \mid L) = \frac{0,020}{0,032}$, rút gọn thành $\frac{5}{8}$.
+
+Câu 4. Một bệnh hiếm có tỉ lệ mắc $1\%$ trong dân số. Một xét nghiệm có độ nhạy $99\%$ (báo dương tính với $99\%$ người mắc bệnh) và tỉ lệ dương tính giả $1\%$ (báo dương tính với $1\%$ người khỏe mạnh). Nếu một người chọn ngẫu nhiên nhận kết quả dương tính, xác suất người đó thật sự mắc bệnh bằng bao nhiêu?
+A. $99\%$
+B. $98\%$
+C. $1\%$
+*D. $50\%$
+Lời giải: Tính hai nhánh dương tính: người mắc bệnh báo dương tính là $P(B \cap +) = 0,01 \cdot 0,99 = 0,0099$; người không bệnh báo dương tính giả là $P(\overline{B} \cap +) = 0,99 \cdot 0,01 = 0,0099$. Tổng $P(+) = 0,0099 + 0,0099 = 0,0198$. Theo công thức Bayes: $P(B \mid +) = \frac{0,0099}{0,0198} = \frac{1}{2} = 50\%$.
+
+Câu 5. Hộp I có $2$ bi đỏ và $3$ bi xanh; Hộp II có $1$ bi đỏ và $3$ bi xanh. Lấy ngẫu nhiên $1$ bi từ Hộp I bỏ sang Hộp II, rồi rút ngẫu nhiên $1$ bi từ Hộp II. Xác suất bi rút ra từ Hộp II là bi đỏ bằng bao nhiêu?
+A. $\frac{1}{4}$
+*B. $\frac{7}{25}$
+C. $\frac{2}{5}$
+D. $\frac{3}{25}$
+Lời giải: Sau khi thêm $1$ bi, Hộp II có $5$ bi. Nếu bi chuyển sang là đỏ (xác suất $\frac{2}{5}$) thì Hộp II có $2$ đỏ nên xác suất rút đỏ là $\frac{2}{5}$. Nếu bi chuyển sang là xanh (xác suất $\frac{3}{5}$) thì Hộp II có $1$ đỏ nên xác suất rút đỏ là $\frac{1}{5}$. Theo công thức xác suất toàn phần: $P(R_2) = \frac{2}{5} \cdot \frac{2}{5} + \frac{3}{5} \cdot \frac{1}{5}$, bằng $\frac{4 + 3}{25} = \frac{7}{25}$.
+
 [BÀI HỌC]
 Nhãn: MỤC TIÊU 10 · 7.3
 Tiêu đề: Kỹ thuật tổ hợp và đếm nâng cao (chốt chặn điểm 10)
@@ -653,6 +1502,42 @@ $$N = \sum_{j=0}^k (-1)^j C_k^j (k - j)^n$$
 
 Với $n = 7, k = 4$: $4^7 - C_4^1 \cdot 3^7 + C_4^2 \cdot 2^7 - C_4^3 \cdot 1^7 = 8400$ cách.
 
+[CÂU HỎI NHANH]
+Câu 1. Có bao nhiêu cách xếp $4$ quyển sách khác nhau vào $2$ ngăn đánh số $1$ và $2$ sao cho mỗi ngăn có ít nhất $1$ quyển (sách trong mỗi ngăn xếp thành hàng ngang, **có kể thứ tự**)?
+*A. $72$
+B. $14$
+C. $24$
+D. $48$
+Lời giải: Dùng kỹ thuật vách ngăn Euler kết hợp hoán vị: xếp $4$ quyển sách thành một hàng ngang có $4! = 24$ cách. Giữa $4$ quyển có $3$ khe hở, chọn $1$ khe để đặt vách ngăn chia thành $2$ ngăn khác rỗng có $C_3^1 = 3$ cách. Tổng số cách là $4! \cdot C_3^1 = 24 \cdot 3 = 72$.
+
+Câu 2. Vẫn với $4$ quyển sách khác nhau và $2$ ngăn đánh số $1$ và $2$, mỗi ngăn có ít nhất $1$ quyển nhưng **không kể thứ tự** sách bên trong mỗi ngăn. Có bao nhiêu cách xếp?
+A. $72$
+B. $16$
+*C. $14$
+D. $12$
+Lời giải: Dùng nguyên lý bù trừ (đếm toàn ánh): mỗi quyển sách có $2$ lựa chọn ngăn nên có $2^4 = 16$ cách xếp tùy ý. Trừ đi $2$ cách làm một ngăn bị rỗng (cả $4$ quyển vào ngăn $1$, hoặc cả $4$ quyển vào ngăn $2$), còn lại $16 - 2 = 14$ cách.
+
+Câu 3. Có bao nhiêu cách xếp $5$ cuốn vở khác nhau vào $3$ hộp đánh số $1, 2, 3$ sao cho mỗi hộp có ít nhất $1$ cuốn (có kể thứ tự xếp hàng trong từng hộp)?
+A. $150$
+*B. $720$
+C. $240$
+D. $120$
+Lời giải: Áp dụng $N = n! \cdot C_{n-1}^{k-1}$ với $n = 5$ và $k = 3$: xếp hàng ngang $5$ cuốn có $5! = 120$ cách; chèn $2$ vách ngăn vào $4$ khe hở giữa chúng có $C_4^2 = 6$ cách. Tổng cộng là $120 \cdot 6 = 720$ cách.
+
+Câu 4. Có bao nhiêu cách chia $4$ món quà khác nhau cho $3$ bạn phân biệt sao cho bạn nào cũng nhận được ít nhất $1$ món quà?
+A. $81$
+B. $24$
+*C. $36$
+D. $144$
+Lời giải: Quà trên tay mỗi bạn không kể thứ tự nên dùng nguyên lý bù trừ với $n = 4, k = 3$: $N = 3^4 - C_3^1 \cdot 2^4 + C_3^2 \cdot 1^4$. Tính ra $81 - 48 + 3 = 36$ cách.
+
+Câu 5. Có bao nhiêu cách chia $6$ chiếc kẹo **giống hệt nhau** cho $3$ em nhỏ sao cho em nào cũng nhận được ít nhất $1$ chiếc kẹo?
+A. $15$
+B. $20$
+C. $6$
+*D. $10$
+Lời giải: Vì các chiếc kẹo giống hệt nhau nên ta không nhân thêm $6!$. Xếp $6$ chiếc kẹo thành một hàng ngang tạo ra $5$ khe hở ở giữa; chọn $2$ khe để đặt $2$ vách ngăn chia cho $3$ em có $C_5^2 = 10$ cách.
+
 [CHƯƠNG]
 Nhãn: PHẦN 8
 Tiêu đề: Ba chuyên đề học tập Toán 12 và cầu nối kiến thức lớp 10–11
@@ -670,6 +1555,45 @@ Cho biến ngẫu nhiên rời rạc $X$ nhận các giá trị $x_1, \dots, x_k
 Khi thực hiện độc lập $n$ phép thử Bernoulli có cùng xác suất thành công $p$, số lần thành công $X$ tuân theo **phân bố nhị thức $B(n; p)$** với $P(X = k) = C_n^k p^k (1 - p)^{n-k}$, kỳ vọng $E(X) = np$ và phương sai $V(X) = np(1 - p)$.
 
 **Ví dụ:** kiểm tra độc lập $n = 10$ sản phẩm trên dây chuyền có tỉ lệ lỗi $p = 0,2$ cho $E(X) = 2$, $V(X) = 1,6$ và xác suất gặp đúng 2 sản phẩm lỗi là $C_{10}^2 (0,2)^2 (0,8)^8 \approx 0,3020$.
+
+[CÂU HỎI NHANH]
+Câu 1. Biến ngẫu nhiên rời rạc $X$ có bảng phân bố xác suất dưới đây. Giá trị $a$ và kỳ vọng $E(X)$ lần lượt là bao nhiêu?
+| $X$ | $0$ | $1$ | $2$ |
+|---|---|---|---|
+| $P$ | $0,2$ | $0,5$ | $a$ |
+A. $a = 0,3$ và $E(X) = 1$
+B. $a = 0,2$ và $E(X) = 0,9$
+C. $a = 0,3$ và $E(X) = 1,2$
+*D. $a = 0,3$ và $E(X) = 1,1$
+Lời giải: Tổng các xác suất bằng $1$ nên $0,2 + 0,5 + a = 1 \implies a = 0,3$. Kỳ vọng là $E(X) = 0 \cdot 0,2 + 1 \cdot 0,5 + 2 \cdot 0,3 = 0 + 0,5 + 0,6 = 1,1$.
+
+Câu 2. Biến ngẫu nhiên rời rạc $X$ nhận các giá trị $0, 1, 2$ với xác suất tương ứng là $0,4;\ 0,2;\ 0,4$. Phương sai $V(X)$ bằng bao nhiêu?
+*A. $0,8$
+B. $1,8$
+C. $1$
+D. $0,4$
+Lời giải: Tính kỳ vọng $E(X) = 0 \cdot 0,4 + 1 \cdot 0,2 + 2 \cdot 0,4 = 1$. Tính tổng bình phương nhân xác suất: $E(X^2) = 0^2 \cdot 0,4 + 1^2 \cdot 0,2 + 2^2 \cdot 0,4 = 0,2 + 1,6 = 1,8$. Phương sai là $V(X) = E(X^2) - [E(X)]^2 = 1,8 - 1^2 = 0,8$.
+
+Câu 3. Biến ngẫu nhiên $X$ tuân theo phân bố nhị thức $B(20; 0,25)$. Kỳ vọng $E(X)$ và phương sai $V(X)$ lần lượt là bao nhiêu?
+A. $E(X) = 5$ và $V(X) = 5$
+B. $E(X) = 4$ và $V(X) = 3$
+*C. $E(X) = 5$ và $V(X) = 3,75$
+D. $E(X) = 15$ và $V(X) = 3,75$
+Lời giải: Với $X \sim B(n; p)$ trong đó $n = 20$ và $p = 0,25$, ta có $E(X) = np = 20 \cdot 0,25 = 5$ và $V(X) = np(1 - p) = 20 \cdot 0,25 \cdot 0,75 = 3,75$.
+
+Câu 4. Gieo một đồng xu cân đối $4$ lần độc lập. Xác suất để mặt ngửa xuất hiện đúng $3$ lần bằng bao nhiêu?
+A. $\frac{3}{8}$
+B. $\frac{1}{16}$
+C. $\frac{1}{2}$
+*D. $\frac{1}{4}$
+Lời giải: Số lần ra mặt ngửa tuân theo $B(4; 0,5)$. Áp dụng công thức nhị thức: $P(X = 3) = C_4^3 \cdot (0,5)^3 \cdot (0,5)^1 = 4 \cdot \frac{1}{16} = \frac{1}{4}$.
+
+Câu 5. Một xạ thủ bắn độc lập $3$ phát vào bia, xác suất bắn trúng ở mỗi phát đều bằng $0,8$. Xác suất để xạ thủ bắn trúng bia **ít nhất $1$ lần** bằng bao nhiêu?
+A. $0,512$
+*B. $0,992$
+C. $0,960$
+D. $0,800$
+Lời giải: Dùng biến cố đối: xạ thủ bắn trượt cả $3$ phát. Xác suất trượt mỗi phát là $1 - 0,8 = 0,2$, nên xác suất trượt cả $3$ phát là $(0,2)^3 = 0,008$. Do đó xác suất trúng ít nhất $1$ lần bằng $1 - 0,008 = 0,992$.
 
 [BÀI HỌC]
 Nhãn: CHUYÊN ĐỀ 2 · 8.2
@@ -696,6 +1620,42 @@ Hình: mien-nghiem.svg | Miền nghiệm là ngũ giác OABCD; lợi nhuận l�
 
 Vậy lợi nhuận đạt lớn nhất **240 triệu đồng** tại phương án $(3; 4)$.
 
+[CÂU HỎI NHANH]
+Câu 1. Trong bài toán quy hoạch tuyến tính hai biến, nếu miền nghiệm $\Omega$ là một đa giác lồi bị chặn thì hàm mục tiêu $F(x, y) = ax + by$ luôn đạt giá trị lớn nhất và nhỏ nhất ở đâu?
+A. Tại trọng tâm của đa giác $\Omega$.
+B. Chỉ tại các điểm có tọa độ nguyên bên trong $\Omega$.
+*C. Tại ít nhất một trong các đỉnh của đa giác $\Omega$.
+D. Luôn tại gốc tọa độ $O(0; 0)$.
+Lời giải: Theo định lý cơ bản của quy hoạch tuyến tính hai biến, với miền nghiệm là đa giác lồi bị chặn, hàm bậc nhất $F(x, y) = ax + by$ luôn đạt cực biên (lớn nhất và nhỏ nhất) tại ít nhất một đỉnh của đa giác đó.
+
+Câu 2. Cặp số $(x; y)$ nào dưới đây **không** thỏa mãn hệ bất phương trình $x \ge 0$, $y \ge 0$, $x + 2y \le 6$, $2x + y \le 6$?
+A. $(2; 2)$
+*B. $(2; 3)$
+C. $(3; 0)$
+D. $(0; 0)$
+Lời giải: Thay thử từng cặp vào hệ: $(2; 2)$ cho $2 + 4 = 6 \le 6$ và $4 + 2 = 6 \le 6$ (đạt); $(3; 0)$ cho $3 \le 6$ và $6 \le 6$ (đạt); $(0; 0)$ cho $0 \le 6$ (đạt). Riêng cặp $(2; 3)$ cho $x + 2y = 2 + 6 = 8 > 6$, vi phạm ràng buộc nên không thuộc miền nghiệm.
+
+Câu 3. Tìm giá trị lớn nhất của $F(x, y) = 3x + 2y$ với các ràng buộc $x \ge 0$, $y \ge 0$ và $x + y \le 4$.
+*A. $12$
+B. $8$
+C. $10$
+D. $20$
+Lời giải: Miền nghiệm là tam giác có ba đỉnh $O(0; 0)$, $A(4; 0)$ và $B(0; 4)$. Tính giá trị $F$ tại ba đỉnh: $F(0; 0) = 0$, $F(4; 0) = 12$, $F(0; 4) = 8$. Vậy giá trị lớn nhất là $12$ (đạt tại $(4; 0)$).
+
+Câu 4. Tìm giá trị lớn nhất của $F(x, y) = 5x + 4y$ với các ràng buộc $x \ge 0$, $y \ge 0$, $x + y \le 5$ và $2x + y \le 8$.
+A. $20$
+B. $25$
+*C. $23$
+D. $24$
+Lời giải: Giao điểm hai đường thẳng $x + y = 5$ và $2x + y = 8$ là $B(3; 2)$. Thử vào hệ, miền nghiệm là tứ giác có $4$ đỉnh $O(0; 0)$, $A(4; 0)$, $B(3; 2)$ và $C(0; 5)$ (loại $(5; 0)$ vì vi phạm $2x + y \le 8$). Tính $F$: $F(O) = 0$, $F(A) = 20$, $F(B) = 15 + 8 = 23$, $F(C) = 20$. Giá trị lớn nhất là $23$.
+
+Câu 5. Tìm giá trị nhỏ nhất của $F(x, y) = 2x + 3y$ với các ràng buộc $x \ge 1$, $y \ge 1$ và $x + y \le 5$.
+A. $11$
+B. $14$
+C. $0$
+*D. $5$
+Lời giải: Miền nghiệm là tam giác có ba đỉnh $A(1; 1)$, $B(4; 1)$ và $C(1; 4)$ (gốc tọa độ $O(0; 0)$ không thuộc miền nghiệm do vi phạm $x \ge 1, y \ge 1$). Tính $F(1; 1) = 5$, $F(4; 1) = 11$, $F(1; 4) = 14$. Vậy giá trị nhỏ nhất bằng $5$.
+
 [BÀI HỌC]
 Nhãn: CHUYÊN ĐỀ 3 · 8.3
 Tiêu đề: Toán học tài chính: lãi suất, vay trả góp và lạm phát
@@ -712,6 +1672,42 @@ Chuyên đề 3 liên kết trực tiếp cấp số nhân và hàm mũ – loga
 
 Minh họa theo tình huống SGK Chuyên đề 3 KNTT: vay trả góp 500 triệu đồng, lãi suất 7,4%/năm trong 60 tháng ($i = \frac{0,074}{12}$) cần trả đều cuối mỗi tháng khoảng 9.995.231 đồng, tổng trả sau 5 năm khoảng 599.713.884 đồng. Nếu gửi tiết kiệm lãi suất danh nghĩa 7%/năm khi lạm phát ở mức 3,5%/năm, lãi suất thực chính xác theo công thức Fisher là $\frac{1,07}{1,035} - 1 \approx 3,3816\%$/năm (chặt chẽ hơn cách ước lượng thô 7% − 3,5% = 3,5%).
 
+[CÂU HỎI NHANH]
+Câu 1. Một người gửi tiết kiệm $100$ triệu đồng theo hình thức **lãi đơn** với lãi suất $6\%$/năm. Sau đúng $3$ năm, tổng số tiền cả gốc lẫn lãi nhận được là bao nhiêu?
+*A. $118$ triệu đồng
+B. $119,1$ triệu đồng
+C. $106$ triệu đồng
+D. $18$ triệu đồng
+Lời giải: Với lãi đơn, tiền lãi không nhập vào gốc. Áp dụng công thức $A = P(1 + nr) = 100(1 + 3 \cdot 0,06) = 100 \cdot 1,18 = 118$ triệu đồng. (Số $18$ triệu chỉ là phần tiền lãi, còn khoảng $119,1$ triệu là nhầm sang lãi kép.)
+
+Câu 2. Một người gửi $50$ triệu đồng theo hình thức **lãi kép** với lãi suất $10\%$/năm, ghép lãi mỗi năm một lần. Sau đúng $2$ năm, tổng số tiền thu được là bao nhiêu?
+A. $60$ triệu đồng
+B. $55$ triệu đồng
+C. $61$ triệu đồng
+*D. $60,5$ triệu đồng
+Lời giải: Áp dụng công thức lãi kép $A = P(1 + r)^n = 50(1 + 0,1)^2 = 50 \cdot 1,21 = 60,5$ triệu đồng. (Nếu tính nhầm theo lãi đơn sẽ ra $60$ triệu đồng.)
+
+Câu 3. Gửi khoản vốn gốc $P$ với lãi suất danh nghĩa $8\%$/năm, ghép lãi **theo quý** ($4$ lần mỗi năm). Biểu thức đúng cho tổng số tiền nhận được sau $2$ năm là gì?
+A. $P(1,08)^2$
+*B. $P(1,02)^8$
+C. $P(1,02)^2$
+D. $P(1,08)^8$
+Lời giải: Áp dụng $A = P\left(1 + \frac{R}{m}\right)^{mt}$ với $R = 0,08$, $m = 4$ và $t = 2$. Lãi suất mỗi quý là $\frac{0,08}{4} = 0,02$ và tổng số kỳ ghép lãi là $4 \cdot 2 = 8$, nên $A = P(1,02)^8$.
+
+Câu 4. Một khoản tiết kiệm có lãi suất danh nghĩa $10\%$/năm trong khi tỉ lệ lạm phát là $5\%$/năm. Theo công thức Fisher, lãi suất thực mỗi năm (làm tròn đến hàng phần trăm của %) bằng bao nhiêu?
+*A. $4,76\%$/năm
+B. $5,00\%$/năm
+C. $5,24\%$/năm
+D. $4,50\%$/năm
+Lời giải: Áp dụng công thức Fisher: lãi suất thực là $\frac{1 + r}{1 + \pi} - 1 = \frac{1,10}{1,05} - 1$. Rút gọn được $\frac{0,05}{1,05} = \frac{1}{21}$, xấp xỉ $0,047619$ tức khoảng $4,76\%$/năm (chặt chẽ hơn cách trừ nhẩm thô $10\% - 5\% = 5\%$).
+
+Câu 5. Một người gửi đều $10$ triệu đồng vào **cuối mỗi năm** trong $3$ năm liên tiếp (tổng cộng $3$ lần gửi) với lãi suất kép $10\%$/năm. Ngay sau lần gửi thứ $3$, tổng số tiền người đó có là bao nhiêu?
+A. $30$ triệu đồng
+B. $36,41$ triệu đồng
+*C. $33,1$ triệu đồng
+D. $33$ triệu đồng
+Lời giải: Áp dụng công thức gửi đều cuối kỳ: $S_3 = 10 \cdot \frac{1,1^3 - 1}{0,1}$, bằng $10 \cdot \frac{0,331}{0,1} = 33,1$ triệu đồng. (Kiểm tay từng khoản: $12,1 + 11 + 10 = 33,1$; còn $36,41$ là trường hợp gửi vào đầu mỗi năm.)
+
 [BÀI HỌC]
 Nhãn: CẦU NỐI · 8.4
 Tiêu đề: 30% kiến thức lớp 10–11 trong đề thi tốt nghiệp THPT
@@ -724,6 +1720,42 @@ Theo phân tích ma trận đề chính thức 2025 và 2026, khoảng 6 câu Ph
 | **Hình không gian cổ điển và thể tích (lớp 11)** | Khối chóp $V = \frac{1}{3}Bh$; khối lăng trụ $V = Bh$; **thể tích khối chóp cụt đều:** $V = \frac{h}{3}\left(B_1 + B_2 + \sqrt{B_1B_2}\right)$; góc nhị diện, khoảng cách 2 đường chéo nhau. | Bài toán chân đế gỗ **chóp cụt tứ giác đều** (đáy 7,4 cm và 10,4 cm, dày 1,5 cm, $V = 119,94$ cm³) ở Phần III đề 2025. |
 | **Hệ bất phương trình bậc nhất 2 ẩn (lớp 10)** | Biểu diễn miền đa giác lồi, tối ưu hóa tại các đỉnh (nối thẳng sang Chuyên đề 2 lớp 12). | Xuất hiện ở Phần III câu 3 đề thi chính thức 2025. |
 | **Quy tắc đếm, tổ hợp và xác suất cổ điển (lớp 10–11)** | $P_n = n!$, $A_n^k = \frac{n!}{(n - k)!}$, $C_n^k = \frac{n!}{k!(n - k)!}$; công thức cộng tổng quát $P(A \cup B) = P(A) + P(B) - P(AB)$. | Chiếm 2 câu khó Phần III đề 2026 và câu xếp sách vào 4 ngăn ở đề 2025. |
+
+[CÂU HỎI NHANH]
+Câu 1. Một cấp số cộng có số hạng đầu $u_1 = 3$ và công sai $d = 2$. Tổng của $10$ số hạng đầu tiên $S_{10}$ bằng bao nhiêu?
+A. $110$
+*B. $120$
+C. $240$
+D. $21$
+Lời giải: Tính số hạng thứ $10$: $u_{10} = u_1 + 9d = 3 + 9 \cdot 2 = 21$. Tổng $10$ số hạng đầu là $S_{10} = \frac{10(u_1 + u_{10})}{2} = \frac{10(3 + 21)}{2} = 120$.
+
+Câu 2. Tập nghiệm của bất phương trình $\log_{0,5}(x - 1) > -2$ là khoảng nào dưới đây?
+A. $(5; +\infty)$
+B. $(-\infty; 5)$
+*C. $(1; 5)$
+D. $[1; 5)$
+Lời giải: Trước hết đặt điều kiện xác định: $x - 1 > 0 \iff x > 1$. Vì cơ số $0,5 \in (0; 1)$ nên khi bỏ logarit phải **đảo chiều** bất phương trình: $x - 1 < 0,5^{-2} = 4 \iff x < 5$. Kết hợp hai điều kiện được tập nghiệm $(1; 5)$.
+
+Câu 3. Một khối chóp cụt tứ giác đều có diện tích hai đáy lần lượt là $B_1 = 4\text{ cm}^2$, $B_2 = 9\text{ cm}^2$ và chiều cao $h = 6\text{ cm}$. Thể tích của khối chóp cụt đó bằng bao nhiêu?
+A. $26\text{ cm}^3$
+B. $39\text{ cm}^3$
+C. $114\text{ cm}^3$
+*D. $38\text{ cm}^3$
+Lời giải: Áp dụng công thức thể tích chóp cụt đều: $V = \frac{h}{3}\left(B_1 + B_2 + \sqrt{B_1 B_2}\right)$. Thay số được $\frac{6}{3}(4 + 9 + \sqrt{36})$, bằng $2(13 + 6) = 38\text{ cm}^3$.
+
+Câu 4. Cho hai biến cố $A$ và $B$ thỏa mãn $P(A) = 0,5$, $P(B) = 0,4$ và $P(AB) = 0,15$. Xác suất $P(A \cup B)$ bằng bao nhiêu?
+*A. $0,75$
+B. $0,9$
+C. $0,2$
+D. $0,65$
+Lời giải: Áp dụng công thức cộng tổng quát: $P(A \cup B) = P(A) + P(B) - P(AB) = 0,5 + 0,4 - 0,15 = 0,75$. (Nếu quên trừ phần giao $P(AB)$ sẽ tính sai thành $0,9$.)
+
+Câu 5. Một cấp số nhân có số hạng đầu $u_1 = 2$ và công bội $q = 3$. Tổng của $4$ số hạng đầu tiên $S_4$ bằng bao nhiêu?
+A. $54$
+*B. $80$
+C. $78$
+D. $242$
+Lời giải: Áp dụng công thức $S_n = u_1 \cdot \frac{1 - q^n}{1 - q}$ với $n = 4$: $S_4 = 2 \cdot \frac{1 - 3^4}{1 - 3} = 2 \cdot \frac{1 - 81}{-2} = 80$. (Kiểm lại bằng cách cộng trực tiếp: $2 + 6 + 18 + 54 = 80$.)
 
 [CHƯƠNG]
 Nhãn: PHẦN 9
