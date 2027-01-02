@@ -1,0 +1,656 @@
+## Chương I. Ứng dụng đạo hàm để khảo sát và vẽ đồ thị hàm số
+
+### Bài 1.20. Tìm GTLN, GTNN trên một khoảng hoặc nửa khoảng bằng bảng biến thiên
+
+**Cần nhớ**
+
+Ở Bài 1.19, khi xét hàm số liên tục trên một đoạn đóng $[a; b]$, ta luôn chắc chắn tìm được cả giá trị lớn nhất (GTLN) lẫn giá trị nhỏ nhất (GTNN). Sang bài này, ta xét hàm số trên một **khoảng** (như $(a; b)$, $(a; +\infty)$, $(-\infty; b)$) hoặc một **nửa khoảng** (như $[a; b)$, $(a; b]$, $[a; +\infty)$, $(-\infty; b]$).
+
+Điểm khác biệt lớn nhất là trên khoảng hoặc nửa khoảng, hàm số **có thể không tồn tại** GTLN hoặc GTNN. Lí do là giá trị nhỏ nhất hoặc lớn nhất chỉ được gọi là tồn tại khi có ít nhất một giá trị $x_0$ **thuộc đúng tập đang xét** làm hàm số đạt đúng giá trị đó.
+
+**Quy trình 4 bước tìm GTLN, GTNN trên khoảng hoặc nửa khoảng $I$:**
+
+1. **Bước 1 (Kiểm tra liên tục):** nếu là hàm phân thức, giải mẫu số khác $0$ để chắc chắn không có điểm gián đoạn nằm bên trong $I$.
+2. **Bước 2 (Tính đạo hàm và tìm nghiệm):** tính $f'(x)$, giải $f'(x) = 0$ và **chỉ giữ lại** các nghiệm nằm hẳn bên trong $I$.
+3. **Bước 3 (Lập bảng biến thiên):** xếp các nghiệm giữ được (và đầu mút có dấu ngoặc vuông nếu có) lên dòng $x$. Tính giá trị $f(x)$ tại các điểm thuộc $I$, đồng thời tính giới hạn của $f(x)$ tại các đầu mút ngoặc tròn hoặc tại $\pm\infty$.
+4. **Bước 4 (Đọc kết luận):** đối chiếu các đỉnh cao nhất và đáy thấp nhất trên dòng $y$ của bảng biến thiên.
+   - Nếu đỉnh cao nhất (hoặc đáy thấp nhất) là một số hữu hạn **đạt tại một điểm $x_0 \in I$** thì đó chính là GTLN (hoặc GTNN).
+   - Nếu mũi tên chỉ đi lên $+\infty$, đi xuống $-\infty$, hoặc chỉ tiến sát tới một số ở đầu mút ngoặc tròn mà không bao giờ chạm tới, thì kết luận **không tồn tại**.
+
+| Dấu hiệu trên bảng biến thiên | Kết luận về GTLN / GTNN |
+|---|---|
+| Hàm đi xuống rồi đi lên, đáy thấp nhất tại $x_0 \in I$ | Có GTNN bằng $f(x_0)$ (đạt tại $x_0$) |
+| Hàm đi lên rồi đi xuống, đỉnh cao nhất tại $x_0 \in I$ | Có GTLN bằng $f(x_0)$ (đạt tại $x_0$) |
+| Một trong hai đầu đi tới $+\infty$ | Không tồn tại GTLN |
+| Một trong hai đầu đi tới $-\infty$ | Không tồn tại GTNN |
+| Đầu cao nhất nằm ở ngoặc tròn $(a$ hoặc $b)$ | Không tồn tại GTLN (chỉ tiến gần, không chạm) |
+
+**Mẹo nhận diện nhanh:** nếu hàm số liên tục trên $I$ và chỉ có **đúng một** điểm cực trị $x_0 \in I$, thì cực tiểu duy nhất đó chính là GTNN trên $I$, còn cực đại duy nhất đó chính là GTLN trên $I$.
+
+**Vì sao**
+
+Hãy nghĩ về hàm số đơn giản $f(x) = x$ trên khoảng mở $(0; 3)$. Nhiều bạn hay nghĩ "số lớn nhất là $3$ và số nhỏ nhất là $0$", nhưng cả hai số $0$ và $3$ đều **không thuộc** khoảng $(0; 3)$ vì hai đầu đều là ngoặc tròn.
+
+Nếu bạn chọn $x = 2{,}9$ thì vẫn có $x = 2{,}99$ lớn hơn; chọn $x = 2{,}999$ thì lại có $x = 2{,}9999$ lớn hơn nữa. Không có số thực nào đứng sát ngay trước số $3$ để giữ vai trò lớn nhất, nên hàm số này **không có GTLN** và cũng **không có GTNN** trên $(0; 3)$.
+
+Ngoài ra, với hàm số có đầu mút kéo dài ra $+\infty$ (như $f(x) = x^2$ trên $(0; +\infty)$), giá trị hàm số tăng mãi không có điểm dừng. Vì vậy ta bắt buộc phải vẽ bảng biến thiên kèm giới hạn ở các đầu mở thay vì chỉ thay số theo thói quen của đoạn $[a; b]$.
+
+**Ví dụ mẫu**
+
+**Ví dụ 1 [Rất dễ].** Tìm GTLN và GTNN (nếu có) của hàm số $f(x) = x^2 - 4x + 5$ trên khoảng $(0; +\infty)$.
+
+**Lời giải:**
+
+1. **Bước 1:** hàm đa thức luôn liên tục trên $(0; +\infty)$.
+2. **Bước 2:** tính đạo hàm $f'(x) = 2x - 4$. Giải $f'(x) = 0 \Leftrightarrow 2x - 4 = 0 \Leftrightarrow x = 2$. Vì $2 \in (0; +\infty)$ nên ta giữ lại.
+3. **Bước 3 (Bảng biến thiên):** tính $f(2) = 2^2 - 4 \cdot 2 + 5 = 1$. Tại hai đầu mở: $\lim_{x \to 0^+} f(x) = 5$ (không chạm tới vì ngoặc tròn) và $\lim_{x \to +\infty} f(x) = +\infty$. Dấu của $f'(x)$: âm trên $(0; 2)$ (thử $x = 1 \Rightarrow f'(1) = -2 < 0$), dương trên $(2; +\infty)$ (thử $x = 3 \Rightarrow f'(3) = 2 > 0$).
+
+| $x$ | $0$ | | $2$ | | $+\infty$ |
+|---|---|---|---|---|---|
+| $f'(x)$ | | $-$ | $0$ | $+$ | |
+| $f(x)$ | $5$ | $\searrow$ | $1$ | $\nearrow$ | $+\infty$ |
+
+4. **Bước 4 (Kết luận):** điểm thấp nhất là $1$ đạt tại $x = 2 \in (0; +\infty)$, nên $\min_{(0; +\infty)} f(x) = 1$. Bên phải $f(x)$ tiến lên $+\infty$, nên hàm số **không có GTLN**.
+
+**Ví dụ 2 [Dễ].** Tìm GTLN và GTNN (nếu có) của hàm số $f(x) = x + \frac{4}{x}$ trên khoảng $(0; +\infty)$.
+
+**Lời giải:**
+
+1. **Bước 1:** mẫu số là $x$. Vì $0 \notin (0; +\infty)$ nên hàm số liên tục trên $(0; +\infty)$.
+2. **Bước 2:** áp dụng đạo hàm $(\frac{1}{x})' = -\frac{1}{x^2}$, ta được:
+   $$f'(x) = 1 - \frac{4}{x^2}$$
+   Giải $f'(x) = 0 \Leftrightarrow \frac{4}{x^2} = 1 \Leftrightarrow x^2 = 4 \Leftrightarrow x = 2$ hoặc $x = -2$. Vì đang xét trên $(0; +\infty)$, ta loại $x = -2$ và nhận $x = 2$.
+3. **Bước 3 (Bảng biến thiên):** tính $f(2) = 2 + \frac{4}{2} = 4$. Ở hai đầu: khi $x \to 0^+$, phân số $\frac{4}{x} \to +\infty$ nên $f(x) \to +\infty$; khi $x \to +\infty$, $f(x) \to +\infty$. Thử dấu $f'$: tại $x = 1$, $f'(1) = 1 - 4 = -3 < 0$; tại $x = 3$, $f'(3) = 1 - \frac{4}{9} = \frac{5}{9} > 0$.
+
+| $x$ | $0$ | | $2$ | | $+\infty$ |
+|---|---|---|---|---|---|
+| $f'(x)$ | | $-$ | $0$ | $+$ | |
+| $f(x)$ | $+\infty$ | $\searrow$ | $4$ | $\nearrow$ | $+\infty$ |
+
+4. **Bước 4 (Kết luận):** $\min_{(0; +\infty)} f(x) = 4$ (đạt tại $x = 2$). Hàm số **không có GTLN** vì cả hai đầu đều tiến lên $+\infty$.
+
+**Ví dụ 3 [Vừa].** Tìm GTLN và GTNN (nếu có) của hàm số $f(x) = \frac{2x - 1}{x + 1}$ trên nửa khoảng $[0; +\infty)$.
+
+**Lời giải:**
+
+1. **Bước 1:** điều kiện $x + 1 \ne 0 \Leftrightarrow x \ne -1$. Vì $-1 \notin [0; +\infty)$, hàm số liên tục trên nửa khoảng $[0; +\infty)$.
+2. **Bước 2:** dùng công thức đạo hàm nhanh với $a = 2, b = -1, c = 1, d = 1$:
+   $$f'(x) = \frac{2 \cdot 1 - (-1) \cdot 1}{(x + 1)^2} = \frac{3}{(x + 1)^2} > 0$$
+   với mọi $x \in [0; +\infty)$. Do đó $f'(x) = 0$ vô nghiệm và hàm số luôn đồng biến.
+3. **Bước 3 (Bảng biến thiên):** vì $x = 0$ có dấu ngoặc vuông `[`, hàm số đạt giá trị $f(0) = \frac{2 \cdot 0 - 1}{0 + 1} = -1$. Khi $x \to +\infty$, tỉ số hệ số bậc nhất là $\lim_{x \to +\infty} f(x) = \frac{2}{1} = 2$ (hàm tăng dần nhưng không bao giờ chạm tới $2$).
+
+| $x$ | $0$ | | $+\infty$ |
+|---|---|---|---|
+| $f'(x)$ | | $+$ | |
+| $f(x)$ | $-1$ | $\nearrow$ | $2$ |
+
+4. **Bước 4 (Kết luận):** $\min_{[0; +\infty)} f(x) = -1$ (đạt tại $x = 0$). Hàm số **không có GTLN** vì giá trị $2$ chỉ là giới hạn khi $x \to +\infty$, không có $x \in [0; +\infty)$ nào để $f(x) = 2$.
+
+**Tự làm lại**
+
+Bạn hãy điền vào chỗ trống [......] để tìm GTLN, GTNN của hàm số $f(x) = -x^2 + 6x - 5$ trên nửa khoảng $[1; +\infty)$:
+
+1. **Bước 1:** hàm đa thức luôn liên tục trên $[1; +\infty)$.
+2. **Bước 2:** $f'(x) =$ [......]. Giải $f'(x) = 0$ được nghiệm $x =$ [......] (thuộc khoảng $(1; +\infty)$ nên **nhận**).
+3. **Bước 3:** tính $f(1) = -1 + 6 - 5 =$ [......]; tính $f(3) = -9 + 18 - 5 =$ [......]; giới hạn $\lim_{x \to +\infty} f(x) =$ [......].
+4. **Bước 4:** dấu của $f'(x)$ trên $(1; 3)$ là [......], trên $(3; +\infty)$ là [......].
+5. **Kết luận:** $\max_{[1; +\infty)} f(x) =$ [......] (đạt tại $x = 3$); hàm số [......] có GTNN.
+
+Lời giải:
+
+**Bước 1:** Hàm đa thức liên tục trên toàn bộ $\mathbb{R}$ nên liên tục trên $[1; +\infty)$.
+
+**Bước 2:** $f'(x) = -2x + 6$. Giải $-2x + 6 = 0 \Leftrightarrow x = 3 \in (1; +\infty)$.
+
+**Bước 3:** $f(1) = -1 + 6 - 5 = 0$; $f(3) = -9 + 18 - 5 = 4$; $\lim_{x \to +\infty} f(x) = -\infty$ (do hệ số trước $x^2$ là $-1 < 0$).
+
+**Bước 4:** Thử $x = 2 \in (1; 3)$ có $f'(2) = 2 > 0$ (dấu $+$); thử $x = 4 \in (3; +\infty)$ có $f'(4) = -2 < 0$ (dấu $-$).
+
+**Bước 5:** $\max_{[1; +\infty)} f(x) = 4$ (đạt tại $x = 3$); hàm số **không** có GTNN vì $\lim_{x \to +\infty} f(x) = -\infty$.
+
+**Luyện tập**
+
+Câu 1. [Rất dễ] Tìm GTNN của hàm số $f(x) = x^2 - 6x + 10$ trên khoảng $(0; +\infty)$.
+Gợi ý 1: Tính đạo hàm $f'(x) = 2x - 6$ rồi giải $f'(x) = 0$.
+Gợi ý 2: Lập bảng biến thiên trên $(0; +\infty)$ và tính $f(3)$.
+Đáp án: $1$
+Lời giải:
+1. $f'(x) = 2x - 6 = 0 \Leftrightarrow x = 3 \in (0; +\infty)$.
+2. Trên $(0; 3)$, $f'(x) < 0$; trên $(3; +\infty)$, $f'(x) > 0$. Do đó $x = 3$ là điểm cực tiểu duy nhất.
+3. Tính $f(3) = 9 - 18 + 10 = 1$. Vậy $\min_{(0; +\infty)} f(x) = 1$.
+Nếu sai: Kiểm tra lại dấu của $f(3) = 3^2 - 6 \cdot 3 + 10 = 9 - 18 + 10 = 1$. Xem lại Ví dụ 1 Bài 1.20.
+
+Câu 2. [Rất dễ] Khẳng định sau Đúng hay Sai: "Hàm số $f(x) = 2x + 1$ luôn có GTLN trên khoảng $(0; 3)$."
+Gợi ý 1: Xét dấu đạo hàm $f'(x)$ để biết hàm tăng hay giảm trên $(0; 3)$.
+Gợi ý 2: Kiểm tra xem đầu mút $x = 3$ có thuộc khoảng mở $(0; 3)$ hay không.
+Đáp án: Sai
+Lời giải:
+1. Ta có $f'(x) = 2 > 0$ nên hàm đồng biến trên $(0; 3)$.
+2. Khi $x \to 3^-$, $f(x) \to 7$, nhưng $x = 3$ không thuộc $(0; 3)$ nên không có giá trị $x$ nào đạt được $7$. Vậy khẳng định Sai.
+Nếu sai: Phân biệt khoảng mở $(0; 3)$ (không chứa $3$) và đoạn đóng $[0; 3]$ (chứa $3$). Xem lại phần Vì sao Bài 1.20.
+
+Câu 3. [Rất dễ] Tìm GTLN của hàm số $f(x) = -x^2 + 2x + 4$ trên khoảng $(-\infty; 3)$.
+Gợi ý 1: Tính $f'(x) = -2x + 2$ rồi tìm nghiệm thuộc $(-\infty; 3)$.
+Gợi ý 2: Xét dấu $f'(x)$ hai bên nghiệm và tính giá trị tại nghiệm đó (cẩn thận $-x^2$ là $-(x^2)$).
+Đáp án: $5$
+Lời giải:
+1. $f'(x) = -2x + 2 = 0 \Leftrightarrow x = 1 \in (-\infty; 3)$.
+2. Trên $(-\infty; 1)$, $f'(x) > 0$; trên $(1; 3)$, $f'(x) < 0$. Đỉnh cao nhất đạt tại $x = 1$.
+3. Tính $f(1) = -1 + 2 + 4 = 5$. Vậy $\max_{(-\infty; 3)} f(x) = 5$.
+Nếu sai: Cẩn thận nếu tính nhầm $-1^2 = +1$ sẽ ra $7$. Xem lại Ví dụ 1 và Tự làm lại Bài 1.20.
+
+Câu 4. [Rất dễ] Khẳng định sau Đúng hay Sai: "Hàm số $f(x) = \frac{x - 2}{x + 1}$ có GTNN trên nửa khoảng $[0; +\infty)$ bằng $-2$."
+Gợi ý 1: Kiểm tra điểm gián đoạn $x = -1$ có thuộc $[0; +\infty)$ không rồi tính $f'(x)$.
+Gợi ý 2: Vì $x = 0$ có dấu ngoặc vuông `[`, hãy tính $f(0)$ để kiểm tra.
+Đáp án: Đúng
+Lời giải:
+1. Điều kiện $x \ne -1$, hàm liên tục trên $[0; +\infty)$. Đạo hàm $f'(x) = \frac{1 \cdot 1 - (-2) \cdot 1}{(x + 1)^2} = \frac{3}{(x + 1)^2} > 0$.
+2. Hàm luôn đồng biến trên $[0; +\infty)$, nên GTNN đạt tại đầu mút đóng $x = 0$: $f(0) = \frac{-2}{1} = -2$. Khẳng định Đúng.
+Nếu sai: Nửa khoảng $[0; +\infty)$ có chứa $x = 0$ nên $f(0)$ được chạm tới. Xem lại Ví dụ 3 Bài 1.20.
+
+Câu 5. [Dễ] Cho hàm số $f(x) = x + \frac{9}{x}$ trên khoảng $(0; +\infty)$. Hãy tìm: a) giá trị $x$ nơi hàm số đạt GTNN; b) giá trị nhỏ nhất $\min_{(0; +\infty)} f(x)$.
+Gợi ý 1: Tính $f'(x) = 1 - \frac{9}{x^2}$, giải $f'(x) = 0$ và chỉ giữ nghiệm dương.
+Gợi ý 2: Thay nghiệm vừa tìm vào $f(x)$ để tính GTNN.
+Đáp án: a) $3$; b) $6$
+Lời giải:
+1. $f'(x) = 1 - \frac{9}{x^2} = 0 \Leftrightarrow x^2 = 9 \Leftrightarrow x = 3$ (nhận, loại $x = -3$).
+2. Trên $(0; 3)$, $f'(x) < 0$; trên $(3; +\infty)$, $f'(x) > 0$, nên GTNN đạt tại $x = 3$.
+3. Tính $f(3) = 3 + \frac{9}{3} = 3 + 3 = 6$.
+Nếu sai: Đừng quên loại nghiệm $x = -3$ vì đang xét trên $(0; +\infty)$. Xem lại Ví dụ 2 Bài 1.20.
+
+Câu 6. [Dễ] Hàm số $f(x) = \frac{x + 3}{x - 1}$ trên khoảng $(1; +\infty)$ có tính chất nào sau đây?
+A. Không có cả GTLN lẫn GTNN
+B. Có GTNN bằng $1$, không có GTLN
+C. Có GTLN bằng $1$, không có GTNN
+D. Có GTNN bằng $-3$, không có GTLN
+Gợi ý 1: Tính đạo hàm $f'(x)$ để biết hàm đồng biến hay nghịch biến trên $(1; +\infty)$.
+Gợi ý 2: Tính hai giới hạn $\lim_{x \to 1^+} f(x)$ và $\lim_{x \to +\infty} f(x)$, kiểm tra xem có đầu nào đạt được không.
+Đáp án: A
+Lời giải:
+1. Hàm liên tục trên $(1; +\infty)$. Đạo hàm $f'(x) = \frac{1 \cdot (-1) - 3 \cdot 1}{(x - 1)^2} = \frac{-4}{(x - 1)^2} < 0$.
+2. Hàm nghịch biến: khi $x \to 1^+$, $f(x) \to +\infty$; khi $x \to +\infty$, $f(x) \to 1$ (chỉ tiến gần, không chạm tới $1$).
+3. Vì không có điểm nào trong $(1; +\infty)$ đạt giá trị đỉnh hay đáy, hàm không có cả GTLN lẫn GTNN. Chọn A.
+Nếu sai: Chọn B là nhầm giới hạn $\lim_{x \to +\infty} f(x) = 1$ thành GTNN đạt được. Xem lại Ví dụ 3 Bài 1.20.
+
+Câu 7. [Dễ] Tìm GTNN của hàm số $f(x) = \frac{x^2 + 4}{x}$ trên khoảng $(0; +\infty)$.
+Gợi ý 1: Tách phân thức thành $f(x) = x + \frac{4}{x}$ cho dễ lấy đạo hàm.
+Gợi ý 2: Giải $f'(x) = 1 - \frac{4}{x^2} = 0$, giữ nghiệm dương rồi thay vào $f(x)$.
+Đáp án: $4$
+Lời giải:
+1. Với $x > 0$, viết lại $f(x) = x + \frac{4}{x}$. Đạo hàm $f'(x) = 1 - \frac{4}{x^2} = 0 \Leftrightarrow x = 2$ (nhận).
+2. Trên $(0; 2)$, $f'(x) < 0$; trên $(2; +\infty)$, $f'(x) > 0$.
+3. Vậy $\min_{(0; +\infty)} f(x) = f(2) = \frac{2^2 + 4}{2} = \frac{8}{2} = 4$.
+Nếu sai: Nhớ tách $\frac{x^2 + 4}{x} = \frac{x^2}{x} + \frac{4}{x} = x + \frac{4}{x}$. Xem lại Ví dụ 2 Bài 1.20.
+
+Câu 8. [Dễ] Cho hàm số $f(x) = x^3 - 3x + 2$ trên nửa khoảng $[-1; +\infty)$. Hãy tìm: a) giá trị $f(-1)$; b) giá trị nhỏ nhất $\min_{[-1; +\infty)} f(x)$.
+Gợi ý 1: Tính $f'(x) = 3x^2 - 3$ và giữ nghiệm nằm hẳn bên trong $(-1; +\infty)$.
+Gợi ý 2: Lập bảng biến thiên từ $-1$ đến $+\infty$ để so sánh $f(-1)$, $f(1)$ và $\lim_{x \to +\infty} f(x)$.
+Đáp án: a) $4$; b) $0$
+Lời giải:
+1. $f'(x) = 3x^2 - 3 = 0 \Leftrightarrow x = -1$ (đầu mút) hoặc $x = 1 \in (-1; +\infty)$ (nhận).
+2. Tính $f(-1) = (-1)^3 - 3(-1) + 2 = -1 + 3 + 2 = 4$; $f(1) = 1 - 3 + 2 = 0$; $\lim_{x \to +\infty} f(x) = +\infty$.
+3. So sánh trên bảng biến thiên: $f(1) = 0$ là thấp nhất, nên $\min_{[-1; +\infty)} f(x) = 0$.
+Nếu sai: Kiểm tra lại $(-1)^3 = -1$ và $-3 \cdot (-1) = +3$. Xem lại Ví dụ 1 và Tự làm lại Bài 1.20.
+
+Câu 9. [Vừa] Cho hàm số $f(x) = \frac{-x + 5}{x + 1}$ trên nửa khoảng $[0; +\infty)$. Khẳng định nào đúng?
+A. $\min_{[0; +\infty)} f(x) = -1$
+B. $\max_{[0; +\infty)} f(x) = 5$ và không có GTNN
+C. $\max_{[0; +\infty)} f(x) = 5$ và $\min_{[0; +\infty)} f(x) = -1$
+D. Không có cả GTLN lẫn GTNN
+Gợi ý 1: Kiểm tra liên tục trên $[0; +\infty)$ rồi tính $f'(x)$ với $a = -1, b = 5, c = 1, d = 1$.
+Gợi ý 2: Tính $f(0)$ (đầu mút đóng) và $\lim_{x \to +\infty} f(x)$ (giới hạn mở).
+Đáp án: B
+Lời giải:
+1. Hàm liên tục trên $[0; +\infty)$ vì $-1 \notin [0; +\infty)$.
+2. Đạo hàm $f'(x) = \frac{(-1) \cdot 1 - 5 \cdot 1}{(x + 1)^2} = \frac{-6}{(x + 1)^2} < 0$, nên hàm luôn nghịch biến.
+3. Tại $x = 0$ (ngoặc vuông): $f(0) = \frac{5}{1} = 5$. Khi $x \to +\infty$: $\lim_{x \to +\infty} f(x) = \frac{-1}{1} = -1$ (không đạt được).
+4. Vậy $\max_{[0; +\infty)} f(x) = 5$ và hàm không có GTNN. Chọn B.
+Nếu sai: Chọn C là coi giới hạn $-1$ khi $x \to +\infty$ như một giá trị đạt được. Xem lại Ví dụ 3 Bài 1.20.
+
+Câu 10. [Vừa] Tìm GTNN của hàm số $f(x) = x + \frac{16}{x + 1}$ trên khoảng $(0; +\infty)$.
+Gợi ý 1: Tính đạo hàm $f'(x) = 1 - \frac{16}{(x + 1)^2}$ (vì $(\frac{1}{u})' = -\frac{u'}{u^2}$ và $(x + 1)' = 1$).
+Gợi ý 2: Giải $(x + 1)^2 = 16$, chọn nghiệm sao cho $x > 0$ rồi thay vào $f(x)$.
+Đáp án: $7$
+Lời giải:
+1. Vì $x + 1 > 1 > 0$ với mọi $x > 0$, hàm liên tục trên $(0; +\infty)$.
+2. Đạo hàm $f'(x) = 1 - \frac{16}{(x + 1)^2} = 0 \Leftrightarrow (x + 1)^2 = 16 \Leftrightarrow x + 1 = 4$ hoặc $x + 1 = -4$.
+3. Ta được $x = 3$ (thuộc $(0; +\infty)$, nhận) hoặc $x = -5$ (loại).
+4. Kiểm tra dấu: tại $x = 1$, $f'(1) = 1 - 4 = -3 < 0$; tại $x = 5$, $f'(5) = 1 - \frac{16}{36} > 0$.
+5. Vậy $\min_{(0; +\infty)} f(x) = f(3) = 3 + \frac{16}{3 + 1} = 3 + 4 = 7$.
+Nếu sai: Nếu giải ra $x = 4$ là quên trừ $1$ từ phương trình $x + 1 = 4$. Xem lại Ví dụ 2 Bài 1.20.
+
+**Từ khóa tìm video**
+
+- Tìm giá trị lớn nhất nhỏ nhất trên khoảng nửa khoảng toán 12
+- Lập bảng biến thiên tìm max min hàm số trên khoảng
+
+### Bài 1.21. Đường tiệm cận ngang: hình dung, đọc từ bảng biến thiên và cách tìm
+
+**Cần nhớ**
+
+Hãy hình dung một con đường trải dài vô tận và một sợi dây căng ngang ở độ cao $y = y_0$. Nếu đồ thị hàm số $y = f(x)$ đi càng xa về bên phải ($x \to +\infty$) hoặc bên trái ($x \to -\infty$) mà **càng áp sát** vào sợi dây ngang đó, thì đường thẳng $y = y_0$ được gọi là **đường tiệm cận ngang** (viết tắt: TCN).
+
+**Định nghĩa chính xác:** đường thẳng $y = y_0$ là đường tiệm cận ngang của đồ thị hàm số $y = f(x)$ nếu **ít nhất một trong hai** giới hạn sau đúng:
+
+$$\lim_{x \to +\infty} f(x) = y_0 \quad \text{hoặc} \quad \lim_{x \to -\infty} f(x) = y_0$$
+
+**Ba lưu ý quan trọng cho người mới học:**
+
+1. Mỗi đồ thị chỉ có thể có **0, 1 hoặc nhiều nhất 2** đường tiệm cận ngang (một đường ứng với $x \to +\infty$, một đường ứng với $x \to -\infty$).
+2. Cách đọc từ bảng biến thiên: chỉ nhìn **hai đầu ngoài cùng** của dòng $y$ (ngay dưới cột $x = -\infty$ và cột $x = +\infty$). Nếu thấy một **số hữu hạn** $y_0$ thì có TCN $y = y_0$; nếu thấy $+\infty$ hoặc $-\infty$ thì phía đó không có TCN.
+3. Đồ thị hàm số **vẫn có thể cắt** đường tiệm cận ngang tại một số điểm $x$ hữu hạn. Tiệm cận ngang chỉ mô tả hành vi ở rất xa về phía vô cực.
+
+**Mẹo so bậc nhanh cho hàm phân thức $y = \frac{P(x)}{Q(x)}$:**
+
+| So sánh bậc của tử $P(x)$ và mẫu $Q(x)$ | Giới hạn khi $x \to \pm\infty$ | Đường tiệm cận ngang |
+|---|---|---|
+| Bậc tử $<$ bậc mẫu | $0$ | $y = 0$ (trục hoành $Ox$) |
+| Bậc tử $=$ bậc mẫu | $\frac{\text{hệ số bậc cao nhất của tử}}{\text{hệ số bậc cao nhất của mẫu}}$ | $y = \frac{a_n}{b_n}$ |
+| Bậc tử $>$ bậc mẫu | $\pm\infty$ | **Không có** TCN |
+
+**Bẫy kinh điển với căn bậc hai:** luôn nhớ hằng đẳng thức $\sqrt{x^2} = |x|$.
+
+- Khi $x \to +\infty$ (tức $x > 0$): $|x| = x$ (giữ dấu **dương**).
+- Khi $x \to -\infty$ (tức $x < 0$): $|x| = -x$ (phải thêm dấu **âm**!).
+
+Vì thế, hàm phân thức có chứa $\sqrt{x^2 + \dots}$ thường cho **hai đường tiệm cận ngang đối nhau** (một khi $x \to +\infty$, một khi $x \to -\infty$).
+
+**Vì sao**
+
+Tại sao khi tính $\lim_{x \to \pm\infty} \frac{3x - 2}{x + 1}$ ta chỉ cần lấy tỉ số hai hệ số đứng trước bậc cao nhất? Hãy chia cả tử và mẫu cho $x$:
+
+$$\frac{3x - 2}{x + 1} = \frac{3 - \frac{2}{x}}{1 + \frac{1}{x}}$$
+
+Khi $x$ cực kì lớn (ví dụ $x = 1\,000\,000$), các số hạng $\frac{2}{x}$ và $\frac{1}{x}$ bé gần như bằng $0$. Kết quả khi đó xấp xỉ $\frac{3 - 0}{1 + 0} = 3$.
+
+Còn khi gặp $\sqrt{x^2 + 3}$, nếu bạn thử $x = -1000$, ta có $\sqrt{(-1000)^2 + 3} \approx \sqrt{1\,000\,000} = +1000 = -(-1000) = -x$, chứ không phải $-1000$! Quên dấu trừ này khi $x \to -\infty$ là lỗi mất điểm phổ biến nhất trong bài tiệm cận ngang.
+
+**Ví dụ mẫu**
+
+**Ví dụ 1 [Rất dễ].** Tìm đường tiệm cận ngang của đồ thị hàm số $y = \frac{3x - 2}{x + 1}$.
+
+**Lời giải:**
+
+1. **Cách tính đầy đủ bằng giới hạn:** chia cả tử và mẫu cho $x$ (với $x \ne 0$):
+   $$\lim_{x \to +\infty} \frac{3x - 2}{x + 1} = \lim_{x \to +\infty} \frac{3 - \frac{2}{x}}{1 + \frac{1}{x}} = \frac{3 - 0}{1 + 0} = 3$$
+   Khi $x \to -\infty$, ta cũng chia cả tử và mẫu cho $x$ và thu được $\lim_{x \to -\infty} \frac{3x - 2}{x + 1} = 3$.
+2. **Kiểm tra nhanh bằng mẹo so bậc:** bậc tử bằng $1$, bậc mẫu bằng $1$ (bằng nhau). Tỉ số hệ số đứng trước $x$ là $\frac{3}{1} = 3$.
+3. **Kết luận:** đồ thị có một đường tiệm cận ngang là $y = 3$.
+
+**Ví dụ 2 [Dễ].** Tìm đường tiệm cận ngang của mỗi đồ thị hàm số sau:
+
+a) $y = \frac{5}{x^2 + 1}$
+
+b) $y = \frac{x^2 + 1}{x - 2}$
+
+c) $y = \frac{2x^2 - 3x}{4x^2 + 1}$
+
+**Lời giải:**
+
+1. **Câu a):** bậc tử là $0$ (số $5$ không chứa $x$), bậc mẫu là $2$. Vì bậc tử $<$ bậc mẫu, chia cả tử và mẫu cho $x^2$ được $\lim_{x \to \pm\infty} \frac{5/x^2}{1 + 1/x^2} = \frac{0}{1} = 0$. Vậy TCN là $y = 0$.
+2. **Câu b):** bậc tử là $2$, bậc mẫu là $1$. Vì bậc tử $>$ bậc mẫu, khi $x \to \pm\infty$ hàm số tiến tới $\pm\infty$. Vậy đồ thị **không có** TCN.
+3. **Câu c):** bậc tử là $2$, bậc mẫu là $2$ (bằng nhau). Hệ số trước $x^2$ ở tử là $2$, ở mẫu là $4$. Chia cả tử và mẫu cho $x^2$ được $\lim_{x \to \pm\infty} \frac{2 - 3/x}{4 + 1/x^2} = \frac{2}{4} = \frac{1}{2}$. Vậy TCN là $y = \frac{1}{2}$.
+
+**Ví dụ 3 [Vừa].** Tìm tất cả các đường tiệm cận ngang của đồ thị hàm số $y = \frac{2x + 1}{\sqrt{x^2 + 3}}$.
+
+**Lời giải:**
+
+1. **Tập xác định:** vì $x^2 + 3 \ge 3 > 0$ với mọi $x \in \mathbb{R}$, hàm số xác định trên toàn bộ $\mathbb{R}$ nên ta phải tính **cả hai** giới hạn $x \to +\infty$ và $x \to -\infty$.
+2. **Đưa $x^2$ ra khỏi căn:** $\sqrt{x^2 + 3} = \sqrt{x^2\left(1 + \frac{3}{x^2}\right)} = |x|\sqrt{1 + \frac{3}{x^2}}$.
+3. **Trường hợp $x \to +\infty$ ($x > 0$ nên $|x| = x$):**
+   $$\lim_{x \to +\infty} \frac{2x + 1}{x\sqrt{1 + \frac{3}{x^2}}} = \lim_{x \to +\infty} \frac{2 + \frac{1}{x}}{\sqrt{1 + \frac{3}{x^2}}} = \frac{2}{1} = 2$$
+4. **Trường hợp $x \to -\infty$ ($x < 0$ nên $|x| = -x$):**
+   $$\lim_{x \to -\infty} \frac{2x + 1}{-x\sqrt{1 + \frac{3}{x^2}}} = \lim_{x \to -\infty} \frac{2 + \frac{1}{x}}{-\sqrt{1 + \frac{3}{x^2}}} = \frac{2}{-1} = -2$$
+5. **Kết luận:** đồ thị có **2** đường tiệm cận ngang là $y = 2$ và $y = -2$.
+
+**Tự làm lại**
+
+Bạn hãy điền vào chỗ trống [......] để tìm tất cả các đường tiệm cận ngang của đồ thị hàm số $y = \frac{-3x + 2}{\sqrt{4x^2 + 1}}$:
+
+1. Viết lại mẫu số bằng cách đưa $x^2$ ra khỏi căn: $\sqrt{4x^2 + 1} =$ [......] $\cdot \sqrt{4 + \frac{1}{x^2}}$.
+2. Khi $x \to +\infty$ ($x > 0$), ta thay $|x| =$ [......]. Giới hạn lúc này bằng $\frac{-3}{\sqrt{4}} =$ [......].
+3. Khi $x \to -\infty$ ($x < 0$), ta thay $|x| =$ [......]. Giới hạn lúc này bằng $\frac{-3}{-\sqrt{4}} =$ [......].
+4. Kết luận: đồ thị có [......] đường tiệm cận ngang là $y =$ [......] và $y =$ [......].
+
+Lời giải:
+
+**Bước 1:** $\sqrt{4x^2 + 1} = \sqrt{x^2\left(4 + \frac{1}{x^2}\right)} = |x| \cdot \sqrt{4 + \frac{1}{x^2}}$.
+
+**Bước 2:** Khi $x \to +\infty$, $x > 0$ nên $|x| = x$. Chia cả tử và mẫu cho $x$ được $\lim_{x \to +\infty} y = \frac{-3}{\sqrt{4}} = -\frac{3}{2}$.
+
+**Bước 3:** Khi $x \to -\infty$, $x < 0$ nên $|x| = -x$. Chia cả tử và mẫu cho $x$ được $\lim_{x \to -\infty} y = \frac{-3}{-\sqrt{4}} = \frac{3}{2}$.
+
+**Bước 4:** Đồ thị có **2** đường tiệm cận ngang là $y = -\frac{3}{2}$ và $y = \frac{3}{2}$.
+
+**Luyện tập**
+
+Câu 1. [Rất dễ] Đồ thị hàm số $y = \frac{4x + 1}{2x - 3}$ có đường tiệm cận ngang $y = m$. Tìm giá trị của $m$.
+Gợi ý 1: So sánh bậc của tử số và mẫu số.
+Gợi ý 2: Lấy tỉ số hệ số đứng trước $x$ của tử và mẫu.
+Đáp án: $2$
+Lời giải:
+1. Bậc tử bằng bậc mẫu (cùng bằng $1$).
+2. Tỉ số hệ số trước $x$: $m = \frac{4}{2} = 2$. Vậy TCN là $y = 2$.
+Nếu sai: Đừng lấy tỉ số số tự do $\frac{1}{-3}$. Xem lại Ví dụ 1 Bài 1.21.
+
+Câu 2. [Rất dễ] Khẳng định sau Đúng hay Sai: "Đồ thị hàm số $y = \frac{x + 2}{x^2 + 3}$ có đường tiệm cận ngang là đường thẳng $y = 1$."
+Gợi ý 1: Xác định bậc cao nhất của tử và bậc cao nhất của mẫu.
+Gợi ý 2: Áp dụng quy tắc khi bậc tử nhỏ hơn bậc mẫu.
+Đáp án: Sai
+Lời giải:
+1. Tử có bậc $1$, mẫu có bậc $2$. Vì bậc tử $<$ bậc mẫu, $\lim_{x \to \pm\infty} y = 0$.
+2. Đường tiệm cận ngang đúng là $y = 0$ (không phải $y = 1$). Khẳng định Sai.
+Nếu sai: Đừng ghép hệ số trước $x$ của tử với hệ số trước $x^2$ của mẫu. Xem lại Ví dụ 2a Bài 1.21.
+
+Câu 3. [Rất dễ] Đồ thị hàm số $y = \frac{-3x + 5}{x + 2}$ có đường tiệm cận ngang $y = m$. Tìm giá trị của $m$.
+Gợi ý 1: Cẩn thận dấu trừ đứng trước $3x$ ở tử số.
+Gợi ý 2: Lấy tỉ số hệ số trước $x$ của tử và mẫu.
+Đáp án: $-3$
+Lời giải:
+1. Bậc tử bằng bậc mẫu (bằng $1$).
+2. Hệ số trước $x$ của tử là $-3$, của mẫu là $1$. Vậy $m = \frac{-3}{1} = -3$.
+Nếu sai: Kiểm tra lại xem bạn có bỏ sót dấu trừ trước $-3x$ không. Xem lại Ví dụ 1 Bài 1.21.
+
+Câu 4. [Rất dễ] Khẳng định sau Đúng hay Sai: "Mỗi đồ thị hàm số có thể có nhiều nhất $2$ đường tiệm cận ngang."
+Gợi ý 1: Đọc lại định nghĩa đường tiệm cận ngang bằng giới hạn khi $x \to +\infty$ và $x \to -\infty$.
+Gợi ý 2: Có bao nhiêu phía vô cực trên trục số?
+Đáp án: Đúng
+Lời giải:
+1. Mỗi hàm số chỉ có tối đa một giới hạn khi $x \to +\infty$ và tối đa một giới hạn khi $x \to -\infty$.
+2. Vì vậy đồ thị có nhiều nhất $2$ đường tiệm cận ngang. Khẳng định Đúng.
+Nếu sai: Chú ý không nhầm với tiệm cận đứng (có thể có nhiều hơn $2$). Xem lại phần Cần nhớ Bài 1.21.
+
+Câu 5. [Dễ] Cho bảng biến thiên của một hàm số dưới đây. Hãy ghi: a) số đường tiệm cận ngang; b) các giá trị $y_0$ của đường tiệm cận ngang (xếp tăng dần, ngăn nhau bởi dấu chấm phẩy).
+
+| $x$ | $-\infty$ | | $1$ | | $+\infty$ |
+|---|---|---|---|---|---|
+| $y'$ | | $+$ | $\|$ | $-$ | |
+| $y$ | $-1$ | $\nearrow$ | $+\infty \| +\infty$ | $\searrow$ | $4$ |
+
+Gợi ý 1: Chỉ nhìn hai đầu ngoài cùng của dòng $y$ (dưới cột $-\infty$ và $+\infty$).
+Gợi ý 2: Kiểm tra hai giá trị đó có phải số hữu hạn khác nhau không.
+Đáp án: a) $2$; b) $-1; 4$
+Lời giải:
+1. Dưới $x = -\infty$, ta thấy $y \to -1$ (số hữu hạn) $\Rightarrow$ TCN thứ nhất là $y = -1$.
+2. Dưới $x = +\infty$, ta thấy $y \to 4$ (số hữu hạn) $\Rightarrow$ TCN thứ hai là $y = 4$.
+3. Vậy có $2$ đường tiệm cận ngang với các giá trị $-1$ và $4$.
+Nếu sai: Đừng nhìn cột $x = 1$ (đó là vị trí của tiệm cận đứng, học ở Bài 1.22). Xem lại bảng trong Cần nhớ Bài 1.21.
+
+Câu 6. [Dễ] Đồ thị hàm số nào sau đây **không có** đường tiệm cận ngang?
+A. $y = \frac{2x - 1}{x + 3}$
+B. $y = \frac{7}{x^2 + 4}$
+C. $y = \frac{x^2 + 2x}{x - 1}$
+D. $y = \frac{3x^2 - 1}{x^2 + 5}$
+Gợi ý 1: Với mỗi đáp án, so sánh bậc tử và bậc mẫu.
+Gợi ý 2: Đồ thị không có TCN khi bậc tử lớn hơn bậc mẫu.
+Đáp án: C
+Lời giải:
+1. A: bậc $1 =$ bậc $1 \Rightarrow$ TCN $y = 2$.
+2. B: bậc $0 <$ bậc $2 \Rightarrow$ TCN $y = 0$.
+3. C: bậc $2 >$ bậc $1 \Rightarrow$ giới hạn khi $x \to \pm\infty$ là $\pm\infty$, không có TCN.
+4. D: bậc $2 =$ bậc $2 \Rightarrow$ TCN $y = 3$. Chọn C.
+Nếu sai: Kiểm tra lại bậc của tử và mẫu ở đáp án C. Xem lại Ví dụ 2b Bài 1.21.
+
+Câu 7. [Dễ] Tìm phương trình đường tiệm cận ngang của đồ thị hàm số $y = \frac{1 - 5x}{2x + 3}$.
+A. $y = \frac{1}{2}$
+B. $y = \frac{5}{2}$
+C. $y = -\frac{3}{2}$
+D. $y = -\frac{5}{2}$
+Gợi ý 1: Xếp lại tử số để số hạng chứa $x$ đứng trước: $-5x + 1$.
+Gợi ý 2: Lấy tỉ số hệ số đứng trước $x$ của tử và mẫu.
+Đáp án: D
+Lời giải:
+1. Viết lại $y = \frac{-5x + 1}{2x + 3}$.
+2. Bậc tử bằng bậc mẫu ($1$), nên TCN là $y = \frac{-5}{2} = -\frac{5}{2}$. Chọn D.
+Nếu sai: Chọn A là lấy nhầm số đứng đầu tiên ($1$) mà không tìm số hạng chứa $x$. Xem lại Ví dụ 1 Bài 1.21.
+
+Câu 8. [Dễ] Đồ thị hàm số $y = \frac{3x - 1}{\sqrt{x^2 + 4}}$ có tất cả bao nhiêu đường tiệm cận ngang?
+Gợi ý 1: Chú ý mẫu số chứa $\sqrt{x^2 + 4} = |x|\sqrt{1 + \frac{4}{x^2}}$.
+Gợi ý 2: Tính cả hai giới hạn khi $x \to +\infty$ ($|x| = x$) và khi $x \to -\infty$ ($|x| = -x$).
+Đáp án: $2$
+Lời giải:
+1. Khi $x \to +\infty$: $\lim y = \frac{3}{1} = 3$ (TCN $y = 3$).
+2. Khi $x \to -\infty$: $\lim y = \frac{3}{-1} = -3$ (TCN $y = -3$).
+3. Vì $3 \ne -3$, đồ thị có tất cả $2$ đường tiệm cận ngang.
+Nếu sai: Nếu trả lời $1$ là bạn quên dấu âm của $|x| = -x$ khi $x \to -\infty$. Xem lại Ví dụ 3 Bài 1.21.
+
+Câu 9. [Vừa] Đồ thị hàm số $y = \frac{\sqrt{x^2 + 2}}{2x - 1}$ có hai đường tiệm cận ngang là:
+A. $y = \frac{1}{2}$ và $y = -\frac{1}{2}$
+B. $y = 1$ và $y = -1$
+C. $y = 2$ và $y = -2$
+D. $y = 0$ và $y = \frac{1}{2}$
+Gợi ý 1: Viết tử số dưới dạng $|x|\sqrt{1 + \frac{2}{x^2}}$.
+Gợi ý 2: Lần lượt thay $|x| = x$ (khi $x \to +\infty$) và $|x| = -x$ (khi $x \to -\infty$).
+Đáp án: A
+Lời giải:
+1. Khi $x \to +\infty$: $\lim_{x \to +\infty} \frac{x\sqrt{1 + 2/x^2}}{2x - 1} = \lim_{x \to +\infty} \frac{\sqrt{1 + 2/x^2}}{2 - 1/x} = \frac{1}{2}$.
+2. Khi $x \to -\infty$: $\lim_{x \to -\infty} \frac{-x\sqrt{1 + 2/x^2}}{2x - 1} = \lim_{x \to -\infty} \frac{-\sqrt{1 + 2/x^2}}{2 - 1/x} = -\frac{1}{2}$.
+3. Hai đường tiệm cận ngang là $y = \frac{1}{2}$ và $y = -\frac{1}{2}$. Chọn A.
+Nếu sai: Cẩn thận hệ số $2$ nằm ở mẫu số ($2x - 1$) chứ không phải tử số. Xem lại Ví dụ 3 Bài 1.21.
+
+Câu 10. [Vừa] Tìm tổng các giá trị $y_0$ của mọi đường tiệm cận ngang của đồ thị hàm số $y = \frac{\sqrt{4x^2 + 1}}{x + 2} + 3$.
+Gợi ý 1: Tìm hai giới hạn của phân thức $\frac{\sqrt{4x^2 + 1}}{x + 2}$ khi $x \to +\infty$ và $x \to -\infty$.
+Gợi ý 2: Cộng thêm $3$ vào từng giới hạn để ra hai giá trị $y_0$, sau đó cộng chúng lại.
+Đáp án: $6$
+Lời giải:
+1. Với phân thức $\frac{\sqrt{4x^2 + 1}}{x + 2} = \frac{|x|\sqrt{4 + 1/x^2}}{x + 2}$:
+   - Khi $x \to +\infty$ ($|x| = x$): giới hạn là $\frac{\sqrt{4}}{1} = 2$.
+   - Khi $x \to -\infty$ ($|x| = -x$): giới hạn là $\frac{-\sqrt{4}}{1} = -2$.
+2. Cộng thêm $3$ vào từng giới hạn:
+   - $\lim_{x \to +\infty} y = 2 + 3 = 5$ (TCN $y = 5$).
+   - $\lim_{x \to -\infty} y = -2 + 3 = 1$ (TCN $y = 1$).
+3. Tổng hai giá trị là $5 + 1 = 6$.
+Nếu sai: Đừng quên cộng $+3$ vào cả hai giới hạn hoặc đừng bỏ quên trường hợp $x \to -\infty$. Xem lại Ví dụ 3 Bài 1.21.
+
+**Từ khóa tìm video**
+
+- Đường tiệm cận ngang toán 12 mẹo so bậc
+- Tiệm cận ngang hàm phân thức chứa căn bậc hai
+
+### Bài 1.22. Đường tiệm cận đứng: hình dung, đọc từ bảng biến thiên và cách tìm
+
+**Cần nhớ**
+
+Ở Bài 1.21, tiệm cận ngang là "sợi dây căng ngang" khi $x$ chạy ra xa $\pm\infty$. Sang bài này, **đường tiệm cận đứng** (viết tắt: TCĐ) giống như một **bức tường thẳng đứng** tại $x = x_0$: khi $x$ tiến sát về $x_0$ từ bên trái hoặc bên phải, đồ thị vọt thẳng lên $+\infty$ hoặc lao thẳng xuống $-\infty$.
+
+**Định nghĩa chính xác:** đường thẳng $x = x_0$ là đường tiệm cận đứng của đồ thị hàm số $y = f(x)$ nếu **ít nhất một trong bốn** giới hạn một bên sau đây là vô cực:
+
+$$\lim_{x \to x_0^+} f(x) = +\infty, \quad \lim_{x \to x_0^+} f(x) = -\infty, \quad \lim_{x \to x_0^-} f(x) = +\infty, \quad \lim_{x \to x_0^-} f(x) = -\infty$$
+
+**Cách đọc từ bảng biến thiên:** tìm các vị trí có vạch đôi `$\|$` ở dòng $y$ tại $x = x_0$. Chỉ cần **một trong hai phía** ngay cạnh vạch đôi xuất hiện $+\infty$ hoặc $-\infty$, ta kết luận ngay $x = x_0$ là TCĐ. Khác với tiệm cận ngang (tối đa $2$), một đồ thị có thể có **0, 1, 2 hoặc nhiều** đường tiệm cận đứng.
+
+**Quy trình 3 bước tìm TCĐ của hàm phân thức $y = \frac{P(x)}{Q(x)}$:**
+
+1. **Bước 1 (Tìm ứng viên):** giải phương trình mẫu số $Q(x) = 0$ để tìm tất cả các nghiệm $x_0$.
+2. **Bước 2 (Thay $x_0$ vào tử số $P(x)$ — lọc bẫy nhân tử chung):**
+   - Nếu $P(x_0) \ne 0$: chắc chắn $x = x_0$ **là TCĐ** (vì giới hạn một bên chắc chắn ra $\pm\infty$).
+   - Nếu $P(x_0) = 0$: có thể có **nhân tử chung $(x - x_0)$**! Ta phân tích thành nhân tử, rút gọn phân thức rồi tính lại $\lim_{x \to x_0} f(x)$.
+     * Nếu sau khi rút gọn, mẫu vẫn còn $(x - x_0)$ và tử khác $0$ $\Rightarrow$ $x = x_0$ **vẫn là TCĐ**.
+     * Nếu sau khi rút gọn, giới hạn là một **số hữu hạn** $\Rightarrow$ $x = x_0$ **không phải TCĐ**.
+3. **Bước 3 (Kiểm tra dấu giới hạn một bên):** khi đề hỏi chiều $\to +\infty$ hay $\to -\infty$, chọn một số rất gần $x_0^+$ (hoặc $x_0^-$) để kiểm tra dấu của tử và mẫu.
+
+**Vì sao**
+
+Nhiều bạn học thuộc vẹt "nghiệm của mẫu là tiệm cận đứng". Hãy thử với hàm số $y = \frac{x^2 - 1}{x - 1}$ tại $x = 1$.
+
+Khi $x \ne 1$, ta rút gọn: $\frac{x^2 - 1}{x - 1} = \frac{(x - 1)(x + 1)}{x - 1} = x + 1$. Nếu thử $x = 1{,}001$, giá trị hàm là $2{,}001$; thử $x = 0{,}999$, giá trị hàm là $1{,}999$. Đồ thị **không hề vọt lên $+\infty$ hay lao xuống $-\infty$**, mà chỉ bị thủng một lỗ nhỏ tại $(1; 2)$. Vì thế $x = 1$ **không phải** tiệm cận đứng!
+
+Ngược lại, với $y = \frac{2x + 1}{x - 3}$, khi $x = 3{,}001$, tử gần $7$ và mẫu là $0{,}001$, nên $y \approx 7000$; khi $x = 3{,}00001$, $y \approx 700\,000$ (vọt thẳng lên $+\infty$). Đó mới thực sự là bức tường tiệm cận đứng $x = 3$.
+
+**Ví dụ mẫu**
+
+**Ví dụ 1 [Rất dễ].** Tìm đường tiệm cận đứng của đồ thị hàm số $y = \frac{2x + 1}{x - 3}$ và xác định giới hạn hai bên tại đó.
+
+**Lời giải:**
+
+1. **Bước 1:** giải mẫu số bằng $0$: $x - 3 = 0 \Leftrightarrow x = 3$.
+2. **Bước 2:** thay $x = 3$ vào tử số: $P(3) = 2 \cdot 3 + 1 = 7 \ne 0$. Như vậy không có nhân tử chung, $x = 3$ chắc chắn là TCĐ.
+3. **Bước 3 (Giới hạn một bên):**
+   - Khi $x \to 3^+$ ($x$ lớn hơn $3$ một chút): tử gần $7 > 0$, mẫu $(x - 3) > 0$ và gần $0 \Rightarrow \lim_{x \to 3^+} y = +\infty$.
+   - Khi $x \to 3^-$ ($x$ nhỏ hơn $3$ một chút): tử gần $7 > 0$, mẫu $(x - 3) < 0$ và gần $0 \Rightarrow \lim_{x \to 3^-} y = -\infty$.
+4. **Kết luận:** đồ thị có một đường tiệm cận đứng là $x = 3$.
+
+**Ví dụ 2 [Dễ].** Đồ thị hàm số $y = \frac{x^2 - 1}{x - 1}$ có đường tiệm cận đứng hay không?
+
+**Lời giải:**
+
+1. **Bước 1:** giải mẫu số bằng $0$: $x - 1 = 0 \Leftrightarrow x = 1$.
+2. **Bước 2:** thay $x = 1$ vào tử số: $P(1) = 1^2 - 1 = 0$. Ta gặp **bẫy nhân tử chung**!
+3. Áp dụng hằng đẳng thức $x^2 - 1 = (x - 1)(x + 1)$, với $x \ne 1$ ta rút gọn:
+   $$y = \frac{(x - 1)(x + 1)}{x - 1} = x + 1$$
+4. Tính giới hạn: $\lim_{x \to 1} y = \lim_{x \to 1} (x + 1) = 1 + 1 = 2$ (số hữu hạn, không phải $\pm\infty$).
+5. **Kết luận:** đồ thị **không có** đường tiệm cận đứng.
+
+**Ví dụ 3 [Vừa].** Tìm tất cả các đường tiệm cận đứng của đồ thị hàm số $y = \frac{x - 2}{x^2 - 3x + 2}$.
+
+**Lời giải:**
+
+1. **Bước 1:** giải mẫu số bằng $0$: $x^2 - 3x + 2 = 0 \Leftrightarrow (x - 1)(x - 2) = 0 \Leftrightarrow x = 1$ hoặc $x = 2$.
+2. **Bước 2 (Kiểm tra từng ứng viên):**
+   - Với $x = 1$: thay vào tử được $P(1) = 1 - 2 = -1 \ne 0$. Chắc chắn $x = 1$ **là TCĐ**.
+   - Với $x = 2$: thay vào tử được $P(2) = 2 - 2 = 0$ (có nhân tử chung $(x - 2)$). Rút gọn với $x \ne 2$:
+     $$y = \frac{x - 2}{(x - 1)(x - 2)} = \frac{1}{x - 1}$$
+     Tính giới hạn: $\lim_{x \to 2} y = \frac{1}{2 - 1} = 1$ (số hữu hạn). Do đó $x = 2$ **không là TCĐ**.
+3. **Bước 3 (Kiểm tra dấu một bên tại $x = 1$):** trên biểu thức rút gọn $y = \frac{1}{x - 1}$, ta có $\lim_{x \to 1^+} y = +\infty$ và $\lim_{x \to 1^-} y = -\infty$.
+4. **Kết luận:** đồ thị có đúng **1** đường tiệm cận đứng là $x = 1$.
+
+**Tự làm lại**
+
+Bạn hãy điền vào chỗ trống [......] để tìm tất cả các đường tiệm cận đứng của đồ thị hàm số $y = \frac{x + 1}{x^2 - 1}$:
+
+1. **Bước 1:** phân tích mẫu số: $x^2 - 1 = (x - 1)(x + 1) = 0 \Leftrightarrow x =$ [......] hoặc $x =$ [......].
+2. **Bước 2:** rút gọn phân thức (với $x \ne \pm 1$):
+   $$y = \frac{x + 1}{(x - 1)(x + 1)} = \frac{1}{[\dots\dots]}$$
+3. Kiểm tra tại $x = -1$: $\lim_{x \to -1} y = \frac{1}{-1 - 1} =$ [......] (số hữu hạn) $\Rightarrow x = -1$ [......] phải TCĐ.
+4. Kiểm tra tại $x = 1$: $\lim_{x \to 1^+} y =$ [......] $\Rightarrow x = 1$ [......] TCĐ.
+5. **Kết luận:** đồ thị có **1** đường tiệm cận đứng là $x =$ [......].
+
+Lời giải:
+
+**Bước 1:** $(x - 1)(x + 1) = 0 \Leftrightarrow x = -1$ hoặc $x = 1$.
+
+**Bước 2:** Rút gọn nhân tử chung $(x + 1)$, được $y = \frac{1}{x - 1}$.
+
+**Bước 3:** Tại $x = -1$, $\lim_{x \to -1} \frac{1}{x - 1} = -\frac{1}{2}$ (số hữu hạn), nên $x = -1$ **không** phải TCĐ.
+
+**Bước 4:** Tại $x = 1$, khi $x \to 1^+$ mẫu dương gần $0$ và tử là $1 > 0$, nên $\lim_{x \to 1^+} y = +\infty$. Do đó $x = 1$ **là** TCĐ.
+
+**Bước 5:** Đồ thị có $1$ đường tiệm cận đứng là $x = 1$.
+
+**Luyện tập**
+
+Câu 1. [Rất dễ] Đồ thị hàm số $y = \frac{3x - 2}{x + 4}$ có đường tiệm cận đứng $x = x_0$. Tìm giá trị của $x_0$.
+Gợi ý 1: Giải phương trình mẫu số $x + 4 = 0$.
+Gợi ý 2: Thay $x_0$ vừa tìm vào tử số để kiểm tra xem tử có khác $0$ không.
+Đáp án: $-4$
+Lời giải:
+1. Mẫu số $x + 4 = 0 \Leftrightarrow x = -4$.
+2. Thay $x = -4$ vào tử số: $3 \cdot (-4) - 2 = -14 \ne 0$.
+3. Do đó $x = -4$ là TCĐ, nên $x_0 = -4$.
+Nếu sai: Đừng quên đổi dấu khi chuyển $+4$ sang vế phải. Xem lại Ví dụ 1 Bài 1.22.
+
+Câu 2. [Rất dễ] Khẳng định sau Đúng hay Sai: "Mọi nghiệm của mẫu số đều là đường tiệm cận đứng của đồ thị hàm số phân thức."
+Gợi ý 1: Thử nhớ lại hàm số $y = \frac{x^2 - 1}{x - 1}$ ở Ví dụ 2.
+Gợi ý 2: Điều gì xảy ra nếu tử số cũng bằng $0$ tại nghiệm đó và triệt tiêu được nhân tử chung?
+Đáp án: Sai
+Lời giải:
+1. Nếu nghiệm mẫu bị triệt tiêu hoàn toàn bởi tử số và cho giới hạn hữu hạn thì không phải TCĐ.
+2. Ví dụ $y = \frac{x^2 - 1}{x - 1}$ có mẫu bằng $0$ tại $x = 1$ nhưng $\lim_{x \to 1} y = 2$ hữu hạn. Khẳng định Sai.
+Nếu sai: Hãy luôn kiểm tra tử số trước khi kết luận TCĐ. Xem lại Ví dụ 2 Bài 1.22.
+
+Câu 3. [Rất dễ] Đồ thị hàm số $y = \frac{x + 5}{2x - 6}$ có đường tiệm cận đứng $x = x_0$. Tìm giá trị của $x_0$.
+Gợi ý 1: Giải phương trình $2x - 6 = 0$.
+Gợi ý 2: Kiểm tra tử số tại $x_0$ có khác $0$ không.
+Đáp án: $3$
+Lời giải:
+1. Giải $2x - 6 = 0 \Leftrightarrow 2x = 6 \Leftrightarrow x = 3$.
+2. Thay $x = 3$ vào tử: $3 + 5 = 8 \ne 0$. Vậy TCĐ là $x = 3$.
+Nếu sai: Kiểm tra phép chia $6 : 2 = 3$ và dấu khi chuyển vế. Xem lại Ví dụ 1 Bài 1.22.
+
+Câu 4. [Rất dễ] Khẳng định sau Đúng hay Sai: "Đồ thị hàm số $y = \frac{x^2 - 4}{x - 2}$ không có đường tiệm cận đứng."
+Gợi ý 1: Phân tích tử số $x^2 - 4$ bằng hằng đẳng thức hiệu hai bình phương.
+Gợi ý 2: Rút gọn phân thức rồi tính giới hạn khi $x \to 2$.
+Đáp án: Đúng
+Lời giải:
+1. Với $x \ne 2$, $y = \frac{(x - 2)(x + 2)}{x - 2} = x + 2$.
+2. Ta có $\lim_{x \to 2} y = 2 + 2 = 4$ (hữu hạn). Vậy đồ thị không có TCĐ. Khẳng định Đúng.
+Nếu sai: Luôn rút gọn nhân tử chung $(x - 2)$ trước khi kết luận. Xem lại Ví dụ 2 Bài 1.22.
+
+Câu 5. [Dễ] Cho hàm số $y = \frac{1}{x - 2}$. Hãy xác định: a) $\lim_{x \to 2^+} y$; b) $\lim_{x \to 2^-} y$ (ghi kết quả bằng `$+\infty$` hoặc `$-\infty$`).
+Gợi ý 1: Khi $x \to 2^+$, thử thay $x = 2{,}01$ để biết dấu của mẫu số $x - 2$.
+Gợi ý 2: Khi $x \to 2^-$, thử thay $x = 1{,}99$ để biết dấu của mẫu số $x - 2$.
+Đáp án: a) $+\infty$; b) $-\infty$
+Lời giải:
+1. Khi $x \to 2^+$, $x > 2 \Rightarrow x - 2 > 0$ (mẫu dương gần $0$), tử $1 > 0 \Rightarrow \lim_{x \to 2^+} y = +\infty$.
+2. Khi $x \to 2^-$, $x < 2 \Rightarrow x - 2 < 0$ (mẫu âm gần $0$), tử $1 > 0 \Rightarrow \lim_{x \to 2^-} y = -\infty$.
+Nếu sai: Chú ý kí hiệu $2^+$ nghĩa là lớn hơn $2$ một chút, $2^-$ nghĩa là nhỏ hơn $2$ một chút. Xem lại Ví dụ 1 Bài 1.22.
+
+Câu 6. [Dễ] Đồ thị hàm số $y = \frac{2x + 1}{x^2 - 9}$ có tất cả bao nhiêu đường tiệm cận đứng?
+A. $1$
+B. $2$
+C. $0$
+D. $3$
+Gợi ý 1: Giải phương trình mẫu số $x^2 - 9 = 0$.
+Gợi ý 2: Thay từng nghiệm vào tử số $2x + 1$ để xem nghiệm nào làm tử khác $0$.
+Đáp án: B
+Lời giải:
+1. Mẫu số $x^2 - 9 = 0 \Leftrightarrow x = -3$ hoặc $x = 3$.
+2. Tại $x = -3$: tử là $2(-3) + 1 = -5 \ne 0 \Rightarrow x = -3$ là TCĐ.
+3. Tại $x = 3$: tử là $2 \cdot 3 + 1 = 7 \ne 0 \Rightarrow x = 3$ là TCĐ.
+4. Vậy đồ thị có $2$ đường tiệm cận đứng. Chọn B.
+Nếu sai: Chọn A là quên mất phương trình $x^2 = 9$ có cả nghiệm âm $x = -3$. Xem lại Ví dụ 1 Bài 1.22.
+
+Câu 7. [Dễ] Đường tiệm cận đứng của đồ thị hàm số $y = \frac{x^2 - 4}{x^2 - 3x + 2}$ là:
+A. $x = 2$
+B. $x = 1$ và $x = 2$
+C. $x = 1$
+D. Không có tiệm cận đứng
+Gợi ý 1: Phân tích cả tử và mẫu thành nhân tử rồi rút gọn nhân tử chung.
+Gợi ý 2: Kiểm tra giới hạn tại từng nghiệm mẫu $x = 1$ và $x = 2$.
+Đáp án: C
+Lời giải:
+1. Phân tích: $y = \frac{(x - 2)(x + 2)}{(x - 1)(x - 2)} = \frac{x + 2}{x - 1}$ (với $x \ne 1, x \ne 2$).
+2. Tại $x = 2$: $\lim_{x \to 2} y = \frac{2 + 2}{2 - 1} = 4$ (hữu hạn) $\Rightarrow$ không phải TCĐ.
+3. Tại $x = 1$: tử sau rút gọn là $1 + 2 = 3 \ne 0$, mẫu bằng $0 \Rightarrow x = 1$ là TCĐ. Chọn C.
+Nếu sai: Chọn B là quên loại nghiệm $x = 2$ bị triệt tiêu bởi nhân tử chung $(x - 2)$. Xem lại Ví dụ 3 Bài 1.22.
+
+Câu 8. [Dễ] Đồ thị hàm số $y = \frac{5}{x^2 + 4}$ có tất cả bao nhiêu đường tiệm cận đứng?
+Gợi ý 1: Giải phương trình mẫu số $x^2 + 4 = 0$.
+Gợi ý 2: Vì $x^2 \ge 0$ với mọi số thực $x$, biểu thức $x^2 + 4$ có bao giờ bằng $0$ được không?
+Đáp án: $0$
+Lời giải:
+1. Với mọi $x \in \mathbb{R}$, $x^2 \ge 0 \Rightarrow x^2 + 4 \ge 4 > 0$.
+2. Mẫu số vô nghiệm nên hàm số liên tục trên toàn bộ $\mathbb{R}$, đồ thị không có đường tiệm cận đứng ($0$ đường).
+Nếu sai: Đừng nhầm $x^2 + 4$ (vô nghiệm) với $x^2 - 4$ (hai nghiệm $\pm 2$). Xem lại Quy trình 3 bước Bài 1.22.
+
+Câu 9. [Vừa] Đồ thị hàm số $y = \frac{x - 1}{(x - 1)^2}$ có đường tiệm cận đứng là đường thẳng nào sau đây?
+A. Không có tiệm cận đứng vì tử và mẫu cùng bằng $0$ tại $x = 1$
+B. $x = -1$
+C. $x = 0$
+D. $x = 1$
+Gợi ý 1: Đừng vội kết luận loại ngay khi thấy tử và mẫu cùng bằng $0$!
+Gợi ý 2: Rút gọn một nhân tử $(x - 1)$ rồi xem mẫu số sau khi rút gọn còn gì.
+Đáp án: D
+Lời giải:
+1. Với $x \ne 1$, rút gọn: $y = \frac{x - 1}{(x - 1)^2} = \frac{1}{x - 1}$.
+2. Sau khi rút gọn, mẫu số vẫn còn $(x - 1)$ và tử là $1 \ne 0$.
+3. Ta có $\lim_{x \to 1^+} y = +\infty$ và $\lim_{x \to 1^-} y = -\infty$, nên $x = 1$ **vẫn là** TCĐ. Chọn D.
+Nếu sai: Chọn A là mắc bẫy "thấy tử $= 0$ thì loại ngay" mà không rút gọn trước khi tính giới hạn. Xem lại Bước 2 Cần nhớ Bài 1.22.
+
+Câu 10. [Vừa] Tìm tổng các giá trị $x_0$ của mọi đường tiệm cận đứng của đồ thị hàm số $y = \frac{x^2 - 1}{x(x - 1)(x + 2)}$.
+Gợi ý 1: Phân tích tử số $x^2 - 1 = (x - 1)(x + 1)$ rồi rút gọn nhân tử chung với mẫu.
+Gợi ý 2: Tìm các nghiệm còn lại của mẫu sau khi rút gọn, kiểm tra tử khác $0$ rồi cộng chúng lại.
+Đáp án: $-2$
+Lời giải:
+1. Rút gọn phân thức:
+   $$y = \frac{(x - 1)(x + 1)}{x(x - 1)(x + 2)} = \frac{x + 1}{x(x + 2)} \quad (x \ne 0, 1, -2)$$
+2. Kiểm tra $x = 1$: $\lim_{x \to 1} y = \frac{1 + 1}{1 \cdot (1 + 2)} = \frac{2}{3}$ (hữu hạn) $\Rightarrow$ loại $x = 1$.
+3. Kiểm tra $x = 0$: tử là $1 \ne 0 \Rightarrow x = 0$ là TCĐ.
+4. Kiểm tra $x = -2$: tử là $-2 + 1 = -1 \ne 0 \Rightarrow x = -2$ là TCĐ.
+5. Tổng các giá trị $x_0$ của hai TCĐ là $0 + (-2) = -2$.
+Nếu sai: Nếu ra $-1$ là bạn quên loại $x = 1$ (nhân tử chung đã bị triệt tiêu). Xem lại Ví dụ 3 Bài 1.22.
+
+**Từ khóa tìm video**
+
+- Đường tiệm cận đứng toán 12 bẫy nhân tử chung
+- Giới hạn một bên tìm tiệm cận đứng từ bảng biến thiên
