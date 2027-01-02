@@ -1,0 +1,210 @@
+# HÓA HỌC 12, CHƯƠNG 3. Bản gọn đủ ý thi THPT, QĐ01 và V-ACT.
+
+[CHƯƠNG]
+Nhãn: CHƯƠNG 3 · HỢP CHẤT CHỨA NITROGEN
+Tiêu đề: Hợp chất chứa nitrogen
+
+[BÀI HỌC]
+Nhãn: 5.1
+Tiêu đề: Amine: cấu tạo, danh pháp và tính base
+Khi thay thế một hay nhiều nguyên tử hydrogen trong phân tử ammonia ($\ce{NH3}$) bằng gốc hydrocarbon (gốc no mạch hở như $\ce{-CH3}$, $\ce{-C2H5}$ hoặc gốc thơm như $\ce{-C6H5}$), ta thu được **amine**.
+
+**Bậc của amine** bằng **số nguyên tử H trong phân tử $\ce{NH3}$ bị thay thế** (tức là số gốc hydrocarbon gắn trực tiếp vào nguyên tử N). Đừng nhầm với bậc của alcohol (tính theo bậc nguyên tử C): ví dụ $\ce{(CH3)3C-NH2}$ là amine **bậc một** vì chỉ có 1 gốc carbon gắn vào N.
+
+- Amine bậc một: $\ce{R-NH2}$ (ví dụ $\ce{CH3NH2}$: methylamine / methanamine; $\ce{C6H5NH2}$: aniline / benzenamine).
+- Amine bậc hai: $\ce{R-NH-R'}$ (ví dụ $\ce{CH3-NH-CH3}$: dimethylamine / //N//-methylmethanamine).
+- Amine bậc ba: $\ce{R-N(R')-R''}$ (ví dụ $\ce{(CH3)3N}$: trimethylamine / //N//,//N//-dimethylmethanamine).
+
+| Công thức | Tên gốc – chức / thông thường | Tên thay thế | $M$ (g/mol) | Trạng thái & đổi màu quỳ tím |
+|---|---|---|---|---|
+| $\ce{CH3NH2}$ | methylamine | methanamine | $31$ | Khí mùi khai, tan nhiều; quỳ tím → **xanh** |
+| $\ce{C2H5NH2}$ | ethylamine | ethanamine | $45$ | Khí mùi khai, tan nhiều; quỳ tím → **xanh** |
+| $\ce{(CH3)2NH}$ | dimethylamine | //N//-methylmethanamine | $45$ | Khí mùi khai, tan nhiều; quỳ tím → **xanh** |
+| $\ce{(CH3)3N}$ | trimethylamine | //N//,//N//-dimethylmethanamine | $59$ | Khí mùi khai, tan nhiều; quỳ tím → **xanh** |
+| $\ce{C6H5NH2}$ | aniline (phenylamine) | benzenamine | $93$ | Lỏng, ít tan; **không** đổi màu quỳ tím |
+
+**Bản chất tính base của amine:** trên nguyên tử N luôn còn một **cặp electron chưa liên kết** (cặp electron tự do) có khả năng nhận proton $\ce{H+}$ (theo thuyết Brønsted–Lowry). Mật độ electron trên N càng giàu thì tính base càng mạnh.
+
+- **Gốc đẩy electron** (gốc alkyl như $\ce{-CH3}$, $\ce{-C2H5}$) đẩy electron về phía N → làm **tăng** tính base so với $\ce{NH3}$.
+- **Gốc hút electron** (gốc phenyl $\ce{-C6H5}$) hút cặp electron tự do của N liên hợp vào vòng benzene → làm **giảm mạnh** tính base (aniline yếu hơn cả $\ce{NH3}$).
+- **Trong pha khí** (chỉ xét hiệu ứng electron): amine bậc ba > bậc hai > bậc một > $\ce{NH3}$ > aniline.
+- **Trong dung dịch nước** (còn phụ thuộc **sự hydrate hóa** – khả năng ion ammonium tạo liên kết hydrogen với nước, trong đó ion nhiều H hơn được bền hóa tốt hơn): với nhóm methyl, thứ tự tăng dần là **$\ce{C6H5NH2} < \ce{NH3} < \ce{(CH3)3N} < \ce{CH3NH2} < \ce{(CH3)2NH}$**.
+
+**Các phản ứng hóa học trọng tâm:**
+
+1. **Tác dụng với acid ($\ce{HCl}$):** tạo muối ammonium tan trong nước (phản ứng dùng để tách amine ra khỏi hỗn hợp không tan).
+
+$$\ce{R-NH2} + \ce{HCl} \longrightarrow \ce{R-NH3Cl}$$
+
+2. **Tác dụng với dung dịch $\ce{FeCl3}$:** các alkylamine tạo môi trường kiềm chứa $\ce{OH-}$ trong nước nên sinh kết tủa **nâu đỏ** $\ce{Fe(OH)3}$:
+
+$$3\ce{CH3NH2} + \ce{FeCl3} + 3\ce{H2O} \longrightarrow \ce{Fe(OH)3}\downarrow + 3\ce{CH3NH3Cl}$$
+
+3. **Tác dụng với $\ce{Cu(OH)2}$:** dung dịch methylamine hoặc ethylamine dư hòa tan kết tủa xanh nhạt $\ce{Cu(OH)2}$ tạo dung dịch phức chất màu **xanh lam** (phân tử amine làm phối tử giống $\ce{NH3}$):
+
+$$\ce{Cu(OH)2} + 4\ce{CH3NH2} \longrightarrow \ce{[Cu(CH3NH2)4](OH)2}$$
+
+4. **Tác dụng với nitrous acid ($\ce{HNO2}$)** (nhận biết amine bậc một):
+   - Alkylamine bậc một ở nhiệt độ thường sủi bọt khí không màu $\ce{N2}$: $\ce{R-NH2} + \ce{HNO2} \longrightarrow \ce{R-OH} + \ce{N2}\uparrow + \ce{H2O}$.
+   - Aniline ở nhiệt độ thấp ($0\text{–}5\,^\circ\text{C}$) tạo **muối diazonium** (ứng dụng tổng hợp phẩm nhuộm azo): $\ce{C6H5NH2} + \ce{HNO2} + \ce{HCl} \xrightarrow{0\text{–}5\,^\circ\text{C}} \ce{[C6H5N2]+Cl-} + 2\ce{H2O}$.
+5. **Phản ứng thế bromine vào vòng thơm của aniline:** nhóm $\ce{-NH2}$ đẩy electron mạnh làm hoạt hóa các vị trí //ortho// và //para// (vị trí 2, 4, 6), nên aniline phản ứng tức thì với **nước bromine** tạo **kết tủa trắng 2,4,6-tribromoaniline** ($M = 330\text{ g/mol}$):
+
+$$\ce{C6H5NH2} + 3\ce{Br2} \longrightarrow \ce{C6H2Br3NH2}\downarrow + 3\ce{HBr}$$
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ 1
+Tiêu đề: Phản ứng tạo muối của ethylamine và bromine hóa aniline
+a) Cho $9{,}0\text{ g}$ ethylamine ($\ce{C2H5NH2}$, $M = 45\text{ g/mol}$) tác dụng vừa đủ với dung dịch $\ce{HCl}$ ($M = 36{,}5\text{ g/mol}$). Tính khối lượng muối thu được.
+b) Cho $9{,}3\text{ g}$ aniline ($\ce{C6H5NH2}$, $M = 93\text{ g/mol}$) tác dụng hoàn toàn với nước bromine dư. Tính khối lượng kết tủa trắng thu được ($M_{\ce{C6H2Br3NH2}} = 330\text{ g/mol}$).
+Lời giải:
+1. Giải ý a — tính số mol ethylamine:
+
+$$n_{\ce{C2H5NH2}} = \frac{9{,}0}{45} = 0{,}20\text{ mol}$$
+
+2. Theo phương trình $\ce{C2H5NH2} + \ce{HCl} \longrightarrow \ce{C2H5NH3Cl}$, ta có $n_{\ce{HCl}} = 0{,}20\text{ mol}$. Áp dụng bảo toàn khối lượng:
+
+$$m_{\text{muối}} = m_{\text{amine}} + m_{\ce{HCl}} = 9{,}0 + 0{,}20 \times 36{,}5 = 9{,}0 + 7{,}3 = 16{,}3\text{ g}$$
+
+*(Kiểm tra lại bằng khối lượng mol muối: $M_{\ce{C2H5NH3Cl}} = 45 + 36{,}5 = 81{,}5\text{ g/mol} \implies 0{,}20 \times 81{,}5 = 16{,}3\text{ g}$.)*
+
+3. Giải ý b — tính số mol aniline:
+
+$$n_{\ce{C6H5NH2}} = \frac{9{,}3}{93} = 0{,}10\text{ mol}$$
+
+4. Theo phương trình $\ce{C6H5NH2} + 3\ce{Br2} \longrightarrow \ce{C6H2Br3NH2}\downarrow + 3\ce{HBr}$, số mol kết tủa bằng số mol aniline ($0{,}10\text{ mol}$):
+
+$$m_{\text{kết tủa}} = 0{,}10 \times 330 = 33{,}0\text{ g}$$
+
+[CÂU HỎI NHANH]
+Câu 1. Hợp chất amine có công thức cấu tạo $\ce{(CH3)3C-NH2}$ thuộc bậc nào?
+A. Amine bậc ba
+*B. Amine bậc một
+C. Amine bậc hai
+D. Muối ammonium bậc bốn
+Lời giải: Chọn B. Bậc của amine được tính bằng số nguyên tử H của phân tử $\ce{NH3}$ bị thay thế (tức số gốc hydrocarbon gắn trực tiếp vào N). Ở $\ce{(CH3)3C-NH2}$, chỉ có 1 gốc carbon gắn vào nguyên tử N nên đây là amine bậc một.
+
+Câu 2. Trong dung dịch nước, dãy chất nào sau đây xếp đúng theo chiều **tăng dần** lực base?
+A. Dimethylamin < methylamine < ammonia < aniline
+B. Ammonia < aniline < methylamine < dimethylamine
+C. Methylamine < dimethylamine < ammonia < aniline
+*D. Aniline < ammonia < methylamine < dimethylamine
+Lời giải: Chọn D. Gốc phenyl $\ce{-C6H5}$ hút electron làm aniline yếu hơn cả $\ce{NH3}$; các gốc methyl đẩy electron làm methylamine và dimethylamine mạnh hơn $\ce{NH3}$, trong đó dimethylamine có 2 nhóm đẩy nên mạnh nhất trong dãy.
+
+Câu 3. Cho $6{,}2\text{ g}$ methylamine ($\ce{CH3NH2}$, $M = 31\text{ g/mol}$) phản ứng hoàn toàn với dung dịch $\ce{HCl}$ dư ($M = 36{,}5\text{ g/mol}$). Khối lượng muối methylammonium chloride thu được là bao nhiêu?
+*A. $13{,}5\text{ g}$
+B. $10{,}8\text{ g}$
+C. $14{,}5\text{ g}$
+D. $16{,}3\text{ g}$
+Lời giải: Chọn A. Số mol methylamine là $6{,}2 / 31 = 0{,}20\text{ mol}$, nên $n_{\ce{HCl}} = 0{,}20\text{ mol}$. Bảo toàn khối lượng cho $m_{\text{muối}} = 6{,}2 + 0{,}20 \times 36{,}5 = 13{,}5\text{ g}$.
+
+Câu 4. Nhỏ vài giọt nước bromine vào ống nghiệm chứa dung dịch aniline ở nhiệt độ thường. Hiện tượng xảy ra là gì?
+A. Dung dịch chuyển sang màu tím
+B. Sủi bọt khí không màu
+*C. Xuất hiện kết tủa trắng
+D. Tạo kết tủa nâu đỏ
+Lời giải: Chọn C. Nhóm $\ce{-NH2}$ hoạt hóa mạnh vòng benzene tại các vị trí //ortho// và //para//, làm aniline phản ứng ngay với nước bromine tạo kết tủa trắng 2,4,6-tribromoaniline ($\ce{C6H2Br3NH2}$).
+
+Câu 5. Phản ứng nào sau đây tạo thành **muối diazonium** ($\ce{[C6H5N2]+Cl-}$)?
+A. Cho methylamine tác dụng với $\ce{HNO2}$ ở nhiệt độ thường
+*B. Cho aniline tác dụng với $\ce{HNO2}$ và $\ce{HCl}$ ở $0\text{–}5\,^\circ\text{C}$
+C. Cho aniline tác dụng với dung dịch $\ce{NaOH}$ dư
+D. Cho ethylamine tác dụng với dung dịch $\ce{FeCl3}$
+Lời giải: Chọn B. Chỉ arylamine bậc một như aniline tác dụng với $\ce{HNO2}$ và acid mạnh ($\ce{HCl}$) ở nhiệt độ thấp ($0\text{–}5\,^\circ\text{C}$) mới tạo muối diazonium bền tạm thời, dùng tổng hợp phẩm nhuộm azo.
+
+[BÀI HỌC]
+Nhãn: 5.2
+Tiêu đề: Amino acid, peptide, protein và enzyme
+**Amino acid** là hợp chất hữu cơ tạp chức chứa đồng thời nhóm amino ($\ce{-NH2}$, có tính base) và nhóm carboxyl ($\ce{-COOH}$, có tính acid). Các **$\alpha$-amino acid** (nhóm $\ce{-NH2}$ gắn vào carbon số 2, ngay cạnh nhóm $\ce{-COOH}$) là đơn vị xây dựng nên peptide và protein.
+
+| Tên amino acid (kí hiệu) | Công thức cấu tạo thu gọn | $M$ (g/mol) | Số nhóm $\ce{-NH2}$ / $\ce{-COOH}$ | Màu quỳ tím | $\text{pI}$ gần đúng |
+|---|---|---|---|---|---|
+| Glycine (Gly) | $\ce{H2N-CH2-COOH}$ | $75$ | 1 / 1 | Không đổi | $\approx 6{,}0$ |
+| Alanine (Ala) | $\ce{H2N-CH(CH3)-COOH}$ | $89$ | 1 / 1 | Không đổi | $\approx 6{,}0$ |
+| Valine (Val) | $\ce{(CH3)2CH-CH(NH2)-COOH}$ | $117$ | 1 / 1 | Không đổi | $\approx 6{,}0$ |
+| Glutamic acid (Glu) | $\ce{HOOC-CH2-CH2-CH(NH2)-COOH}$ | $147$ | 1 / **2** | Hóa **đỏ** (hồng) | $\approx 3{,}2$ |
+| Lysine (Lys) | $\ce{H2N-[CH2]4-CH(NH2)-COOH}$ | $146$ | **2** / 1 | Hóa **xanh** | $\approx 9{,}7$ |
+
+**Ion lưỡng cực và tính lưỡng tính:** trong phân tử ở dạng tinh thể và dung dịch nước, nhóm $\ce{-COOH}$ nhường $\ce{H+}$ cho nhóm $\ce{-NH2}$ tạo **ion lưỡng cực** $\ce{H3N+-R-COO-}$. Nhờ lực hút tĩnh điện giữa các ion trái dấu, amino acid là chất rắn kết tinh, nóng chảy cao và tan tốt trong nước. Do có cả nhóm acid lẫn base, amino acid có **tính lưỡng tính** (phản ứng với cả acid mạnh như $\ce{HCl}$ lẫn base mạnh như $\ce{NaOH}$).
+
+**Điểm đẳng điện ($\text{pI}$) và sự điện di (di chuyển trong điện trường):** $\text{pI}$ là giá trị $\text{pH}$ mà tại đó tổng điện tích của amino acid bằng $0$ (dạng ion lưỡng cực chiếm ưu thế).
+
+- Nếu **$\text{pH} < \text{pI}$** (môi trường giàu $\ce{H+}$): amino acid nhận thêm $\ce{H+}$ thành **cation** (mang điện `+`) → di chuyển về **cực âm (cathode)**.
+- Nếu **$\text{pH} = \text{pI}$**: phân tử trung hòa điện → **gần như không di chuyển**.
+- Nếu **$\text{pH} > \text{pI}$** (môi trường nghèo $\ce{H+}$ / giàu $\ce{OH-}$): amino acid nhường $\ce{H+}$ thành **anion** (mang điện `−`) → di chuyển về **cực dương (anode)**.
+
+**Peptide:** là hợp chất tạo từ $2$ đến $50$ gốc $\alpha$-amino acid liên kết với nhau qua **liên kết peptide** ($\ce{-CO-NH-}$). Một peptide mạch hở gồm $k$ gốc $\alpha$-amino acid có **$k - 1$ liên kết peptide**, và khi ghép $k$ phân tử amino acid sẽ tách ra **$k - 1$ phân tử $\ce{H2O}$**:
+
+$$M_{\text{peptide}} = \sum M_{\text{amino acid}} - 18(k - 1)$$
+
+- **Thủy phân hoàn toàn peptide:** trong môi trường nước (xúc tác acid/kiềm/enzyme), cắt hết $k - 1$ liên kết peptide thu lại $\alpha$-amino acid (hoặc muối tương ứng). Với peptide mạch hở gồm $k$ gốc amino acid đơn giản (mỗi gốc chỉ có 1 $\ce{-NH2}$ và 1 $\ce{-COOH}$), $1\text{ mol}$ peptide phản ứng với **$k\text{ mol}$ $\ce{NaOH}$** tạo muối và **$1\text{ mol}$ $\ce{H2O}$**.
+- **Phản ứng màu biuret:** peptide có từ **$2$ liên kết peptide trở lên** (tức **từ tripeptide trở lên**, và protein) phản ứng với $\ce{Cu(OH)2}$ trong môi trường kiềm tạo phức chất **màu tím**. **Bẫy:** dipeptide (chỉ 1 liên kết peptide) **không** có phản ứng này.
+
+**Protein và enzyme:** **protein** là polypeptide có phân tử khối lớn (hàng nghìn đến hàng triệu amu). Ngoài phản ứng thủy phân và màu biuret (tím), protein còn tạo **kết tủa màu vàng** với $\ce{HNO3}$ đặc (nếu chứa gốc amino acid thơm) và bị **đông tụ / biến tính** khi gặp nhiệt độ cao, acid, base, muối kim loại nặng ($\ce{Cu^{2+}}$, $\ce{Hg^{2+}}$...) hoặc cồn do phá vỡ cấu trúc không gian. **Enzyme** phần lớn là protein, đóng vai trò chất xúc tác sinh học có tính **đặc hiệu (chọn lọc) rất cao** và hoạt động tối ưu trong vùng nhiệt độ, pH nhất định (quá nóng sẽ biến tính mất hoạt tính).
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ 2
+Tiêu đề: Tính lưỡng tính của lysine và thủy phân tripeptide trong kiềm
+a) Cho $14{,}6\text{ g}$ lysine ($\ce{C6H14N2O2}$, $M = 146\text{ g/mol}$) tác dụng vừa đủ với dung dịch $\ce{HCl}$ $1\text{ M}$ ($M = 36{,}5\text{ g/mol}$). Tính thể tích dung dịch $\ce{HCl}$ cần dùng và khối lượng muối thu được.
+b) Thủy phân hoàn toàn $0{,}10\text{ mol}$ tripeptide mạch hở Gly–Ala–Val bằng dung dịch $\ce{NaOH}$ dư đun nóng. Tính khối lượng hỗn hợp muối thu được ($M_{\text{Gly}} = 75$, $M_{\text{Ala}} = 89$, $M_{\text{Val}} = 117\text{ g/mol}$).
+Lời giải:
+1. Giải ý a — tính số mol lysine:
+
+$$n_{\text{Lys}} = \frac{14{,}6}{146} = 0{,}10\text{ mol}$$
+
+Mỗi phân tử lysine chứa **2 nhóm $\ce{-NH2}$**, nên phản ứng với $\ce{HCl}$ theo tỉ lệ $1 : 2$:
+
+$$n_{\ce{HCl}} = 2 \times 0{,}10 = 0{,}20\text{ mol} \implies V_{\ce{HCl}} = \frac{0{,}20}{1} = 0{,}20\text{ L} = 200\text{ mL}$$
+
+Áp dụng bảo toàn khối lượng (phản ứng cộng không sinh nước):
+
+$$m_{\text{muối}} = 14{,}6 + 0{,}20 \times 36{,}5 = 14{,}6 + 7{,}3 = 21{,}9\text{ g}$$
+
+2. Giải ý b — tính phân tử khối tripeptide Gly–Ala–Val (3 gốc, tách 2 phân tử $\ce{H2O}$):
+
+$$M_{\text{Gly–Ala–Val}} = 75 + 89 + 117 - 2 \times 18 = 281 - 36 = 245\text{ g/mol}$$
+
+3. Phương trình thủy phân trong $\ce{NaOH}$ (tripeptide gồm 3 gốc đơn giản nên dùng $3\text{ mol}$ $\ce{NaOH}$, sinh $1\text{ mol}$ $\ce{H2O}$ từ việc trung hòa $\ce{-COOH}$ đầu C):
+
+$$\text{Gly–Ala–Val} + 3\ce{NaOH} \xrightarrow{t^\circ} \text{GlyNa} + \text{AlaNa} + \text{ValNa} + \ce{H2O}$$
+
+4. Áp dụng bảo toàn khối lượng cho $0{,}10\text{ mol}$ tripeptide:
+
+$$m_{\text{muối}} = 0{,}10 \times 245 + 0{,}30 \times 40 - 0{,}10 \times 18 = 24{,}5 + 12{,}0 - 1{,}8 = 34{,}7\text{ g}$$
+
+*(Kiểm chứng bằng cách cộng trực tiếp khối lượng từng muối: $0{,}10 \times (97 + 111 + 139) = 34{,}7\text{ g}$, hoàn toàn khớp.)*
+
+[CÂU HỎI NHANH]
+Câu 1. Biết điểm đẳng điện ($\text{pI}$) gần đúng của Glu là $3{,}2$, Gly là $6{,}0$ và Lys là $9{,}7$. Khi đặt hỗn hợp ba chất này vào điện trường ở $\text{pH} = 6{,}0$, nhận định nào sau đây **đúng**?
+A. Lysine mang điện tích âm nên di chuyển về cực dương (anode)
+B. Glutamic acid trung hòa điện nên đứng yên tại vạch xuất phát
+*C. Glutamic acid mang điện tích âm nên di chuyển về cực dương (anode)
+D. Glycine mang điện tích dương nên di chuyển về cực âm (cathode)
+Lời giải: Chọn C. Vì $\text{pH} = 6{,}0 > \text{pI}_{\text{Glu}} = 3{,}2$, glutamic acid tồn tại chủ yếu ở dạng anion (mang điện âm) nên di chuyển về cực dương (anode). Tại $\text{pH} = 6{,}0$, Gly gần như đứng yên còn Lys ($\text{pH} < \text{pI}_{\text{Lys}}$) mang điện dương nên về cực âm (cathode).
+
+Câu 2. Chất nào sau đây **không** cho phản ứng màu biuret (tạo màu tím) với $\ce{Cu(OH)2}$ trong môi trường kiềm?
+*A. Gly–Ala
+B. Gly–Ala–Val
+C. Ala–Gly–Ala–Gly
+D. Lòng trắng trứng (chứa albumin)
+Lời giải: Chọn A. Phản ứng màu biuret đòi hỏi phân tử có từ 2 liên kết peptide trở lên (từ tripeptide trở lên). Gly–Ala là dipeptide, chỉ có 1 liên kết peptide nên không cho màu tím.
+
+Câu 3. Phân tử khối của tripeptide mạch hở Gly–Ala–Gly (biết $M_{\text{Gly}} = 75$, $M_{\text{Ala}} = 89\text{ g/mol}$) là bao nhiêu?
+A. $239\text{ g/mol}$
+B. $221\text{ g/mol}$
+C. $185\text{ g/mol}$
+*D. $203\text{ g/mol}$
+Lời giải: Chọn D. Tripeptide gồm 3 gốc amino acid nên tạo 2 liên kết peptide và tách ra 2 phân tử $\ce{H2O}$ ($M = 18$). Do đó $M = 75 + 89 + 75 - 2 \times 18 = 239 - 36 = 203\text{ g/mol}$.
+
+Câu 4. Cho $14{,}7\text{ g}$ glutamic acid ($\ce{C5H9NO4}$, $M = 147\text{ g/mol}$) tác dụng vừa đủ với dung dịch $\ce{NaOH}$. Khối lượng muối sodium thu được là bao nhiêu?
+A. $16{,}9\text{ g}$
+B. $22{,}7\text{ g}$
+*C. $19{,}1\text{ g}$
+D. $18{,}3\text{ g}$
+Lời giải: Chọn C. Ta có $n_{\text{Glu}} = 14{,}7 / 147 = 0{,}10\text{ mol}$. Vì glutamic acid có **2 nhóm $\ce{-COOH}$**, nó phản ứng với $0{,}20\text{ mol}$ $\ce{NaOH}$ và sinh $0{,}20\text{ mol}$ $\ce{H2O}$. Bảo toàn khối lượng cho $m_{\text{muối}} = 14{,}7 + 0{,}20 \times 40 - 0{,}20 \times 18 = 19{,}1\text{ g}$.
+
+Câu 5. Phát biểu nào sau đây **đúng** khi nói về enzyme?
+A. Enzyme là các polysaccharide giúp tăng tốc độ phản ứng hóa học
+*B. Phần lớn enzyme có bản chất là protein, có tính chọn lọc cao và dễ mất hoạt tính khi đun quá nóng
+C. Enzyme chỉ hoạt động được trong môi trường acid đặc và nhiệt độ trên $100\,^\circ\text{C}$
+D. Enzyme bị tiêu hao hoàn toàn thành sản phẩm mới sau mỗi phản ứng sinh hóa
+Lời giải: Chọn B. Enzyme phần lớn là protein, xúc tác sinh học đặc hiệu theo cơ chất và dễ bị biến tính (mất hoạt tính) ở nhiệt độ cao hoặc pH khắc nghiệt. Là chất xúc tác nên enzyme không bị tiêu hao sau phản ứng.

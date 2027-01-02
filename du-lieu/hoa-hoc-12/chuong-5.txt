@@ -1,0 +1,196 @@
+# HÓA HỌC 12, CHƯƠNG 5. Bản gọn đủ ý thi THPT, QĐ01 và V-ACT.
+
+[CHƯƠNG]
+Nhãn: CHƯƠNG 5 · PIN ĐIỆN VÀ ĐIỆN PHÂN
+Tiêu đề: Pin điện và điện phân
+
+[BÀI HỌC]
+Nhãn: 7.1
+Tiêu đề: Thế điện cực chuẩn và pin Galvani
+Một **cặp oxi hóa – khử** gồm dạng oxi hóa ($M^{n+}$) và dạng khử ($M$) của cùng một nguyên tố, viết là $M^{n+}/M$. **Thế điện cực chuẩn** $E^\circ_{M^{n+}/M}$ (đơn vị: V) đo khả năng nhận electron của dạng oxi hóa ở điều kiện chuẩn ($25\,^\circ\text{C}$, nồng độ ion $1\text{ M}$, áp suất khí $1\text{ bar}$), lấy điện cực hydrogen chuẩn ($2\ce{H+}/\ce{H2}$, $E^\circ = 0{,}00\text{ V}$) làm mốc.
+
+Quy tắc cốt lõi để đọc bảng $E^\circ$:
+
+- $E^\circ$ càng **nhỏ** $\implies$ dạng khử ($M$) có **tính khử càng mạnh**, dạng oxi hóa ($M^{n+}$) có tính oxi hóa càng yếu.
+- $E^\circ$ càng **lớn** $\implies$ dạng oxi hóa ($M^{n+}$) có **tính oxi hóa càng mạnh**, dạng khử ($M$) có tính khử càng yếu.
+
+| Cặp oxi hóa – khử | $E^\circ$ (V) | Cặp oxi hóa – khử | $E^\circ$ (V) |
+|---|---|---|---|
+| $\ce{Mg^{2+}/Mg}$ | $-2{,}36$ | $\ce{2H+/H2}$ | $0{,}00$ |
+| $\ce{Al^{3+}/Al}$ | $-1{,}66$ | $\ce{Cu^{2+}/Cu}$ | $+0{,}34$ |
+| $\ce{Zn^{2+}/Zn}$ | $-0{,}76$ | $\ce{Fe^{3+}/Fe^{2+}}$ | $+0{,}77$ |
+| $\ce{Fe^{2+}/Fe}$ | $-0{,}44$ | $\ce{Ag+/Ag}$ | $+0{,}80$ |
+| $\ce{Ni^{2+}/Ni}$ | $-0{,}26$ | | |
+
+*(Các giá trị $E^\circ$ trên làm tròn 2 chữ số thập phân; trong đề thi số liệu chính xác luôn được cho sẵn.)*
+
+**Quy tắc $\alpha$ (dự đoán phản ứng tự xảy ra):** dạng oxi hóa của cặp có $E^\circ$ **lớn hơn** oxi hóa được dạng khử của cặp có $E^\circ$ **nhỏ hơn**, tạo ra dạng oxi hóa yếu hơn và dạng khử yếu hơn:
+
+$$E^\circ_{\text{cặp oxi hóa}} > E^\circ_{\text{cặp khử}} \implies \text{phản ứng tự xảy ra ở điều kiện chuẩn}$$
+
+**Pin Galvani (pin điện hóa)** chuyển hóa **hóa năng thành điện năng** nhờ tách hai bán phản ứng oxi hóa và khử ở hai điện cực riêng biệt:
+
+- **Anode (cực âm `−`):** kim loại có $E^\circ$ **nhỏ hơn**, nơi xảy ra **sự oxi hóa** ($M_1 \longrightarrow M_1^{n+} + n\text{e}$).
+- **Cathode (cực dương `+`):** nơi có $E^\circ$ **lớn hơn**, nơi xảy ra **sự khử** ($M_2^{m+} + m\text{e} \longrightarrow M_2$).
+- **Chiều dòng electron ở mạch ngoài:** đi từ **anode (`−`) sang cathode (`+`)** (còn chiều dòng điện quy ước ngược lại, từ `+` sang `−`).
+- **Cầu muối:** chứa dung dịch chất điện li (như $\ce{KCl}$, $\ce{KNO3}$) giúp khép kín mạch điện và trung hòa điện tích hai dung dịch.
+- **Kí hiệu pin chuẩn:** $\ce{(-) M1 | M1^{n+} || M2^{m+} | M2 (+)}$ (anode bên trái, cathode bên phải, dấu `||` là cầu muối).
+- **Sức điện động chuẩn của pin:**
+
+$$E^\circ_{\text{pin}} = E^\circ_{\text{cathode}} - E^\circ_{\text{anode}} = E^\circ_{\text{lớn}} - E^\circ_{\text{nhỏ}} > 0$$
+
+*(Khi mắc nhiều pin giống hoặc khác nhau nối tiếp, sức điện động của bộ pin bằng tổng sức điện động từng pin: $E_{\text{bộ}} = \sum E_i$.)*
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ 1
+Tiêu đề: Xác định cực, chiều electron và tính sức điện động chuẩn của pin
+Cho $E^\circ_{\ce{Zn^{2+}/Zn}} = -0{,}76\text{ V}$, $E^\circ_{\ce{Fe^{2+}/Fe}} = -0{,}44\text{ V}$, $E^\circ_{\ce{Cu^{2+}/Cu}} = +0{,}34\text{ V}$, $E^\circ_{\ce{Ag+/Ag}} = +0{,}80\text{ V}$.
+
+a) Với pin Daniell ($\ce{Zn-Cu}$), hãy xác định anode, cathode, chiều dòng electron mạch ngoài, viết phương trình hóa học tổng quát và tính $E^\circ_{\text{pin}}$.
+b) Viết kí hiệu pin chuẩn và tính $E^\circ_{\text{pin}}$ của pin điện hóa ghép từ hai cặp $\ce{Fe^{2+}/Fe}$ và $\ce{Ag+/Ag}$.
+Lời giải:
+1. Giải ý a — so sánh thế điện cực chuẩn: $E^\circ_{\ce{Zn^{2+}/Zn}} = -0{,}76\text{ V} < E^\circ_{\ce{Cu^{2+}/Cu}} = +0{,}34\text{ V}$.
+   - **Anode (`−`):** điện cực $\ce{Zn}$ (xảy ra sự oxi hóa: $\ce{Zn -> Zn^{2+} + 2e}$).
+   - **Cathode (`+`):** điện cực $\ce{Cu}$ (xảy ra sự khử: $\ce{Cu^{2+} + 2e -> Cu}$).
+   - **Chiều electron mạch ngoài:** từ điện cực $\ce{Zn}$ sang điện cực $\ce{Cu}$.
+   - **Phương trình tổng quát:** $\ce{Zn + Cu^{2+} -> Zn^{2+} + Cu}$.
+2. Tính sức điện động chuẩn pin Daniell:
+
+$$E^\circ_{\text{pin}} = E^\circ_{\text{cathode}} - E^\circ_{\text{anode}} = 0{,}34 - (-0{,}76) = 1{,}10\text{ V}$$
+
+3. Giải ý b — so sánh: $E^\circ_{\ce{Fe^{2+}/Fe}} = -0{,}44\text{ V} < E^\circ_{\ce{Ag+/Ag}} = +0{,}80\text{ V}$, nên $\ce{Fe}$ là anode (`−`) và $\ce{Ag}$ là cathode (`+`).
+   - **Kí hiệu pin chuẩn:** `(-) Fe | Fe2+ || Ag+ | Ag (+)`
+   - **Sức điện động chuẩn:**
+
+$$E^\circ_{\text{pin}} = 0{,}80 - (-0{,}44) = 1{,}24\text{ V}$$
+
+[CÂU HỎI NHANH]
+Câu 1. Trong pin Galvani $\ce{Zn-Cu}$ (với $E^\circ_{\ce{Zn^{2+}/Zn}} = -0{,}76\text{ V}$ và $E^\circ_{\ce{Cu^{2+}/Cu}} = +0{,}34\text{ V}$), phát biểu nào sau đây **đúng** về anode?
+*A. Anode là điện cực $\ce{Zn}$ (cực âm), nơi xảy ra sự oxi hóa $\ce{Zn}$ thành $\ce{Zn^{2+}}$
+B. Anode là điện cực $\ce{Zn}$ (cực dương), nơi xảy ra sự khử $\ce{Zn^{2+}}$ thành $\ce{Zn}$
+C. Anode là điện cực $\ce{Cu}$ (cực dương), nơi xảy ra sự khử $\ce{Cu^{2+}}$ thành $\ce{Cu}$
+D. Anode là điện cực $\ce{Cu}$ (cực âm), nơi xảy ra sự oxi hóa $\ce{Cu}$ thành $\ce{Cu^{2+}}$
+Lời giải: Chọn A. Vì $E^\circ_{\ce{Zn^{2+}/Zn}} < E^\circ_{\ce{Cu^{2+}/Cu}}$, $\ce{Zn}$ đóng vai trò anode (cực âm) và bị oxi hóa nhường electron: $\ce{Zn -> Zn^{2+} + 2e}$.
+
+Câu 2. Cho $E^\circ_{\ce{Mg^{2+}/Mg}} = -2{,}36\text{ V}$ và $E^\circ_{\ce{Cu^{2+}/Cu}} = +0{,}34\text{ V}$. Sức điện động chuẩn của pin điện hóa $\ce{Mg-Cu}$ là bao nhiêu?
+A. $2{,}02\text{ V}$
+B. $-2{,}70\text{ V}$
+C. $1{,}10\text{ V}$
+*D. $2{,}70\text{ V}$
+Lời giải: Chọn D. Áp dụng công thức $E^\circ_{\text{pin}} = E^\circ_{\text{lớn}} - E^\circ_{\text{nhỏ}} = 0{,}34 - (-2{,}36) = 2{,}70\text{ V}$.
+
+Câu 3. Khi pin Galvani $\ce{Fe-Cu}$ ($E^\circ_{\ce{Fe^{2+}/Fe}} = -0{,}44\text{ V}$, $E^\circ_{\ce{Cu^{2+}/Cu}} = +0{,}34\text{ V}$) hoạt động, dòng electron ở mạch ngoài chuyển động theo chiều nào?
+A. Từ điện cực $\ce{Cu}$ sang điện cực $\ce{Fe}$
+*B. Từ điện cực $\ce{Fe}$ sang điện cực $\ce{Cu}$
+C. Từ cầu muối đi thẳng ra dây dẫn ngoài
+D. Không chuyển động vì hai dung dịch không trộn lẫn
+Lời giải: Chọn B. Electron luôn đi qua dây dẫn mạch ngoài từ anode (cực âm, kim loại có $E^\circ$ nhỏ hơn là $\ce{Fe}$) sang cathode (cực dương, $\ce{Cu}$).
+
+Câu 4. Cho bảng thế điện cực chuẩn: $\ce{Fe^{2+}/Fe}$ ($-0{,}44\text{ V}$), $\ce{Cu^{2+}/Cu}$ ($+0{,}34\text{ V}$), $\ce{Fe^{3+}/Fe^{2+}}$ ($+0{,}77\text{ V}$), $\ce{Ag+/Ag}$ ($+0{,}80\text{ V}$). Phản ứng nào sau đây **tự xảy ra** ở điều kiện chuẩn?
+*A. $\ce{Cu + 2Fe^{3+} -> Cu^{2+} + 2Fe^{2+}}$
+B. $\ce{Cu + Fe^{2+} -> Cu^{2+} + Fe}$
+C. $\ce{2Ag + Cu^{2+} -> 2Ag+ + Cu}$
+D. $\ce{Fe^{2+} + Cu -> Fe + Cu^{2+}}$
+Lời giải: Chọn A. Theo quy tắc $\alpha$, cặp oxi hóa phải có $E^\circ$ lớn hơn cặp khử. Ở A, $E^\circ_{\ce{Fe^{3+}/Fe^{2+}}} = +0{,}77\text{ V} > E^\circ_{\ce{Cu^{2+}/Cu}} = +0{,}34\text{ V}$ nên phản ứng tự xảy ra. Ba đáp án còn lại đều ngược chiều quy tắc $\alpha$.
+
+Câu 5. Cho $E^\circ_{\ce{Ni^{2+}/Ni}} = -0{,}26\text{ V}$ và $E^\circ_{\ce{Ag+/Ag}} = +0{,}80\text{ V}$. Kí hiệu pin chuẩn và sức điện động chuẩn của pin điện hóa tạo bởi hai cặp này là gì?
+A. `(-) Ag | Ag+ || Ni2+ | Ni (+)` và $E^\circ_{\text{pin}} = 0{,}54\text{ V}$
+B. `(-) Ni | Ni2+ || Ag+ | Ag (+)` và $E^\circ_{\text{pin}} = 0{,}54\text{ V}$
+*C. `(-) Ni | Ni2+ || Ag+ | Ag (+)` và $E^\circ_{\text{pin}} = 1{,}06\text{ V}$
+D. `(-) Ag | Ag+ || Ni2+ | Ni (+)` và $E^\circ_{\text{pin}} = 1{,}06\text{ V}$
+Lời giải: Chọn C. Vì $-0{,}26\text{ V} < +0{,}80\text{ V}$, $\ce{Ni}$ là anode (đặt bên trái dấu `||`), $\ce{Ag}$ là cathode (đặt bên phải), và $E^\circ_{\text{pin}} = 0{,}80 - (-0{,}26) = 1{,}06\text{ V}$.
+
+[BÀI HỌC]
+Nhãn: 7.2
+Tiêu đề: Điện phân và định luật Faraday
+**Điện phân** là quá trình dùng dòng điện một chiều chạy qua chất điện li nóng chảy hoặc dung dịch chất điện li để gây ra phản ứng oxi hóa – khử **không tự xảy ra** (chuyển hóa **điện năng thành hóa năng**).
+
+**Bẫy dấu điện cực (so với pin Galvani):** quy luật bản chất phản ứng **không đổi**, chỉ có **dấu `+`/`−` bị đảo ngược**:
+
+- **Cathode (cực âm `−`):** vẫn xảy ra **sự khử** (ion dương hoặc $\ce{H2O}$ nhận electron).
+- **Anode (cực dương `+`):** vẫn xảy ra **sự oxi hóa** (ion âm, $\ce{H2O}$ hoặc kim loại làm điện cực tan nhường electron).
+
+Mẹo nhớ nhanh cho cả pin và điện phân: **C**athode – **K**hử; **A**node – oxi h**o**á.
+
+**Thứ tự điện phân dung dịch với điện cực trơ (graphite, $\ce{Pt}$):**
+
+- **Tại cathode (`−`):** cation có tính oxi hóa mạnh hơn ($E^\circ$ lớn hơn) bị khử trước: $\ce{Ag+} > \ce{Fe^{3+}} > \ce{Cu^{2+}} > \ce{H+ (\text{acid})} > \ce{H2O}$. Các cation $\ce{K+, Na+, Ca^{2+}, Mg^{2+}, Al^{3+}}$ **không** bị khử trong nước; thay vào đó nước bị khử: $2\ce{H2O} + 2\ce{e} \longrightarrow \ce{H2}\uparrow + 2\ce{OH-}$.
+- **Tại anode (`+`):** anion có tính khử mạnh hơn bị oxi hóa trước: $\ce{S^{2-}} > \ce{I-} > \ce{Br-} > \ce{Cl-} > \ce{H2O}$. Các anion gốc acid chứa oxygen ($\ce{SO4^{2-}, NO3-, PO4^{3-}}$) và $\ce{F-}$ **không** bị oxi hóa trong nước; thay vào đó nước bị oxi hóa: $2\ce{H2O} \longrightarrow \ce{O2}\uparrow + 4\ce{H+} + 4\ce{e}$.
+
+**Ba phản ứng điện phân trọng tâm:**
+
+- **Điện phân nóng chảy $\ce{Al2O3}$** (sản xuất nhôm; thêm cryolite $\ce{Na3AlF6}$ để **hạ nhiệt độ nóng chảy** và tăng độ dẫn điện): $2\ce{Al2O3} \xrightarrow{\text{đpnc}} 4\ce{Al} + 3\ce{O2}\uparrow$.
+- **Điện phân dung dịch $\ce{NaCl}$ có màng ngăn** (sản xuất $\ce{NaOH}$, $\ce{Cl2}$, $\ce{H2}$): $2\ce{NaCl} + 2\ce{H2O} \xrightarrow{\text{đpdd, có màng ngăn}} 2\ce{NaOH} + \ce{H2}\uparrow + \ce{Cl2}\uparrow$.
+- **Điện phân dung dịch $\ce{CuSO4}$ (điện cực trơ):** $2\ce{CuSO4} + 2\ce{H2O} \xrightarrow{\text{đpdd}} 2\ce{Cu} + \ce{O2}\uparrow + 2\ce{H2SO4}$.
+
+**Định luật Faraday** (tính lượng chất sinh ra tại điện cực):
+
+$$n_e = \frac{I \cdot t}{F} \qquad \text{và} \qquad m = \frac{A \cdot I \cdot t}{n \cdot F}$$
+
+trong đó $I$ là cường độ dòng điện ($\text{A}$), $t$ là thời gian (**giây**, nhớ đổi phút/giờ sang giây), $F = 96\,500\text{ C/mol}$ là hằng số Faraday, $A$ là khối lượng mol của chất ($\text{g/mol}$), $n$ là số electron trao đổi cho $1\text{ mol}$ chất ($\ce{Ag}: 1$; $\ce{Cu}, \ce{H2}, \ce{Cl2}: 2$; $\ce{Al}: 3$; $\ce{O2}: 4$).
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ 2
+Tiêu đề: Tính lượng chất điện phân theo định luật Faraday
+Cho hằng số Faraday $F = 96\,500\text{ C/mol}$, $M_{\ce{Cu}} = 64\text{ g/mol}$, $M_{\ce{Ag}} = 108\text{ g/mol}$, thể tích mol khí ở điều kiện chuẩn ($25\,^\circ\text{C}$, $1\text{ bar}$) là $24{,}79\text{ L/mol}$.
+
+a) Điện phân dung dịch $\ce{CuSO4}$ với điện cực trơ bằng dòng điện $I = 5\text{ A}$ trong $32\text{ phút } 10\text{ giây}$. Tính khối lượng $\ce{Cu}$ bám trên cathode và thể tích khí $\ce{O2}$ thoát ra ở anode.
+b) Điện phân dung dịch $\ce{AgNO3}$ bằng dòng điện $I = 2{,}5\text{ A}$ trong $19\text{ phút } 18\text{ giây}$ để mạ bạc. Tính khối lượng $\ce{Ag}$ bám lên vật.
+Lời giải:
+1. Giải ý a — đổi thời gian sang giây:
+
+$$t = 32 \times 60 + 10 = 1930\text{ s}$$
+
+2. Tính số mol electron trao đổi:
+
+$$n_e = \frac{I \cdot t}{F} = \frac{5 \times 1930}{96\,500} = \frac{9650}{96\,500} = 0{,}10\text{ mol}$$
+
+3. Tại cathode ($\ce{Cu^{2+} + 2e -> Cu}$, $n = 2$) và tại anode ($2\ce{H2O -> O2 + 4H+ + 4e}$, $n = 4$):
+
+$$n_{\ce{Cu}} = \frac{0{,}10}{2} = 0{,}05\text{ mol} \implies m_{\ce{Cu}} = 0{,}05 \times 64 = 3{,}2\text{ g}$$
+
+$$n_{\ce{O2}} = \frac{0{,}10}{4} = 0{,}025\text{ mol} \implies V_{\ce{O2}} = 0{,}025 \times 24{,}79 = 0{,}61975\text{ L} \approx 0{,}62\text{ L}$$
+
+4. Giải ý b — đổi thời gian và tính số mol electron:
+
+$$t = 19 \times 60 + 18 = 1158\text{ s} \implies n_e = \frac{2{,}5 \times 1158}{96\,500} = \frac{2895}{96\,500} = 0{,}03\text{ mol}$$
+
+Vì $\ce{Ag+ + 1e -> Ag}$ ($n = 1$):
+
+$$m_{\ce{Ag}} = 0{,}03 \times 108 = 3{,}24\text{ g}$$
+
+[CÂU HỎI NHANH]
+Câu 1. Trong bình điện phân dung dịch với điện cực trơ, quá trình nào xảy ra tại **anode (cực dương)**?
+A. Sự khử cation kim loại
+B. Sự khử phân tử nước giải phóng khí $\ce{H2}$
+C. Sự trao đổi ion qua cầu muối
+*D. Sự oxi hóa anion hoặc phân tử nước
+Lời giải: Chọn D. Dù là pin Galvani hay bình điện phân, tại anode luôn xảy ra **sự oxi hóa**. Trong bình điện phân, anode nối với cực dương của nguồn nên thu hút anion (hoặc $\ce{H2O}$) đến nhường electron.
+
+Câu 2. Khi điện phân dung dịch $\ce{NaCl}$ có màng ngăn bằng điện cực trơ, sản phẩm khí thu được ở **cathode** và **anode** lần lượt là gì?
+A. $\ce{O2}$ và $\ce{Cl2}$
+B. $\ce{Cl2}$ và $\ce{H2}$
+*C. $\ce{H2}$ và $\ce{Cl2}$
+D. $\ce{Na}$ và $\ce{Cl2}$
+Lời giải: Chọn C. Tại cathode (`−`), $\ce{Na+}$ không bị khử trong nước nên $\ce{H2O}$ bị khử tạo khí $\ce{H2}$ (và $\ce{OH-}$). Tại anode (`+`), $\ce{Cl-}$ bị oxi hóa trước nước tạo khí $\ce{Cl2}$.
+
+Câu 3. Điện phân dung dịch $\ce{CuSO4}$ dư (điện cực trơ) với cường độ dòng điện $I = 2\text{ A}$ trong $965\text{ s}$ ($F = 96\,500\text{ C/mol}$, $M_{\ce{Cu}} = 64\text{ g/mol}$). Khối lượng $\ce{Cu}$ bám trên cathode là bao nhiêu?
+A. $1{,}28\text{ g}$
+*B. $0{,}64\text{ g}$
+C. $0{,}32\text{ g}$
+D. $2{,}56\text{ g}$
+Lời giải: Chọn B. Số mol electron là $n_e = (2 \times 965) / 96\,500 = 0{,}02\text{ mol}$. Vì $\ce{Cu^{2+} + 2e -> Cu}$, ta có $n_{\ce{Cu}} = 0{,}02 / 2 = 0{,}01\text{ mol}$, suy ra $m_{\ce{Cu}} = 0{,}01 \times 64 = 0{,}64\text{ g}$.
+
+Câu 4. Trong công nghiệp sản xuất nhôm bằng phương pháp điện phân nóng chảy $\ce{Al2O3}$, người ta thêm cryolite ($\ce{Na3AlF6}$) vào nhằm mục đích chính gì?
+*A. Hạ nhiệt độ nóng chảy của $\ce{Al2O3}$ và tăng độ dẫn điện của chất điện li
+B. Làm chất khử trực tiếp thay cho dòng điện một chiều
+C. Ngăn không cho nhôm phản ứng với khí chlorine
+D. Chuyển $\ce{Al2O3}$ thành muối tan để điện phân dung dịch
+Lời giải: Chọn A. $\ce{Al2O3}$ nguyên chất nóng chảy ở nhiệt độ rất cao ($\approx 2050\,^\circ\text{C}$); thêm cryolite giúp hạ nhiệt độ nóng chảy xuống khoảng $900\text{–}950\,^\circ\text{C}$, tiết kiệm năng lượng, đồng thời tăng độ dẫn điện và tạo lớp bảo vệ ngăn $\ce{Al}$ nóng chảy bị oxi hóa.
+
+Câu 5. Điện phân dung dịch $\ce{AgNO3}$ dư (điện cực trơ) với dòng điện $I = 1{,}93\text{ A}$ trong $25\text{ phút}$ ($F = 96\,500\text{ C/mol}$, $M_{\ce{Ag}} = 108\text{ g/mol}$). Khối lượng $\ce{Ag}$ thu được ở cathode là bao nhiêu?
+A. $1{,}62\text{ g}$
+B. $2{,}16\text{ g}$
+C. $6{,}48\text{ g}$
+*D. $3{,}24\text{ g}$
+Lời giải: Chọn D. Đổi thời gian: $t = 25 \times 60 = 1500\text{ s}$. Số mol electron: $n_e = (1{,}93 \times 1500) / 96\,500 = 2895 / 96\,500 = 0{,}03\text{ mol}$. Vì $\ce{Ag+ + 1e -> Ag}$, ta có $m_{\ce{Ag}} = 0{,}03 \times 108 = 3{,}24\text{ g}$.
