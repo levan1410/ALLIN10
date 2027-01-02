@@ -50,6 +50,7 @@ const kq2 = B.chamDauVao(mini, [
 ]);
 assert.ok(kq2.hong.includes('T-01'), 'T-01 da sai thi phai hong');
 assert.ok(!kq2.vung.includes('T-01'));
+assert.strictEqual(B.capNhatTrangThai, undefined, 'capNhatTrangThai khong dung nua phai bi go bo');
 console.log('BAN_DO_NODE_OK', r.ds.length, u1.length);
 """
     res = subprocess.run(['node', '-e', code], cwd=GOC, capture_output=True, text=True, encoding='utf8')
@@ -72,8 +73,14 @@ def thu(p):
     expect(p.locator('.dv-cau')).to_have_count(12)
     expect(p.locator('[data-dv-gio]')).to_contain_text('15:00')
 
-    # Chọn đáp án câu 1, bấm Chưa học câu 2, đóng trang mở lại vẫn còn
-    p.locator('.dv-cau').nth(0).locator('.opt-btn').first.click()
+    # Chọn đáp án ĐÚNG của câu cuối cùng (để có kĩ năng đúng trực tiếp và kĩ năng cần trước tạm vững), bấm Chưa học câu 2
+    ans_info = p.evaluate("""async () => {
+      const chu = await Kho.layChu('du-lieu/dau-vao.txt');
+      const dv = BanDo.docDauVao(chu);
+      const q = dv.phan[0].cau[0];
+      return { idx: 0, dung: q.dung, ma: q.ma };
+    }""")
+    p.locator('.dv-cau').nth(ans_info['idx']).locator('.opt-btn').nth(ans_info['dung']).click()
     p.locator('.dv-cau').nth(1).locator('[data-dv-chua-hoc]').click()
     expect(p.locator('.dv-cau').nth(1)).to_have_attribute('data-chua-hoc', '1')
     bo_cuc(p)
@@ -101,7 +108,15 @@ def thu(p):
     expect(p.locator('.dv-ket-qua')).to_contain_text('Nên bắt đầu từ đâu')
     bo_cuc(p)
 
-    # Xác nhận có lưu ontap.ki-nang sau khi nộp
-    kn = p.evaluate("Object.keys(SaoLuu.docBang('ontap.ki-nang')).length")
-    assert kn > 0, kn
-    return f'4 phần, {kn} kĩ năng ghi nhận'
+    # Xác nhận có lưu ontap.ki-nang sau khi nộp và kĩ năng đúng đầu vào được hẹn ôn sau 2 ngày + tamVung
+    kn_info = p.evaluate("""(ma) => {
+      const bang = SaoLuu.docBang('ontap.ki-nang');
+      const d = new Date();
+      const dauNay = +new Date(d.getFullYear(), d.getMonth(), d.getDate());
+      const rec = bang[ma];
+      return { n: Object.keys(bang).length, rec, hanOnDung: rec && rec.hanOn > dauNay };
+    }""", ans_info['ma'])
+    assert kn_info['n'] > 0, kn_info
+    assert kn_info['rec'] and kn_info['rec'].get('hanOn', 0) > 0 and kn_info['hanOnDung'], f"Kĩ năng {ans_info['ma']} đúng đầu vào chưa được hẹn ôn sau 2 ngày: {kn_info}"
+    assert kn_info['rec'].get('tamVung') is True, f"Kĩ năng {ans_info['ma']} đúng đầu vào phải ở trạng thái tamVung để còn hỏi lại: {kn_info}"
+    return f"4 phần, {kn_info['n']} kĩ năng ghi nhận"

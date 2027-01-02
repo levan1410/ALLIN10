@@ -256,65 +256,6 @@
     };
   }
 
-  // Cập nhật trạng thái một kĩ năng sau một câu luyện / hỏi nhanh / ôn tập.
-  // Luật 2 (Gói 3 dùng chung): đạt khi đúng ít nhất 4 trong 5 câu khác nhau gần nhất.
-  // Trượt 2 lần liền khi chưa đạt (hoặc ôn sai 2 lần) sẽ báo về cần trước.
-  // Nhận nay từ ngoài vào để hàm thuần và kiểm thử được qua nửa đêm.
-  function capNhatTrangThai(cu, dung, nay, cheDo = 'hoc', cauId = '') {
-    const rec = {
-      dat: !!cu?.dat,
-      lichSu: Array.isArray(cu?.lichSu) ? cu.lichSu.slice(-5) : [],
-      onMoc: Number.isInteger(cu?.onMoc) ? cu.onMoc : 0,
-      hanOn: typeof cu?.hanOn === 'number' ? cu.hanOn : 0,
-      truotLien: Number.isInteger(cu?.truotLien) ? cu.truotLien : 0,
-      tamVung: !!cu?.tamVung,
-      hong: !!cu?.hong,
-      nguon: cheDo === 'on' ? 'on' : 'hoc',
-      luc: nay
-    };
-    const ls = rec.lichSu.slice();
-    ls.push(dung ? 1 : 0);
-    rec.lichSu = ls.slice(-5);
-
-    if (cheDo === 'on') {
-      if (dung) {
-        rec.truotLien = 0;
-        rec.hong = false;
-        rec.tamVung = false;
-        rec.dat = true;
-        rec.onMoc = Math.min(3, rec.onMoc + 1);
-        rec.hanOn = rec.onMoc < MOC_ON.length ? congNgay(nay, MOC_ON[rec.onMoc]) : 0;
-      } else {
-        // Ôn sai quay lại mốc 2 ngày tính theo ngày máy
-        rec.truotLien += 1;
-        rec.onMoc = 0;
-        rec.hanOn = congNgay(nay, MOC_ON[0]);
-      }
-      return rec;
-    }
-
-    const tong = rec.lichSu.length;
-    const soDung = rec.lichSu.filter((v) => v === 1).length;
-    if (dung) {
-      rec.truotLien = 0;
-      if (tong >= 5 && soDung >= 4) {
-        rec.dat = true;
-        rec.hong = false;
-        rec.tamVung = false;
-        rec.onMoc = 0;
-        rec.hanOn = congNgay(nay, MOC_ON[0]);
-      }
-    } else {
-      rec.truotLien += 1;
-      if (tong >= 5 && soDung < 4) {
-        rec.dat = false;
-        rec.hong = true;
-      }
-    }
-    void cauId;
-    return rec;
-  }
-
   // Nhóm môn theo 5 tỉ lệ ở mục 1
   function nhomMon(skill) {
     if (skill.mon === 'toan-12') return 'toan';
@@ -369,14 +310,15 @@
       for (const ma of r.vung) {
         const cu = hienTai[ma];
         if (cu?.dat && !cu.tamVung) continue; // không ghi đè kĩ năng đã học đạt thật
-        const laTam = r.tamVung.includes(ma);
+        // Kĩ năng đúng ở bài đầu vào (hoặc tạm vững do suy ra) đều hẹn ôn lại sau 2 ngày
+        // và giữ tamVung: true cho tới khi được xác nhận bằng câu hỏi ôn tập.
         S.ghiBang(KHOA, ma, {
-          dat: !laTam ? true : !!cu?.dat,
+          dat: true,
           lichSu: cu?.lichSu || [],
-          onMoc: cu?.onMoc || 0,
-          hanOn: cu?.hanOn || 0,
+          onMoc: 0,
+          hanOn: cu?.hanOn > 0 ? cu.hanOn : congNgay(nay, MOC_ON[0]),
           truotLien: 0,
-          tamVung: laTam,
+          tamVung: true,
           hong: false,
           nguon: 'dau-vao',
           luc: nay
@@ -598,7 +540,7 @@
 
   const api = {
     KHOA, KHOA_DV, MOC_ON, RE_MA,
-    doc, docDauVao, layTatCaCanTruoc, chamDauVao, capNhatTrangThai, nhomMon, ganTrang
+    doc, docDauVao, layTatCaCanTruoc, chamDauVao, nhomMon, ganTrang
   };
   if (typeof window !== 'undefined' && window.Hoc) {
     ganTrang();
