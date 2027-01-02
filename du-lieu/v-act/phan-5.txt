@@ -1,0 +1,777 @@
+# V-ACT, Phần 5. Tư duy lô gích và Phân tích số liệu. Gồm 6 bài học: LG 1–LG 3 và SL 1–SL 3.
+
+[CHƯƠNG]
+Nhãn: PHẦN 5 · LÔ GÍCH VÀ PHÂN TÍCH SỐ LIỆU
+Tiêu đề: Tư duy lô gích và Phân tích số liệu (V-ACT)
+
+[BÀI HỌC]
+Nhãn: LG 1
+Tiêu đề: Suy luận điều kiện và câu mệnh đề lô gích
+**Cần nhớ**
+
+- Một **mệnh đề** là câu khẳng định có thể xác định rõ là **đúng** hoặc **sai**, không mập mờ (câu hỏi hay câu cảm thán không phải mệnh đề).
+- Mệnh đề điều kiện "Nếu $P$ thì $Q$" (viết là $P \Rightarrow Q$) có **$P$ là điều kiện đủ** cho $Q$ và **$Q$ là điều kiện cần** cho $P$.
+- Mệnh đề **phản đảo** $\neg Q \Rightarrow \neg P$ luôn tương đương lô gích với $P \Rightarrow Q$: câu gốc đúng thì phản đảo chắc chắn đúng, câu gốc sai thì phản đảo chắc chắn sai.
+- Hai mệnh đề **đảo** ($Q \Rightarrow P$) và **phủ định vế đầu** ($\neg P \Rightarrow \neg Q$) **không** tương đương với $P \Rightarrow Q$.
+- Phủ định của "Tất cả đều..." là "Có ít nhất một... không..."; phủ định của "Có ít nhất một..." là "Không có... nào...".
+- Quy tắc De Morgan: phủ định của ($P$ và $Q$) là (không $P$ **hoặc** không $Q$); phủ định của ($P$ hoặc $Q$) là (không $P$ **và** không $Q$).
+
+**Giải thích từng kí hiệu ngay từ đầu**
+
+Khi làm bài lô gích, người ta dùng các chữ cái như $P, Q, R$ để viết tắt cho những câu phát biểu ngắn, cho đỡ rối mắt. Kí hiệu $\neg P$ (đọc là "không $P$" hoặc "phủ định của $P$") có nghĩa ngược lại hoàn toàn với $P$: nếu $P$ đúng thì $\neg P$ sai, còn nếu $P$ sai thì $\neg P$ đúng. Kí hiệu $\land$ đọc là "**và**" (chỉ đúng khi cả hai vế cùng đúng), còn kí hiệu $\lor$ đọc là "**hoặc**" (đúng khi có ít nhất một vế đúng, kể cả trường hợp cả hai vế cùng đúng).
+
+Kí hiệu $\Rightarrow$ đọc là "nếu... thì..." (hay "kéo theo"), còn kí hiệu $\equiv$ đọc là "tương đương lô gích" (hai phát biểu luôn cùng đúng hoặc cùng sai trong mọi trường hợp). Bạn hãy giữ bảng tra cứu nhanh dưới đây bên cạnh khi ôn:
+
+| Dạng mệnh đề | Cách viết | Mối quan hệ với $P \Rightarrow Q$ | Ví dụ minh họa (giả định) |
+|---|---|---|---|
+| Gốc | $P \Rightarrow Q$ | Câu đề bài cho sẵn | Nếu trời mưa thì đường ướt. |
+| Phản đảo | $\neg Q \Rightarrow \neg P$ | **Luôn tương đương** ($\equiv$) | Nếu đường không ướt thì trời không mưa. |
+| Đảo | $Q \Rightarrow P$ | **Không** chắc chắn đúng | Nếu đường ướt thì trời mưa (sai khi xe tưới nước). |
+| Phủ định vế đầu | $\neg P \Rightarrow \neg Q$ | **Không** chắc chắn đúng | Nếu trời không mưa thì đường không ướt (cũng sai khi xe tưới nước). |
+
+**Hiểu bản chất bằng bảng chân trị 4 dòng**
+
+Tại sao nhiều bạn mất gốc hay nhầm $P \Rightarrow Q$ với $Q \Rightarrow P$? Hãy tưởng tượng một lời hứa: "Nếu em đạt điểm giỏi ($P$) thì anh tặng em quyển sách ($Q$)." Lời hứa này chỉ bị coi là **nói dối (sai)** trong đúng một trường hợp duy nhất: em **đã** đạt điểm giỏi ($P$ đúng) nhưng anh **không** tặng sách ($Q$ sai).
+
+| $P$ (đạt điểm giỏi) | $Q$ (được tặng sách) | $P \Rightarrow Q$ | $\neg Q \Rightarrow \neg P$ | $Q \Rightarrow P$ | $\neg P \Rightarrow \neg Q$ |
+|---|---|---|---|---|---|
+| Đúng | Đúng | Đúng | Đúng | Đúng | Đúng |
+| Đúng | Sai | **Sai** | **Sai** | Đúng | Đúng |
+| Sai | Đúng | Đúng | Đúng | **Sai** | **Sai** |
+| Sai | Sai | Đúng | Đúng | Đúng | Đúng |
+
+Nhìn vào hai cột $P \Rightarrow Q$ và $\neg Q \Rightarrow \neg P$: cả 4 dòng đều giống hệt nhau (Đúng, Sai, Đúng, Đúng). Đó là lí do ta luôn có quyền đổi $P \Rightarrow Q$ thành $\neg Q \Rightarrow \neg P$ để suy luận ngược. Còn ở dòng 3 (em chưa đạt điểm giỏi nhưng anh vẫn tặng sách vì sinh nhật), lời hứa gốc **không** bị vi phạm, nên $P \Rightarrow Q$ vẫn đúng, trong khi $Q \Rightarrow P$ lại sai.
+
+**Phủ định câu có lượng từ và bắc cầu chuỗi điều kiện**
+
+Trong đề V-ACT, **lượng từ** là các cụm từ chỉ số lượng như "tất cả" (mọi phần tử) hay "có ít nhất một" (tồn tại một hoặc nhiều phần tử). Muốn bác bỏ câu "Tất cả đèn đều sáng", bạn không cần mọi đèn đều tắt; chỉ cần tìm ra **một** bóng đèn bị tắt là câu gốc đã sai. Vì vậy, phủ định của "Tất cả đều..." là "**Có ít nhất một... không...**", chứ không phải "Không có cái nào...". Ngược lại, muốn bác bỏ câu "Có ít nhất một đèn sáng", phải có tình huống "**Không có đèn nào sáng**" (mọi đèn đều tắt).
+
+Khi đề bài cho nhiều câu nối tiếp nhau, ta dùng **tính chất bắc cầu**: nếu biết $P \Rightarrow Q$ và $Q \Rightarrow R$, ta nối thành chuỗi $P \Rightarrow Q \Rightarrow R$, suy ra $P \Rightarrow R$. Khi đảo ngược lại theo phản đảo, chuỗi đó trở thành $\neg R \Rightarrow \neg Q \Rightarrow \neg P$. Chẳng hạn, biết chắc sự kiện cuối cùng $R$ **không** xảy ra ($\neg R$), ta lần ngược từng bước để khẳng định $\neg Q$ và $\neg P$.
+
+**Quy trình 4 bước giải nhanh câu mệnh đề**
+
+1. **Đặt chữ cái ngắn** cho từng ý trong câu (như $M, N, P$) và viết lại từng quy định dưới dạng mũi tên $\Rightarrow$ hoặc dấu $\land, \lor, \neg$.
+2. **Đọc sự kiện đã biết chắc** (ví dụ: "đèn không sáng", tức $\neg D$) làm điểm xuất phát.
+3. **Nối quy tắc với phản đảo** của nó: nếu có $A \Rightarrow B$ mà biết $\neg B$, kết luận ngay $\neg A$; còn nếu chỉ biết $B$, **dừng lại**, không được tự suy ra $A$.
+4. **Kiểm lại bằng cách thử** xem câu kết luận có vi phạm quy định nào trong đề hay rơi vào bẫy đảo ngược, bẫy "tất cả → không có cái nào" hay không.
+
+**Các bẫy thường gặp**
+
+- **Bẫy 1 – Đảo ngược điều kiện cần và đủ:** "Chỉ khi có vé mới được vào cổng" nghĩa là Vào cổng $\Rightarrow$ Có vé (có vé là điều kiện **cần**, chưa đủ để chắc chắn được vào cổng vì còn kiểm tra giờ mở cửa). Đừng viết nhầm thành Có vé $\Rightarrow$ Vào cổng.
+- **Bẫy 2 – Phủ định vế đầu:** Thấy quy định "Nếu $P$ thì $Q$" và biết $\neg P$, nhiều bạn vội kết luận $\neg Q$. Cách làm đúng là không kết luận được gì về $Q$ nếu đề không cho thêm quy định nào khác.
+- **Bẫy 3 – Đổi sai "tất cả" khi phủ định:** Phủ định của "tất cả" là "có ít nhất một... không...", không phải "hầu hết... không..." hay "không có... nào...".
+- **Bẫy 4 – Quên đổi "và" thành "hoặc" (De Morgan):** Để điều kiện "$K_1$ và $K_2$ cùng đạt" trở thành sai, chỉ cần **ít nhất một** trong hai bài chưa đạt ($\neg K_1 \lor \neg K_2$), không bắt buộc cả hai đều trượt.
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ 1
+Tiêu đề: Cơ bản – Suy luận chuỗi phản đảo
+Tại một phòng lưu trữ (tình huống giả định), có hai quy định luôn đúng:
+(1) Nếu mượn sách hiếm ($H$) thì phải có thẻ đọc ($T$).
+(2) Nếu có thẻ đọc ($T$) thì phải đăng ký lịch trước ($D$).
+
+Biết rằng một người đọc **không đăng ký lịch trước**. Hỏi chắc chắn rút ra được kết luận nào về thẻ đọc và việc mượn sách hiếm của người đó?
+Lời giải:
+1. Viết hai quy định dưới dạng mũi tên: (1) $H \Rightarrow T$ và (2) $T \Rightarrow D$.
+2. Nối hai mũi tên thành chuỗi: $H \Rightarrow T \Rightarrow D$.
+3. Viết mệnh đề phản đảo cho từng bước từ phải sang trái: từ (2) $T \Rightarrow D$ suy ra $\neg D \Rightarrow \neg T$; từ (1) $H \Rightarrow T$ suy ra $\neg T \Rightarrow \neg H$.
+4. Ghép sự kiện đề cho là $\neg D$ (không đăng ký lịch trước):
+   - Từ $\neg D$ và quy tắc (2) phản đảo, suy ra $\neg T$ (người đó **không** có thẻ đọc).
+   - Từ $\neg T$ và quy tắc (1) phản đảo, suy ra $\neg H$ (người đó **không** mượn sách hiếm).
+5. Kiểm tra đủ mọi bộ đúng/sai $(H, T, D)$ (có $2^3 = 8$ bộ): khi $\neg D$ đúng, nếu $T$ đúng thì vi phạm (2); nếu $T$ sai mà $H$ đúng thì vi phạm (1). Do đó chỉ còn duy nhất 1 khả năng hợp lệ là $H$ sai, $T$ sai, $D$ sai.
+Kết luận chắc chắn: người đọc đó **không có thẻ đọc và không mượn sách hiếm**.
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ 2
+Tiêu đề: Vừa – Kết hợp phản đảo và quy tắc De Morgan
+Một quy chế xét hoàn thành khóa học (giả định) ghi rõ: "Nếu học viên hoàn thành cả bài kiểm tra số 1 ($K_1$) lẫn bài kiểm tra số 2 ($K_2$) thì sẽ được cấp giấy chứng nhận ($C$)."
+
+Biết một học viên **không được cấp giấy chứng nhận**. Hãy chọn khẳng định chắc chắn đúng:
+- Khẳng định 1: Học viên đó chưa hoàn thành cả hai bài kiểm tra.
+- Khẳng định 2: Có ít nhất một trong hai bài kiểm tra học viên đó chưa hoàn thành.
+- Khẳng định 3: Học viên đó đã xong bài 1 nhưng chưa xong bài 2.
+- Khẳng định 4: Học viên đó chưa hoàn thành bài 1.
+Lời giải:
+1. Dịch quy chế thành công thức: $(K_1 \land K_2) \Rightarrow C$.
+2. Áp dụng phản đảo: $\neg C \Rightarrow \neg(K_1 \land K_2)$.
+3. Vì đề bài cho biết học viên không được cấp giấy chứng nhận ($\neg C$ đúng), ta suy ra $\neg(K_1 \land K_2)$ chắc chắn đúng.
+4. Áp dụng quy tắc De Morgan để mở dấu ngoặc phủ định của phép "và": $\neg(K_1 \land K_2) \equiv \neg K_1 \lor \neg K_2$, nghĩa là "**chưa hoàn thành $K_1$ hoặc chưa hoàn thành $K_2$**" (nói tự nhiên là có ít nhất một bài chưa hoàn thành).
+5. Xét đủ cả 3 trường hợp hợp lệ của $(K_1, K_2)$ khi $C$ sai:
+   - Trường hợp 1: chưa xong $K_1$, chưa xong $K_2$ (cả hai chưa xong).
+   - Trường hợp 2: chưa xong $K_1$, đã xong $K_2$.
+   - Trường hợp 3: đã xong $K_1$, chưa xong $K_2$.
+6. Đối chiếu 4 khẳng định:
+   - Khẳng định 1 sai ở trường hợp 2 và 3.
+   - Khẳng định 2 đúng ở cả 3/3 trường hợp.
+   - Khẳng định 3 sai ở trường hợp 1 và 2.
+   - Khẳng định 4 sai ở trường hợp 3.
+Kết luận chắc chắn: **Khẳng định 2 đúng**.
+
+[CÂU HỎI NHANH]
+Câu 1. Một câu lạc bộ có quy định: "Nếu trời mưa ($M$) thì buổi tập được chuyển vào nhà thi đấu ($N$)." Mệnh đề nào luôn tương đương lô gích với quy định trên?
+A. Nếu trời không mưa thì buổi tập không chuyển vào nhà thi đấu.
+B. Nếu buổi tập được chuyển vào nhà thi đấu thì trời mưa.
+*C. Nếu buổi tập không chuyển vào nhà thi đấu thì trời không mưa.
+D. Nếu trời mưa thì buổi tập không chuyển vào nhà thi đấu.
+Lời giải: Quy định gốc có dạng $M \Rightarrow N$. Mệnh đề tương đương luôn là phản đảo $\neg N \Rightarrow \neg M$, tức "nếu buổi tập không chuyển vào nhà thi đấu thì trời không mưa". A là phủ định vế đầu ($\neg M \Rightarrow \neg N$), B là mệnh đề đảo ($N \Rightarrow M$) nên không tương đương; D mâu thuẫn trực tiếp khi trời mưa. Chọn C.
+
+Câu 2. Cho phát biểu: "Tất cả các hộp mẫu trong tủ lạnh đều đã được dán nhãn." Phát biểu phủ định (mâu thuẫn hoàn toàn) của câu trên là gì?
+*A. Có ít nhất một hộp mẫu trong tủ lạnh chưa được dán nhãn.
+B. Không có hộp mẫu nào trong tủ lạnh được dán nhãn.
+C. Hầu hết các hộp mẫu trong tủ lạnh chưa được dán nhãn.
+D. Có ít nhất một hộp mẫu trong tủ lạnh đã được dán nhãn.
+Lời giải: Để câu "tất cả các hộp mẫu đều đã dán nhãn" trở thành sai, chỉ cần có ít nhất một hộp mẫu chưa được dán nhãn (và khi tất cả đã dán nhãn thì câu A sai). B sai vì bỏ sót trường hợp chỉ có 1 hoặc vài hộp chưa dán nhãn; C sai vì "hầu hết" không bao gồm trường hợp chỉ có ít hơn một nửa số hộp chưa dán nhãn; D không phủ định câu gốc (có thể cùng đúng với câu gốc). Chọn A.
+
+Câu 3. Một hệ thống báo cháy (giả định) hoạt động theo hai quy tắc luôn đúng: (1) Nếu nhiệt độ vượt $60^\circ\text{C}$ thì còi báo kêu; (2) Nếu còi báo kêu thì đèn hành lang sáng đỏ. Tại một thời điểm, ghi nhận đèn hành lang **không sáng đỏ**. Điều nào chắc chắn đúng?
+A. Nhiệt độ vượt $60^\circ\text{C}$ và còi báo không kêu.
+B. Nhiệt độ vượt $60^\circ\text{C}$ nhưng đèn bị hỏng.
+C. Không đủ dữ kiện kết luận về nhiệt độ.
+*D. Nhiệt độ không vượt $60^\circ\text{C}$ và còi báo không kêu.
+Lời giải: Gọi $T$: nhiệt độ vượt $60^\circ\text{C}$, $C$: còi báo kêu, $D$: đèn sáng đỏ. Ta có chuỗi $T \Rightarrow C \Rightarrow D$, nên phản đảo là $\neg D \Rightarrow \neg C \Rightarrow \neg T$. Biết $\neg D$ đúng nên suy ra $\neg C$ (còi không kêu) và $\neg T$ (nhiệt độ không vượt $60^\circ\text{C}$). A và B trái với phản đảo; C sai vì dữ kiện đủ xác định duy nhất trạng thái $(T, C, D)$ đều sai. Chọn D.
+
+Câu 4. Cho quy định: "Học viên chỉ được đăng ký lớp nâng cao khi có chứng chỉ cơ bản hoặc vượt qua bài khảo sát." (Hiểu theo lô gích: Nếu được đăng ký lớp nâng cao thì phải có chứng chỉ cơ bản hoặc vượt qua bài khảo sát.) Biết một học viên **không có chứng chỉ cơ bản** và **không vượt qua bài khảo sát**. Kết luận nào chắc chắn đúng?
+A. Học viên đó vẫn có thể đăng ký lớp nâng cao.
+*B. Học viên đó không được đăng ký lớp nâng cao.
+C. Học viên đó đã được cấp chứng chỉ cơ bản nhưng chưa làm bài khảo sát.
+D. Không xác định được học viên đó có được đăng ký lớp nâng cao hay không.
+Lời giải: Gọi $N$: được đăng ký lớp nâng cao, $C$: có chứng chỉ cơ bản, $K$: vượt qua bài khảo sát. Quy định là $N \Rightarrow (C \lor K)$. Phản đảo theo quy tắc De Morgan là $(\neg C \land \neg K) \Rightarrow \neg N$. Vì cả $\neg C$ lẫn $\neg K$ đều đúng nên chắc chắn $\neg N$ đúng, tức học viên đó không được đăng ký lớp nâng cao. A và D sai do trái phản đảo; C mâu thuẫn giả thiết $\neg C$. Chọn B.
+
+Câu 5. Cho ba điều kiện về một kiện hàng (giả định): (1) Nếu kiện hàng dễ vỡ thì phải dán tem đỏ; (2) Nếu kiện hàng được chuyển đường bay thì không dán tem đỏ; (3) Kiện hàng này có tem vàng hoặc dễ vỡ. Biết kiện hàng **được chuyển đường bay**. Kết luận nào chắc chắn đúng?
+*A. Kiện hàng có tem vàng và không dễ vỡ.
+B. Kiện hàng có tem vàng và dễ vỡ.
+C. Kiện hàng không có tem vàng và không dễ vỡ.
+D. Kiện hàng có dán tem đỏ và không có tem vàng.
+Lời giải: Gọi $V$: dễ vỡ, $R$: dán tem đỏ, $B$: chuyển đường bay, $Y$: có tem vàng. Biết $B$ đúng, từ (2) $B \Rightarrow \neg R$ suy ra $\neg R$ (không dán tem đỏ). Từ (1) $V \Rightarrow R$ lấy phản đảo $\neg R \Rightarrow \neg V$, suy ra $\neg V$ (không dễ vỡ). Thay $\neg V$ vào (3) $Y \lor V$: để phép "hoặc" đúng khi $V$ sai thì $Y$ bắt buộc đúng (có tem vàng). Vậy chỉ có duy nhất một khả năng: có tem vàng và không dễ vỡ. B, C và D đều vi phạm ít nhất một bước suy luận trên. Chọn A.
+
+[BÀI HỌC]
+Nhãn: LG 2
+Tiêu đề: Sắp xếp thứ tự, vị trí và ghép nhóm
+**Cần nhớ**
+
+- Trong bài toán **sắp xếp thứ tự** (hàng ngang, hàng dọc, lịch trực từ thứ Hai đến thứ Sáu), hãy kẻ sẵn các ô đánh số từ $1$ đến $n$ rồi điền dần từ **dữ kiện cố định nhất**.
+- Phân biệt rõ từ khóa vị trí: "**trước/bên trái**" là vị trí nhỏ hơn ($i < j$); "**ngay trước/ngay bên trái**" là sát liền nhau ($j = i + 1$); "**cách nhau đúng $k$ người/vị trí**" là hiệu số vị trí bằng **$k + 1$** ($|i - j| = k + 1$).
+- Với **bàn tròn** $n$ ghế (chỉ xét vị trí tương đối quanh bàn), ta có thể **cố định một đối tượng bất kì ở ghế số 1** để không bị đếm lặp do xoay vòng.
+- Khi mô tả chiều quanh bàn tròn, luôn đọc kỹ đề có ghi "**theo chiều kim đồng hồ**" hay "nhìn từ tâm bàn". Trên bàn tròn chẵn $2m$ ghế đánh số liên tiếp $1, 2, \dots, 2m$, hai ghế **đối diện** cách nhau đúng $m$ bước (ví dụ bàn 6 ghế: $1$ đối diện $4$, $2$ đối diện $5$, $3$ đối diện $6$).
+- Với bài toán **ghép nhóm 1–1** (mỗi đối tượng ghép đúng một thuộc tính, như mỗi xe đúng một tuyến đường), hãy kẻ **bảng loại trừ** gồm các dấu **x** (không được phép) và **o** (chắc chắn ghép).
+- Khi một hàng hoặc một cột trong bảng loại trừ chỉ còn đúng 1 ô trống chưa đánh **x**, ta điền **o** vào ô đó và lập tức đánh **x** vào toàn bộ các ô còn lại cùng hàng và cùng cột.
+
+**Vì sao cách đọc "cách nhau $k$ người" hay làm mất điểm?**
+
+Giả sử 5 người xếp hàng theo thứ tự: vị trí 1 – vị trí 2 – vị trí 3 – vị trí 4 – vị trí 5. Nếu người ở vị trí 1 và người ở vị trí 3 **cách nhau đúng 1 người** (là người ở vị trí 2 ở giữa), hãy lấy hai số vị trí trừ nhau: $3 - 1 = 2$, chứ không phải $1$! Quy tắc chung là: **giữa hai đối tượng có $k$ ô trống thì hiệu hai số thứ tự bằng $k + 1$**. Tương tự, cách nhau đúng 2 người thì $|i - j| = 3$ (như vị trí 1 và vị trí 4, ở giữa là vị trí 2 và 3).
+
+| Cụm từ trong đề | Biểu thức vị trí ($i$ và $j$) | Ví dụ minh họa trên dãy 1–5 |
+|---|---|---|
+| $X$ đứng **trước** $Y$ (hoặc bên trái $Y$) | $i < j$ | $X$ ở 1, $Y$ ở 4 (không bắt buộc sát nhau) |
+| $X$ đứng **ngay trước** $Y$ (ngay bên trái $Y$) | $j = i + 1$ | $X$ ở 2, $Y$ ở 3 (tạo thành khối liền `XY`) |
+| $X$ đứng **cạnh** $Y$ (liền kề $Y$) | $\|i - j\| = 1$ | Hoặc khối `XY` hoặc khối `YX` |
+| $X$ và $Y$ **cách nhau đúng $k$ người** | $\|i - j\| = k + 1$ | Cách nhau 2 người: $(1, 4), (4, 1), (2, 5)$ hoặc $(5, 2)$ |
+
+**Quy trình 4 bước giải chắc chắn mọi bài LG 2**
+
+1. **Vẽ khung cố định:** Dãy ô `1 | 2 | 3 | 4 | 5` cho bài thứ tự; vòng tròn ghi số ghế `1 → 2 → ... → n` cho bàn tròn; bảng hàng × cột cho bài ghép 1–1.
+2. **Điền điều kiện chặt nhất trước:** Ưu tiên điều kiện nói thẳng một vị trí (như "`Q` ở vị trí 1", "`L` trực thứ Ba"), sau đó mới tới điều kiện tạo **khối liền** (`NP`), rồi tới điều kiện **cách nhau** và cuối cùng là điều kiện phủ định ("không ở...").
+3. **Thử từng khả năng còn lại:** Nếu sau bước 2 chỉ còn 2 khả năng đặt một cặp liền hay một cặp cách nhau, hãy chia thành Trường hợp 1 và Trường hợp 2 riêng biệt, kiểm từng điều kiện đề cho để loại trường hợp sai.
+4. **Đọc lại toàn bộ điều kiện trên đáp án cuối:** Thay dãy vị trí (hoặc bảng ghép) vừa tìm được ngược vào từng gạch đầu dòng của đề bài. Nếu tất cả đều đúng và không còn khả năng thứ hai, bạn mới chọn đáp án.
+
+**Các bẫy thường gặp**
+
+- **Bẫy 1 – Hiểu nhầm "ngay trước" thành "trước":** Hoặc ngược lại, hiểu "đứng trước" mà tự ép phải đứng liền nhau nên bỏ sót đáp án đúng.
+- **Bẫy 2 – Tính sai khoảng cách:** Đọc "cách nhau đúng 2 người" rồi lấy $i + 2$ thay vì $i + 3$. Luôn vẽ các ô ra nháp rồi đếm số ô ở giữa!
+- **Bẫy 3 – Đọc thiếu chiều bàn tròn:** Quên xác định ghế nào đi kế tiếp theo chiều kim đồng hồ, hoặc nhầm cặp ghế đối diện.
+- **Bẫy 4 – Quên gạch hàng và cột trong bảng loại trừ:** Khi đã chốt `X3` đi tuyến Bắc, bạn phải gạch toàn bộ dòng `X3` (tuyến khác) và toàn bộ cột Bắc (các xe khác), nếu không dễ gán trùng một tuyến cho hai xe.
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ 1
+Tiêu đề: Cơ bản – Xếp thứ tự 5 mã hồ sơ trên kệ
+Năm mã hồ sơ `M, N, P, Q, R` được xếp thành một hàng ngang trên kệ từ vị trí 1 (trái nhất) đến vị trí 5 (phải nhất). Biết các điều kiện sau (dữ liệu giả định):
+(1) `M` không ở vị trí 1 và không ở vị trí 5.
+(2) `N` ở ngay bên trái `P` (tạo thành cặp liền `NP`).
+(3) `Q` ở vị trí 1.
+(4) `M` ở bên trái `N`.
+(5) `R` ở bên phải `P`.
+
+Hãy xác định thứ tự duy nhất từ vị trí 1 đến vị trí 5.
+Lời giải:
+1. Kẻ 5 ô trống: `[1] [2] [3] [4] [5]`.
+2. Dùng điều kiện cố định nhất là (3): đặt `Q` vào ô 1 → `[Q] [ _ ] [ _ ] [ _ ] [ _ ]`.
+3. Quan sát 4 ô còn lại (ô 2, 3, 4, 5) dành cho `M, N, P, R`. Theo (4) `M` ở bên trái `N`, theo (2) `N` ở ngay bên trái `P`, và theo (5) `R` ở bên phải `P`. Ghép ba quan hệ đó thành một chuỗi thứ tự bắt buộc từ trái sang phải: `M` đứng trước `N`, `N` đứng trước `P`, `P` đứng trước `R`.
+4. Vì có đúng 4 mã hồ sơ còn lại và 4 ô trống là 2, 3, 4, 5, thứ tự bắt buộc duy nhất là `M` ở 2, `N` ở 3, `P` ở 4, `R` ở 5.
+5. Kiểm tra chéo tất cả 5 điều kiện trên dãy `(Q, M, N, P, R)`:
+   - (1) `M` ở vị trí 2 (khác 1 và 5): đúng.
+   - (2) `N` ở 3, `P` ở 4 (`4 = 3 + 1`): đúng.
+   - (3) `Q` ở vị trí 1: đúng.
+   - (4) `M` ở 2 < `N` ở 3: đúng.
+   - (5) `R` ở 5 > `P` ở 4: đúng.
+Kết luận: thứ tự duy nhất từ trái sang phải là **`Q – M – N – P – R`**.
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ 2
+Tiêu đề: Vừa – Ghép nhóm 1–1 bằng bảng loại trừ
+Bốn xe giao hàng `X1, X2, X3, X4` được phân công chạy đúng 4 tuyến đường khác nhau: Bắc, Nam, Đông, Tây (mỗi xe một tuyến, mỗi tuyến một xe). Cho các điều kiện (giả định):
+(1) `X1` không đi tuyến Bắc và không đi tuyến Đông.
+(2) `X2` đi tuyến Đông hoặc tuyến Tây.
+(3) `X3` không đi Nam, không đi Đông và không đi Tây.
+(4) `X4` không đi tuyến Tây.
+(5) `X1` không đi tuyến Nam.
+
+Hãy tìm tuyến đường của từng xe.
+Lời giải:
+1. Kẻ bảng 4 hàng (`X1`–`X4`) × 4 cột (Bắc, Nam, Đông, Tây). Ghi **x** vào ô bị cấm, **o** vào ô được chọn.
+2. Đánh **x** theo các điều kiện (1), (3), (4), (5):
+   - Hàng `X1`: cấm Bắc (1), Đông (1), Nam (5) → chỉ còn ô **Tây** trống! Chốt **`X1` = Tây** (**o**), rồi đánh **x** vào cột Tây ở các hàng còn lại (`X2, X3, X4`).
+   - Hàng `X3`: cấm Nam, Đông, Tây (3) → chỉ còn ô **Bắc** trống! Chốt **`X3` = Bắc** (**o**), rồi đánh **x** vào cột Bắc ở các hàng còn lại.
+3. Nhìn lại hàng `X2` sau khi gạch cột Bắc và cột Tây: chỉ còn Đông và Nam. Theo (2), `X2` đi Đông hoặc Tây; vì Tây đã thuộc `X1`, chốt **`X2` = Đông** (**o**), rồi đánh **x** cột Đông ở hàng `X4`.
+4. Hàng `X4` lúc này chỉ còn duy nhất ô **Nam** chưa bị gạch → chốt **`X4` = Nam** (**o**).
+
+| Xe | Bắc | Nam | Đông | Tây |
+|---|---|---|---|---|
+| `X1` | x | x | x | **o** |
+| `X2` | x | x | **o** | x |
+| `X3` | **o** | x | x | x |
+| `X4` | x | **o** | x | x |
+
+5. Kiểm tra chéo 5 điều kiện trên kết quả `{X1: Tây, X2: Đông, X3: Bắc, X4: Nam}`: cả 5 điều kiện đều thỏa mãn, không có hai xe trùng tuyến.
+Kết luận duy nhất: **`X1` – Tây, `X2` – Đông, `X3` – Bắc, `X4` – Nam**.
+
+[CÂU HỎI NHANH]
+Câu 1. Năm quyển sách (Toán, Lí, Hóa, Sinh, Sử) được xếp thành một hàng ngang từ vị trí 1 (trái nhất) đến vị trí 5 (phải nhất). Biết: (1) Sách Hóa ở vị trí 3; (2) Sách Toán ở ngay bên trái sách Lí; (3) Sách Sử không ở vị trí 5 và đứng bên phải sách Hóa. Sách nào nằm ở vị trí 5?
+A. Toán
+*B. Sinh
+C. Lí
+D. Sử
+Lời giải: Từ (1), Hóa ở vị trí 3. Từ (3), Sử đứng bên phải vị trí 3 (nên chỉ có thể là 4 hoặc 5) và khác 5, suy ra Sử ở vị trí 4. Ba vị trí còn lại là 1, 2 và 5. Theo (2), Toán ở ngay bên trái Lí nên cặp (Toán, Lí) chỉ có thể chiếm hai vị trí liền nhau (1, 2). Do đó vị trí 5 bắt buộc là sách Sinh. Kiểm lại dãy (Toán, Lí, Hóa, Sử, Sinh): thỏa cả 3 điều kiện. Chọn B.
+
+Câu 2. Một đội bảo trì có 5 ngày trực từ thứ Hai (ngày 1) đến thứ Sáu (ngày 5), mỗi ngày đúng 1 trong 5 người có kí hiệu `K, L, M, N, P`. Biết: (1) `K` trực sau `M` đúng 2 ngày (tức số ngày của `K` trừ số ngày của `M` bằng 2); (2) `L` trực vào thứ Ba (ngày 2); (3) `N` trực ngay trước `P`; (4) `M` không trực vào thứ Tư (ngày 3). Ai trực vào thứ Năm (ngày 4)?
+A. K
+B. M
+C. P
+*D. N
+Lời giải: Từ (2), `L` = 2. Xét (1), cặp `(M, K)` có hiệu vị trí bằng 2 có thể là `(1, 3)`, `(2, 4)` hoặc `(3, 5)`. Loại `(2, 4)` vì `L` đã giữ ngày 2; loại `(3, 5)` vì (4) cấm `M` ở ngày 3. Suy ra `M` = 1 và `K` = 3. Hai ngày trống còn lại là 4 và 5; theo (3) `N` ngay trước `P`, nên `N` = 4 (thứ Năm) và `P` = 5 (thứ Sáu). Dãy duy nhất là `(M, L, K, N, P)`. Chọn D.
+
+Câu 3. Sáu người kí hiệu `F, G, H, J, K, L` ngồi quanh một bàn tròn có 6 ghế đánh số 1, 2, 3, 4, 5, 6 theo chiều kim đồng hồ (các cặp đối diện: 1–4, 2–5, 3–6). Cố định `F` ngồi ghế 1. Biết: (1) `K` ngồi đối diện `F`; (2) `G` ngồi đối diện `H`; (3) `J` ngồi kề cả `F` lẫn `G`; (4) Đi theo chiều kim đồng hồ, `L` ngồi ngay trước `K` (tức kế tiếp `L` là `K`). Ai ngồi ở ghế đối diện với `L`?
+*A. J
+B. H
+C. G
+D. K
+Lời giải: Cố định `F` = 1. Theo (1), `K` đối diện `F` nên `K` = 4. Theo (4), đi theo chiều kim đồng hồ thì kế tiếp `L` là `K` (4), nên `L` = 3. Ba ghế còn trống là 2, 5, 6. Theo (2), `G` và `H` đối diện nhau nên bắt buộc chiếm cặp đối diện duy nhất còn lại là `{2, 5}`, kéo theo `J` = 6. Theo (3), `J` (ghế 6) phải kề `F` (ghế 1 — đã đúng) và kề `G`; hai ghế kề 6 là 1 và 5, nên `G` = 5 và `H` = 2. Ghế đối diện `L` (ghế 3) là ghế 6, tức `J`. Chọn A.
+
+Câu 4. Bốn môn thi (Toán, Lí, Hóa, Sinh) được xếp vào 4 phòng riêng biệt `P1, P2, P3, P4` (mỗi phòng một môn). Biết: (1) Toán không thi ở `P1` và không thi ở `P2`; (2) Lí thi ở `P1` hoặc `P4`; (3) Hóa không thi ở `P1`, `P3` và `P4`; (4) Sinh thi ở phòng có số thứ tự lớn hơn phòng của Toán. Môn Lí thi ở phòng nào?
+A. P4
+B. P3
+*C. P1
+D. P2
+Lời giải: Từ (3), Hóa bị loại ở `P1, P3, P4` nên Hóa bắt buộc ở `P2`. Ba phòng trống còn lại là `P1, P3, P4`. Từ (1), Toán không ở `P1, P2` nên Toán chỉ có thể ở `P3` hoặc `P4`. Từ (4), số thứ tự phòng Sinh lớn hơn phòng Toán, nên Toán không thể ở `P4`; do đó Toán = `P3` và Sinh = `P4`. Phòng còn lại duy nhất là `P1`, nên Lí = `P1` (phù hợp với điều kiện (2)). Chọn C.
+
+Câu 5. Năm người kí hiệu `M, N, P, Q, R` xếp thành một hàng dọc từ vị trí 1 (đầu hàng) đến vị trí 5 (cuối hàng). Biết: (1) `M` đứng trước `N` và giữa hai người có đúng 2 người (tức `pos(N) - pos(M) = 3`); (2) `P` đứng ngay trước `Q`; (3) `R` đứng đầu hàng hoặc đứng cuối hàng, đồng thời `M` đứng trước `R`. Ai đứng ở vị trí thứ 3?
+A. P
+*B. Q
+C. R
+D. N
+Lời giải: Từ (1), cặp `(M, N)` có hiệu vị trí bằng 3 chỉ có thể là `(1, 4)` hoặc `(2, 5)`. Xét trường hợp `(M, N) = (2, 5)`: `R` chỉ được đứng ở 1 hoặc 5, nhưng 5 đã có `N` và 1 đứng trước `M` (trái điều kiện `M` đứng trước `R`), nên loại. Do đó bắt buộc `(M, N) = (1, 4)`. Trong các vị trí còn lại `{2, 3, 5}`, `R` phải đứng ở 5 (cuối hàng, sau `M`). Hai ô trống cuối cùng là 2 và 3; theo (2) `P` ngay trước `Q`, nên `P` = 2 và `Q` = 3. Vậy dãy duy nhất là `(M, P, Q, N, R)`, vị trí 3 là `Q`. Chọn B.
+
+[BÀI HỌC]
+Nhãn: LG 3
+Tiêu đề: Bài toán lô gích nhiều điều kiện kiểu V-ACT
+**Cần nhớ**
+
+- Bài toán **chọn đội/nhóm con** (chọn $k$ phần tử từ $n$ phần tử) không quan tâm thứ tự đứng trước sau, chỉ quan tâm phần tử nào **có mặt** hay **vắng mặt**.
+- Bài toán **chia nhóm không giao nhau** (chia $2m$ phần tử vào 2 nhóm bằng nhau) có tính chất chốt số chỗ: nhóm này đã đủ $m$ phần tử thì mọi phần tử còn lại **bắt buộc** rơi vào nhóm kia.
+- Luôn dịch 5 mẫu ràng buộc kinh điển kiểu V-ACT về kí hiệu chuẩn trước khi giải để tránh đọc sót điều kiện.
+- Dùng phương pháp **giả sử – mâu thuẫn** (chọn thử một phương án hoặc một giả thiết rồi kiểm từng quy tắc) để loại nhanh đáp án sai khi gặp nhiều ràng buộc lồng nhau.
+- Với câu hỏi "**điều nào CHẮC CHẮN đúng?**", một phát biểu chỉ đúng khi nó đúng trong **mọi** trường hợp hợp lệ, kể cả khi bài toán có 2 hoặc 3 cách chọn đội cùng thỏa mãn.
+
+**Bảng dịch 5 mẫu ràng buộc kiểu V-ACT**
+
+| Câu chữ trong đề | Ý nghĩa lô gích | Hệ quả suy ngược (phản đảo) |
+|---|---|---|
+| Nếu chọn $X$ thì phải chọn $Y$ | $X \Rightarrow Y$ | Nếu **không** chọn $Y$ thì **không** chọn $X$ |
+| $X$ và $Y$ không được cùng có mặt | $\neg(X \land Y)$ | Nếu chọn $X$ thì **loại** $Y$ (và ngược lại) |
+| $X$ và $Y$ cùng có mặt hoặc cùng vắng mặt | $X \iff Y$ | Luôn đi thành cặp **cùng vào** hoặc **cùng ở ngoài** |
+| Phải chọn ít nhất một trong hai: $X$ hoặc $Y$ | $X \lor Y$ | Nếu loại $X$ thì **bắt buộc** chọn $Y$ (có thể chọn cả hai) |
+| Không quá $k$ phần tử thuộc nhóm $T$ | Đếm số phần tử $T \le k$ | Nếu đã đủ $k$ phần tử $T$, loại toàn bộ phần tử $T$ còn lại |
+
+**Quy trình 4 bước xử lý bài nhiều điều kiện**
+
+1. **Ghi tổng số chỗ cần điền** (ví dụ: chọn 3 trong 6 người, hoặc chia đều 6 món vào 2 thùng mỗi thùng 3 món) và liệt kê rõ từng điều kiện từ (1) đến hết.
+2. **Đưa các điều kiện cứng vào trước:** Đó là các câu khẳng định chắc chắn ("`S` luôn được chọn", "`G1` ở Thùng 1") hoặc các cặp bắt buộc đi chung ($X \iff Y$) vì chúng nhanh chóng làm đầy số chỗ.
+3. **Dùng phương pháp giả sử – mâu thuẫn** ở bước rẽ nhánh: khi gặp cặp đi chung `X ↔ Y` hoặc cặp loại trừ `~(X & Y)`, hãy giả sử trường hợp 1 xảy ra và lần theo phản đảo. Nếu đụng phải mâu thuẫn (thiếu chỗ, thừa chỗ hoặc vi phạm quy tắc), gạch bỏ ngay trường hợp 1.
+4. **Đối chiếu trực tiếp từng phương án trắc nghiệm:** Khi đề hỏi "danh sách nào có thể chấp nhận được?", cách nhanh nhất là cầm từng phương án A, B, C, D quét qua danh sách điều kiện; phương án nào vi phạm dù chỉ 1 điều kiện thì loại ngay.
+
+**Các bẫy thường gặp**
+
+- **Bẫy 1 – Đọc ngược "Nếu chọn $X$ thì phải chọn $Y$" thành "Nếu chọn $Y$ thì phải chọn $X$":** Đừng quên dấu mũi tên chỉ đi một chiều ($X \Rightarrow Y$ không có nghĩa là $Y \Rightarrow X$)! Chỉ khi đề ghi rõ "chỉ chọn $Y$ nếu chọn $X$" hoặc "cùng có hoặc cùng vắng" mới đảo được.
+- **Bẫy 2 – Quên ràng buộc số lượng chỗ:** Có những cách chọn thỏa mọi điều kiện cặp đôi nhưng lại có 4 người thay vì 3 người (hoặc chia 4–2 thay vì 3–3). Luôn đếm lại số phần tử!
+- **Bẫy 3 – Nhầm "cần kiểm có thể đúng" với "chắc chắn đúng":** Trong câu hỏi "điều nào **chắc chắn** đúng?", nếu chỉ tìm được 1 đội hợp lệ có mặt người `M` rồi vội chọn `M`, bạn sẽ sập bẫy nếu vẫn còn một đội hợp lệ khác không có `M`!
+- **Bẫy 4 – Quên điều kiện ẩn khi chia nhóm:** Nếu `G3` và `G4` phải cùng thùng và mỗi thùng chỉ có 3 chỗ, mà Thùng 2 đã có sẵn 2 món khác (`G2, G6`), thì Thùng 2 chỉ còn đúng 1 chỗ trống — không thể nhét cặp 2 món `(G3, G4)` vào Thùng 2 được!
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ 1
+Tiêu đề: Cơ bản – Chọn đội 4 học phần có điều kiện lồng nhau
+Từ 6 học phần chia làm 3 nhóm: Tự nhiên (`T1, T2`), Kỹ thuật (`K1, K2`) và Ngoại ngữ (`N1, N2`), cần chọn đúng 4 học phần theo các quy định (giả định):
+(1) Mỗi nhóm phải có ít nhất 1 học phần.
+(2) Nếu chọn `T1` thì không chọn `K2`.
+(3) Nếu chọn `N1` thì bắt buộc chọn `T2`.
+(4) Không chọn cả `K1` và `N2` cùng lúc.
+(5) `N1` được chọn.
+(6) `T1` được chọn.
+
+Hãy tìm tập 4 học phần duy nhất thỏa mãn.
+Lời giải:
+1. Ghi các phần tử chắc chắn có mặt từ (5) và (6): đã chọn `{T1, N1}` (đã có 2 học phần, còn chọn thêm đúng 2 học phần từ `{T2, K1, K2, N2}`).
+2. Áp dụng (3): vì đã chọn `N1` nên bắt buộc chọn `T2`. Danh sách hiện có `{T1, T2, N1}` (3 học phần, chỉ còn đúng 1 chỗ trống!).
+3. Áp dụng (2): vì đã chọn `T1` nên **loại `K2`**.
+4. Áp dụng (1): nhóm Kỹ thuật (`K1, K2`) chưa có học phần nào, mà `K2` đã bị loại ở bước 3, nên **bắt buộc chọn `K1`**.
+5. Danh sách đã đủ 4 học phần: `{T1, T2, K1, N1}` (tự động loại `N2`).
+6. Kiểm tra chéo tất cả 6 điều kiện:
+   - (1) Có Tự nhiên (`T1, T2`), Kỹ thuật (`K1`), Ngoại ngữ (`N1`): đúng.
+   - (2) Có `T1`, không có `K2`: đúng.
+   - (3) Có `N1`, có `T2`: đúng.
+   - (4) Có `K1`, không có `N2`: đúng.
+   - (5), (6) Có cả `N1` và `T1`: đúng.
+Kết luận duy nhất: **`{T1, T2, K1, N1}`**.
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ 2
+Tiêu đề: Vừa – Chia 6 gói thiết bị vào 2 thùng bằng đếm chỗ
+Sáu gói thiết bị `G1, G2, G3, G4, G5, G6` được chia vào 2 thùng (Thùng 1 và Thùng 2), mỗi thùng **đúng 3 gói**. Biết các điều kiện (giả định):
+(1) `G1` và `G2` nằm ở hai thùng khác nhau.
+(2) `G3` và `G4` nằm cùng thùng.
+(3) `G1` nằm ở Thùng 1.
+(4) `G5` không nằm cùng thùng với `G3`.
+(5) `G6` nằm cùng thùng với `G2`.
+
+Hãy xác định danh sách gói thiết bị trong mỗi thùng.
+Lời giải:
+1. Từ (3), đặt `G1` vào **Thùng 1**.
+2. Từ (1), `G2` khác thùng với `G1`, nên đặt `G2` vào **Thùng 2**.
+3. Từ (5), `G6` cùng thùng với `G2`, nên đặt `G6` vào **Thùng 2**.
+4. Đếm số chỗ hiện tại:
+   - Thùng 1: `{G1}` (đã có 1 gói, còn 2 chỗ trống).
+   - Thùng 2: `{G2, G6}` (đã có 2 gói, chỉ còn **1 chỗ trống**).
+5. Áp dụng phương pháp giả sử – mâu thuẫn với (2): giả sử `G3` và `G4` nằm ở Thùng 2. Khi đó Thùng 2 cần 2 chỗ trống cho cặp `(G3, G4)`, nhưng Thùng 2 chỉ còn 1 chỗ trống (mâu thuẫn!). Vì vậy `G3` và `G4` bắt buộc cùng vào **Thùng 1**.
+6. Lúc này Thùng 1 có `{G1, G3, G4}` — đã đủ 3 gói! Gói duy nhất còn lại là `G5` bắt buộc vào **Thùng 2**.
+7. Kiểm tra điều kiện (4): `G5` (Thùng 2) khác thùng với `G3` (Thùng 1) — hoàn toàn đúng. Cả 5 điều kiện đều thỏa mãn.
+Kết luận duy nhất: **Thùng 1 = `{G1, G3, G4}`, Thùng 2 = `{G2, G5, G6}`**.
+
+[CÂU HỎI NHANH]
+Câu 1. Cần chọn đúng 3 thành viên từ 6 người `M, N, P, Q, R, S` lập một tổ công tác (dữ liệu giả định). Biết: (1) Nếu chọn `M` thì phải chọn `N`; (2) `P` và `Q` không cùng có mặt; (3) Nếu không chọn `R` thì phải chọn `P`; (4) `N` và `R` không cùng có mặt; (5) `S` luôn được chọn; (6) `Q` và `S` không cùng có mặt; (7) Nếu chọn `N` thì phải chọn `Q`. Tổ công tác nào thỏa mãn tất cả điều kiện trên?
+A. `{M, P, S}`
+B. `{N, P, S}`
+C. `{Q, R, S}`
+*D. `{P, R, S}`
+Lời giải: Từ (5), `S` chắc chắn có mặt. Kết hợp (6), `Q` và `S` không cùng có mặt nên **loại `Q`**. Từ phản đảo của (7), không chọn `Q` suy ra **loại `N`**. Từ phản đảo của (1), không chọn `N` suy ra **loại `M`**. Lúc này chỉ còn 3 người chưa bị loại là `P, R, S`, mà tổ cần đúng 3 người nên tổ duy nhất là `{P, R, S}` (thỏa (2), (3), (4)). A vi phạm (1), B vi phạm (7), C vi phạm (6). Chọn D.
+
+Câu 2. Cần chọn đúng 4 người từ 6 người `M, N, P, Q, R, S` vào một đội (dữ liệu giả định). Biết: (1) `M` và `N` không cùng có mặt; (2) Nếu chọn `P` thì phải chọn `Q`; (3) Nếu chọn `R` thì phải chọn `S`; (4) `P` được chọn. Khẳng định nào sau đây **chắc chắn** đúng với mọi đội hợp lệ?
+A. `M` chắc chắn được chọn.
+B. `R` chắc chắn được chọn.
+*C. `S` chắc chắn được chọn.
+D. `N` chắc chắn được chọn.
+Lời giải: Từ (4) và (2), chắc chắn có `{P, Q}` (đã 2 người). Còn cần chọn thêm 2 người trong 4 người `{M, N, R, S}`. Từ (1), `M` và `N` không thể cùng được chọn, nên trong cặp `{M, N}` ta chọn **nhiều nhất 1 người**. Do đó trong cặp `{R, S}`, ta bắt buộc phải chọn **ít nhất 1 người**. Giả sử không chọn `S`: theo phản đảo của (3), không chọn `S` thì không chọn `R` — vậy không có người nào trong `{R, S}` (mâu thuẫn!). Suy ra `S` luôn phải được chọn ở cả 3 đội hợp lệ là `{M, P, Q, S}`, `{N, P, Q, S}` và `{P, Q, R, S}`. Các người `M, N, R` đều có đội không chứa họ nên A, B, D sai. Chọn C.
+
+Câu 3. Sáu chuyên đề `C1, C2, C3, C4, C5, C6` được chia vào 2 buổi (Buổi Sáng và Buổi Chiều), mỗi buổi đúng 3 chuyên đề (dữ liệu giả định). Biết: (1) `C1` xếp Buổi Sáng; (2) `C2` khác buổi với `C1`; (3) `C3` cùng buổi với `C4`; (4) `C5` cùng buổi với `C2`; (5) `C6` không cùng buổi với `C3`. Danh sách 3 chuyên đề của Buổi Sáng là?
+A. `{C1, C2, C5}`
+*B. `{C1, C3, C4}`
+C. `{C1, C3, C6}`
+D. `{C1, C4, C5}`
+Lời giải: Từ (1), `C1` ở Sáng. Từ (2), `C2` ở Chiều. Từ (4), `C5` cùng buổi `C2` nên `C5` ở Chiều. Đếm chỗ: Chiều có `{C2, C5}` (chỉ còn 1 chỗ trống), Sáng có `{C1}` (còn 2 chỗ trống). Theo (3), cặp `(C3, C4)` phải đi chung nên không thể vào Chiều (thiếu chỗ); bắt buộc cả `C3` và `C4` vào Sáng. Vậy Sáng đủ 3 chuyên đề `{C1, C3, C4}`, và chuyên đề còn lại `C6` vào Chiều (khớp điều kiện (5): khác buổi với `C3`). A, C, D đều sai. Chọn B.
+
+Câu 4. Chọn đúng 3 thiết bị từ 5 thiết bị `D1, D2, D3, D4, D5` mang đi khảo sát (dữ liệu giả định). Biết: (1) `D1` và `D2` cùng được chọn hoặc cùng không được chọn; (2) `D2` và `D3` không cùng được chọn; (3) Chọn ít nhất một trong hai thiết bị `D4` hoặc `D5`; (4) Nếu chọn `D5` thì phải chọn `D3`; (5) `D3` và `D4` không cùng được chọn. Hỏi cặp thiết bị nào **không** được mang đi khảo sát?
+*A. `D3` và `D5`
+B. `D1` và `D2`
+C. `D2` và `D4`
+D. `D1` và `D4`
+Lời giải: Xét hai khả năng theo (1):
+- Giả sử `D1` và `D2` cùng **không** được chọn: để đủ 3 thiết bị, ta bắt buộc chọn cả `{D3, D4, D5}`, nhưng khi đó `D3` và `D4` cùng có mặt, vi phạm (5) (mâu thuẫn!).
+- Vậy `D1` và `D2` bắt buộc cùng **được** chọn (đã 2 thiết bị). Từ (2), có `D2` nên **loại `D3`**. Từ phản đảo của (4), không có `D3` nên **loại `D5`**. Theo (3), còn `D4` bắt buộc được chọn.
+Tập 3 thiết bị duy nhất là `{D1, D2, D4}`, nên cặp không được chọn là `D3` và `D5`. B, C, D đều chứa các thiết bị có mặt trong `{D1, D2, D4}`. Chọn A.
+
+Câu 5. Chọn 4 trong 6 mã dự án `X1, X2, X3, X4, X5, X6` để triển khai (dữ liệu giả định) theo 4 quy định: (1) Nếu chọn `X1` thì không chọn `X2`; (2) `X3` và `X4` phải cùng được chọn hoặc cùng không được chọn; (3) Không chọn cả `X5` và `X6` cùng lúc; (4) Nếu chọn `X2` thì phải chọn `X5`. Danh sách nào sau đây **có thể** chấp nhận được?
+A. `{X1, X2, X3, X4}`
+B. `{X1, X3, X5, X6}`
+*C. `{X2, X3, X4, X5}`
+D. `{X2, X3, X4, X6}`
+Lời giải: Kiểm tra trực tiếp từng phương án theo 4 quy định:
+- A (`{X1, X2, X3, X4}`): có cả `X1` và `X2`, vi phạm (1) — loại.
+- B (`{X1, X3, X5, X6}`): có `X3` mà thiếu `X4` (vi phạm (2)), lại có cả `X5` và `X6` (vi phạm (3)) — loại.
+- C (`{X2, X3, X4, X5}`): không có `X1` nên thỏa (1); có đủ `X3, X4` nên thỏa (2); có `X5` nhưng thiếu `X6` nên thỏa (3); có `X2` và có `X5` nên thỏa (4) — hợp lệ!
+- D (`{X2, X3, X4, X6}`): có `X2` nhưng không có `X5`, vi phạm (4) — loại.
+Chỉ duy nhất C thỏa tất cả các quy định. Chọn C.
+
+
+[BÀI HỌC]
+Nhãn: SL 1
+Tiêu đề: Đọc bảng số liệu và biểu đồ
+**Cần nhớ**
+
+- Trước khi tính bất cứ phép gì, luôn đọc **4 thông tin khung** của bảng hoặc biểu đồ: tên tiêu đề, đơn vị tính (ví dụ: nghìn lượt, triệu đồng, mm), mốc thời gian, và ghi chú dưới bảng.
+- Với **bảng số liệu nhiều cột**, muốn tìm hàng lớn nhất hoặc nhỏ nhất phải **cộng đủ các cột trong hàng** trước khi so sánh, không đoán bằng mắt theo một cột đơn lẻ.
+- Với **biểu đồ đường hoặc cột theo thời gian**, "mức tăng mạnh nhất giữa hai mốc liên tiếp" được tính bằng **số sau trừ số trước** (hiệu số dương lớn nhất), không phải điểm cao nhất trên đồ thị.
+- Trong **biểu đồ tròn** (hình tròn chia thành các miếng quạt biểu diễn tỉ trọng của một tổng), cả hình tròn ứng với **100%** và có góc ở tâm bằng **$360^\circ$**.
+- Hai công thức đổi qua lại trên biểu đồ tròn:
+  - Từ phần trăm sang giá trị thật: $\text{Giá trị} = \text{Tổng} \times \dfrac{p}{100}$.
+  - Từ phần trăm sang góc ở tâm: $\text{Góc} = \dfrac{p}{100} \times 360^\circ = 3{,}6^\circ \times p$.
+  - Từ số liệu thật sang góc ở tâm: $\text{Góc} = \dfrac{\text{Giá trị phần}}{\text{Tổng}} \times 360^\circ$.
+- Đổi **đơn vị** ở bước cuối cùng trước khi chọn đáp án (ví dụ: bảng ghi "nghìn sản phẩm" thì phải nhân $1.000$ nếu đáp án ghi "sản phẩm").
+
+**Cách đọc nhanh từng loại bảng và biểu đồ**
+
+Trong đề V-ACT, câu hỏi số liệu thường không khó về phép tính, nhưng rất dễ sai vì đọc sót chữ nhỏ. Bạn hãy hiểu ngắn gọn 3 công cụ hay gặp nhất:
+
+1. **Bảng số liệu** sắp xếp số thành các **hàng** (ngang) và **cột** (dọc). Ví dụ, nếu hàng ghi tháng và cột ghi loại sách, thì một ô nằm ở giao giữa hàng "Tháng 4" và cột "Khoa học" cho biết số lượt mượn sách Khoa học riêng trong Tháng 4. Muốn biết tổng cả tháng, ta cộng ngang hết các cột của hàng đó.
+2. **Biểu đồ cột / đường** giúp nhìn xu hướng tăng hay giảm qua thời gian. Khi đề hỏi "giai đoạn nào tăng mạnh nhất?", hãy lấy giá trị mốc sau trừ mốc trước cho từng cặp liên tiếp. Một đoạn có giá trị âm nghĩa là đang **giảm**, không phải tăng.
+3. **Biểu đồ tròn** (còn gọi là **biểu đồ hình quạt**) chỉ cho biết **phần trăm của tổng**, còn **góc ở tâm** là góc nhọn/tù ở chính giữa hình tròn tạo bởi hai bán kính chắn một miếng quạt. Vì cả vòng tròn là $360^\circ$ ứng với $100\%$, nên cứ $1\%$ sẽ ứng với $360^\circ : 100 = 3{,}6^\circ$.
+
+| Đại lượng cần tìm | Công thức ngắn | Ví dụ minh họa (giả định) |
+|---|---|---|
+| Giá trị từ phần trăm | $\text{Tổng} \times \dfrac{\%}{100}$ | $35\%$ của $800$ triệu là $800 \times \dfrac{35}{100} = 280$ triệu |
+| Góc ở tâm từ phần trăm | $\dfrac{\%}{100} \times 360^\circ$ | $35\%$ ứng với $0{,}35 \times 360^\circ = 126^\circ$ |
+| Góc ở tâm từ số tuyệt đối | $\dfrac{\text{Phần}}{\text{Tổng}} \times 360^\circ$ | $120$ trên tổng $720$ ứng với $\dfrac{120}{720} \times 360^\circ = 60^\circ$ |
+| Mức tăng giữa hai mốc | $\text{Số sau} - \text{Số trước}$ | Từ $175\text{ mm}$ lên $250\text{ mm}$: tăng $75\text{ mm}$ |
+
+**Quy trình 4 bước giải nhanh câu đọc bảng và biểu đồ**
+
+1. **Khoanh đơn vị và câu hỏi:** Gạch chân từ khóa đơn vị ở tiêu đề bảng (nghìn, triệu, ha, mm) và đơn vị ở phương án A, B, C, D.
+2. **Lấy đúng hàng/cột cần tính:** Chỉ trích đúng những con số đề hỏi ra nháp, bỏ qua các cột nhiễu.
+3. **Tính từng bước rõ ràng:** Cộng tổng, trừ hiệu, hoặc nhân tỉ lệ trên nháp rồi **đổi đơn vị** ngay nếu tiêu đề và đáp án lệch nhau.
+4. **Kiểm tra độ hợp lí:** Trên biểu đồ tròn, tổng các phần trăm phải đúng bằng $100\%$; nếu miếng quạt nhỏ hơn nửa hình tròn ($50\%$) thì góc ở tâm phải nhỏ hơn $180^\circ$.
+
+**Các bẫy thường gặp**
+
+- **Bẫy 1 – Quên đơn vị ở tiêu đề:** Bảng ghi "nghìn sản phẩm", trừ ra $13$ rồi chọn ngay phương án `13 sản phẩm` thay vì `13.000 sản phẩm`.
+- **Bẫy 2 – Nhầm "điểm cao nhất" với "mức tăng mạnh nhất":** Tháng 9 có lượng mưa cao nhất ($285\text{ mm}$), nhưng bước nhảy từ Tháng 7 lên Tháng 8 ($+75\text{ mm}$) mới lớn hơn bước nhảy từ Tháng 8 lên Tháng 9 ($+35\text{ mm}$).
+- **Bẫy 3 – Lấy số tuyệt đối làm số đo góc:** Thấy số người đi xe buýt là `120`, vội chọn `120°`. Cách đó chỉ đúng khi tổng mẫu đúng bằng `360`; nếu tổng là `720` thì phải chia đôi thành `60°`.
+- **Bẫy 4 – Nhầm "hiệu phần trăm" với "hiệu giá trị thật":** Đề hỏi chênh lệch diện tích bao nhiêu `ha` thì phải lấy hiệu số `ha`, không dừng ở hiệu số `%` (như `33`).
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ 1
+Tiêu đề: Cơ bản – Cộng tổng hàng và đổi đơn vị từ bảng số liệu
+Bảng dưới đây thống kê lượt mượn sách giả định tại một thư viện (đơn vị: **nghìn lượt**):
+
+| Tháng | Sách giáo trình | Sách tham khảo |
+|---|---|---|
+| Tháng 1 | 12 | 8 |
+| Tháng 2 | 10 | 6 |
+| Tháng 3 | 15 | 9 |
+| Tháng 4 | 14 | 11 |
+| Tháng 5 | 11 | 7 |
+
+Hỏi tổng lượt mượn sách của tháng cao nhất **nhiều hơn** tháng thấp nhất bao nhiêu **lượt**?
+Lời giải:
+1. Đọc đơn vị ở tiêu đề: bảng ghi **nghìn lượt**, còn câu hỏi yêu cầu tính theo **lượt** (phải nhân $1.000$ ở bước cuối).
+2. Cộng tổng từng tháng theo hàng ngang:
+   - Tháng 1: $12 + 8 = 20$ (nghìn lượt).
+   - Tháng 2: $10 + 6 = 16$ (nghìn lượt).
+   - Tháng 3: $15 + 9 = 24$ (nghìn lượt).
+   - Tháng 4: $14 + 11 = 25$ (nghìn lượt).
+   - Tháng 5: $11 + 7 = 18$ (nghìn lượt).
+3. So sánh 5 tổng: tháng cao nhất là **Tháng 4** ($25$ nghìn lượt) và tháng thấp nhất là **Tháng 2** ($16$ nghìn lượt).
+4. Tính hiệu rồi đổi đơn vị:
+   $$(25 - 16) \times 1.000 = 9 \times 1.000 = 9.000 \text{ (lượt)}.$$
+Kết luận: tháng cao nhất nhiều hơn tháng thấp nhất đúng **9.000 lượt**.
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ 2
+Tiêu đề: Vừa – Tính chi phí và góc ở tâm từ biểu đồ tròn
+Một cửa hàng có tổng chi tiêu trong quý là **800 triệu đồng** (dữ liệu giả định), được chia trên biểu đồ tròn thành 4 mục:
+- Thuê mặt bằng: $35\%$
+- Nhập hàng: $40\%$
+- Nhân công: $15\%$
+- Chi phí khác: $10\%$
+
+Hỏi chi phí thuê mặt bằng là bao nhiêu triệu đồng, và miếng quạt "Thuê mặt bằng" có góc ở tâm bằng bao nhiêu độ?
+Lời giải:
+1. Kiểm tra tổng phần trăm để chắc chắn bảng không bị sót: $35\% + 40\% + 15\% + 10\% = 100\%$ (đủ).
+2. Tính số tiền thuê mặt bằng bằng cách nhân tổng chi tiêu với tỉ trọng phần trăm:
+   $$800 \times \frac{35}{100} = 8 \times 35 = 280 \text{ (triệu đồng)}.$$
+3. Tính góc ở tâm tương ứng với $35\%$ (cả vòng tròn là $360^\circ$):
+   $$\frac{35}{100} \times 360^\circ = 0{,}35 \times 360^\circ = 126^\circ.$$
+4. Kiểm tra nhanh độ hợp lí: $35\%$ nhỏ hơn nửa vòng tròn ($50\%$), và $126^\circ$ đúng là nhỏ hơn $180^\circ$ (nhưng lớn hơn góc vuông $90^\circ$ ứng với $25\%$).
+Kết luận: chi phí thuê mặt bằng là **280 triệu đồng**, góc ở tâm là **$126^\circ$**.
+
+[CÂU HỎI NHANH]
+Câu 1. Bảng dưới đây ghi sản lượng điện mặt trời giả định qua 4 quý của 4 khu vực (đơn vị: triệu kWh):
+
+| Khu vực | Quý 1 | Quý 2 | Quý 3 | Quý 4 |
+|---|---|---|---|---|
+| Khu vực Bắc | 12 | 18 | 16 | 10 |
+| Khu vực Trung | 15 | 22 | 20 | 14 |
+| Khu vực Nam | 17 | 19 | 16 | 15 |
+| Khu vực Tây | 14 | 16 | 15 | 13 |
+
+Khu vực nào có **tổng** sản lượng cả năm lớn nhất?
+*A. Khu vực Trung
+B. Khu vực Nam
+C. Khu vực Tây
+D. Khu vực Bắc
+Lời giải: Cộng 4 quý cho từng khu vực: Bắc $= 12+18+16+10 = 56$; Trung $= 15+22+20+14 = 71$; Nam $= 17+19+16+15 = 67$; Tây $= 14+16+15+13 = 58$ (triệu kWh). Tổng lớn nhất là $71$ của Khu vực Trung. B, C, D đều có tổng nhỏ hơn. Chọn A.
+
+Câu 2. Lượng mưa trung bình giả định tại một trạm đo từ tháng 5 đến tháng 10 (đơn vị: mm) lần lượt là: tháng 5: $95$; tháng 6: $140$; tháng 7: $175$; tháng 8: $250$; tháng 9: $285$; tháng 10: $160$. Khoảng thời gian giữa hai tháng liên tiếp nào có **mức tăng** lượng mưa lớn nhất?
+A. Tháng 5 đến tháng 6
+B. Tháng 6 đến tháng 7
+C. Tháng 9 đến tháng 10
+*D. Tháng 7 đến tháng 8
+Lời giải: Tính hiệu (tháng sau trừ tháng trước): tháng 5 đến 6 là $140 - 95 = +45\text{ mm}$; tháng 6 đến 7 là $175 - 140 = +35\text{ mm}$; tháng 7 đến 8 là $250 - 175 = +75\text{ mm}$; tháng 8 đến 9 là $285 - 250 = +35\text{ mm}$; tháng 9 đến 10 là $160 - 285 = -125\text{ mm}$ (giảm). Mức tăng dương lớn nhất là $+75\text{ mm}$ ở giai đoạn tháng 7 đến tháng 8. Chọn D.
+
+Câu 3. Bảng doanh số giả định của 3 cửa hàng (đơn vị: **nghìn sản phẩm**): năm 2024 lần lượt là $18,\; 24,\; 15$; năm 2025 lần lượt là $22,\; 27,\; 21$. Tổng doanh số năm 2025 nhiều hơn năm 2024 bao nhiêu **sản phẩm**?
+A. 13 sản phẩm
+B. 1.300 sản phẩm
+*C. 13.000 sản phẩm
+D. 15.000 sản phẩm
+Lời giải: Tổng năm 2024 là $18 + 24 + 15 = 57$ (nghìn sản phẩm). Tổng năm 2025 là $22 + 27 + 21 = 70$ (nghìn sản phẩm). Mức chênh lệch là $70 - 57 = 13$ nghìn sản phẩm. Đổi sang đơn vị sản phẩm: $13 \times 1.000 = 13.000$ sản phẩm. A quên nhân $1.000$, B nhân thiếu một chữ số $0$, D cộng nhầm. Chọn C.
+
+Câu 4. Một biểu đồ tròn biểu diễn cơ cấu diện tích đất nông nghiệp giả định với tổng diện tích **2.400 ha**: Lúa $45\%$, Cây ăn quả $25\%$, Rau màu $18\%$, Cây công nghiệp $12\%$. Diện tích trồng Lúa nhiều hơn diện tích trồng Cây công nghiệp bao nhiêu **ha**?
+A. 720 ha
+*B. 792 ha
+C. 816 ha
+D. 33 ha
+Lời giải: Diện tích Lúa là $2.400 \times \frac{45}{100} = 1.080\text{ ha}$. Diện tích Cây công nghiệp là $2.400 \times \frac{12}{100} = 288\text{ ha}$. Hiệu số là $1.080 - 288 = 792\text{ ha}$ (hoặc tính nhanh: $(45\% - 12\%) \times 2.400 = 33\% \times 2.400 = 792\text{ ha}$). D nhầm hiệu phần trăm ($33$) sang ha; A và C tính sai. Chọn B.
+
+Câu 5. Khảo sát giả định về phương tiện đi làm của $720$ người thu được kết quả: Xe máy $360$ người, Xe đạp $150$ người, Xe buýt $120$ người, Đi bộ $90$ người. Nếu vẽ biểu đồ tròn cho số liệu này thì miếng quạt **Xe buýt** có góc ở tâm bằng bao nhiêu độ?
+A. 120°
+B. 45°
+C. 75°
+*D. 60°
+Lời giải: Tổng số người là $360 + 150 + 120 + 90 = 720$. Góc ở tâm của miếng quạt Xe buýt là $\frac{120}{720} \times 360^\circ = \frac{1}{6} \times 360^\circ = 60^\circ$. A mắc bẫy lấy thẳng số người ($120$) làm số độ; B là góc của Đi bộ; C là góc của Xe đạp. Chọn D.
+
+[BÀI HỌC]
+Nhãn: SL 2
+Tiêu đề: Phần trăm, tỉ lệ và mức tăng giảm
+**Cần nhớ**
+
+- Khi tính **phần trăm tăng hoặc giảm**, mẫu số luôn là **giá trị ban đầu (cũ)**, không bao giờ là giá trị sau (mới):
+  $$\text{Phần trăm thay đổi} = \frac{\text{Mới} - \text{Cũ}}{\text{Cũ}} \times 100\%.$$
+- Muốn **tìm giá trị gốc** khi biết giá trị sau khi tăng $p\%$, ta phải **chia** cho $\left(1 + \dfrac{p}{100}\right)$, không được trừ $p\%$ của số mới.
+- Hai lần thay đổi liên tiếp ($+a\%$ rồi $+b\%$, hoặc $-a\%$ rồi $-b\%$) phải **nhân các hệ số** nối tiếp nhau, không được cộng hoặc trừ thẳng phần trăm với nhau.
+- Phân biệt rõ **điểm phần trăm** (đpt — phép trừ trực tiếp hai con số phần trăm: $p_{\text{mới}} - p_{\text{cũ}}$) với **tăng/giảm tương đối** (phải chia cho $p_{\text{cũ}}$).
+- Khi **gộp hai nhóm có quy mô khác nhau**, không được lấy trung bình cộng hai tỉ lệ phần trăm. Phải tính **tổng số đạt** chia cho **tổng số lượng** cả hai nhóm (**tỉ lệ gộp**).
+
+**Hiểu bản chất để không bao giờ chọn sai mẫu số**
+
+Phần trăm đơn giản là cách viết một phân số có mẫu bằng $100$. Khi nói "doanh thu tăng từ $400$ lên $500$ triệu", ta đang so **mức tăng $100$ triệu** với mốc xuất phát là **$400$ triệu** (tức $\dfrac{100}{400} = 25\%$). Nếu lấy $100$ chia nhầm cho $500$, bạn sẽ ra $20\%$ — đó chính là cái bẫy phổ biến nhất trong đề V-ACT.
+
+Thuật ngữ **điểm phần trăm (đpt)** dùng khi cả số cũ lẫn số mới đều đang ở dạng `%`. Ví dụ, tỉ lệ đạt chuẩn tăng từ $40\%$ lên $52\%$:
+- Lấy $52\% - 40\% = 12$ **điểm phần trăm** (đây là chênh lệch tuyệt đối).
+- Lấy $\dfrac{52 - 40}{40} \times 100\% = 30\%$ (đây là mức **tăng tương đối** so với mốc $40\%$ ban đầu).
+
+| Dạng bài toán | Công thức đúng | Ví dụ nhanh (giả định) |
+|---|---|---|
+| % tăng/giảm từ Cũ → Mới | $\dfrac{\text{Mới} - \text{Cũ}}{\text{Cũ}} \times 100\%$ | $400 \to 500$: tăng $\dfrac{100}{400} = 25\%$ |
+| Tìm số gốc sau khi tăng $p\%$ | $\text{Gốc} = \dfrac{\text{Mới}}{1 + p/100}$ | Sau tăng $25\%$ là $450 \Rightarrow$ gốc $= \dfrac{450}{1{,}25} = 360$ |
+| Thay đổi liên tiếp ($r_1$, rồi $r_2$) | $\text{Hệ số} = (1 + r_1)(1 + r_2)$ | Giảm $20\%$ rồi giảm $10\%$: $0{,}8 \times 0{,}9 = 0{,}72$ (giảm $28\%$) |
+| Tỉ lệ gộp của 2 nhóm | $\dfrac{n_1 p_1 + n_2 p_2}{n_1 + n_2}$ | $80$ người ($70\%$) + $120$ người ($50\%$): $\dfrac{56+60}{200} = 58\%$ |
+
+**Quy trình 4 bước giải nhanh câu phần trăm**
+
+1. **Xác định đúng mốc ban đầu (100%):** Đọc kĩ cụm từ "so với năm nào?", "trước khi tăng", "ban đầu" để chọn đúng mẫu số.
+2. **Đổi phần trăm sang hệ số nhân:** Tăng $20\%$ nhân với $1{,}2$; giảm $20\%$ nhân với $0{,}8$; tăng $25\%$ nhân với $1{,}25$.
+3. **Tính bằng giá trị tuyệt đối khi gộp nhóm:** Tìm riêng số lượng đạt của từng nhóm rồi cộng lại, sau đó mới chia cho tổng số người/sản phẩm.
+4. **Đọc lại câu hỏi xem hỏi "còn lại" hay "đã giảm":** Ví dụ hệ số còn lại là $0{,}72$ ($72\%$) thì mức **giảm** là $100\% - 72\% = 28\%$.
+
+**Các bẫy thường gặp**
+
+- **Bẫy 1 – Chia cho số mới thay vì số cũ:** Tăng từ $400$ lên $500$ hay bị nhầm là tăng $20\%$ (do lấy $100/500$).
+- **Bẫy 2 – Lấy số sau trừ $p\%$ để tìm số gốc:** Sau khi tăng $25\%$ được $450$, lấy $450 - 25\% \times 450 = 337{,}5$ là sai vì $25\%$ ban đầu tính trên số gốc nhỏ hơn.
+- **Bẫy 3 – Cộng thẳng hai mức giảm:** Giảm $20\%$ rồi giảm tiếp $10\%$ không phải giảm $30\%$, vì lần giảm sau tính trên số tiền đã nhỏ hơn ban đầu.
+- **Bẫy 4 – Trung bình cộng hai tỉ lệ:** Khi một phân xưởng đông hơn phân xưởng kia, tỉ lệ chung luôn kéo về phía phân xưởng đông hơn, không nằm chính giữa.
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ 1
+Tiêu đề: Cơ bản – Tăng rồi giảm cùng 20% có về số cũ không?
+Một sản phẩm giả định có giá ban đầu là **200 nghìn đồng**. Tuần sau giá tăng lên **240 nghìn đồng**. Tuần kế tiếp cửa hàng lại giảm **20%** so với giá 240 nghìn đồng.
+Hỏi: (a) Tuần đầu giá tăng bao nhiêu phần trăm? (b) Giá cuối cùng là bao nhiêu, và so với ban đầu thay đổi mấy phần trăm?
+Lời giải:
+1. Câu (a) – Tính phần trăm tăng tuần đầu (mẫu số là giá cũ $200$):
+   $$\frac{240 - 200}{200} \times 100\% = \frac{40}{200} \times 100\% = 20\%.$$
+2. Câu (b) – Tính giá sau khi giảm $20\%$ từ mốc $240$ nghìn đồng:
+   $$240 \times (1 - 0{,}20) = 240 \times 0{,}8 = 192 \text{ (nghìn đồng)}.$$
+3. So sánh giá cuối ($192$) với giá ban đầu ($200$):
+   $$\frac{192 - 200}{200} \times 100\% = \frac{-8}{200} \times 100\% = -4\%.$$
+Kết luận: tuần đầu tăng **$20\%$**, giá cuối là **192 nghìn đồng**, tức **giảm $4\%$** so với ban đầu (không phải về lại $0\%$!).
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ 2
+Tiêu đề: Vừa – Tính tỉ lệ đạt gộp hai ca sản xuất khác số lượng
+Trong một ngày sản xuất (dữ liệu giả định):
+- Ca sáng làm **40 sản phẩm**, tỉ lệ đạt chuẩn là **75%**.
+- Ca chiều làm **60 sản phẩm**, tỉ lệ đạt chuẩn là **50%**.
+
+Hỏi tỉ lệ đạt chuẩn chung của cả ngày là bao nhiêu phần trăm?
+Lời giải:
+1. Đừng lấy trung bình cộng $\frac{75\% + 50\%}{2} = 62{,}5\%$ vì ca chiều có nhiều sản phẩm hơn ca sáng.
+2. Tính số sản phẩm đạt chuẩn ở từng ca:
+   - Ca sáng: $40 \times \frac{75}{100} = 30$ (sản phẩm).
+   - Ca chiều: $60 \times \frac{50}{100} = 30$ (sản phẩm).
+3. Cộng tổng số sản phẩm đạt và tổng số sản phẩm cả ngày:
+   - Tổng đạt: $30 + 30 = 60$ (sản phẩm).
+   - Tổng sản xuất: $40 + 60 = 100$ (sản phẩm).
+4. Chia để ra tỉ lệ chung:
+   $$\frac{60}{100} \times 100\% = 60\%.$$
+Kết luận: tỉ lệ đạt chuẩn chung cả ngày là **$60\%$**.
+
+[CÂU HỎI NHANH]
+Câu 1. Doanh thu giả định của một cửa hàng năm 2023 là **400 triệu đồng**, đến năm 2024 là **500 triệu đồng**. Hỏi doanh thu năm 2024 tăng bao nhiêu phần trăm so với năm 2023?
+A. 20%
+*B. 25%
+C. 100%
+D. 15%
+Lời giải: Mốc ban đầu (mẫu số) là doanh thu năm 2023 ($400$ triệu đồng). Phần trăm tăng là $\frac{500 - 400}{400} \times 100\% = \frac{100}{400} \times 100\% = 25\%$. A mắc bẫy chia cho số mới ($100/500 = 20\%$); C là số tiền tăng (triệu đồng), không phải phần trăm. Chọn B.
+
+Câu 2. Sau khi tăng **25%** so với tháng trước, doanh thu giả định tháng này đạt **450 triệu đồng**. Hỏi doanh thu tháng trước là bao nhiêu?
+*A. 360 triệu đồng
+B. 337,5 triệu đồng
+C. 350 triệu đồng
+D. 425 triệu đồng
+Lời giải: Gọi doanh thu tháng trước là $x$. Tăng $25\%$ nghĩa là $x \times 1{,}25 = 450$, suy ra $x = \frac{450}{1{,}25} = 360$ (triệu đồng). B mắc bẫy lấy $450 - 25\% \times 450 = 337{,}5$; D mắc bẫy trừ thẳng $25$ khỏi $450$. Chọn A.
+
+Câu 3. Một mặt hàng giả định được giảm giá **20%**, sau đó lại giảm tiếp **10%** trên giá đã giảm. Hỏi tổng cộng giá đã giảm bao nhiêu phần trăm so với giá ban đầu?
+A. 30%
+B. 25%
+C. 72%
+*D. 28%
+Lời giải: Tỉ lệ giá còn lại sau hai lần giảm là $0{,}8 \times 0{,}9 = 0{,}72 = 72\%$ giá ban đầu. Vậy mức giá đã giảm là $100\% - 72\% = 28\%$. A mắc bẫy cộng thẳng $20\% + 10\% = 30\%$; C là phần trăm giá **còn lại**, không phải phần trăm **giảm**. Chọn D.
+
+Câu 4. Tỉ lệ học viên đạt chuẩn của một khóa học (dữ liệu giả định) tăng từ **40%** lên **52%**. Nhận xét nào sau đây đúng?
+A. Tăng 12 điểm phần trăm, tương đương tăng 12% so với ban đầu.
+B. Tăng 12 điểm phần trăm, tương đương tăng 23,1% so với ban đầu.
+*C. Tăng 12 điểm phần trăm, tương đương tăng 30% so với ban đầu.
+D. Tăng 30 điểm phần trăm, tương đương tăng 12% so với ban đầu.
+Lời giải: Mức tăng theo **điểm phần trăm** là $52 - 40 = 12$ điểm phần trăm. Mức tăng **tương đối** so với mốc ban đầu $40\%$ là $\frac{52 - 40}{40} \times 100\% = \frac{12}{40} \times 100\% = 30\%$. A nhầm điểm phần trăm với phần trăm tương đối; B chia nhầm cho $52$; D đảo ngược hai khái niệm. Chọn C.
+
+Câu 5. Phân xưởng 1 có **80 công nhân** với tỉ lệ hoàn thành định mức là **70%**. Phân xưởng 2 có **120 công nhân** với tỉ lệ hoàn thành định mức là **50%** (dữ liệu giả định). Tỉ lệ hoàn thành định mức chung của cả hai phân xưởng là bao nhiêu?
+*A. 58%
+B. 60%
+C. 62%
+D. 56%
+Lời giải: Số người đạt ở Phân xưởng 1 là $80 \times 0{,}7 = 56$. Số người đạt ở Phân xưởng 2 là $120 \times 0{,}5 = 60$. Tổng người đạt là $56 + 60 = 116$ trên tổng $80 + 120 = 200$ công nhân. Tỉ lệ chung là $\frac{116}{200} \times 100\% = 58\%$. B mắc bẫy trung bình cộng $(70\% + 50\%)/2 = 60\%$. Chọn A.
+
+[BÀI HỌC]
+Nhãn: SL 3
+Tiêu đề: Phân tích số liệu tổng hợp và bẫy đơn vị
+**Cần nhớ**
+
+- Trong **bảng hai chiều** (bảng chéo phân loại theo 2 tiêu chí, ví dụ Khu vực × Mức độ hài lòng), câu hỏi "**trong nhóm $X$, bao nhiêu % thuộc $Y$?**" có mẫu số là **tổng riêng của nhóm $X$**, không phải tổng toàn bộ bảng.
+- Trước khi cộng hoặc trừ các đại lượng tiền tệ hoặc số lượng, luôn **quy về cùng một đơn vị**:
+  $$1\text{ tỉ} = 1.000\text{ triệu} = 1.000.000\text{ nghìn}.$$
+- **Tốc độ tăng trưởng kép hàng năm (CAGR)** là mức tăng phần trăm đều nhau mỗi năm qua $n$ năm:
+  $$\text{CAGR} = \sqrt[n]{\dfrac{\text{Cuối}}{\text{Đầu}}} - 1.$$
+  Với $n = 2$ năm, ta chỉ cần lấy **căn bậc hai**: $\sqrt{\text{Cuối}/\text{Đầu}} - 1$. Đừng lấy tổng % tăng rồi chia đôi!
+- Khi bảng chỉ cho **tỉ trọng phần trăm (%)** mà **không cho tổng số tuyệt đối**, ta không thể so sánh giá trị tuyệt đối giữa hai năm khác nhau. Muốn chứng minh "không đủ dữ kiện", hãy tự tạo **phản ví dụ** (hai tổng giả định khác nhau cho hai kết luận trái ngược nhau).
+- Khi so sánh **hiệu quả** hoặc **chi phí trên 1 đơn vị sản phẩm**, hãy luôn chia **Tổng chi phí** cho **Số lượng sản phẩm** cùng đơn vị chuẩn rồi mới xếp hạng.
+
+**Phân biệt nhanh 3 bẫy nâng cao thường gặp ở cuối đề V-ACT**
+
+1. **Bẫy bảng hai chiều (đổi mẫu số):** Một câu có thể viết "tỉ lệ học viên Đạt trong nhóm học trực tiếp" (mẫu là tổng người học trực tiếp), nhưng câu khác lại viết "tỉ lệ học viên học trực tiếp trong nhóm Đạt" (mẫu là tổng người Đạt). Chỉ đổi thứ tự hai vế là mẫu số đã khác hoàn toàn.
+2. **Bẫy tăng trưởng kép (CAGR) và tăng tuyệt đối trung bình:**
+   - **Tăng tuyệt đối trung bình/năm** = $\dfrac{\text{Cuối} - \text{Đầu}}{n}$ (đơn vị là người, sản phẩm, triệu đồng...).
+   - **Tốc độ tăng trưởng kép/năm (CAGR)** = $\sqrt[n]{\dfrac{\text{Cuối}}{\text{Đầu}}} - 1$ (đơn vị là `%/năm`, tính hiệu ứng **lãi kép**: năm sau tăng trên nền năm trước đã lớn hơn).
+3. **Bẫy "chỉ có phần trăm, thiếu tổng":** Ví dụ tỉ trọng Nông sản giảm từ $30\%$ xuống $25\%$, nhiều bạn vội kết luận giá trị tiền bán Nông sản **giảm**. Nhưng nếu tổng kim ngạch xuất khẩu năm sau tăng vọt (ví dụ từ $1.000$ lên $1.600$), thì $25\%$ của $1.600$ là $400$ — **lớn hơn** $30\%$ của $1.000$ là $300$! Đó là cách dùng **phản ví dụ** để bác bỏ kết luận vội vàng.
+
+**Quy trình 4 bước giải chắc câu tổng hợp**
+
+1. **Chuẩn hóa đơn vị đầu tiên:** Viết lại mọi số liệu về cùng một đơn vị (ví dụ toàn bộ về `triệu đồng` hoặc toàn bộ về `nghìn đồng/sản phẩm`).
+2. **Xác định chính xác mẫu số:** Khoanh tròn cụm từ đứng ngay sau chữ "**trong số**", "**của nhóm**", "**trên mỗi**".
+3. **Chọn đúng công thức:** Tỉ lệ có điều kiện (bảng hai chiều), chia đơn vị (tỉ suất chi phí), hay căn bậc hai (CAGR 2 năm).
+4. **Kiểm tra giả thiết ẩn khi gặp câu "khẳng định nào SAI / không đủ dữ kiện":** Nếu bảng chỉ có `%` và thiếu tổng từng năm, thử ngay 2 kịch bản (tổng giữ nguyên vs tổng tăng mạnh) xem kết luận có đổi chiều không.
+
+**Các bẫy thường gặp**
+
+- **Bẫy 1 – Trộn lẫn tỉ, triệu và nghìn:** Nhìn thấy `1,5`, `900`, `150.000` rồi cộng trừ trực tiếp mà quên đổi hết sang `triệu`.
+- **Bẫy 2 – Lấy tổng % tăng chia 2 thay vì khai căn:** Từ $400$ lên $484$ tăng $21\%$ qua 2 năm; nhiều bạn chia đôi ra `10,5%/năm`, trong khi đúng là `10%/năm` vì $1{,}1 \times 1{,}1 = 1{,}21$.
+- **Bẫy 3 – Đọc ngược hàng và cột trong bảng hai chiều:** Đề hỏi tỉ lệ hài lòng **của nhóm Nông thôn** (lấy số Nông thôn hài lòng chia cho tổng Nông thôn), nhưng bạn lại chia cho tổng khách hàng hoặc tổng số người hài lòng.
+- **Bẫy 4 – Kết luận về số tiền khi chỉ biết phần trăm:** Tỉ trọng (%) giảm không đồng nghĩa số tiền tuyệt đối giảm nếu tổng chung có thể thay đổi.
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ 1
+Tiêu đề: Cơ bản – Phân biệt hai cách đặt mẫu số trong bảng hai chiều
+Khảo sát giả định **200 học viên** về hình thức học và kết quả:
+
+| Hình thức | Đạt | Chưa đạt | Tổng |
+|---|---|---|---|
+| Trực tiếp | 72 | 28 | 100 |
+| Trực tuyến | 48 | 52 | 100 |
+| **Tổng** | **120** | **80** | **200** |
+
+Hãy tính:
+(a) Trong nhóm **học trực tiếp**, bao nhiêu % đạt yêu cầu?
+(b) Trong nhóm **học viên Đạt**, bao nhiêu % học trực tiếp?
+Lời giải:
+1. Câu (a) – Sau chữ "trong nhóm" là **học trực tiếp** → mẫu số là tổng hàng Trực tiếp ($100$). Tử số là ô giao (Trực tiếp, Đạt) $= 72$:
+   $$\frac{72}{100} \times 100\% = 72\%.$$
+2. Câu (b) – Sau chữ "trong nhóm" là **học viên Đạt** → mẫu số là tổng cột Đạt ($120$). Tử số vẫn là ô $72$:
+   $$\frac{72}{120} \times 100\% = 60\%.$$
+Kết luận: câu (a) là **$72\%$**, câu (b) là **$60\%$**. Hai con số dùng cùng tử số $72$ nhưng mẫu số khác nhau nên kết quả hoàn toàn khác nhau.
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ 2
+Tiêu đề: Vừa – Phân biệt tốc độ tăng trưởng kép (CAGR) và mức tăng tuyệt đối trung bình
+Một kênh dịch vụ giả định có **100 nghìn khách** năm 2023 và tăng lên **121 nghìn khách** năm 2025 (sau 2 năm).
+Hãy tính: (a) tốc độ tăng trưởng kép hàng năm (CAGR); (b) mức tăng tuyệt đối trung bình mỗi năm (đơn vị: **khách/năm**).
+Lời giải:
+1. Câu (a) – Áp dụng công thức CAGR cho $n = 2$ năm:
+   $$\text{CAGR} = \sqrt{\frac{121}{100}} - 1 = \sqrt{1{,}21} - 1 = 1{,}1 - 1 = 0{,}10 = 10\%/\text{năm}.$$
+   Kiểm lại theo lãi kép: năm 2024 đạt $100 \times 1{,}1 = 110$ (nghìn khách); năm 2025 đạt $110 \times 1{,}1 = 121$ (nghìn khách) — đúng khít!
+2. Câu (b) – Tính mức tăng tuyệt đối trung bình mỗi năm rồi đổi từ nghìn khách sang khách:
+   $$\frac{121 - 100}{2} = 10{,}5 \text{ (nghìn khách/năm)} = 10.500 \text{ (khách/năm)}.$$
+Kết luận: CAGR là **$10\%/\text{năm}$**; mức tăng tuyệt đối trung bình là **10.500 khách/năm**.
+
+[CÂU HỎI NHANH]
+Câu 1. Khảo sát mức độ hài lòng giả định của **200 khách hàng** thu được bảng hai chiều:
+
+| Khu vực | Hài lòng | Chưa hài lòng | Tổng |
+|---|---|---|---|
+| Đô thị | 84 | 36 | 120 |
+| Nông thôn | 52 | 28 | 80 |
+| **Tổng** | **136** | **64** | **200** |
+
+Trong nhóm khách hàng **Nông thôn**, tỉ lệ **Hài lòng** là bao nhiêu?
+A. 26%
+B. 38,2%
+*C. 65%
+D. 70%
+Lời giải: Mẫu số là tổng khách hàng Nông thôn ($80$). Số khách hàng Nông thôn hài lòng là $52$. Tỉ lệ cần tìm là $\frac{52}{80} \times 100\% = 65\%$. A chia nhầm cho tổng bảng ($52/200 = 26\%$); B chia nhầm cho tổng số hài lòng ($52/136 \approx 38{,}2\%$); D là tỉ lệ hài lòng của nhóm Đô thị ($84/120 = 70\%$). Chọn C.
+
+Câu 2. Một doanh nghiệp (dữ liệu giả định) có doanh thu **1,5 tỉ đồng**, chi phí vận hành **900 triệu đồng** và chi phí đóng gói **150.000 nghìn đồng**. Lợi nhuận (doanh thu trừ hai khoản chi phí) là bao nhiêu?
+A. 600 triệu đồng
+*B. 450 triệu đồng
+C. 300 triệu đồng
+D. 550 triệu đồng
+Lời giải: Quy đổi toàn bộ về **triệu đồng**: doanh thu $= 1{,}5 \times 1.000 = 1.500$ triệu đồng; chi phí vận hành $= 900$ triệu đồng; chi phí đóng gói $= 150.000 : 1.000 = 150$ triệu đồng. Lợi nhuận $= 1.500 - 900 - 150 = 450$ triệu đồng. A quên trừ chi phí đóng gói; C và D trừ nhầm đơn vị. Chọn B.
+
+Câu 3. Số lượng đơn hàng giả định của một cửa hàng tăng từ **400 đơn/tháng** (năm 2023) lên **484 đơn/tháng** (năm 2025). Tốc độ tăng trưởng kép hàng năm (CAGR) trong giai đoạn 2 năm này là bao nhiêu?
+*A. 10%/năm
+B. 10,5%/năm
+C. 21%/năm
+D. 11%/năm
+Lời giải: Áp dụng công thức CAGR cho $n = 2$ năm: $\sqrt{\frac{484}{400}} - 1 = \sqrt{1{,}21} - 1 = 1{,}1 - 1 = 10\%/\text{năm}$. Kiểm lại: $400 \times 1{,}1 \times 1{,}1 = 484$. B mắc bẫy lấy tổng phần trăm tăng $21\%$ chia đôi ra $10{,}5\%$; C là tổng phần trăm tăng cả 2 năm. Chọn A.
+
+Câu 4. Bảng sau chỉ cho **tỉ trọng (%)** kim ngạch xuất khẩu của 3 nhóm hàng (dữ liệu giả định), không cho biết tổng kim ngạch mỗi năm:
+
+| Nhóm hàng | Năm 2024 | Năm 2025 |
+|---|---|---|
+| Nông sản | 30% | 25% |
+| Dệt may | 40% | 35% |
+| Điện tử | 30% | 40% |
+
+Nhận định nào sau đây **không thể kết luận chắc chắn** chỉ từ bảng trên?
+A. Tỉ trọng của nhóm Điện tử tăng từ 30% lên 40%.
+B. Năm 2025, tỉ trọng Điện tử lớn hơn Dệt may và Dệt may lớn hơn Nông sản.
+C. Tỉ trọng của nhóm Nông sản giảm 5 điểm phần trăm.
+*D. Giá trị xuất khẩu tuyệt đối của Nông sản năm 2025 giảm so với năm 2024.
+Lời giải: A, B và C đều kiểm tra trực tiếp được từ các con số `%` trong bảng nên chắc chắn đúng. Riêng D cần biết tổng kim ngạch hai năm — dùng phản ví dụ: nếu tổng năm 2024 là $1.000$ thì Nông sản $= 300$; nếu tổng năm 2025 là $1.600$ thì Nông sản $= 25\% \times 1.600 = 400$ (**tăng** so với $300$!), còn nếu tổng năm 2025 giữ ở $1.000$ thì Nông sản $= 250$ (**giảm**). Vì vậy D không đủ dữ kiện để kết luận chắc chắn. Chọn D.
+
+Câu 5. Bảng tổng chi phí và sản lượng giả định của 4 xưởng trong tháng:
+- Xưởng 1: **450 triệu đồng** / **15 nghìn sản phẩm**
+- Xưởng 2: **520 triệu đồng** / **20 nghìn sản phẩm**
+- Xưởng 3: **600 triệu đồng** / **18 nghìn sản phẩm**
+- Xưởng 4: **495 triệu đồng** / **15 nghìn sản phẩm**
+
+Xưởng nào có **chi phí trung bình trên 1 sản phẩm thấp nhất**?
+A. Xưởng 1
+*B. Xưởng 2
+C. Xưởng 3
+D. Xưởng 4
+Lời giải: Vì `triệu đồng / nghìn sản phẩm = nghìn đồng / sản phẩm`, ta tính chi phí trung bình trên 1 sản phẩm:
+- Xưởng 1: $450 : 15 = 30$ nghìn đồng/sp.
+- Xưởng 2: $520 : 20 = 26$ nghìn đồng/sp.
+- Xưởng 3: $600 : 18 \approx 33{,}33$ nghìn đồng/sp.
+- Xưởng 4: $495 : 15 = 33$ nghìn đồng/sp.
+Xưởng 2 có chi phí đơn vị thấp nhất ($26$ nghìn đồng/sp) dù tổng chi phí cao hơn Xưởng 1 và Xưởng 4. Chọn B.
