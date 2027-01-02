@@ -11,4 +11,4 @@ Lưu ý đề: Đề luyện tập, không phải đề thi chính thức.
 Dòng cuối đề: HẾT
 Phần nền: Toán nền
 Giới thiệu phần nền: Học lại từ gốc theo từng chương. Mỗi bài một ý, có ví dụ giải từng bước và câu luyện kèm gợi ý.
-File phần nền: nen-1.txt, nen-2.txt, nen-3.txt, nen-4.txt, nen-5.txt, nen-6.txt
+File phần nền: nen-1.txt, nen-2.txt, nen-3.txt, nen-4.txt, nen-5.txt, nen-6.txt, nen-7.txt, nen-8.txt

@@ -1,0 +1,560 @@
+## Chương I. Ứng dụng đạo hàm để khảo sát và vẽ đồ thị hàm số
+
+### Bài 1.27. Nhận dạng đồ thị và đọc dấu các hệ số
+
+**Cần nhớ**
+
+Ở các bài trước, ta đi từ **công thức $\to$ đồ thị**. Trong bài thi, rất nhiều câu hỏi đi ngược lại: cho **hình dáng đồ thị hoặc bảng biến thiên $\to$ đọc dấu các hệ số** ($a, b, c, d$). Ta chỉ cần nhớ đúng quy tắc đọc lần lượt từng hệ số.
+
+**1. Hàm bậc ba $y = ax^3 + bx^2 + cx + d$ ($a \ne 0$):**
+
+- **Đọc dấu $a$:** nhìn nhánh ngoài cùng **bên phải** ($x \to +\infty$). Đi lên $\Rightarrow a > 0$; đi xuống $\Rightarrow a < 0$.
+- **Đọc dấu $d$:** nhìn giao điểm với trục tung $Oy$ (tức $y(0) = d$). Cắt phía trên gốc $O \Rightarrow d > 0$; cắt đúng gốc $O \Rightarrow d = 0$; cắt phía dưới gốc $O \Rightarrow d < 0$.
+- **Đọc dấu $b$ và $c$:** dùng định lí Vi-ét cho hai hoành độ cực trị $x_1, x_2$ (là nghiệm của $y' = 3ax^2 + 2bx + c = 0$):
+  $$x_1 + x_2 = -\frac{2b}{3a} \qquad \text{và} \qquad x_1 \cdot x_2 = \frac{c}{3a}$$
+  *(Mẹo nhớ nhanh: sau khi đã biết dấu $a$, chỉ cần biết dấu của tổng $x_1 + x_2$ là suy ra $b$, biết dấu tích $x_1 x_2$ là suy ra $c$.)*
+
+**2. Hàm phân thức bậc nhất trên bậc nhất $y = \frac{ax + b}{cx + d}$ ($c \ne 0, ad - bc \ne 0$):**
+
+| Thông tin trên đồ thị | Công thức suy ra |
+|---|---|
+| Tiệm cận đứng (TCĐ) $x = x_0$ | $-\frac{d}{c} = x_0$ |
+| Tiệm cận ngang (TCN) $y = y_0$ | $\frac{a}{c} = y_0$ |
+| Giao trục tung $Oy$ tại $(0; y_1)$ | $\frac{b}{d} = y_1$ |
+| Hàm đồng biến / nghịch biến | Đồng biến $\Rightarrow ad - bc > 0$; nghịch biến $\Rightarrow ad - bc < 0$ |
+
+**Vì sao**
+
+Vì sao chỉ nhìn nhánh phải ($x \to +\infty$) đã biết ngay dấu của $a$ trong hàm bậc ba? Khi $x$ cực kì lớn (ví dụ $x = 1000$), $x^3 = 1\,000\,000\,000$ áp đảo hoàn toàn $x^2$, $x$ và số tự do $d$. Do đó dấu của toàn bộ đa thức bị quyết định duy nhất bởi $a x^3$: nếu $a > 0$ thì $y$ vọt lên $+\infty$; nếu $a < 0$ thì $y$ lao xuống $-\infty$.
+
+**Ví dụ mẫu**
+
+**Ví dụ 1 [Rất dễ].** Đồ thị hàm bậc ba $y = ax^3 + bx^2 + cx + d$ có nhánh ngoài cùng bên phải đi lên $+\infty$ và cắt trục tung $Oy$ tại điểm $(0; -2)$. Xác định dấu của $a$ và giá trị của $d$.
+
+**Lời giải:**
+
+1. Nhánh bên phải đi lên $+\infty \Rightarrow a > 0$.
+2. Giao với trục tung $Oy$ là $(0; -2)$: thay $x = 0$ vào hàm số được $d = -2$ (nên $d < 0$).
+
+**Ví dụ 2 [Dễ].** Đồ thị hàm số $y = ax^3 + bx^2 + cx + d$ có $a > 0$ và có hai điểm cực trị lần lượt tại $x_1 = 0$ và $x_2 = 2$. Xác định dấu của $b$ và giá trị của $c$.
+
+**Lời giải:**
+
+1. Hai hoành độ cực trị là nghiệm của $y' = 3ax^2 + 2bx + c = 0$.
+2. Theo định lí Vi-ét, tổng hai nghiệm:
+   $$x_1 + x_2 = 0 + 2 = 2 = -\frac{2b}{3a}$$
+   Vì $a > 0$ và $-\frac{2b}{3a} > 0$, suy ra $b < 0$.
+3. Tích hai nghiệm:
+   $$x_1 \cdot x_2 = 0 \cdot 2 = 0 = \frac{c}{3a} \Rightarrow c = 0$$
+4. **Kết luận:** $b < 0$ và $c = 0$.
+
+**Ví dụ 3 [Vừa].** Cho hàm số $y = \frac{ax + b}{x + d}$ có TCĐ $x = 1$, TCN $y = 2$ và đi qua điểm $(0; -3)$. Tìm $a, b, d$ và cho biết hàm đồng biến hay nghịch biến trên từng khoảng.
+
+**Lời giải:**
+
+1. Mẫu số $x + d = 0$ cho TCĐ $x = -d$. Theo đề $x = 1 \Rightarrow -d = 1 \Rightarrow d = -1$.
+2. TCN là $y = \frac{a}{1} = a$. Theo đề $y = 2 \Rightarrow a = 2$.
+3. Thay điểm $(0; -3)$ vào $y = \frac{2x + b}{x - 1}$:
+   $$-3 = \frac{b}{-1} \Rightarrow b = 3$$
+4. Kiểm tra tính đơn điệu: $ad - bc = 2 \cdot (-1) - 3 \cdot 1 = -5 < 0$, nên hàm **nghịch biến** trên $(-\infty; 1)$ và $(1; +\infty)$.
+
+**Tự làm lại**
+
+Bạn hãy điền vào chỗ trống [......] để tìm $a, b, c$ của hàm số $y = \frac{ax + b}{x + c}$ biết TCĐ $x = -2$, TCN $y = 3$ và đồ thị đi qua $(0; 1)$:
+
+1. Từ TCĐ $x = -c = -2 \Rightarrow c =$ [......].
+2. Từ TCN $y = \frac{a}{1} = 3 \Rightarrow a =$ [......].
+3. Thay $(0; 1)$ vào hàm số: $1 = \frac{b}{2} \Rightarrow b =$ [......].
+4. Tính $y' = \frac{a \cdot c - b \cdot 1}{(x + 2)^2} = \frac{[\dots\dots]}{(x + 2)^2}$, vậy hàm [......] biến trên từng khoảng.
+
+Lời giải:
+
+**Bước 1:** $-c = -2 \Rightarrow c = 2$.
+
+**Bước 2:** $a = 3$.
+
+**Bước 3:** $b = 1 \cdot 2 = 2$.
+
+**Bước 4:** $3 \cdot 2 - 2 \cdot 1 = 4 > 0$, vậy hàm **đồng** biến trên $(-\infty; -2)$ và $(-2; +\infty)$.
+
+**Luyện tập**
+
+Câu 1. [Rất dễ] Đồ thị hàm số $y = ax^3 + bx^2 + cx + d$ cắt trục tung tại điểm $(0; 5)$. Tìm giá trị của $d$.
+Gợi ý 1: Thay $x = 0$ vào biểu thức hàm số.
+Gợi ý 2: Điểm $(0; 5)$ có hoành độ $x = 0$, tung độ $y = 5$.
+Đáp án: $5$
+Lời giải:
+1. Thay $x = 0$ vào $y$: $y(0) = d$.
+2. Theo đề $y(0) = 5 \Rightarrow d = 5$.
+Nếu sai: Đừng nhầm $d$ với $a$. Xem lại Ví dụ 1 Bài 1.27.
+
+Câu 2. [Rất dễ] Khẳng định sau Đúng hay Sai: "Đồ thị hàm bậc ba $y = ax^3 + bx^2 + cx + d$ có nhánh ngoài cùng bên phải đi xuống $-\infty$ thì $a > 0$."
+Gợi ý 1: Xét dấu của $ax^3$ khi $x \to +\infty$.
+Gợi ý 2: Nếu $a > 0$ thì $a x^3$ đi lên hay đi xuống khi $x$ rất lớn?
+Đáp án: Sai
+Lời giải:
+1. Nhánh bên phải đi xuống $-\infty$ nghĩa là $\lim_{x \to +\infty} y = -\infty$.
+2. Do đó hệ số $a$ phải âm ($a < 0$). Khẳng định Sai.
+Nếu sai: Nhớ quy tắc: bên phải đi lên $\Rightarrow a > 0$; bên phải đi xuống $\Rightarrow a < 0$. Xem lại Cần nhớ Bài 1.27.
+
+Câu 3. [Rất dễ] Hàm số $y = \frac{ax + b}{x + d}$ có TCĐ là đường thẳng $x = 4$. Tìm giá trị của $d$.
+Gợi ý 1: TCĐ là nghiệm của mẫu số $x + d = 0$.
+Gợi ý 2: Thay $x = 4$ vào $x + d = 0$ để tìm $d$.
+Đáp án: $-4$
+Lời giải:
+1. Mẫu số bằng $0$ tại $x = 4$, nên $4 + d = 0$.
+2. Suy ra $d = -4$.
+Nếu sai: Đừng quên đổi dấu khi chuyển $4$ sang vế phải. Xem lại Ví dụ 3 Bài 1.27.
+
+Câu 4. [Rất dễ] Khẳng định sau Đúng hay Sai: "Nếu hàm số $y = \frac{ax + b}{cx + d}$ ($c \ne 0$) có đồ thị đi qua gốc tọa độ $O(0; 0)$ thì $b = 0$."
+Gợi ý 1: Thay $x = 0$ và $y = 0$ vào biểu thức hàm số.
+Gợi ý 2: Một phân số bằng $0$ khi tử số bằng $0$ (với mẫu khác $0$).
+Đáp án: Đúng
+Lời giải:
+1. Thay $(0; 0)$ vào hàm số: $0 = \frac{b}{d}$ (với $d \ne 0$ vì đồ thị xác định tại $x = 0$).
+2. Do đó $b = 0$. Khẳng định Đúng.
+Nếu sai: Nhớ phân số $\frac{b}{d} = 0$ thì tử số $b = 0$. Xem lại bảng trong Cần nhớ Bài 1.27.
+
+Câu 5. [Dễ] Hàm số $y = \frac{ax + b}{x - 1}$ có TCN $y = 3$ và cắt trục tung tại $(0; -2)$. Hãy tìm: a) $a$; b) $b$.
+Gợi ý 1: TCN là tỉ số hệ số trước $x$ của tử và mẫu.
+Gợi ý 2: Thay $x = 0, y = -2$ vào hàm số để tính $b$.
+Đáp án: a) $3$; b) $2$
+Lời giải:
+1. TCN là $y = \frac{a}{1} = a \Rightarrow a = 3$.
+2. Thay $(0; -2)$: $-2 = \frac{b}{0 - 1} = -b \Rightarrow b = 2$.
+Nếu sai: Chú ý mẫu số khi $x = 0$ là $-1$, nên $\frac{b}{-1} = -b$. Xem lại Ví dụ 3 Bài 1.27.
+
+Câu 6. [Dễ] Cho hàm bậc ba $y = ax^3 + bx^2 + cx + d$ có $a > 0$, hai điểm cực trị tại $x_1 = -1$ và $x_2 = 3$. Dấu của $b$ và $c$ là:
+A. $b < 0$ và $c < 0$
+B. $b > 0$ và $c < 0$
+C. $b < 0$ và $c > 0$
+D. $b > 0$ và $c > 0$
+Gợi ý 1: Tính tổng $x_1 + x_2 = -\frac{2b}{3a}$ và tích $x_1 x_2 = \frac{c}{3a}$.
+Gợi ý 2: Dùng $a > 0$ để suy ra dấu của $b$ và $c$.
+Đáp án: A
+Lời giải:
+1. Tổng hai nghiệm: $x_1 + x_2 = -1 + 3 = 2 > 0 \Rightarrow -\frac{2b}{3a} > 0$. Vì $a > 0$, suy ra $b < 0$.
+2. Tích hai nghiệm: $x_1 x_2 = (-1) \cdot 3 = -3 < 0 \Rightarrow \frac{c}{3a} < 0$. Vì $a > 0$, suy ra $c < 0$. Chọn A.
+Nếu sai: Đừng quên dấu trừ ở công thức tổng $-\frac{2b}{3a}$. Xem lại Ví dụ 2 Bài 1.27.
+
+Câu 7. [Dễ] Cho hàm số $y = \frac{ax + 2}{x + d}$ có TCĐ $x = -1$ và TCN $y = 4$. Khẳng định nào đúng về tính đơn điệu?
+A. Nghịch biến trên từng khoảng xác định
+B. Có một điểm cực đại tại $x = -1$
+C. Đồng biến trên từng khoảng xác định
+D. Có một điểm cực tiểu tại $x = 4$
+Gợi ý 1: Tìm $d$ từ TCĐ và $a$ từ TCN.
+Gợi ý 2: Tính $ad - bc$ với $b = 2, c = 1$ để biết dấu của $y'$.
+Đáp án: C
+Lời giải:
+1. Từ TCĐ $x = -d = -1 \Rightarrow d = 1$. Từ TCN $y = a = 4 \Rightarrow a = 4$.
+2. Tính $ad - bc = 4 \cdot 1 - 2 \cdot 1 = 2 > 0$.
+3. Vậy hàm đồng biến trên $(-\infty; -1)$ và $(-1; +\infty)$. Chọn C.
+Nếu sai: Hàm nhất biến không có cực trị nên loại B và D. Xem lại Ví dụ 3 Bài 1.27.
+
+Câu 8. [Dễ] Đồ thị hàm bậc ba $y = x^3 + bx^2 + cx + d$ có hai cực trị tại $x_1 = 1$ và $x_2 = 3$. Hãy tìm: a) $b$; b) $c$.
+Gợi ý 1: Áp dụng định lí Vi-ét cho $y' = 3x^2 + 2bx + c = 0$ (ở đây $a = 1$).
+Gợi ý 2: Tổng $x_1 + x_2 = -\frac{2b}{3}$ và tích $x_1 x_2 = \frac{c}{3}$.
+Đáp án: a) $-6$; b) $9$
+Lời giải:
+1. Tổng: $1 + 3 = 4 = -\frac{2b}{3} \Rightarrow 2b = -12 \Rightarrow b = -6$.
+2. Tích: $1 \cdot 3 = 3 = \frac{c}{3} \Rightarrow c = 9$.
+Nếu sai: Kiểm tra lại $y' = 3x^2 - 12x + 9 = 3(x - 1)(x - 3)$. Xem lại Ví dụ 2 Bài 1.27.
+
+Câu 9. [Vừa] Cho hàm số $y = \frac{2x + b}{x + d}$ có đồ thị đi qua điểm $(0; -1)$ và nhận $x = 2$ làm tiệm cận đứng. Giá trị $b + d$ bằng:
+A. $-2$
+B. $0$
+C. $2$
+D. $4$
+Gợi ý 1: Từ TCĐ $x = 2$, tìm $d$ trước.
+Gợi ý 2: Thay $x = 0, y = -1$ và giá trị $d$ vừa tìm vào hàm số để suy ra $b$, sau đó cộng $b + d$.
+Đáp án: B
+Lời giải:
+1. TCĐ là $x = 2 \Rightarrow 2 + d = 0 \Rightarrow d = -2$.
+2. Thay $(0; -1)$ vào $y = \frac{2x + b}{x - 2}$: $-1 = \frac{b}{-2} \Rightarrow b = 2$.
+3. Tổng: $b + d = 2 + (-2) = 0$. Chọn B.
+Nếu sai: Chú ý $(-1) \cdot (-2) = +2$, không phải $-2$. Xem lại Ví dụ 3 Bài 1.27.
+
+Câu 10. [Vừa] Hàm bậc ba $y = x^3 + bx^2 + cx + d$ có tâm đối xứng $I(1; 0)$ và cắt trục tung tại $(0; 2)$. Tìm giá trị của $b$.
+Gợi ý 1: Hoành độ tâm đối xứng là nghiệm của $y'' = 0$.
+Gợi ý 2: Giải $y''(1) = 0$ để suy ra $b$.
+Đáp án: $-3$
+Lời giải:
+1. Đạo hàm: $y' = 3x^2 + 2bx + c$; $y'' = 6x + 2b$.
+2. Vì tâm đối xứng có hoành độ $x_I = 1$, ta có $y''(1) = 6(1) + 2b = 0 \Leftrightarrow 2b = -6 \Leftrightarrow b = -3$.
+Nếu sai: Nhớ hệ số $b$ nằm trong $2bx$, nên đạo hàm cấp hai là $2b$ (không phải $b$). Xem lại Ví dụ 2 Bài 1.27.
+
+**Từ khóa tìm video**
+
+- Đọc dấu hệ số đồ thị hàm bậc ba toán 12
+- Nhận dạng đồ thị hàm phân thức bậc nhất trên bậc nhất
+
+### Bài 1.28. Tốc độ thay đổi tức thời trong bài toán thực tế
+
+**Cần nhớ**
+
+Ngoài việc khảo sát đồ thị, đạo hàm còn mang một ý nghĩa thực tế rất gần gũi: nó đo **tốc độ thay đổi tức thời** của một đại lượng ngay tại đúng thời điểm $t$ đang xét.
+
+**Ba ứng dụng trực tiếp cần nhớ:**
+
+| Đại lượng đang xét | Ý nghĩa của đạo hàm bậc nhất | Ý nghĩa của đạo hàm bậc hai |
+|---|---|---|
+| Quãng đường / vị trí $s(t)$ | **Vận tốc tức thời:** $v(t) = s'(t)$ | **Gia tốc tức thời:** $a(t) = v'(t) = s''(t)$ |
+| Thể tích nước $V(t)$ | Tốc độ nước chảy vào / ra (lít/phút) | — |
+| Chi phí / doanh thu $C(x)$ | Chi phí biên / doanh thu biên (khi tăng $1$ đơn vị sản phẩm) | — |
+
+**Cách đọc dấu của đạo hàm trong thực tế:**
+
+- Nếu $Q'(t_0) > 0$: tại thời điểm $t_0$, đại lượng $Q$ đang **tăng** với tốc độ $Q'(t_0)$ đơn vị trên mỗi đơn vị thời gian.
+- Nếu $Q'(t_0) < 0$: tại thời điểm $t_0$, đại lượng $Q$ đang **giảm** với tốc độ $|Q'(t_0)|$ đơn vị trên mỗi đơn vị thời gian.
+- Nếu $Q'(t_0) = 0$: đại lượng $Q$ **tạm dừng thay đổi** (vật tạm dừng khi $v(t) = 0$, hoặc đạt đỉnh/đáy).
+
+**Vì sao**
+
+Khi xe máy chạy $60\text{ km}$ trong $2$ giờ, ta biết vận tốc **trung bình** là $30\text{ km/h}$. Nhưng trên đường xe lúc nhanh, lúc chậm, lúc dừng đèn đỏ. Nếu thu nhỏ khoảng thời gian $\Delta t$ xuống gần bằng $0$, tỉ số $\frac{\Delta s}{\Delta t}$ chính là đạo hàm $s'(t)$ — đúng con số hiện lên trên đồng hồ công-tơ-mét ngay khoảnh khắc đó!
+
+**Ví dụ mẫu**
+
+**Ví dụ 1 [Rất dễ].** Một vật chuyển động thẳng có quãng đường $s(t) = t^2 + 3t$ (m), với $t \ge 0$ (giây). Tính vận tốc tức thời của vật tại thời điểm $t = 4$ giây.
+
+**Lời giải:**
+
+1. Đạo hàm quãng đường để được hàm vận tốc:
+   $$v(t) = s'(t) = 2t + 3$$
+2. Thay $t = 4$ giây:
+   $$v(4) = 2 \cdot 4 + 3 = 11\text{ (m/s)}$$
+3. **Kết luận:** tại $t = 4$ giây, vận tốc tức thời của vật là $11\text{ m/s}$.
+
+**Ví dụ 2 [Dễ].** Một chất điểm chuyển động theo quy luật $s(t) = t^3 - 6t^2 + 9t$ (m), $t \ge 0$ (giây). Tìm thời điểm vật dừng lại và tính gia tốc tại thời điểm dừng thứ hai.
+
+**Lời giải:**
+
+1. Tính vận tốc: $v(t) = s'(t) = 3t^2 - 12t + 9 = 3(t - 1)(t - 3)$.
+2. Vật dừng lại khi $v(t) = 0 \Leftrightarrow t = 1$ (giây) hoặc $t = 3$ (giây).
+3. Tính gia tốc: $a(t) = v'(t) = 6t - 12$.
+4. Tại thời điểm dừng thứ hai ($t = 3$): $a(3) = 6 \cdot 3 - 12 = 6\text{ (m/s}^2\text{)}$.
+
+**Ví dụ 3 [Vừa].** Lượng nước trong một bồn chứa sau $t$ phút là $V(t) = 100 + 20t - t^2$ (lít), với $0 \le t \le 15$. Hãy xác định: a) tốc độ thay đổi lượng nước tại $t = 5$ và $t = 12$ phút; b) lượng nước lớn nhất trong bồn.
+
+**Lời giải:**
+
+1. Đạo hàm: $V'(t) = 20 - 2t$ (lít/phút).
+2. **Câu a:**
+   - Tại $t = 5$: $V'(5) = 20 - 10 = 10 > 0 \Rightarrow$ nước đang **tăng** $10$ lít/phút.
+   - Tại $t = 12$: $V'(12) = 20 - 24 = -4 < 0 \Rightarrow$ nước đang **giảm** $4$ lít/phút.
+3. **Câu b:** giải $V'(t) = 0 \Leftrightarrow 20 - 2t = 0 \Leftrightarrow t = 10 \in [0; 15]$.
+   - Vì $V'(t) > 0$ trên $[0; 10)$ và $V'(t) < 0$ trên $(10; 15]$, lượng nước lớn nhất tại $t = 10$:
+     $$V(10) = 100 + 20 \cdot 10 - 10^2 = 200\text{ (lít)}$$
+
+**Tự làm lại**
+
+Bạn hãy điền vào chỗ trống [......] cho bài toán: một quả bóng được ném thẳng đứng lên cao với độ cao $h(t) = -5t^2 + 20t + 2$ (m), $t \ge 0$ (giây).
+
+1. Hàm vận tốc: $v(t) = h'(t) =$ [......].
+2. Khi quả bóng đạt độ cao lớn nhất thì $v(t) = 0 \Leftrightarrow t =$ [......] giây.
+3. Độ cao lớn nhất của quả bóng là $h(2) =$ [......] m.
+4. Gia tốc của quả bóng là $a(t) = v'(t) =$ [......] m/s$^2$.
+
+Lời giải:
+
+**Bước 1:** $v(t) = h'(t) = -10t + 20$.
+
+**Bước 2:** $-10t + 20 = 0 \Leftrightarrow t = 2$ giây.
+
+**Bước 3:** $h(2) = -5(2^2) + 20(2) + 2 = -20 + 40 + 2 = 22$ m.
+
+**Bước 4:** $a(t) = v'(t) = -10$ m/s$^2$ (chính là gia tốc trọng trường hướng xuống).
+
+**Luyện tập**
+
+Câu 1. [Rất dễ] Một vật chuyển động có quãng đường $s(t) = 3t^2 + 2t$ (m). Tính vận tốc tức thời $v(t)$ tại $t = 2$ giây (đơn vị m/s).
+Gợi ý 1: Tính đạo hàm $v(t) = s'(t)$.
+Gợi ý 2: Thay $t = 2$ vào $v(t)$.
+Đáp án: $14$
+Lời giải:
+1. $v(t) = s'(t) = 6t + 2$.
+2. Tại $t = 2$: $v(2) = 6 \cdot 2 + 2 = 14\text{ m/s}$.
+Nếu sai: Đừng thay $t = 2$ vào $s(t)$ thay vì $v(t)$. Xem lại Ví dụ 1 Bài 1.28.
+
+Câu 2. [Rất dễ] Khẳng định sau Đúng hay Sai: "Tại thời điểm một vật đạt độ cao lớn nhất khi ném thẳng đứng lên cao, vận tốc tức thời $v(t)$ bằng $0$."
+Gợi ý 1: Trước khi rơi xuống, vật đang đi lên ($v > 0$), sau đó đi xuống ($v < 0$).
+Gợi ý 2: Khoảnh khắc chuyển từ đi lên sang đi xuống thì $v$ bằng bao nhiêu?
+Đáp án: Đúng
+Lời giải:
+1. Độ cao $h(t)$ đạt cực đại khi $h'(t) = 0$.
+2. Mà $v(t) = h'(t)$, nên $v(t) = 0$ tại đỉnh cao nhất. Khẳng định Đúng.
+Nếu sai: Nhớ liên hệ giữa cực trị của $h(t)$ và nghiệm của $v(t) = h'(t) = 0$. Xem lại Tự làm lại Bài 1.28.
+
+Câu 3. [Rất dễ] Một chất điểm có vận tốc $v(t) = 4t^2 - 2t + 5$ (m/s). Tính gia tốc tức thời của vật tại $t = 1$ giây (đơn vị m/s$^2$).
+Gợi ý 1: Gia tốc là đạo hàm của vận tốc: $a(t) = v'(t)$.
+Gợi ý 2: Thay $t = 1$ vào $a(t)$.
+Đáp án: $6$
+Lời giải:
+1. $a(t) = v'(t) = 8t - 2$.
+2. Tại $t = 1$: $a(1) = 8 \cdot 1 - 2 = 6\text{ m/s}^2$.
+Nếu sai: Đừng quên đạo hàm của số $5$ là $0$. Xem lại Ví dụ 2 Bài 1.28.
+
+Câu 4. [Rất dễ] Khẳng định sau Đúng hay Sai: "Nếu đạo hàm $V'(t_0) < 0$ thì lượng nước $V(t)$ trong bồn đang tăng lên tại thời điểm $t_0$."
+Gợi ý 1: Đạo hàm âm nghĩa là hàm số đồng biến hay nghịch biến?
+Gợi ý 2: So sánh với phần Cần nhớ Bài 1.28.
+Đáp án: Sai
+Lời giải:
+1. Khi $V'(t_0) < 0$, tốc độ thay đổi âm nghĩa là lượng nước $V$ đang **giảm**.
+2. Do đó khẳng định "đang tăng" là Sai.
+Nếu sai: Nhớ quy tắc: $Q'(t) > 0$ là tăng, $Q'(t) < 0$ là giảm. Xem lại Ví dụ 3 Bài 1.28.
+
+Câu 5. [Dễ] Chuyển động có phương trình $s(t) = -t^3 + 9t^2$ (m), $t \ge 0$. Hãy tìm: a) thời điểm $t > 0$ khi vật dừng lại; b) vận tốc lớn nhất của vật.
+Gợi ý 1: Tìm $v(t) = s'(t) = -3t^2 + 18t$, giải $v(t) = 0$ để tìm câu a.
+Gợi ý 2: Để tìm max của $v(t)$, giải $v'(t) = a(t) = 0$.
+Đáp án: a) $6$; b) $27$
+Lời giải:
+1. $v(t) = -3t^2 + 18t = -3t(t - 6) = 0 \Leftrightarrow t = 0$ hoặc $t = 6$ (giây).
+2. $a(t) = v'(t) = -6t + 18 = 0 \Leftrightarrow t = 3$ (giây).
+3. Vận tốc lớn nhất: $v(3) = -3(9) + 18(3) = -27 + 54 = 27\text{ m/s}$.
+Nếu sai: Đừng nhầm tìm max của $s(t)$ với tìm max của $v(t)$. Xem lại Ví dụ 2 Bài 1.28.
+
+Câu 6. [Dễ] Nhiệt độ $T$ ($^\circ\text{C}$) của một dung dịch theo thời gian $t$ (phút) là $T(t) = 20 + 12t - t^2$. Tại thời điểm nào thì nhiệt độ ngừng tăng và bắt đầu giảm?
+A. $t = 4$ phút
+B. $t = 12$ phút
+C. $t = 2$ phút
+D. $t = 6$ phút
+Gợi ý 1: Nhiệt độ ngừng tăng khi tốc độ thay đổi $T'(t) = 0$.
+Gợi ý 2: Giải phương trình $12 - 2t = 0$.
+Đáp án: D
+Lời giải:
+1. $T'(t) = 12 - 2t = 0 \Leftrightarrow t = 6$ phút.
+2. Trước $t = 6$, $T'(t) > 0$ (đang tăng); sau $t = 6$, $T'(t) < 0$ (đang giảm). Chọn D.
+Nếu sai: Đừng quên chia $12$ cho $2$. Xem lại Ví dụ 3 Bài 1.28.
+
+Câu 7. [Dễ] Quãng đường của một vật là $s(t) = \frac{1}{3}t^3 - 2t^2 + 5t$ (m). Tìm gia tốc của vật tại thời điểm $t = 3$ giây (đơn vị m/s$^2$).
+Gợi ý 1: Tính lần lượt $v(t) = s'(t)$ rồi $a(t) = v'(t)$.
+Gợi ý 2: Chú ý $\left(\frac{1}{3}t^3\right)' = t^2$.
+Đáp án: $2$
+Lời giải:
+1. $v(t) = s'(t) = t^2 - 4t + 5$.
+2. $a(t) = v'(t) = 2t - 4$.
+3. Tại $t = 3$: $a(3) = 2 \cdot 3 - 4 = 2\text{ m/s}^2$.
+Nếu sai: Kiểm tra lại đạo hàm $\frac{1}{3} \cdot 3t^2 = t^2$. Xem lại Ví dụ 2 Bài 1.28.
+
+Câu 8. [Dễ] Một vật được ném thẳng lên với độ cao $h(t) = -5t^2 + 30t$ (m). Hãy tìm: a) thời điểm đạt độ cao cực đại (giây); b) độ cao cực đại đó (m).
+Gợi ý 1: Tính $v(t) = h'(t) = -10t + 30$ và cho bằng $0$.
+Gợi ý 2: Thay $t$ vừa tìm vào $h(t)$.
+Đáp án: a) $3$; b) $45$
+Lời giải:
+1. $v(t) = -10t + 30 = 0 \Leftrightarrow t = 3$ giây.
+2. Độ cao cực đại: $h(3) = -5(9) + 30(3) = -45 + 90 = 45$ m.
+Nếu sai: Kiểm tra lại $-5 \cdot 3^2 = -45$. Xem lại Tự làm lại Bài 1.28.
+
+Câu 9. [Vừa] Số lượng vi khuẩn trong một thí nghiệm sau $t$ giờ là $N(t) = 1000 + 30t^2 - t^3$ ($0 \le t \le 25$). Tốc độ sinh trưởng (số vi khuẩn/giờ) lớn nhất đạt được tại thời điểm nào?
+A. $t = 20$ giờ
+B. $t = 15$ giờ
+C. $t = 10$ giờ
+D. $t = 5$ giờ
+Gợi ý 1: Hàm tốc độ sinh trưởng là $f(t) = N'(t) = 60t - 3t^2$.
+Gợi ý 2: Để tìm cực đại của hàm tốc độ $f(t)$, tính tiếp $f'(t) = N''(t)$ và cho bằng $0$.
+Đáp án: C
+Lời giải:
+1. Tốc độ sinh trưởng: $N'(t) = 60t - 3t^2$.
+2. Đạo hàm của tốc độ: $N''(t) = 60 - 6t = 0 \Leftrightarrow t = 10$ giờ.
+3. Vì $N''(t) > 0$ trên $[0; 10)$ và $N''(t) < 0$ trên $(10; 25]$, tốc độ sinh trưởng lớn nhất tại $t = 10$ giờ. Chọn C.
+Nếu sai: Chọn A ($t = 20$) là nhầm sang thời điểm số lượng vi khuẩn lớn nhất ($N'(t) = 0$). Xem lại Ví dụ 3 Bài 1.28.
+
+Câu 10. [Vừa] Chi phí sản xuất $x$ sản phẩm của một xưởng là $C(x) = 2x^2 + 40x + 100$ (nghìn đồng). Tính chi phí biên $C'(x)$ tại mức sản xuất $x = 15$ sản phẩm (nghìn đồng/sản phẩm).
+Gợi ý 1: Chi phí biên chính là đạo hàm $C'(x)$.
+Gợi ý 2: Thay $x = 15$ vào biểu thức $C'(x)$.
+Đáp án: $100$
+Lời giải:
+1. $C'(x) = 4x + 40$.
+2. Tại $x = 15$: $C'(15) = 4 \cdot 15 + 40 = 60 + 40 = 100$ (nghìn đồng/sản phẩm).
+Nếu sai: Đừng thay $x = 15$ vào hàm gốc $C(x)$ mà phải thay vào $C'(x)$. Xem lại bảng trong Cần nhớ Bài 1.28.
+
+**Từ khóa tìm video**
+
+- Tốc độ thay đổi tức thời ứng dụng đạo hàm toán 12
+- Bài toán vận tốc gia tốc chi phí biên toán 12
+
+### Bài 1.29. Tối ưu hóa hình học và kinh tế cơ bản
+
+**Cần nhớ**
+
+**Tối ưu hóa** nghĩa là tìm phương án tốt nhất trong thực tế: diện tích lớn nhất, chu vi nhỏ nhất, lợi nhuận cao nhất hoặc chi phí thấp nhất. Mọi bài toán tối ưu hóa ở lớp 12 đều giải bằng cùng một **quy trình 4 bước**:
+
+1. **Bước 1 (Đặt ẩn và tìm điều kiện):** chọn một đại lượng làm ẩn $x$ (như chiều rộng, số lượng sản phẩm). Ghi rõ điều kiện thực tế (độ dài phải dương, nhỏ hơn nửa chu vi, số lượng $x > 0$...).
+2. **Bước 2 (Lập hàm mục tiêu):** biểu diễn đại lượng cần tối ưu (diện tích $S(x)$, lợi nhuận $P(x)$...) theo **duy nhất một biến $x$**.
+3. **Bước 3 (Dùng đạo hàm tìm GTLN / GTNN):** tính $f'(x)$, giải $f'(x) = 0$, **chỉ giữ nghiệm thuộc điều kiện**, lập bảng biến thiên (hoặc so sánh giá trị nếu là đoạn đóng).
+4. **Bước 4 (Kết luận kèm đơn vị):** kiểm tra lại xem đề hỏi giá trị tối ưu ($S, P$) hay giá trị của ẩn ($x$).
+
+**Ba công thức nền hay dùng nhất:**
+
+- Hình chữ nhật có hai cạnh $x, y$: chu vi $C = 2(x + y)$; diện tích $S = x \cdot y$.
+- Hình hộp chữ nhật không nắp đáy vuông cạnh $x$, chiều cao $h$: thể tích $V = x^2 h$; diện tích vật liệu $S = x^2 + 4xh$.
+- Kinh tế cơ bản với số lượng $x$: **Lợi nhuận $=$ Doanh thu $-$ Chi phí**, tức $P(x) = R(x) - C(x)$.
+
+**Vì sao**
+
+Tại sao không thể giải bài toán tối ưu bằng cách "thử vài số đẹp"? Với khu đất có chu vi $40$ m, nếu thử $x = 5$ thì $S = 75\text{ m}^2$; thử $x = 8$ thì $S = 96\text{ m}^2$. Đạo hàm giải quyết tận gốc vấn đề: tại đỉnh cao nhất, độ dốc tiếp tuyến bằng $0$ ($S'(x) = 0$), giúp ta chứng minh **chắc chắn** không tồn tại kích thước nào cho diện tích lớn hơn nữa!
+
+**Ví dụ mẫu**
+
+**Ví dụ 1 [Rất dễ].** Tìm tích lớn nhất của hai số thực không âm có tổng bằng $12$.
+
+**Lời giải:**
+
+1. **Đặt ẩn:** gọi một số là $x$, số còn lại là $12 - x$. Điều kiện: $0 \le x \le 12$.
+2. **Lập hàm mục tiêu:** tích của hai số là $P(x) = x(12 - x) = -x^2 + 12x$.
+3. **Tìm GTLN:** $P'(x) = -2x + 12 = 0 \Leftrightarrow x = 6 \in [0; 12]$.
+   - So sánh: $P(0) = 0$, $P(6) = 36$, $P(12) = 0$.
+4. **Kết luận:** tích lớn nhất bằng $36$ (khi hai số đều bằng $6$).
+
+**Ví dụ 2 [Dễ].** Bác nông dân dùng $40$ m lưới rào một mảnh vườn hình chữ nhật sát một bức tường thẳng (bức tường làm sẵn một cạnh dài, chỉ cần rào $3$ cạnh còn lại). Tìm diện tích lớn nhất có thể rào được.
+
+**Lời giải:**
+
+1. **Đặt ẩn:** gọi chiều rộng (hai cạnh vuông góc tường) là $x$ (m). Cạnh song song tường dài $40 - 2x$ (m). Điều kiện: $x > 0$ và $40 - 2x > 0 \Leftrightarrow 0 < x < 20$.
+2. **Lập hàm mục tiêu:** diện tích vườn là:
+   $$S(x) = x(40 - 2x) = -2x^2 + 40x$$
+3. **Tìm GTLN trên $(0; 20)$:** $S'(x) = -4x + 40 = 0 \Leftrightarrow x = 10 \in (0; 20)$.
+   - Trên $(0; 10)$, $S'(x) > 0$; trên $(10; 20)$, $S'(x) < 0$. Đỉnh cao nhất đạt tại $x = 10$.
+4. **Kết luận:** diện tích lớn nhất là $S(10) = 10 \cdot (40 - 20) = 200\text{ m}^2$.
+
+**Ví dụ 3 [Vừa].** Một xưởng bán mỗi sản phẩm với giá $120$ nghìn đồng (doanh thu $R(x) = 120x$). Tổng chi phí sản xuất $x$ sản phẩm là $C(x) = x^2 + 40x + 500$ (nghìn đồng), với $x > 0$. Cần sản xuất bao nhiêu sản phẩm để lợi nhuận cao nhất và lợi nhuận đó bằng bao nhiêu?
+
+**Lời giải:**
+
+1. **Lập hàm lợi nhuận:**
+   $$P(x) = R(x) - C(x) = 120x - (x^2 + 40x + 500) = -x^2 + 80x - 500$$
+2. **Tìm GTLN:** $P'(x) = -2x + 80 = 0 \Leftrightarrow x = 40$ (thỏa $x > 0$).
+   - Trên $(0; 40)$, $P'(x) > 0$; trên $(40; +\infty)$, $P'(x) < 0$.
+3. **Tính lợi nhuận cực đại:**
+   $$P(40) = -(40^2) + 80 \cdot 40 - 500 = -1600 + 3200 - 500 = 1100\text{ (nghìn đồng)}$$
+4. **Kết luận:** sản xuất $40$ sản phẩm để lợi nhuận cao nhất là $1100$ nghìn đồng.
+
+**Tự làm lại**
+
+Bạn hãy điền vào chỗ trống [......] để tìm diện tích lớn nhất của một hình chữ nhật có chu vi $24$ m:
+
+1. Gọi một cạnh là $x$ (m), nửa chu vi là $12$ m nên cạnh còn lại là [......] (m). Điều kiện: $0 < x < 12$.
+2. Hàm diện tích: $S(x) = x(12 - x) =$ [......].
+3. Đạo hàm: $S'(x) = -2x + 12 = 0 \Leftrightarrow x =$ [......] m.
+4. Diện tích lớn nhất là $S(6) =$ [......] m$^2$ (khi đó hình chữ nhật trở thành hình vuông).
+
+Lời giải:
+
+**Bước 1:** Cạnh còn lại là $12 - x$ (m).
+
+**Bước 2:** $S(x) = -x^2 + 12x$.
+
+**Bước 3:** $x = 6$ m (thuộc $(0; 12)$).
+
+**Bước 4:** $S(6) = 6 \cdot 6 = 36\text{ m}^2$.
+
+**Luyện tập**
+
+Câu 1. [Rất dễ] Tìm tích lớn nhất của hai số thực không âm có tổng bằng $20$.
+Gợi ý 1: Đặt một số là $x$, số kia là $20 - x$.
+Gợi ý 2: Lập $P(x) = -x^2 + 20x$ và giải $P'(x) = 0$.
+Đáp án: $100$
+Lời giải:
+1. $P(x) = x(20 - x) = -x^2 + 20x$ với $x \in [0; 20]$.
+2. $P'(x) = -2x + 20 = 0 \Leftrightarrow x = 10$.
+3. Tích lớn nhất: $P(10) = 10 \cdot 10 = 100$.
+Nếu sai: Đề hỏi giá trị tích lớn nhất ($100$), không phải giá trị $x$ ($10$). Xem lại Ví dụ 1 Bài 1.29.
+
+Câu 2. [Rất dễ] Khẳng định sau Đúng hay Sai: "Trong mọi hình chữ nhật có cùng chu vi $C > 0$, hình có diện tích lớn nhất luôn là hình vuông."
+Gợi ý 1: Gọi cạnh là $x$ và $\frac{C}{2} - x$.
+Gợi ý 2: Giải đạo hàm $S'(x) = 0$ để tìm cạnh tối ưu.
+Đáp án: Đúng
+Lời giải:
+1. $S(x) = \frac{C}{2}x - x^2 \Rightarrow S'(x) = \frac{C}{2} - 2x = 0 \Leftrightarrow x = \frac{C}{4}$.
+2. Cạnh còn lại là $\frac{C}{2} - \frac{C}{4} = \frac{C}{4} = x$ (hình vuông). Khẳng định Đúng.
+Nếu sai: Xem lại phần Tự làm lại Bài 1.29.
+
+Câu 3. [Rất dễ] Một hình chữ nhật có diện tích bằng $36\text{ m}^2$. Chu vi nhỏ nhất của hình chữ nhật đó bằng bao nhiêu mét?
+Gợi ý 1: Gọi chiều dài $x > 0$, chiều rộng $\frac{36}{x}$. Chu vi $C(x) = 2\left(x + \frac{36}{x}\right)$.
+Gợi ý 2: Giải $C'(x) = 2\left(1 - \frac{36}{x^2}\right) = 0$.
+Đáp án: $24$
+Lời giải:
+1. $C'(x) = 2\left(1 - \frac{36}{x^2}\right) = 0 \Leftrightarrow x^2 = 36 \Leftrightarrow x = 6$ (nhận vì $x > 0$).
+2. Chu vi nhỏ nhất: $C(6) = 2\left(6 + \frac{36}{6}\right) = 2 \cdot 12 = 24$ m.
+Nếu sai: Đừng quên nhân $2$ ở công thức chu vi $C = 2(x + y)$. Xem lại Ví dụ 2 Bài 1.29.
+
+Câu 4. [Rất dễ] Khẳng định sau Đúng hay Sai: "Hàm lợi nhuận $P(x)$ luôn bằng Tổng chi phí $C(x)$ trừ đi Doanh thu $R(x)$."
+Gợi ý 1: Tiền lãi có được khi bán hàng lớn hơn hay nhỏ hơn tiền vốn bỏ ra?
+Gợi ý 2: Xem lại công thức nền trong Cần nhớ Bài 1.29.
+Đáp án: Sai
+Lời giải:
+1. Lợi nhuận đúng phải là $P(x) = R(x) - C(x)$ (Doanh thu trừ Chi phí).
+2. Nếu lấy $C - R$ sẽ bị ngược dấu (ra số lỗ). Khẳng định Sai.
+Nếu sai: Nhớ quy tắc thực tế: Lãi $=$ Tiền bán được $-$ Tiền bỏ ra. Xem lại Ví dụ 3 Bài 1.29.
+
+Câu 5. [Dễ] Tìm tổng nhỏ nhất của một số thực dương $x$ và nghịch đảo của nó $\frac{1}{x}$. Hãy ghi: a) giá trị $x$ để đạt GTNN; b) giá trị nhỏ nhất của tổng $f(x) = x + \frac{1}{x}$.
+Gợi ý 1: Tính $f'(x) = 1 - \frac{1}{x^2}$ và giải $f'(x) = 0$ trên $(0; +\infty)$.
+Gợi ý 2: Thay nghiệm dương vào $f(x)$.
+Đáp án: a) $1$; b) $2$
+Lời giải:
+1. $f'(x) = 1 - \frac{1}{x^2} = 0 \Leftrightarrow x = 1$ (nhận vì $x > 0$).
+2. Trên $(0; 1)$, $f'(x) < 0$; trên $(1; +\infty)$, $f'(x) > 0$.
+3. GTNN: $f(1) = 1 + \frac{1}{1} = 2$.
+Nếu sai: Nhớ chỉ xét nghiệm dương $x > 0$. Xem lại Ví dụ 2 Bài 1.29.
+
+Câu 6. [Dễ] Dùng $60$ m lưới rào một mảnh đất hình chữ nhật sát một bức tường (chỉ rào $3$ cạnh). Chiều rộng (cạnh vuông góc tường) bằng bao nhiêu để diện tích lớn nhất?
+A. $15$ m
+B. $20$ m
+C. $30$ m
+D. $10$ m
+Gợi ý 1: Đặt cạnh vuông góc tường là $x$, cạnh song song tường là $60 - 2x$.
+Gợi ý 2: Lập $S(x) = x(60 - 2x)$ và giải $S'(x) = 0$.
+Đáp án: A
+Lời giải:
+1. Điều kiện $0 < x < 30$. Diện tích $S(x) = -2x^2 + 60x$.
+2. $S'(x) = -4x + 60 = 0 \Leftrightarrow x = 15$ m. Chọn A.
+Nếu sai: Đừng quên $60 - 2x$ có hệ số $-2$ trước $x$. Xem lại Ví dụ 2 Bài 1.29.
+
+Câu 7. [Dễ] Doanh thu của một cửa hàng là $R(x) = 100x$, chi phí là $C(x) = x^2 + 20x + 400$ (nghìn đồng, $x > 0$). Số lượng sản phẩm $x$ để lợi nhuận cao nhất là:
+A. $20$
+B. $40$
+C. $50$
+D. $80$
+Gợi ý 1: Lập $P(x) = R(x) - C(x)$, chú ý đổi dấu toàn bộ trong ngoặc của $C(x)$.
+Gợi ý 2: Giải $P'(x) = 0$.
+Đáp án: B
+Lời giải:
+1. $P(x) = 100x - (x^2 + 20x + 400) = -x^2 + 80x - 400$.
+2. $P'(x) = -2x + 80 = 0 \Leftrightarrow x = 40$. Chọn B.
+Nếu sai: Nếu ra $x = 50$ là bạn quên trừ chi phí $20x$. Xem lại Ví dụ 3 Bài 1.29.
+
+Câu 8. [Dễ] Dùng $80$ m lưới rào khu đất hình chữ nhật sát tường (chỉ rào $3$ cạnh). Hãy tìm: a) chiều rộng (cạnh vuông góc tường) tối ưu (m); b) diện tích lớn nhất đạt được (m$^2$).
+Gợi ý 1: Lập $S(x) = x(80 - 2x) = -2x^2 + 80x$.
+Gợi ý 2: Giải $S'(x) = 0$ rồi thay vào $S(x)$.
+Đáp án: a) $20$; b) $800$
+Lời giải:
+1. $S'(x) = -4x + 80 = 0 \Leftrightarrow x = 20$ m (thuộc $(0; 40)$).
+2. Diện tích lớn nhất: $S(20) = 20 \cdot (80 - 40) = 20 \cdot 40 = 800\text{ m}^2$.
+Nếu sai: Kiểm tra lại cạnh song song tường là $80 - 2 \cdot 20 = 40$ m, không phải $60$ m. Xem lại Ví dụ 2 Bài 1.29.
+
+Câu 9. [Vừa] Một xưởng có hàm lợi nhuận $P(x) = -2x^2 + 160x - 1000$ (nghìn đồng), với $x > 0$. Lợi nhuận cao nhất có thể đạt được bằng bao nhiêu nghìn đồng?
+A. $2000$
+B. $1800$
+C. $3200$
+D. $2200$
+Gợi ý 1: Giải $P'(x) = 0$ để tìm mức sản xuất $x$ tối ưu.
+Gợi ý 2: Thay $x$ vừa tìm lại vào $P(x)$ (cẩn thận $-2x^2$ là $-2 \cdot x^2$).
+Đáp án: D
+Lời giải:
+1. $P'(x) = -4x + 160 = 0 \Leftrightarrow x = 40$.
+2. Thay $x = 40$: $P(40) = -2(1600) + 160(40) - 1000 = -3200 + 6400 - 1000 = 2200$ (nghìn đồng). Chọn D.
+Nếu sai: Đừng quên trừ $1000$ (chi phí cố định) ở bước cuối. Xem lại Ví dụ 3 Bài 1.29.
+
+Câu 10. [Vừa] Tìm giá trị nhỏ nhất của tổng $T(x) = 2x + \frac{18}{x}$ với $x > 0$.
+Gợi ý 1: Tính đạo hàm $T'(x) = 2 - \frac{18}{x^2}$.
+Gợi ý 2: Giải $T'(x) = 0$, chọn nghiệm dương rồi thay vào $T(x)$.
+Đáp án: $12$
+Lời giải:
+1. $T'(x) = 2 - \frac{18}{x^2} = 0 \Leftrightarrow x^2 = 9 \Leftrightarrow x = 3$ (nhận vì $x > 0$).
+2. Kiểm tra dấu: trên $(0; 3)$, $T'(x) < 0$; trên $(3; +\infty)$, $T'(x) > 0$.
+3. GTNN: $T(3) = 2 \cdot 3 + \frac{18}{3} = 6 + 6 = 12$.
+Nếu sai: Chú ý phép chia $\frac{18}{2} = 9$, lấy căn được $x = 3$. Xem lại Ví dụ 2 Bài 1.29.
+
+**Từ khóa tìm video**
+
+- Bài toán tối ưu hóa hình học kinh tế lớp 12
+- Ứng dụng đạo hàm tìm giá trị lớn nhất nhỏ nhất thực tế
