@@ -1,0 +1,870 @@
+# NGỮ VĂN 12, PHẦN 3. Tiếng Việt nền tảng: 8 bài học (TV 1 đến TV 8), mỗi bài có [BÀI HỌC], [VÍ DỤ] và [CÂU HỎI NHANH] (5 câu tự chấm).
+
+[CHƯƠNG]
+Nhãn: PHẦN 3 · TIẾNG VIỆT
+Tiêu đề: Chặng 1. Chính tả, từ vựng, ngữ pháp và biện pháp tu từ (TV 1 – TV 4)
+
+[BÀI HỌC]
+Nhãn: TV 1
+Tiêu đề: Chính tả và dùng từ đúng nghĩa
+**Cần nhớ**
+
+- Đúng chính tả là viết đúng phụ âm đầu, vần, dấu thanh và âm cuối theo chuẩn tiếng Việt hiện hành.
+- Với cặp //i/y// ở âm tiết mở sau phụ âm đầu (như //kĩ/kỹ//, //lí/lý//, //mĩ/mỹ//), cần dùng nhất quán một quy tắc trong cùng một bài viết.
+- Dùng từ đúng nghĩa đòi hỏi hiểu rõ cả nghĩa gốc, nghĩa chuyển lẫn sắc thái biểu cảm (tích cực, tiêu cực, trung tính).
+- Một từ đúng chính tả vẫn có thể dùng sai nếu đặt nhầm vào ngữ cảnh hoặc ghép sai kết hợp từ quen thuộc.
+- Với câu hỏi chọn từ khác nhóm nghĩa, hãy tìm điểm chung của ba từ cùng trường nghĩa trước rồi mới loại từ còn lại.
+- Khi điền từ vào chỗ trống, phải thử từng phương án trực tiếp vào cả câu để kiểm tra nghĩa, từ loại và chính tả.
+
+**Kiến thức gốc**
+
+Trong bài thi Tốt nghiệp THPT (tự luận) và phần Văn học – Ngôn ngữ của bài thi QDA (trắc nghiệm), lỗi chính tả và dùng từ sai là nhóm lỗi mất điểm đáng tiếc nhất. Hai lỗi này thường đi cùng nhau vì nhiều thí sinh viết theo thói quen phát âm địa phương mà không kiểm tra nghĩa của từng tiếng.
+
+Chính tả tiếng Việt có năm điểm dễ sai nhất cần nắm từ gốc:
+
+| Nhóm lỗi chính tả | Cặp dễ nhầm | Ví dụ đúng | Ví dụ sai thường gặp |
+|---|---|---|---|
+| Phụ âm đầu | //s / x// | //sơ suất, sáng suốt, xôn xao, xán lạn// | //sơ xuất, sán lạn, xáng suốt// |
+| Phụ âm đầu | //ch / tr// | //trao đổi, chỉn chu, chắp bút, trau dồi// | //chao đổi, trỉn chu, chau dồi// |
+| Phụ âm đầu | //d / gi / r// | //gián đoạn, giành giải, dành dụm, rà soát// | //dán đoạn, dành giải, giành dụm// |
+| Phụ âm đầu | //l / n// | //nề nếp, lo lắng, lạnh lùng, năng nổ// | //lề nếp, no lắng, lăng nổ// |
+| Dấu thanh và âm cuối | //hỏi / ngã//, //n / ng//, //t / c// | //sẵn sàng, rạng rỡ, ngã rẽ, chắc chắn, súc tích// | //sắn sàng, dạng dỡ, ngả rẽ, xúc tích// |
+
+Ngoài chính tả, dùng từ đúng nghĩa cần chú ý ba tầng kiểm tra. Thứ nhất là **nghĩa từ vựng**: mỗi từ gọi tên một đối tượng, hành động hay tính chất nhất định; ví dụ //khắc phục// chỉ đi với hạn chế, khó khăn, sai sót, còn //duy trì// hay //phát huy// mới đi với thói quen tốt. Thứ hai là **sắc thái biểu cảm**: //ngoan cố// mang nghĩa chê trách, còn //kiên định// mang nghĩa khen ngợi dù cùng nói về thái độ không dễ lung lay.
+
+Thứ ba là **khả năng kết hợp từ** (từ nào hay đi cùng từ nào): tiếng Việt nói //rút kinh nghiệm//, //đạt thành tích//, //nâng cao chất lượng//, không nói //đạt kinh nghiệm// hay //lên cao chất lượng//. Với cặp //giành / dành//, //giành// có nghĩa cố sức để lấy về hoặc đạt được (//giành chiến thắng, giành độc lập//), còn //dành// có nghĩa để riêng ra cho ai hoặc cho việc gì (//dành thời gian, dành dụm, để dành//).
+
+**Cách làm từng bước**
+
+1. **Đọc chậm từng cụm từ trọng tâm:** Đừng đọc lướt cả câu bằng mắt quen. Tách riêng các từ láy, từ Hán Việt và các cặp âm dễ nhầm (//s/x, ch/tr, d/gi/r, l/n, hỏi/ngã, t/c, n/ng//).
+2. **Giải nghĩa từng tiếng trong từ ghép:** Nếu phân vân giữa //sơ suất// và //sơ xuất//, hãy kiểm tra nghĩa của từng tiếng. //Xuất// nghĩa là đưa ra, lộ ra (//xuất khẩu, xuất hiện//), không khớp với nghĩa thiếu sót nhỏ; do đó dạng viết đúng là //sơ suất// (//suất// là từ đồng âm với //suất ăn//).
+3. **Kiểm tra cặp từ ngữ – đối tượng đi kèm:** Tự hỏi động từ đó có đi được với danh từ phía sau không, tính từ đó có mang sắc thái phù hợp với giọng văn khen hay chê của câu không.
+4. **Với dạng chọn từ khác nhóm:** Liệt kê nghĩa ngắn của cả bốn phương án, khoanh nhóm ba từ có chung nét nghĩa (cùng chỉ đức tính tích cực, cùng chỉ mức độ, cùng chỉ hoạt động tư duy...) rồi chọn từ đứng ngoài nhóm đó.
+
+**Các bẫy thường gặp**
+
+- **Bẫy đọc theo giọng vùng miền:** Đọc lẫn //s/x//, //ch/tr//, //d/gi/r// hay dấu //hỏi/ngã// khiến tai nghe quen cả từ viết sai. //Cách gỡ:// Tập tra nghĩa từng tiếng thay vì tin vào cảm giác phát âm.
+- **Bẫy "từ có thật nhưng sai chỗ":** Cả //giành// lẫn //dành//, cả //chỉnh// lẫn //chỉn//, cả //sửa// lẫn //sữa// đều có trong từ điển nên không thấy "lạ mắt". //Cách gỡ:// Luôn ghép lại vào nghĩa cả câu trước khi kết luận.
+- **Bẫy nhầm sắc thái khen – chê:** Dùng từ mang sắc thái tiêu cực để ca ngợi hoặc ngược lại (ví dụ dùng //ngoan cố// để khen người kiên trì, dùng //khắc phục// cho thói quen tốt). //Cách gỡ:// Đánh dấu `+` (khen), `-` (chê) hoặc `0` (trung tính) cạnh từ đang xét.
+- **Bẫy bắt lỗi //i/y// không nhất quán:** Chẳng hạn //kĩ thuật / kỹ thuật//, //lí do / lý do// đều được chấp nhận trong chuẩn chính tả phổ thông hiện nay. Tuy nhiên trong một bài văn tự luận, bạn phải chọn một kiểu và dùng thống nhất từ đầu đến cuối; trong câu trắc nghiệm, lỗi thật thường nằm ở phụ âm đầu, vần hoặc dấu thanh chứ không nằm ở cặp //i/y// hợp lệ này.
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ 1
+Tiêu đề: So sánh cách phát hiện lỗi chính tả trong câu
+Xác định lỗi chính tả và sửa lại câu sau: //Do một phút sơ xuất khi ghi chép, bạn ấy đã bỏ lỡ thông tin quan trọng về buổi trao đổi.//
+Lời giải:
+**Cách làm sai:** Thấy từ //trao đổi// bắt đầu bằng //tr//, người học vội đổi thành //chao đổi// vì nhầm với hành động //chao đảo//, trong khi bỏ qua từ //sơ xuất//.
+
+**Phân tích vì sao sai:** //Trao đổi// là từ đúng (//trao// nghĩa là đưa qua lại giữa hai bên). Từ viết sai nằm ở //sơ xuất// vì nhầm //s/x//.
+
+**Cách làm đúng:** Sửa //sơ xuất// thành //sơ suất//. Câu đúng là: //Do một phút sơ suất khi ghi chép, bạn ấy đã bỏ lỡ thông tin quan trọng về buổi trao đổi.//
+
+**Phân tích vì sao đúng:** //Sơ suất// nghĩa là thiếu cẩn thận, để xảy ra sai sót nhỏ. Đọc đối chiếu từng từ giúp không sửa nhầm chỗ đúng và không bỏ sót chỗ sai.
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ 2
+Tiêu đề: Kiểm tra nghĩa và sắc thái từ khi chọn từ điền khuyết
+Chọn từ thích hợp điền vào chỗ trống: //Nhờ đức tính ______ chịu khó, cô ấy đã dành ba năm để hoàn thành công trình nghiên cứu.//
+Hai phương án phân vân: //ngoan cố// và //kiên trì//.
+Lời giải:
+**Cách làm sai:** Chọn //ngoan cố// vì nghĩ từ này cũng có nghĩa là không chịu bỏ cuộc.
+
+**Phân tích vì sao sai:** //Ngoan cố// mang sắc thái tiêu cực, chỉ sự cố chấp bám giữ cái sai, không chịu nghe lẽ phải. Ghép vào câu khen nỗ lực nghiên cứu sẽ lệch hẳn sắc thái biểu cảm.
+
+**Cách làm đúng:** Chọn //kiên trì//.
+
+**Phân tích vì sao đúng:** //Kiên trì// mang nghĩa tích cực, chỉ sự bền bỉ giữ vững mục tiêu đúng đắn trước khó khăn, hợp với cả nghĩa lẫn giọng văn khen ngợi của câu và cụm từ //chịu khó// đi kèm.
+
+[CÂU HỎI NHANH]
+Câu 1. Câu nào dưới đây viết **đúng chính tả** hoàn toàn?
+A. Bác bảo vệ rất sắn sàng giúp đỡ học sinh mới nhập trường.
+*B. Người trực ban cẩn thận rà soát lại toàn bộ danh sách trước khi niêm yết.
+C. Cả lớp chao đổi sôi nổi để tìm cách giải bài toán khó.
+D. Vì sơ xuất nhỏ trong phép cộng, bài làm của em đã bị trừ điểm.
+Lời giải: Đáp án đúng là B vì các từ //trực ban, cẩn thận, rà soát, toàn bộ, danh sách, niêm yết// đều viết đúng chính tả. Phương án A sai ở //sắn sàng// (đúng là //sẵn sàng//). Phương án C sai ở //chao đổi// (đúng là //trao đổi//). Phương án D sai ở //sơ xuất// (đúng là //sơ suất//).
+
+Câu 2. Xác định câu có **từ dùng sai nghĩa**.
+A. Nhờ kiên trì tập luyện, đội tuyển bóng chuyền của trường đã giành giải nhất.
+B. Bà ngoại thường ngồi bên hiên nhà ngắm nhìn những giọt mưa tí tách rơi.
+C. Sau buổi thảo luận, hai nhóm đã thống nhất phương án tiết kiệm điện.
+*D. Để bảo vệ sức khỏe, chúng ta cần khắc phục những thói quen ăn uống lành mạnh.
+Lời giải: Đáp án đúng là D vì //khắc phục// chỉ dùng cho khó khăn, khuyết điểm hoặc thói quen xấu; không thể ghép với //thói quen ăn uống lành mạnh// (phải thay bằng //duy trì// hoặc //phát huy//). Phương án A dùng đúng //giành giải nhất//. Phương án B dùng đúng từ tượng thanh //tí tách// và cách diễn đạt miêu tả. Phương án C dùng đúng //thống nhất phương án//.
+
+Câu 3. Chọn từ viết **đúng chính tả** để điền vào chỗ trống: //Nhờ tinh thần làm việc ______, cả tổ đã hoàn thành kế hoạch sớm hơn dự kiến.//
+*A. chỉn chu
+B. chỉnh chu
+C. trỉn chu
+D. chỉn tru
+Lời giải: Đáp án đúng là A vì //chỉn chu// nghĩa là cẩn thận, chu đáo, tươm tất và là dạng viết chuẩn duy nhất. Phương án B sai vì nhầm sang dấu ngã/phụ âm cuối của //chỉnh// trong //chỉnh sửa//. Phương án C sai phụ âm đầu tiếng thứ nhất (//tr// thay vì //ch//). Phương án D sai phụ âm đầu tiếng thứ hai (//tr// thay vì //ch//).
+
+Câu 4. Trong các từ sau, từ nào **không cùng nhóm nghĩa** với ba từ còn lại?
+A. kiên nhẫn
+B. bền bỉ
+*C. hấp tấp
+D. nhẫn nại
+Lời giải: Đáp án đúng là C vì //hấp tấp// chỉ sự vội vàng, thiếu bình tĩnh và thiếu cẩn trọng, trái ngược với nhóm nghĩa còn lại. Phương án A (//kiên nhẫn//), B (//bền bỉ//) và D (//nhẫn nại//) đều chỉ phẩm chất giữ được sự bình tĩnh, chịu khó theo đuổi việc gì đó lâu dài.
+
+Câu 5. Chọn từ phù hợp điền vào chỗ trống: //Cơn bão lớn đã làm ______ giao thông trên tuyến đường ven biển suốt hai ngày.//
+*A. gián đoạn
+B. dán đoạn
+C. gián đoán
+D. ráng đoạn
+Lời giải: Đáp án đúng là A vì //gián đoạn// có nghĩa là bị đứt quãng, tạm ngừng giữa chừng, vừa đúng chính tả vừa khớp ngữ cảnh giao thông sau bão. Phương án B sai chính tả phụ âm đầu (//d// thay vì //gi//). Phương án C sai tiếng thứ hai (//đoán// là phỏng đoán, không phải //đoạn// nghĩa là đứt khúc). Phương án D sai cả âm đầu lẫn nghĩa.
+
+[BÀI HỌC]
+Nhãn: TV 2
+Tiêu đề: Từ dễ nhầm và từ Hán Việt
+**Cần nhớ**
+
+- Từ Hán Việt chiếm tỉ lệ lớn trong văn bản nghị luận, khoa học và hành chính, giúp diễn đạt trang trọng và cô đọng.
+- Không được đoán mò nghĩa từ Hán Việt theo âm gần giống trong tiếng thuần Việt; phải tách nghĩa từng yếu tố (từng tiếng).
+- Nhiều yếu tố Hán Việt đồng âm nhưng khác nghĩa hoàn toàn (ví dụ //nhân// có thể là //người// hoặc //nguyên nhân//).
+- Ghi nhớ dứt điểm các cặp hay nhầm: //tham quan / thăm quan//, //xán lạn / sáng lạng//, //vô hình trung / vô hình chung//, //bàng quan / bàng quang//.
+- Chú ý các từ hay bị dùng ngược nghĩa: //yếu điểm// là điểm quan trọng (không phải //điểm yếu//), //cứu cánh// là mục đích cuối cùng.
+- Phân biệt rõ bộ ba chỉ người tiếp nhận: //độc giả// (người đọc), //khán giả// (người xem), //thính giả// (người nghe).
+
+**Kiến thức gốc**
+
+**Từ Hán Việt** là những từ có nguồn gốc từ tiếng Hán nhưng đã được đọc theo âm Hán Việt và hòa nhập vào hệ thống từ vựng tiếng Việt. Hiểu đúng nghĩa từng yếu tố tạo từ giúp bạn không chỉ tránh lỗi dùng từ mà còn giải mã được nhiều từ mới chưa từng gặp trong phòng thi.
+
+Ví dụ, nắm được //độc// là đọc, //khán// là xem, //thính// là nghe, //giả// là người, ta tự động hiểu đúng ngay bộ ba //độc giả// (người đọc sách báo), //khán giả// (người xem sân khấu, trận đấu), //thính giả// (người nghe đài, buổi hòa nhạc qua âm thanh).
+
+Bảng dưới đây tổng hợp các cặp từ Hán Việt và từ dễ nhầm tần suất cao nhất trong đề QDA và THPT:
+
+| Từ đúng / Chuẩn nghĩa | Nghĩa chuẩn | Từ dễ nhầm / Cách dùng sai thường gặp |
+|---|---|---|
+| //tham quan// | xem tận mắt để mở rộng hiểu biết | //thăm quan// (sai chính tả và sai cấu tạo) |
+| //xán lạn// | sáng sủa, rực rỡ, tươi đẹp | //sáng lạng// (sai âm đầu và vần) |
+| //vô hình trung// | tuy không cố ý nhưng thành ra | //vô hình chung// (viết sai tiếng cuối) |
+| //bàng quan// | đứng bên lề mà nhìn, tỏ ra thờ ơ | //bàng quang// (bọng đái — từ giải phẫu) |
+| //yếu điểm// | điểm quan trọng, cốt lõi | dùng nhầm thành //điểm yếu, nhược điểm// |
+| //cứu cánh// | mục đích cuối cùng (theo từ điển chuẩn) | dùng nhầm thành phương tiện cứu nguy |
+| //bảo lưu// | giữ lại ý kiến hoặc quyền lợi chưa từ bỏ | nhầm với //bảo tồn// (giữ gìn di sản, giá trị) |
+| //chắp bút// | trực tiếp cầm bút viết ra bản thảo chung | nhầm với //chấp bút// |
+| //tối ưu// | tốt nhất, đạt hiệu quả cao nhất | nhầm với //tối hậu// (cuối cùng) |
+| //định danh / khẳng định// | xác định tên gọi / xác nhận là đúng | nhầm với //tuyên dương// (khen ngợi công khai) |
+
+Ngoài ra, tiếng Việt có nhiều **yếu tố Hán Việt đồng âm khác nghĩa**. Khi gặp câu hỏi phân loại nhóm nghĩa, hãy tách riêng yếu tố cần xét và thử đặt một từ thuần Việt thay thế:
+
+- //Nhân// (1) = người: //nhân loại, nhân dân, công nhân, nhân tài//.
+- //Nhân// (2) = nguyên nhân: //nhân quả, nguyên nhân, tác nhân, nhân tố//.
+- //Nhân// (3) = lòng thương người: //nhân ái, nhân hậu, nhân nghĩa//.
+- //Thiên// (1) = trời: //thiên nhiên, thiên tai, thiên văn//.
+- //Thiên// (2) = nghìn: //thiên niên kỉ, thiên lí mã//.
+- //Thiên// (3) = lệch về một phía: //thiên vị, thiên lệch, thiên kiến//.
+
+**Cách làm từng bước**
+
+1. **Xác định xem từ cần xét là từ Hán Việt hay từ thuần Việt:** Nếu là từ ghép hai tiếng có vẻ trang trọng, khả năng cao là từ Hán Việt.
+2. **Tách từng tiếng và gán nghĩa gốc:** Ví dụ gặp //yếu điểm//, tách //yếu// (trọng yếu, thiết yếu, cốt yếu) + //điểm// (điểm) → điểm quan trọng, không phải điểm yếu.
+3. **Kiểm tra từ đồng âm bằng cách tìm từ ghép cùng họ:** Muốn biết //nhân// trong //nhân quả// nghĩa là gì, ghép với //nguyên nhân//; thấy khớp nghĩa "gốc rễ sinh ra kết quả" nên khác với //nhân// trong //nhân loại//.
+4. **Thử thay từ tương đương vào câu:** Nếu thay được bằng nghĩa chuẩn mà câu vẫn mượt và hợp lí thì cách dùng đó đúng; nếu câu trở nên vô lí hoặc trái ý tác giả thì từ đó đã bị dùng sai.
+
+**Các bẫy thường gặp**
+
+- **Bẫy "từ thuần Việt giả dạng":** Thấy tiếng //thăm// quen tai hơn //tham// liền viết //thăm quan//, thấy //sáng// quen hơn //xán// liền viết //sáng lạng//, thấy //yếu// tưởng là yếu ớt liền tưởng //yếu điểm// là nhược điểm. //Cách gỡ:// Nhớ quy tắc: tiếng Việt không pha tiếng thuần Việt tùy tiện vào thành ngữ hay từ Hán Việt cố định.
+- **Bẫy "dịch vế theo cảm giác":** Quên mất //giả// đứng sau có nghĩa là //người//, dẫn đến ghép sai //độc giả// cho buổi hòa nhạc hay //thính giả// cho bài báo in. //Cách gỡ:// Nhớ nhanh ba động từ đi kèm: //độc = đọc//, //khán = xem//, //thính = nghe//.
+- **Bẫy đồng âm Hán Việt:** Trong đề trắc nghiệm, cả bốn từ đều bắt đầu bằng cùng một chữ (như //nhân, thiên, sinh, hoa, phong//) nên nhìn qua tưởng cùng nghĩa. //Cách gỡ:// Bắt buộc giải nghĩa từng tiếng trong cả bốn phương án trước khi khoanh.
+- **Bẫy lặp nghĩa thuần Việt + Hán Việt:** Viết //người độc giả//, //cố gắng nỗ lực//, //phòng chống phòng ngừa// hay //tác phẩm sáng tác// khiến câu thừa từ. //Cách gỡ:// Bỏ bớt một từ trùng nghĩa để câu gọn và chuẩn.
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ 1
+Tiêu đề: Phân tích lỗi nhầm từ Hán Việt gần âm
+Sửa lỗi dùng từ trong câu: //Cuối tuần vừa rồi, lớp tôi tổ chức chuyến thăm quan bảo tàng lịch sử với mong muốn mở rộng hiểu biết về quá khứ.//
+Lời giải:
+**Cách làm sai:** Giữ nguyên //thăm quan// vì nghĩ chuyến đi là để "thăm" bảo tàng.
+
+**Phân tích vì sao sai:** //Thăm// là từ thuần Việt (hỏi han, xem tình hình của người hoặc nơi quen biết); còn //tham quan// mới là từ Hán Việt chuẩn (//tham// = tham gia, xem xét; //quan// = nhìn ngắm, quan sát). Ghép //thăm// với //quan// là ghép sai.
+
+**Cách làm đúng:** Sửa //thăm quan// thành //tham quan//.
+
+**Phân tích vì sao đúng:** //Tham quan// mang đúng nghĩa đến xem thực tế một địa điểm (di tích, bảo tàng, nhà máy) để học hỏi và mở rộng hiểu biết.
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ 2
+Tiêu đề: Phân biệt yếu tố Hán Việt đồng âm trong câu chọn từ khác nhóm
+Cho bốn từ: //thiên nhiên, thiên văn, thiên tai, thiên vị//. Yếu tố //thiên// trong từ nào không cùng nghĩa với ba từ còn lại?
+Lời giải:
+**Cách làm sai:** Chọn //thiên tai// vì thấy ba từ kia trung tính hoặc tích cực, còn //thiên tai// mang nghĩa xấu.
+
+**Phân tích vì sao sai:** Đề hỏi nghĩa của **yếu tố //thiên//**, không hỏi sắc thái tốt – xấu của cả từ ghép. Trong //thiên tai//, //thiên// vẫn có nghĩa là //trời// (tai họa từ tự nhiên, trời đất).
+
+**Cách làm đúng:** Chọn //thiên vị//.
+
+**Phân tích vì sao đúng:** //Thiên// trong //thiên nhiên, thiên văn, thiên tai// đều có nghĩa là //trời, tự nhiên//. Riêng //thiên// trong //thiên vị// có nghĩa là //lệch, nghiêng về một phía// (đối xử không công bằng).
+
+[CÂU HỎI NHANH]
+Câu 1. Câu nào dưới đây dùng **đúng** từ Hán Việt?
+A. Đoàn học sinh hào hứng đi thăm quan khu bảo tồn thiên nhiên.
+B. Mọi người mong chờ một tương lai sáng lạng cho vùng đất mới.
+*C. Trước khó khăn của bạn, em không nên giữ thái độ bàng quan.
+D. Cách xử lí thiếu khéo léo ấy vô hình chung khiến hai bên hiểu lầm nhau hơn.
+Lời giải: Đáp án đúng là C vì //bàng quan// nghĩa là đứng bên lề nhìn, thờ ơ không quan tâm, đúng cả chính tả lẫn ngữ cảnh. Phương án A sai vì viết //thăm quan// (đúng là //tham quan//). Phương án B sai vì viết //sáng lạng// (đúng là //xán lạn//). Phương án D sai vì viết //vô hình chung// (đúng là //vô hình trung//).
+
+Câu 2. Yếu tố Hán Việt **nhân** trong từ nào dưới đây **không cùng nghĩa** với ba từ còn lại?
+*A. nhân quả
+B. nhân loại
+C. công nhân
+D. nhân dân
+Lời giải: Đáp án đúng là A vì //nhân// trong //nhân quả// có nghĩa là //nguyên nhân// (gốc rễ sinh ra kết quả). Phương án B (//nhân loại//), C (//công nhân//) và D (//nhân dân//) đều dùng yếu tố //nhân// với nghĩa là //người//.
+
+Câu 3. Trong các câu sau, câu nào dùng **đúng** nghĩa của từ //yếu điểm//?
+A. Tính nóng nảy là yếu điểm lớn nhất khiến anh ấy dễ mất bình tĩnh.
+B. Bài thuyết trình của nhóm còn vài yếu điểm về số liệu cần bổ sung.
+C. Để tiến bộ, mỗi người cần tự nhìn ra yếu điểm của bản thân để sửa.
+*D. Phối hợp chặt chẽ giữa các tổ là yếu điểm quyết định thành công của dự án.
+Lời giải: Đáp án đúng là D vì theo từ điển tiếng Việt chuẩn, //yếu điểm// có nghĩa là //điểm quan trọng, cốt lõi// (như trong //trọng yếu, thiết yếu//). Các phương án A, B và C đều dùng nhầm //yếu điểm// theo nghĩa //điểm yếu, nhược điểm, thiếu sót//.
+
+Câu 4. Chọn cặp từ phù hợp lần lượt điền vào chỗ trống: //Sau cuộc tranh luận, ông ấy chọn cách ______ ý kiến cá nhân để chờ thêm dữ liệu, đồng thời nhắc cả nhóm phải ______ những giá trị văn hóa truyền thống.//
+A. bảo tồn ... bảo lưu
+*B. bảo lưu ... bảo tồn
+C. bảo quản ... bảo lãnh
+D. bảo hộ ... bảo mật
+Lời giải: Đáp án đúng là B vì //bảo lưu// có nghĩa là giữ lại ý kiến, quan điểm hay quyền lợi chưa từ bỏ; còn //bảo tồn// có nghĩa là gìn giữ các giá trị, di sản cho khỏi mất mát hay mai một. Phương án A đặt ngược vị trí hai từ. Phương án C sai vì //bảo quản// dùng cho đồ vật, thực phẩm và //bảo lãnh// là đứng ra cam kết cho người khác. Phương án D sai vì //bảo hộ// là che chở quyền lợi và //bảo mật// là giữ kín thông tin.
+
+Câu 5. Chọn câu dùng **đúng** nghĩa của từ Hán Việt.
+A. Cô ấy rất thích đi xem buổi diễn nhạc cụ dân tộc để làm độc giả cổ vũ dàn nhạc.
+B. Trong buổi họp kiểm điểm, anh ấy bị tuyên dương vì thường xuyên đi làm muộn.
+C. Chiếc áo khoác này có màu sắc rất khả thi khi mặc vào mùa đông.
+*D. Ngành xuất bản luôn lắng nghe phản hồi của độc giả để nâng cao chất lượng sách.
+Lời giải: Đáp án đúng là D vì //độc giả// nghĩa là người đọc sách báo, rất phù hợp với ngữ cảnh ngành xuất bản. Phương án A sai vì người đi xem buổi biểu diễn phải gọi là //khán giả// hoặc //thính giả//, không phải //độc giả//. Phương án B sai vì //tuyên dương// là khen thưởng công khai, trái ngược với việc kiểm điểm đi muộn (phải dùng //phê bình// hoặc //khiển trách//). Phương án C sai vì //khả thi// nghĩa là có thể thực hiện được, không dùng để miêu tả màu sắc áo.
+
+[BÀI HỌC]
+Nhãn: TV 3
+Tiêu đề: Lỗi ngữ pháp trong câu
+**Cần nhớ**
+
+- Một câu trần thuật chuẩn thường phải có ít nhất một cụm chủ ngữ – vị ngữ (nòng cốt câu) hoàn chỉnh và rõ nghĩa.
+- Thêm giới từ như //Qua, Với, Trong, Bằng, Tại// trước danh từ sẽ biến nó thành trạng ngữ, dễ làm câu thiếu chủ ngữ.
+- Cặp quan hệ từ phải đi đúng nghĩa: nguyên nhân – kết quả (//Vì... nên...//), tương phản (//Tuy... nhưng...//), điều kiện (//Nếu... thì...//).
+- Không dùng dấu phẩy để ngăn cách trực tiếp giữa chủ ngữ và vị ngữ của cùng một mệnh đề.
+- Chủ ngữ đứng sau cụm mở đầu chỉ tư cách (//Là học sinh..., Sau khi học xong...//) phải là đối tượng mang đúng tư cách hay thực hiện đúng hành động đó.
+- Khi sửa lỗi câu, hãy tìm nòng cốt câu (ai/cái gì + làm gì/như thế nào) trước rồi mới xử lí các thành phần phụ.
+
+**Kiến thức gốc**
+
+Trong tiếng Việt, **nòng cốt câu** gồm hai thành phần chính là **chủ ngữ** (nêu đối tượng được nói tới, trả lời câu hỏi //Ai? Cái gì? Con gì?//) và **vị ngữ** (nêu hoạt động, trạng thái, đặc điểm của đối tượng đó, trả lời câu hỏi //Làm gì? Như thế nào? Là gì?//). Mọi lỗi ngữ pháp phổ biến trong đề thi đều xoay quanh việc làm gãy nòng cốt câu hoặc nối sai các mệnh đề.
+
+Sáu lỗi ngữ pháp hay gặp nhất là:
+
+| Loại lỗi | Câu mắc lỗi (ví dụ tự viết) | Nguyên nhân | Cách sửa chuẩn |
+|---|---|---|---|
+| Thiếu chủ ngữ | //Qua chuyến đi đã giúp em hiểu thêm về vùng cao.// | Từ //Qua// biến chủ ngữ thành trạng ngữ | Bỏ //Qua//: //Chuyến đi đã giúp em...// (hoặc thêm //em// làm chủ ngữ sau dấu phẩy) |
+| Thiếu vị ngữ | //Những học sinh chăm chỉ đọc sách mỗi tối trước khi đi ngủ.// | Cả câu chỉ là một cụm danh từ lớn | Thêm vị ngữ: //...thường có vốn từ phong phú.// |
+| Thiếu cả chủ và vị ngữ | //Trong bức tranh sơn mài vẽ cảnh làng quê mùa gặt.// | Chỉ mới nêu trạng ngữ nơi chốn | Thêm vế chính: //..., người xem thấy sắc vàng ấm áp.// |
+| Sai cặp quan hệ từ | //Vì trời rét đậm nhưng lớp tôi vẫn đi học đầy đủ.// | Ghép //Vì// (nguyên nhân) với //nhưng// (tương phản) | Đổi //Vì// thành //Tuy// hoặc //Mặc dù// |
+| Ngắt dấu phẩy sai | //Chiếc đồng hồ cổ trên tường, đã ngừng chạy từ hôm qua.// | Đặt dấu phẩy ngay giữa chủ ngữ và vị ngữ | Bỏ dấu phẩy: //Chiếc đồng hồ cổ trên tường đã ngừng chạy...// |
+| Lỗi quy chiếu đầu câu | //Là học sinh cuối cấp, việc lập kế hoạch ôn tập là rất quan trọng.// | //Là học sinh cuối cấp// chỉ người, nhưng chủ ngữ lại là //việc// | Sửa chủ ngữ thành người: //Là học sinh cuối cấp, em cần lập kế hoạch ôn tập.// |
+
+Đặc biệt lưu ý lỗi **lạm dụng //Vì... nên...// hoặc //Do... nên...//** khiến câu thiếu chủ ngữ. Ví dụ: //Vì mưa lớn kéo dài nên đã làm ngập nhiều tuyến đường.// Trong câu này, //mưa lớn kéo dài// bị //Vì// đóng khung thành vế phụ chỉ nguyên nhân; sau //nên// lại mở thẳng bằng động từ //đã làm ngập// mà không có chủ ngữ đứng trước. Chỉ cần bỏ //Vì... nên// hoặc viết lại //Vì mưa lớn kéo dài nên nhiều tuyến đường đã bị ngập// là câu đúng ngay.
+
+**Cách làm từng bước**
+
+1. **Đọc lướt tìm các từ nối ở đầu và giữa câu:** Khoanh tròn //Qua, Trong, Với, Bằng, Do, Vì, Bởi, Tuy, Mặc dù, Nếu, Nên, Nhưng, Thì//.
+2. **Tìm nòng cốt câu (Chủ ngữ – Vị ngữ):** Đặt câu hỏi //Ai/cái gì?// và //Làm gì/như thế nào/là gì?//. Nếu không tìm được một trong hai, câu đó mắc lỗi thiếu thành phần.
+3. **Kiểm tra logic của cặp quan hệ từ:** Hai vế có quan hệ nhân quả hay tương phản? Đảm bảo không trộn cặp (//Vì... nhưng...//, //Tuy... nên...//).
+4. **Kiểm tra chủ thể của cụm từ mở đầu và dấu phẩy:** Nếu đầu câu có cụm mở đầu không có chủ ngữ riêng (như //Là người...//, //Bằng...//), xem chủ ngữ ngay sau dấu phẩy có khớp đúng người hay vật đó không. Rà xem có dấu phẩy nào chẻ đôi chủ ngữ – vị ngữ hay không.
+
+**Các bẫy thường gặp**
+
+- **Bẫy câu dài nhiều định ngữ:** Một cụm danh từ dài tới 20 chữ (như //Tất cả những học sinh tham gia câu lạc bộ khoa học và đạt giải trong kì thi năm ngoái//) trông rất giống một câu hoàn chỉnh, nhưng thực chất chưa hề có vị ngữ. //Cách gỡ:// Rút gọn cụm danh từ về danh từ trung tâm (//Học sinh//) xem phía sau còn gì không.
+- **Bẫy dấu câu đánh lừa:** Học sinh hay ngắt dấu phẩy chỗ mình "lấy hơi" khi đọc thành tiếng, dẫn đến đặt dấu phẩy ngay sau chủ ngữ dài. //Cách gỡ:// Dấu phẩy không đặt theo nhịp thở tùy ý; không đặt một dấu phẩy lẻ giữa chủ ngữ và vị ngữ.
+- **Bẫy giữ lại //nên// sau khi đã bỏ //Vì//, hoặc giữ cả //đã làm// sau //nên//:** Sửa nửa chừng làm câu vẫn cụt chủ ngữ. //Cách gỡ:// Viết lại toàn bộ câu mới rồi đọc kiểm tra cặp chủ – vị từ đầu đến cuối.
+- **Bẫy không nhận ra quan hệ từ ẩn:** Trong đề QDA, câu sai có thể viết //Mặc dù đường xa, do đó chúng tôi đến muộn// (vẫn sai quan hệ từ vì //Mặc dù// đối lập còn //do đó// chỉ kết quả). //Cách gỡ:// Gạch dưới mọi liên từ rồi đối chiếu ý nghĩa hai vế.
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ 1
+Tiêu đề: Phân tích lỗi thiếu chủ ngữ do dùng thừa giới từ
+Xác định lỗi và chọn cách sửa cho câu: //Với tinh thần tự học kiên trì đã giúp bạn ấy tiến bộ vượt bậc trong học kì vừa qua.//
+Lời giải:
+**Cách làm sai:** Bổ sung thêm dấu phẩy sau //kiên trì//: //Với tinh thần tự học kiên trì, đã giúp bạn ấy tiến bộ vượt bậc...//
+
+**Phân tích vì sao sai:** Dấu phẩy không tạo ra chủ ngữ mới. Vế sau dấu phẩy vẫn bắt đầu bằng động từ //đã giúp//, nên câu vẫn thiếu chủ ngữ.
+
+**Cách làm đúng:** Có hai cách sửa chuẩn. Cách 1 (bỏ //Với//): //Tinh thần tự học kiên trì đã giúp bạn ấy tiến bộ vượt bậc trong học kì vừa qua.// Cách 2 (đổi vế sau có chủ ngữ riêng): //Với tinh thần tự học kiên trì, bạn ấy đã tiến bộ vượt bậc trong học kì vừa qua.//
+
+**Phân tích vì sao đúng:** Cả hai cách đều tạo thành nòng cốt câu hoàn chỉnh (Cách 1 có chủ ngữ //Tinh thần tự học kiên trì//; Cách 2 có trạng ngữ + chủ ngữ //bạn ấy//).
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ 2
+Tiêu đề: Nhận diện lỗi quy chiếu của cụm mở đầu câu
+Kiểm tra tính chuẩn xác của câu sau: //Sau khi đọc xong tác phẩm, nhiều bài học sâu sắc về lòng nhân ái đã được rút ra.//
+Lời giải:
+**Cách làm sai:** Cho rằng câu đúng vì đọc nghe xuôi tai và có đủ thành phần //nhiều bài học... đã được rút ra//.
+
+**Phân tích vì sao sai:** Cụm trạng ngữ //Sau khi đọc xong tác phẩm// gắn với hành động của con người. Đặt ngay sau nó chủ ngữ //nhiều bài học sâu sắc// tạo cảm giác phi lí như thể chính //nhiều bài học// đi đọc tác phẩm.
+
+**Cách làm đúng:** Sửa chủ ngữ cho khớp hành động: //Sau khi đọc xong tác phẩm, người đọc rút ra được nhiều bài học sâu sắc về lòng nhân ái.//
+
+**Phân tích vì sao đúng:** Chủ ngữ //người đọc// chính là đối tượng thực hiện hành động //đọc xong tác phẩm// và //rút ra bài học//, giúp câu chuẩn cả ngữ pháp lẫn lô gích.
+
+[CÂU HỎI NHANH]
+Câu 1. Câu nào dưới đây **không mắc lỗi ngữ pháp**?
+A. Qua câu chuyện cảm động của người thợ già về nghề gốm truyền thống.
+B. Với tinh thần đoàn kết đã giúp đội bóng vượt qua vòng bảng.
+C. Những bạn học sinh luôn chăm chỉ luyện đề và trao đổi bài với thầy cô mỗi tuần.
+*D. Qua câu chuyện của người thợ già, chúng em thêm trân trọng nghề gốm truyền thống.
+Lời giải: Đáp án đúng là D vì có cấu trúc hoàn chỉnh: trạng ngữ (//Qua câu chuyện của người thợ già//), chủ ngữ (//chúng em//) và vị ngữ (//thêm trân trọng nghề gốm truyền thống//). Phương án A thiếu cả chủ ngữ và vị ngữ vì chỉ là một cụm giới từ. Phương án B thừa //Với// biến chủ ngữ thành trạng ngữ nên thiếu chủ ngữ cho //đã giúp//. Phương án C chỉ có một cụm danh từ dài, thiếu vị ngữ.
+
+Câu 2. Câu sau mắc lỗi ngữ pháp nào? //Vì trời mưa to kéo dài suốt đêm nên đã làm cho tuyến đường bị ngập sâu.//
+A. Thiếu vị ngữ.
+*B. Thiếu chủ ngữ.
+C. Thiếu cả chủ ngữ lẫn vị ngữ.
+D. Sắp xếp sai trật tự thành phần câu.
+Lời giải: Đáp án đúng là B vì từ //Vì// đã biến //trời mưa to kéo dài suốt đêm// thành vế phụ chỉ nguyên nhân; sau từ //nên// lại dùng thẳng vị ngữ //đã làm cho tuyến đường bị ngập sâu// mà không có chủ ngữ đứng trước (có thể sửa thành //Vì trời mưa to kéo dài suốt đêm nên tuyến đường bị ngập sâu//). Phương án A sai vì động từ //đã làm cho...// đã là vị ngữ. Phương án C sai vì vị ngữ vẫn có mặt. Phương án D sai vì trật tự nguyên nhân – kết quả không bị đảo.
+
+Câu 3. Câu nào dưới đây **mắc lỗi về quan hệ từ**?
+A. Tuy đường xa nhưng các bạn vẫn đến đúng giờ.
+B. Không những học giỏi mà bạn ấy còn tích cực giúp đỡ mọi người.
+*C. Vì hoàn cảnh gia đình khó khăn nhưng em ấy vẫn kiên trì vươn lên học tốt.
+D. Nếu mỗi người tiết kiệm một chút điện thì cả khu phố sẽ giảm bớt gánh nặng chi phí.
+Lời giải: Đáp án đúng là C vì ghép sai cặp quan hệ từ: //Vì// biểu thị nguyên nhân – kết quả còn //nhưng// biểu thị tương phản (phải sửa //Vì// thành //Tuy// hoặc //Mặc dù//). Phương án A dùng đúng cặp //Tuy... nhưng...//. Phương án B dùng đúng cặp tăng tiến //Không những... mà... còn...//. Phương án D dùng đúng cặp điều kiện – kết quả //Nếu... thì...//.
+
+Câu 4. Xác định **cách sửa đúng nhất** cho câu: //Là học sinh cuối cấp, việc lập thời gian biểu hợp lí là rất cần thiết.//
+*A. Là học sinh cuối cấp, chúng em rất cần lập thời gian biểu hợp lí.
+B. Bởi là học sinh cuối cấp, việc lập thời gian biểu hợp lí là rất cần thiết.
+C. Là học sinh cuối cấp, nên việc lập thời gian biểu hợp lí rất cần thiết.
+D. Việc lập thời gian biểu hợp lí, là học sinh cuối cấp rất cần thiết.
+Lời giải: Đáp án đúng là A vì đổi chủ ngữ thành //chúng em//, khớp hoàn toàn với cụm mở đầu chỉ tư cách //Là học sinh cuối cấp//. Phương án B vẫn để //việc lập thời gian biểu// làm chủ ngữ nên sai quy chiếu. Phương án C vừa sai quy chiếu vừa dùng thừa quan hệ từ //nên//. Phương án D đảo trật tự làm câu lủng củng và tối nghĩa.
+
+Câu 5. Xác định câu mắc lỗi **đặt dấu phẩy sai giữa chủ ngữ và vị ngữ**.
+A. Buổi sáng sớm, không khí trong công viên rất trong lành.
+*B. Những quyển sách cũ nằm trên tầng gác, vẫn lưu giữ nhiều kỉ niệm tuổi thơ của tôi.
+C. Khi tiếng trống tan trường vang lên, sân trường bỗng rộn rã tiếng cười.
+D. Lan, Mai và Huy cùng đăng kí tham gia câu lạc bộ đọc sách.
+Lời giải: Đáp án đúng là B vì dấu phẩy bị đặt ngay sau chủ ngữ //Những quyển sách cũ nằm trên tầng gác// và trước vị ngữ //vẫn lưu giữ nhiều kỉ niệm tuổi thơ của tôi//. Phương án A dùng đúng dấu phẩy sau trạng ngữ thời gian. Phương án C dùng đúng dấu phẩy tách mệnh đề trạng ngữ. Phương án D dùng đúng dấu phẩy để liệt kê các chủ ngữ.
+
+[BÀI HỌC]
+Nhãn: TV 4
+Tiêu đề: Biện pháp tu từ
+**Cần nhớ**
+
+- **So sánh** đối chiếu hai đối tượng dựa trên nét tương đồng và thường có từ so sánh (//như, là, tựa, giống, hơn, kém//).
+- **Ẩn dụ** là gọi tên sự vật A bằng tên sự vật B có nét **tương đồng**; **hoán dụ** dựa trên quan hệ **gần gũi, liên quan trực tiếp**.
+- **Nhân hóa** gán hành động, cảm xúc, cách xưng hô của con người cho vật vô tri, loài vật hoặc hiện tượng thiên nhiên.
+- **Điệp ngữ** lặp lại từ, ngữ hoặc cả cấu trúc câu để nhấn mạnh ý và tạo nhịp điệu.
+- **Nói quá** phóng đại quy mô, tính chất; **nói giảm nói tránh** diễn đạt nhẹ đi để tránh đau buồn, thô tục hay nặng nề.
+- **Nói mỉa** tạo mâu thuẫn giữa lời nói bề ngoài và thái độ thật bên trong; **nghịch ngữ** ghép hai ý đối lập trong cùng một cụm từ.
+
+**Kiến thức gốc**
+
+**Biện pháp tu từ** là cách sử dụng ngôn từ có chủ ý nhằm tăng sức gợi hình, gợi cảm, nhấn mạnh ý nghĩa hoặc tạo giọng điệu nghệ thuật cho lời nói và văn bản. Trong bài thi Ngữ văn 12 (GDPT 2018), ngoài nhóm biện pháp quen thuộc từ THCS, học sinh cần nắm chắc thêm **nói mỉa** và **nghịch ngữ**.
+
+Bảng dưới đây phân biệt nhanh 9 biện pháp tu từ hay hỏi nhất:
+
+| Biện pháp tu từ | Dấu hiệu nhận diện cốt lõi | Tác dụng chính |
+|---|---|---|
+| So sánh | Có hai vế A – B (vế B có thể ẩn) và từ so sánh (//như, tựa, là, bằng...//) | Giúp đối tượng cụ thể, sinh động và giàu hình ảnh hơn |
+| Ẩn dụ | A bị ẩn đi, chỉ gọi B nhờ **nét giống nhau** (hình dáng, tính chất, cảm giác) | Tăng hàm ý, tạo liên tưởng sâu sắc và cô đọng |
+| Hoán dụ | Thay A bằng B có **quan hệ gần gũi** (bộ phận–toàn thể, vật chứa–vật bị chứa, dấu hiệu–sự vật) | Nhấn mạnh đặc điểm tiêu biểu và tạo ấn tượng trực quan |
+| Nhân hóa | Vật mang hành động, trạng thái, tính cách, lời nói của người | Làm sự vật gần gũi, có hồn và giàu sức biểu cảm |
+| Điệp ngữ | Lặp lại có chủ ý từ, cụm từ, kiểu câu (điệp nối tiếp, cách quãng, vòng) | Nhấn mạnh nội dung, tạo nhịp điệu và liên kết câu thơ/văn |
+| Nói quá | Phóng đại quy mô, mức độ vượt xa thực tế | Gây ấn tượng mạnh, tăng tính biểu cảm hoặc hài hước |
+| Nói giảm nói tránh | Diễn đạt uyển chuyển thay cho từ trực diện (//đi xa, khuất núi, chưa tốt//) | Giảm cảm giác đau buồn, ghê sợ hoặc giữ phép lịch sự |
+| Nói mỉa | Bề ngoài như khen hoặc khách quan nhưng hàm ý chê bai, châm biếm | Phê phán sâu cay, tạo giọng điệu trào phúng |
+| Nghịch ngữ | Đặt hai từ/ý tưởng trái ngược nhau cạnh nhau trong một cụm (//niềm vui buồn thảm, sự đại bại vạn tuế//) | Bộc lộ nghịch lí, tính hai mặt của tâm trạng hay xã hội |
+
+Chìa khóa để không bao giờ nhầm **ẩn dụ** và **hoán dụ**: hãy đặt câu hỏi //Hai đối tượng A và B có đi cùng nhau trong đời thực không, hay chỉ giống nhau qua tưởng tượng?// Ví dụ: //Bàn tay ấy xây nên ngôi nhà// — bàn tay thực sự gắn trên cơ thể người thợ (gần gũi, đi cùng thực tế) → **hoán dụ**. Còn //Thắp lên ngọn lửa nghị lực// — lửa và nghị lực không gắn với nhau về mặt vật lí, chỉ giống nhau ở sức ấm và sự thôi thúc → **ẩn dụ**.
+
+**Cách làm từng bước**
+
+1. **Gạch chân từ ngữ bất thường hoặc lặp lại:** Trong câu thơ/văn, chú ý từ nào không thể hiểu theo nghĩa đen thuần túy (như //ngọn lửa nghị lực//), từ nào lặp lại từ hai lần trở lên, hoặc chỗ nào có hai ý trái ngược nhau.
+2. **Kiểm tra từ so sánh trước tiên:** Nếu thấy //như, tựa, giống, hơn, là// nối hai sự vật khác loại, nghĩ ngay tới **so sánh** (lưu ý phân biệt //là// định nghĩa thông thường như //Lan là học sinh// không phải so sánh tu từ).
+3. **Phân biệt ẩn dụ – hoán dụ – nhân hóa:** Không có từ so sánh thì xét xem vật có hành động như người không (nhân hóa); không phải thì kiểm tra quan hệ thực tế (hoán dụ) hay quan hệ giống nhau (ẩn dụ).
+4. **Phân tích tác dụng theo công thức 3 phần (bắt buộc cho tự luận THPT):** Gọi đúng tên và trích từ ngữ biểu hiện → Tác dụng nghệ thuật (tạo hình, gợi cảm, tạo nhịp điệu, tạo giọng trào phúng...) → Tác dụng nội dung và thái độ, tình cảm của tác giả.
+
+**Các bẫy thường gặp**
+
+- **Bẫy gọi nhầm ẩn dụ thành hoán dụ:** Cứ thấy không có chữ //như// liền khoanh đại một trong hai. //Cách gỡ:// Kiểm tra quan hệ //gần gũi có thật trong không gian// (hoán dụ) đối lập với //giống nhau nhờ liên tưởng// (ẩn dụ).
+- **Bẫy chỉ nêu tên mà quên nêu tác dụng gắn với ngữ liệu:** Nhiều bài tự luận viết câu mẫu chung chung //"giúp câu thơ sinh động, hấp dẫn hơn"// mà không nói rõ sinh động cái gì, nhấn mạnh tâm trạng nào. //Cách gỡ:// Luôn đưa từ khóa nội dung của câu thơ/văn vào phần tác dụng.
+- **Bẫy nhầm câu định nghĩa hoặc so sánh ngang bằng thông thường với tu từ:** //Hà Nội là thủ đô của Việt Nam// chỉ nêu thông tin, không phải biện pháp tu từ. //Cách gỡ:// Chỉ gọi là tu từ khi có chủ ý gợi hình, gợi cảm hoặc liên tưởng thẩm mĩ.
+- **Bẫy đồng nhất nói mỉa và nghịch ngữ:** Hai biện pháp này có thể đi cùng nhau (như //Sự đại bại vạn tuế!//) nhưng không phải một. **Nói mỉa** là mục đích/giọng điệu châm biếm, còn **nghịch ngữ** là cách ghép hai yếu tố đối lập — có thể dùng cho trữ tình (//niềm vui buồn thảm//) mà không hề mỉa mai.
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ 1
+Tiêu đề: Phân biệt ẩn dụ và hoán dụ trong câu văn cụ thể
+Xác định biện pháp tu từ của từ in đậm trong hai câu sau: (1) //Cả **làng** reo hò đón đoàn vận động viên trở về.// (2) //Mái nhà tranh là **bến đỗ** bình yên của đời người.//
+Lời giải:
+**Cách làm sai:** Xếp cả hai vào ẩn dụ vì không có từ //như//.
+
+**Phân tích vì sao sai:** Cả hai câu đều thiếu từ so sánh nhưng cơ chế chuyển nghĩa hoàn toàn khác nhau. //Làng// (nơi chốn) dùng thay cho những người dân sống trong ngôi làng đó — đây là quan hệ vật chứa và vật bị chứa ngoài đời thực.
+
+**Cách làm đúng:** Câu (1) dùng **hoán dụ** (//làng// chỉ người dân trong làng). Câu (2) dùng **ẩn dụ** (//bến đỗ// chỉ chốn nghỉ ngơi, nơi tâm hồn tìm thấy sự an yên).
+
+**Phân tích vì sao đúng:** Người dân thực sự sống bên trong //làng// (gần gũi thực tế → hoán dụ). Còn //mái nhà tranh// không phải bến thuyền trên sông, chỉ giống //bến đỗ// ở nét nghĩa nơi dừng chân bình yên (tương đồng liên tưởng → ẩn dụ).
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ 2
+Tiêu đề: Nhận diện nói mỉa và nghịch ngữ
+Phân tích biện pháp tu từ trong câu tự viết: //Thật là một thắng lợi vang dội khi kế hoạch được chuẩn bị suốt ba tháng lại sụp đổ chỉ sau hai ngày triển khai.//
+Lời giải:
+**Cách làm sai:** Cho rằng câu chỉ dùng biện pháp **nói quá** vì có cụm //thắng lợi vang dội//.
+
+**Phân tích vì sao sai:** Người nói không hề phóng đại một thắng lợi có thật, mà cố tình dùng lời khen trái ngược hẳn với kết quả //sụp đổ chỉ sau hai ngày triển khai//.
+
+**Cách làm đúng:** Câu dùng biện pháp **nói mỉa** kết hợp **nghịch ngữ**.
+
+**Phân tích vì sao đúng:** Cụm //thắng lợi vang dội// đặt đối lập với tình thế //sụp đổ chỉ sau hai ngày// tạo sự mâu thuẫn cố ý giữa lời bề ngoài (tán dương) và ý thật bên trong (châm biếm, phê phán sự chuẩn bị kém hiệu quả).
+
+[CÂU HỎI NHANH]
+Câu 1. Xác định biện pháp tu từ nổi bật trong hai câu ca dao: //Thân em như tấm lụa đào / Phất phơ giữa chợ biết vào tay ai.//
+*A. So sánh.
+B. Hoán dụ.
+C. Nhân hóa.
+D. Nói quá.
+Lời giải: Đáp án đúng là A vì câu ca dao đối chiếu trực tiếp //thân em// với //tấm lụa đào// qua từ so sánh //như// nhằm gợi vẻ đẹp mong manh và thân phận bấp bênh. Phương án B sai vì không lấy bộ phận hay vật chứa gắn bó thực tế thay cho toàn thể. Phương án C sai vì không gán hành động hay tâm trạng của người cho vật vô tri. Phương án D sai vì không phóng đại quy mô sự vật vượt mức thực tế.
+
+Câu 2. Trong câu văn //Bàn tay ấy đã làm nên biết bao công trình mới cho quê hương//, cụm từ //Bàn tay ấy// sử dụng biện pháp tu từ nào?
+A. So sánh.
+B. Nhân hóa.
+*C. Hoán dụ.
+D. Nói giảm nói tránh.
+Lời giải: Đáp án đúng là C vì lấy bộ phận (//bàn tay//) để gọi toàn thể (con người lao động) dựa trên quan hệ gần gũi thực tế. Phương án A sai vì không có phép đối chiếu hai đối tượng khác loại. Phương án B sai vì không gán hoạt động, cảm xúc của người cho vật vô tri. Phương án D sai vì không nhằm làm nhẹ đi ý đau buồn hay khó nghe.
+
+Câu 3. Xác định biện pháp tu từ của hình ảnh **ngọn lửa** trong câu: //Lời động viên chân thành đã thắp lên ngọn lửa nghị lực trong lòng người trẻ.//
+A. Hoán dụ.
+*B. Ẩn dụ.
+C. Nhân hóa.
+D. Nói quá.
+Lời giải: Đáp án đúng là B vì //ngọn lửa// được dùng để chỉ sức mạnh tinh thần mạnh mẽ, ấm nóng và soi sáng của //nghị lực// dựa trên nét tương đồng liên tưởng. Phương án A sai vì lửa và nghị lực không có quan hệ gần gũi hay bộ phận – toàn thể ngoài đời thực. Phương án C sai vì không nhân cách hóa sự vật thành con người. Phương án D sai vì không nhằm phóng đại số lượng hay kích thước.
+
+Câu 4. Trong câu //Hắn là một bậc quân tử đáng kính đến mức hễ ai sơ hở là hắn sẵn sàng cuỗm ngay chiếc ví trên bàn//, tác giả sử dụng chủ yếu biện pháp tu từ nào?
+A. Hoán dụ.
+B. So sánh.
+C. Điệp ngữ.
+*D. Nói mỉa.
+Lời giải: Đáp án đúng là D vì có sự mâu thuẫn cố ý giữa phần lời bề ngoài khen ngợi (//bậc quân tử đáng kính//) với hành động xấu xa ngay phía sau (//sẵn sàng cuỗm ngay chiếc ví//), qua đó châm biếm sự đạo đức giả. Phương án A sai vì không thay thế đối tượng bằng bộ phận hay dấu hiệu liên quan. Phương án B sai vì không có cấu trúc so sánh hai sự vật. Phương án C sai vì không lặp lại từ ngữ hay kiểu câu để nhấn mạnh.
+
+Câu 5. Trong câu //Gió qua kẽ lá, gió ru mái hiên, gió đưa hương cốm về ngang phố nhỏ//, biện pháp tu từ nổi bật nhất ở việc lặp lại từ **gió** và tác dụng chính của nó là gì?
+A. So sánh — làm cụ thể hóa mùi hương của cốm.
+B. Ẩn dụ — ngầm chỉ thời gian trôi nhanh không níu giữ được.
+*C. Điệp ngữ — nhấn mạnh sự lan tỏa nhẹ nhàng, liên tiếp của làn gió và tạo nhịp điệu êm ái.
+D. Nói giảm nói tránh — giảm nhẹ nỗi buồn khi mùa thu đi qua.
+Lời giải: Đáp án đúng là C vì từ //gió// được lặp lại ba lần ở đầu ba vế câu, tạo nhịp điệu khoan thai, mềm mại và nhấn mạnh sự hiện diện lan tỏa của gió thu khắp không gian. Phương án A sai vì không có từ so sánh hay phép đối chiếu hai vế. Phương án B sai vì từ //gió// ở đây vẫn chỉ gió thực chứ không chuyển nghĩa sang thời gian. Phương án D sai vì câu không có ý làm nhẹ đi một sự việc buồn đau hay nặng nề.
+
+[CHƯƠNG]
+Nhãn: PHẦN 3 · TIẾNG VIỆT
+Tiêu đề: Chặng 2. Lô gích, liên kết, phong cách ngôn ngữ và nghĩa trong ngữ cảnh (TV 5 – TV 8)
+
+[BÀI HỌC]
+Nhãn: TV 5
+Tiêu đề: Lỗi lô gích và câu mơ hồ
+**Cần nhớ**
+
+- **Câu sai lô gích** là câu đúng ngữ pháp bề mặt nhưng chứa mâu thuẫn nội dung, sai thực tế hoặc gộp khái niệm không cùng cấp độ.
+- Khi liệt kê các sự vật, phải bảo đảm chúng **cùng loại, cùng cấp độ** và không cái này bao hàm cái kia (tránh viết //bàn, ghế và đồ nội thất//).
+- Cảnh giác với các cặp từ dễ gây mâu thuẫn: //tất cả / mọi / duy nhất / không bao giờ// đặt cạnh ngoại lệ phủ định lại chính nó.
+- **Câu mơ hồ** là câu khiến người đọc hiểu được từ hai nghĩa khác nhau trở lên do thiếu ngữ cảnh, dùng đại từ không rõ đối tượng hoặc cấu trúc ngữ pháp có hai cách ngắt.
+- Hai loại câu mơ hồ hay gặp nhất là mơ hồ **do từ vựng** (từ đa nghĩa, từ đồng âm) và mơ hồ **do cấu trúc cú pháp / quy chiếu đại từ**.
+- Cách chữa nhanh nhất: tách riêng từng cách hiểu rồi thêm từ xác định chủ thể, giới từ hoặc đổi trật tự từ để chỉ còn một nghĩa duy nhất.
+
+**Kiến thức gốc**
+
+Trong đề thi QDA và V-ACT, câu hỏi tìm lỗi lô gích và câu mơ hồ rất dễ đánh lừa vì đọc qua đều **đúng chủ ngữ – vị ngữ** và **không sai chính tả**. Người học phải chuyển từ đọc lướt mặt chữ sang kiểm tra **mối quan hệ ý nghĩa** bên trong câu.
+
+Bốn dạng **lỗi lô gích** phổ biến nhất:
+
+| Dạng lỗi lô gích | Ví dụ mắc lỗi (tự viết) | Vì sao sai lô gích | Cách sửa |
+|---|---|---|---|
+| Liệt kê bao hàm nhau | //Cửa hàng bán bàn, ghế, tủ và đồ nội thất.// | //Bàn, ghế, tủ// đã thuộc //đồ nội thất// | //bàn, ghế, tủ và các đồ nội thất khác.// |
+| Mâu thuẫn thực tế / thời gian | //Bức ảnh chụp khu phố trước khi máy ảnh ra đời.// | Chưa có máy ảnh thì không thể có ảnh chụp | //Bức tranh vẽ khu phố trước khi máy ảnh ra đời.// |
+| Mâu thuẫn từ tuyệt đối | //Tất cả học sinh đều đến đủ, chỉ có hai bạn vắng.// | //Tất cả// không chấp nhận ngoại lệ | //Hầu hết học sinh đều đến đủ, chỉ có hai bạn vắng.// |
+| Đánh tráo quan hệ nhân quả | //Vì ăn nhiều đồ ngọt nên răng bạn ấy rất chắc khỏe.// | Quan hệ nhân quả ngược với thực tế khoa học | Đổi nguyên nhân hoặc kết quả cho hợp thực tế |
+
+Còn **câu mơ hồ** (còn gọi là câu lưỡng nghĩa) có ba nguyên nhân chính:
+1. **Do từ đồng âm hoặc đa nghĩa:** Ví dụ //Ông ấy vừa bán đá// (đá xây dựng, đá lạnh hay đá quý?).
+2. **Do cấu trúc cú pháp:** Ví dụ //Chị ấy đang đọc cuốn sách của tác giả trẻ mà bạn tôi rất thích// (bạn tôi thích //cuốn sách// hay thích //tác giả trẻ//?).
+3. **Do đại từ quy chiếu không rõ:** Ví dụ //Lan nói với Mai rằng chị của bạn ấy sắp đi xa// (không rõ //bạn ấy// là Lan hay Mai).
+
+**Cách làm từng bước**
+
+1. **Kiểm tra danh sách liệt kê (nếu có):** Hỏi nhanh //Có từ nào bao trùm các từ còn lại không? Có từ nào lạc nhóm không?//
+2. **Kiểm tra các từ cực đoan và hai vế đối lập:** Gạch chân //tất cả, mọi, hoàn toàn, duy nhất, chưa bao giờ, không ai, trừ, nhưng, tuy nhiên//. Đối chiếu vế đầu với vế sau xem có đá nhau không.
+3. **Kiểm tra mốc thời gian và quy luật thực tế:** Việc A có thể xảy ra cùng lúc hoặc trước việc B không?
+4. **Thử hiểu câu theo hai hướng (để bắt câu mơ hồ):** Gạch chân đại từ (//họ, nó, ông ấy, bạn ấy, của mình//), cụm từ bổ nghĩa đứng cuối câu (//mà..., ở..., của...//) và các từ nhiều nghĩa rồi tự hỏi: //Cụm này có thể trỏ vào danh từ thứ nhất hay thứ hai?//
+
+**Các bẫy thường gặp**
+
+- **Bẫy "một trong những ... duy nhất":** Nhiều bài viết vô tình ghép //một trong những người giỏi nhất duy nhất//. //Một trong những// nghĩa là có nhiều người, còn //duy nhất// nghĩa là chỉ có một — hai cụm triệt tiêu nhau. //Cách gỡ:// Chỉ giữ lại một trong hai.
+- **Bẫy chỉ nhìn lỗi ngữ pháp quen thuộc:** Nhiều học sinh tìm mãi không thấy thiếu chủ ngữ hay vị ngữ liền kết luận câu đúng, quên mất kiểm tra lô gích và nghĩa mơ hồ. //Cách gỡ:// Sau bước soát chủ – vị, luôn làm thêm bước soát //nghĩa có mâu thuẫn hay hiểu hai cách không//.
+- **Bẫy lạm dụng cụm //và các... khác// thiếu chính xác:** Nếu liệt kê //táo, cam, chanh và các loại rau củ khác// thì vẫn sai vì trái cây không phải rau củ. //Cách gỡ:// Đảm bảo danh từ bao trùm ở cuối đúng nhóm phân loại của các mục đứng trước.
+- **Bẫy nhầm câu khái quát trừu tượng với câu mơ hồ:** Câu văn mang tính ẩn dụ trong thơ văn có chủ đích nghệ thuật gọi là **đa nghĩa thẩm mĩ**, không phải lỗi câu mơ hồ. Lỗi mơ hồ chỉ xét trong văn bản thông tin, nghị luận, khoa học hay giao tiếp thường nhật cần sự rõ ràng.
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ 1
+Tiêu đề: Phát hiện lỗi gộp khái niệm trong câu liệt kê
+Tìm lỗi lô gích và sửa lại câu sau: //Trong thư viện có rất nhiều tiểu thuyết, truyện ngắn, thơ ca và tác phẩm văn học nước ngoài.//
+Lời giải:
+**Cách làm sai:** Cho rằng câu đúng vì đều liệt kê những thể loại/loại sách có trong thư viện.
+
+**Phân tích vì sao sai:** //Tiểu thuyết, truyện ngắn, thơ ca// là các thể loại nằm **bên trong** khái niệm lớn hơn là //tác phẩm văn học//. Đặt chúng ngang hàng với //tác phẩm văn học nước ngoài// vừa lệch cấp độ vừa gây hiểu lầm là tiểu thuyết, truyện ngắn ở đầu câu không thuộc tác phẩm văn học.
+
+**Cách làm đúng:** Sửa lại cho cùng cấp: //Trong thư viện có rất nhiều tiểu thuyết, truyện ngắn, thơ ca của cả Việt Nam lẫn nước ngoài.// (Hoặc tách rõ: //nhiều tác phẩm văn học Việt Nam và nước ngoài, gồm tiểu thuyết, truyện ngắn và thơ ca//.)
+
+**Phân tích vì sao đúng:** Các mục được liệt kê ngang hàng đều cùng cấp độ thể loại hoặc cùng cấp độ phạm vi địa lí, không có khái niệm nào bao hàm khái niệm kia.
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ 2
+Tiêu đề: Phân tích và gỡ nghĩa mơ hồ do đại từ
+Chỉ ra hai cách hiểu của câu sau rồi viết lại cho rõ: //Hùng gặp Minh ngay khi anh ấy vừa bước ra khỏi cổng trường.//
+Lời giải:
+**Cách làm sai:** Cho rằng câu chỉ có một nghĩa là Minh vừa ra khỏi cổng vì //Minh// đứng sát trước //anh ấy//.
+
+**Phân tích vì sao sai:** Trong tiếng Việt giao tiếp, đại từ //anh ấy// có thể trỏ vào danh từ gần nhất (Minh) nhưng cũng có thể trỏ vào chủ ngữ đầu câu (Hùng). Vì thiếu ngữ cảnh trước đó, người đọc không chắc chắn ai vừa ra khỏi cổng trường.
+
+**Cách làm đúng:** Viết lại tách rõ chủ thể. Cách 1 (nếu ý là Minh): //Hùng gặp Minh khi Minh vừa bước ra khỏi cổng trường.// Cách 2 (nếu ý là Hùng): //Khi vừa bước ra khỏi cổng trường, Hùng đã gặp Minh.//
+
+**Phân tích vì sao đúng:** Lặp lại tên riêng hoặc đổi vị trí mệnh đề loại bỏ hoàn toàn sự nhầm lẫn quy chiếu.
+
+[CÂU HỎI NHANH]
+Câu 1. Câu nào dưới đây mắc lỗi **lô gích trong liệt kê**?
+A. Thư viện vừa bổ sung sách giáo khoa, sách tham khảo và từ điển.
+*B. Cửa hàng trưng bày rất nhiều bàn, ghế, tủ gỗ và đồ nội thất đẹp mắt.
+C. Hôm nay trời nắng nhẹ, gió mát và không khí rất dễ chịu.
+D. Trong ba lô của em có bút bi, thước kẻ và compa.
+Lời giải: Đáp án đúng là B vì //bàn, ghế, tủ gỗ// vốn là các món thuộc nhóm //đồ nội thất//, nên không thể đặt ngang hàng với //đồ nội thất// (phải sửa thành //và các đồ nội thất khác//). Phương án A liệt kê đúng các loại sách cùng cấp. Phương án C liệt kê đúng các yếu tố thời tiết. Phương án D liệt kê đúng các dụng cụ học tập cùng cấp.
+
+Câu 2. Xác định **lỗi lô gích** trong câu sau: //Đây là bức ảnh chụp toàn cảnh khu phố khi chưa có máy ảnh ra đời.//
+*A. Mâu thuẫn về nội dung thực tế và thời gian (chưa có máy ảnh thì không thể có ảnh chụp).
+B. Thiếu vị ngữ ở vế chính.
+C. Dùng sai cặp quan hệ từ.
+D. Lặp từ không cần thiết.
+Lời giải: Đáp án đúng là A vì sự tồn tại của //bức ảnh chụp// mâu thuẫn trực tiếp với điều kiện //khi chưa có máy ảnh ra đời//. Phương án B sai vì câu có đủ chủ ngữ //Đây// và vị ngữ //là bức ảnh chụp...//. Phương án C sai vì câu không dùng cặp quan hệ từ. Phương án D sai vì không phải lỗi lặp từ (sự xuất hiện của //ảnh// và //máy ảnh// tạo ra mâu thuẫn lô gích chứ không chỉ là thừa chữ).
+
+Câu 3. Vì sao câu //Bác sĩ hỏi thăm người bệnh ngồi cạnh con trai của ông ấy// là một **câu mơ hồ**?
+A. Câu thiếu chủ ngữ nên không rõ ai là người thực hiện hành động.
+B. Câu dùng từ Hán Việt khó hiểu nên người đọc không nắm được ý chính.
+C. Câu mắc lỗi mâu thuẫn giữa hai vế sự việc.
+*D. Đại từ //ông ấy// không rõ đang chỉ //bác sĩ// hay //người bệnh//, dẫn đến hai cách hiểu khác nhau về người cha.
+Lời giải: Đáp án đúng là D vì có hai danh từ chỉ đàn ông xuất hiện trước đó (//bác sĩ// và //người bệnh//), khiến đại từ //ông ấy// có thể quy chiếu vào bất kì ai trong hai người. Phương án A sai vì câu có chủ ngữ //Bác sĩ// rõ ràng. Phương án B sai vì các từ trong câu đều quen thuộc, thông dụng. Phương án C sai vì câu không có sự mâu thuẫn thực tế.
+
+Câu 4. Câu nào dưới đây mắc lỗi **mơ hồ do cấu trúc cú pháp** (có thể phân tích thành hai cách hiểu)?
+A. Học sinh lớp 12 ôn tập rất chăm chỉ cho kì thi sắp tới.
+B. Quyển sách trên bàn là quà sinh nhật mẹ tặng tôi hôm qua.
+*C. Chị ấy đang đọc cuốn sách của tác giả trẻ mà bạn tôi rất thích.
+D. Lan luôn giữ thói quen ghi chép bài cẩn thận bằng hai màu mực.
+Lời giải: Đáp án đúng là C vì mệnh đề //mà bạn tôi rất thích// có thể bổ nghĩa cho //cuốn sách// (bạn tôi thích cuốn sách đó) hoặc bổ nghĩa cho //tác giả trẻ// (bạn tôi thích tác giả trẻ đó). Các phương án A, B và D đều chỉ có duy nhất một cách hiểu rõ ràng về mặt ngữ pháp lẫn nghĩa.
+
+Câu 5. Chọn câu **không mắc lỗi lô gích**.
+A. Anh ấy là một trong những nhà khoa học vĩ đại nhất duy nhất của thế kỉ này.
+*B. Phần lớn học sinh trong lớp đều hoàn thành bài tập đúng hạn, chỉ có hai bạn nộp muộn vì ốm.
+C. Bạn ấy đã đọc hết toàn bộ cuốn sách nhưng mới chỉ xem được ba chương đầu.
+D. Tối qua trời tối đen như mực nên ánh trăng rằm chiếu sáng rực cả sân nhà.
+Lời giải: Đáp án đúng là B vì từ //phần lớn// hoàn toàn hòa hợp với ngoại lệ nhỏ //chỉ có hai bạn nộp muộn vì ốm//. Phương án A mâu thuẫn giữa //một trong những// (số nhiều) và //duy nhất// (chỉ có một). Phương án C mâu thuẫn giữa //đọc hết toàn bộ// và //mới chỉ xem được ba chương đầu//. Phương án D mâu thuẫn giữa //tối đen như mực// và //ánh trăng rằm chiếu sáng rực//.
+
+[BÀI HỌC]
+Nhãn: TV 6
+Tiêu đề: Phép liên kết và mạch lạc
+**Cần nhớ**
+
+- **Mạch lạc** là sự gắn kết về **nội dung**: các câu trong đoạn đều hướng về một chủ đề chung và sắp xếp theo trình tự hợp lí.
+- **Liên kết hình thức** là các dấu hiệu ngôn ngữ cụ thể nối câu sau với câu trước (như từ lặp, từ thay thế, từ nối).
+- Một đoạn văn tốt cần có **cả mạch lạc lẫn liên kết**; có từ nối mà nội dung nhảy cóc thì vẫn rời rạc.
+- Năm phép liên kết hình thức trọng tâm gồm: **phép lặp**, **phép thế**, **phép nối**, **phép đồng nghĩa / trái nghĩa** và **phép liên tưởng**.
+- **Phép thế** dùng đại từ (//nó, họ, ấy, này, đó//) hoặc cụm từ chỉ lại ý trước (//việc này, cách học ấy//) để tránh lặp từ nặng nề.
+- Khi làm bài sắp xếp câu thành đoạn văn, hãy tìm câu mở đầu nêu ý bao quát trước, rồi nối từng cặp theo đại từ thay thế và từ nối.
+
+**Kiến thức gốc**
+
+Hãy hình dung một đoạn văn giống như những toa tàu. **Mạch lạc** là việc cả đoàn tàu cùng chở một chuyến hàng đi về một hướng duy nhất (cùng chủ đề, đúng trình tự thời gian, không gian hay nhân quả). **Phép liên kết** là những khớp sắt móc chặt toa này với toa kia.
+
+Năm phép liên kết hình thức thường xuất hiện nhất trong đề thi:
+
+| Phép liên kết | Dấu hiệu nhận diện | Ví dụ minh họa (tự viết) |
+|---|---|---|
+| Phép lặp từ ngữ | Lặp lại đúng từ hoặc cụm từ của câu trước ở câu sau | //Học sinh cần **đọc kĩ đề**. **Đọc kĩ đề** giúp tránh lạc hướng.// |
+| Phép thế | Dùng đại từ hoặc cụm từ thay cho đối tượng đã nêu | //**Bảo vệ môi trường** là việc chung. **Việc này** cần sự góp sức của mọi người.// |
+| Phép nối | Dùng quan hệ từ, từ nối (//Tuy nhiên, Vì vậy, Hơn nữa, Sau đó...//) | //Trời mưa lớn. **Tuy nhiên**, buổi họp vẫn diễn ra đúng giờ.// |
+| Phép đồng nghĩa / trái nghĩa | Dùng từ có nghĩa giống nhau hoặc đối lập với từ ở câu trước | //Bà cụ rất **hiền hậu**. Sự **nhân từ** ấy khiến ai cũng quý mến.// |
+| Phép liên tưởng | Dùng các từ khác nhau nhưng cùng một trường nghĩa, chủ đề | //**Thư viện** mở cửa sớm. **Giá sách**, **mục lục** và **thẻ mượn** đều gọn gàng.// |
+
+Lưu ý: một cặp câu có thể dùng **đồng thời** nhiều phép liên kết (ví dụ câu sau vừa có //Tuy nhiên// ở đầu là phép nối, vừa lặp lại danh từ chủ ngữ là phép lặp). Trong câu hỏi trắc nghiệm, đề sẽ nêu rõ từ ngữ in đậm hoặc bối cảnh sao cho chỉ có một phép liên kết nổi bật nhất.
+
+**Cách làm từng bước**
+
+1. **Đọc cả đoạn để tóm tắt chủ đề bằng một cụm 5–7 chữ:** Nếu có câu không phục vụ chủ đề đó, đoạn đang bị lỗi thiếu mạch lạc.
+2. **Soát từng ranh giới giữa hai câu liên tiếp:** Tìm từ đứng đầu câu sau (//Tuy nhiên, Vì thế, Nhờ đó, Hơn nữa...// → phép nối; //Việc này, Ông ấy, Nó...// → phép thế).
+3. **So khớp nhóm từ giữa hai câu:** Có từ nào lặp nguyên xi? Có cặp đồng nghĩa hay trái nghĩa nào không? Có nhóm từ cùng lĩnh vực (như //lớp học – bảng đen – phấn trắng//) không?
+4. **Với dạng bài sắp xếp câu thành đoạn văn:** Loại ngay câu mở đầu bằng từ nối phụ thuộc (//Vì thế, Tuy nhiên, Nhờ vậy//) hoặc đại từ chỉ ngược (//Cách học này, Điều đó//). Tìm câu nêu vấn đề chung làm câu mở đầu, sau đó ghép từng cặp câu móc nối chặt với nhau.
+
+**Các bẫy thường gặp**
+
+- **Bẫy chọn sai từ nối theo thói quen:** Điền //Do đó// cho hai câu có ý trái ngược, hoặc điền //Tuy nhiên// cho hai câu cùng chiều nhân quả. //Cách gỡ:// Rút ý chính vế trước và vế sau thành dấu `+ / -` hoặc //nguyên nhân → kết quả// trước khi chọn từ nối.
+- **Bẫy nhầm phép lặp với phép thế:** Câu sau dùng //người phụ nữ ấy// thay cho //bà cụ// → nhiều bạn thấy khác chữ nhưng vẫn quen miệng gọi là phép lặp. Thực ra đây là **phép thế** (dùng cụm từ khác để thay thế, chỉ lại cùng đối tượng).
+- **Bẫy nhầm phép liên tưởng với phép đồng nghĩa:** //Giá sách// không đồng nghĩa với //thư viện//, nhưng khi nói tới //thư viện// ta liên tưởng ngay tới //giá sách, thẻ mượn//. Đồng nghĩa là hai từ thay được cho nhau trong cùng vị trí ngữ nghĩa; liên tưởng là cùng thuộc một khung cảnh hoặc chủ đề.
+- **Bẫy sắp xếp câu chỉ dựa vào cảm giác:** Không kiểm tra đại từ quy chiếu sau khi xếp xong. //Cách gỡ:// Đọc liền mạch toàn bộ thứ tự vừa chọn, kiểm tra từng chữ //này, đó, ấy, vì thế// xem đã chỉ đúng câu đứng ngay trước nó chưa.
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ 1
+Tiêu đề: Phân biệt mạch lạc và liên kết qua một đoạn văn lỗi
+Nhận xét tính liên kết và mạch lạc của đoạn sau: //Trường tôi có một hàng cây cổ thụ rất xanh mát. Tuy nhiên, tôi thích ăn phở vào sáng chủ nhật. Vì vậy, chiếc bàn học ở góc phòng đã được dọn gọn gàng.//
+Lời giải:
+**Cách làm sai:** Cho rằng đoạn văn mạch lạc vì có đầy đủ các từ nối //Tuy nhiên// và //Vì vậy//.
+
+**Phân tích vì sao sai:** Từ nối chỉ tạo vẻ bề ngoài liên kết hình thức. Về mặt nội dung, câu 1 nói về hàng cây ở trường, câu 2 nói về món ăn sáng, câu 3 nói về chiếc bàn học — ba đề tài hoàn toàn không liên quan tới nhau.
+
+**Cách làm đúng:** Kết luận đoạn văn **có dùng từ nối nhưng thiếu mạch lạc (và dùng từ nối sai)** vì không phục vụ một chủ đề chung và các vế không có quan hệ tương phản hay nhân quả nào.
+
+**Phân tích vì sao đúng:** Liên kết hình thức chỉ phát huy tác dụng khi đứng trên nền tảng mạch lạc nội dung. Muốn sửa phải viết cả ba câu cùng hướng về một đề tài duy nhất.
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ 2
+Tiêu đề: Chọn từ nối phù hợp quan hệ ý nghĩa giữa hai câu
+Điền từ nối phù hợp vào chỗ trống: //Cuốn sách này trình bày lí thuyết khá ngắn gọn. ______, phần bài tập tự luyện ở cuối chương lại rất phong phú và có giải chi tiết.//
+Lời giải:
+**Cách làm sai:** Điền //Vì vậy,// hoặc //Do đó,//.
+
+**Phân tích vì sao sai:** //Lí thuyết ngắn gọn// không phải là nguyên nhân gây ra //bài tập phong phú và có giải chi tiết//. Hai vế đang nêu hai đặc điểm khác hướng nhau (một bên ngắn gọn, một bên phong phú).
+
+**Cách làm đúng:** Điền //Tuy nhiên,// (hoặc //Bù lại,// / //Ngược lại,//).
+
+**Phân tích vì sao đúng:** Từ nối chỉ quan hệ tương phản – bổ sung như //Tuy nhiên,// thể hiện đúng sự đối lập tích cực giữa hai mặt của cuốn sách, giúp đoạn văn trôi chảy và logic.
+
+[CÂU HỎI NHANH]
+Câu 1. Xác định **phép liên kết** giữa hai câu sau: //Bảo vệ môi trường là trách nhiệm chung của cả cộng đồng. Việc này đòi hỏi mỗi cá nhân phải thay đổi thói quen tiêu dùng hằng ngày.//
+A. Phép lặp từ ngữ.
+B. Phép nối.
+*C. Phép thế.
+D. Phép đồng nghĩa.
+Lời giải: Đáp án đúng là C vì cụm từ //Việc này// ở câu thứ hai thay thế trực tiếp cho nội dung //Bảo vệ môi trường// đã nêu ở câu thứ nhất. Phương án A sai vì không lặp lại nguyên từ ngữ chính của câu trước. Phương án B sai vì không dùng quan hệ từ nối như //Tuy nhiên, Vì vậy, Hơn nữa//. Phương án D sai vì không dùng một từ đồng nghĩa để diễn đạt lại một từ ở câu trước.
+
+Câu 2. Chọn từ nối phù hợp nhất để điền vào chỗ trống: //Công nghệ trí tuệ nhân tạo phát triển rất nhanh trong những năm gần đây. ______ nó vẫn không thể thay thế hoàn toàn sự sáng tạo và lòng trắc ẩn của con người.//
+A. Do đó,
+B. Hơn nữa,
+C. Nhờ vậy,
+*D. Tuy nhiên,
+Lời giải: Đáp án đúng là D vì hai câu mang ý nghĩa đối lập (//phát triển rất nhanh// đối lập với //vẫn không thể thay thế hoàn toàn//), nên cần từ nối chỉ quan hệ tương phản //Tuy nhiên,//. Phương án A sai vì //Do đó,// chỉ kết quả thuận chiều. Phương án B sai vì //Hơn nữa,// chỉ quan hệ bổ sung tăng tiến. Phương án C sai vì //Nhờ vậy,// chỉ kết quả tích cực phát sinh từ nguyên nhân trước.
+
+Câu 3. Xác định phép liên kết nổi bật qua các từ in đậm: //Sáng sớm, thư viện đã mở cửa đón bạn đọc. **Giá sách**, **mục lục** và **thẻ mượn** đều được sắp xếp gọn gàng.//
+*A. Phép liên tưởng.
+B. Phép nối.
+C. Phép lặp.
+D. Phép thế.
+Lời giải: Đáp án đúng là A vì //giá sách, mục lục, thẻ mượn// là nhóm từ cùng thuộc trường nghĩa gắn với //thư viện// ở câu trước. Phương án B sai vì đầu câu hai không có từ nối. Phương án C sai vì không có từ ngữ nào ở câu một được lặp lại nguyên vẹn. Phương án D sai vì không có đại từ hay cụm từ thay thế trực tiếp cho //thư viện//.
+
+Câu 4. Đoạn văn sau vi phạm yêu cầu nào về liên kết và mạch lạc? //Cây phượng vĩ nở hoa đỏ rực mỗi dịp hè về. Hôm qua tôi vừa mua một đôi giày chạy bộ mới ở cửa hàng gần nhà. Nước sôi ở một trăm độ C trong điều kiện áp suất tiêu chuẩn.//
+A. Thiếu phép lặp từ ngữ ở cuối đoạn.
+*B. Thiếu mạch lạc về chủ đề.
+C. Dùng sai phép nối tương phản.
+D. Lạm dụng phép thế gây mơ hồ.
+Lời giải: Đáp án đúng là B vì ba câu trong đoạn nói về ba đề tài hoàn toàn khác nhau (cây phượng mùa hè, việc mua giày chạy bộ và tính chất vật lí của nước), không phục vụ chung một ý trung tâm. Phương án A sai vì không phải đoạn văn nào cũng bắt buộc lặp từ ở câu cuối. Phương án C sai vì đoạn không dùng từ nối tương phản. Phương án D sai vì đoạn không có đại từ hay cụm từ thay thế gây mơ hồ.
+
+Câu 5. Sắp xếp bốn câu sau thành một đoạn văn mạch lạc:
+(1) Vì thế, người học nên ghi chép ngắn gọn những lỗi sai mình hay gặp vào một cuốn sổ riêng.
+(2) Nhiều học sinh thường chỉ đọc lại lí thuyết mà ít khi kiểm tra xem mình còn yếu ở đâu.
+(3) Nhờ thói quen đó, mỗi lần ôn lại trước kì thi, các em có thể tránh lặp lại những sai lầm cũ.
+(4) Cách học thụ động này dễ khiến kiến thức nhanh quên và lỗi cũ cứ tái diễn.
+*A. (2) – (4) – (1) – (3)
+B. (4) – (2) – (1) – (3)
+C. (2) – (1) – (4) – (3)
+D. (1) – (2) – (3) – (4)
+Lời giải: Đáp án đúng là A vì (2) mở đầu nêu thực trạng; (4) dùng //Cách học thụ động này// để thế cho (2) và nêu hậu quả; (1) dùng //Vì thế// để nêu giải pháp khắc phục; (3) dùng //Nhờ thói quen đó// để chỉ lại việc ghi sổ ở (1) và nêu kết quả. Phương án B sai vì đặt đại từ //Cách học thụ động này// trước câu giải thích nó là gì. Phương án C sai vì chèn giải pháp (1) chen giữa thực trạng (2) và hậu quả của nó (4). Phương án D sai vì mở đầu bằng //Vì thế// khi chưa có nguyên nhân phía trước.
+
+[BÀI HỌC]
+Nhãn: TV 7
+Tiêu đề: Phong cách ngôn ngữ, ngôn ngữ trang trọng và thân mật
+**Cần nhớ**
+
+- Chương trình GDPT 2018 nhấn mạnh hai sắc thái giao tiếp cơ bản: **ngôn ngữ trang trọng** và **ngôn ngữ thân mật**.
+- **Ngôn ngữ trang trọng** đòi hỏi chuẩn mực ngữ pháp, câu đầy đủ thành phần, dùng từ chính xác, tránh tiếng lóng và khẩu ngữ.
+- **Ngôn ngữ thân mật** xuất hiện trong giao tiếp đời thường, gần gũi, cho phép dùng từ tình thái (//nhé, nha, ơi//), câu rút gọn và khẩu ngữ tự nhiên.
+- Bên cạnh đó, đề thi trắc nghiệm QDA vẫn hay hỏi sáu **phong cách ngôn ngữ chức năng**: sinh hoạt, nghệ thuật, báo chí, chính luận, khoa học và hành chính.
+- Nhận diện phong cách bằng ba dấu hiệu: **mục đích giao tiếp**, **từ ngữ đặc trưng** và **kết cấu văn bản**.
+- Lỗi hay mất điểm là **lệch phong cách** — đưa tiếng lóng, khẩu ngữ thân mật vào báo cáo, đơn từ, bài nghị luận hoặc nói quá cứng nhắc khi trò chuyện thường ngày.
+
+**Kiến thức gốc**
+
+Cùng một thông tin nhưng tùy **hoàn cảnh giao tiếp** (nói với bạn bè hay trình bày trước hội đồng), chúng ta chọn cách diễn đạt khác nhau. Trong chương trình mới, hai phạm trù nền tảng là **ngôn ngữ trang trọng** (dùng trong văn bản hành chính, khoa học, chính luận, báo cáo, phát biểu chính thức) và **ngôn ngữ thân mật** (dùng trong hội thoại hằng ngày, tin nhắn bạn bè, nhật kí).
+
+Đối chiếu giữa hai phạm trù này với **sáu phong cách ngôn ngữ chức năng** quen thuộc giúp bạn xử lí chắc mọi dạng đề:
+
+| Phong cách ngôn ngữ | Mục đích chính | Dấu hiệu ngôn ngữ nổi bật | Nhóm sắc thái |
+|---|---|---|---|
+| Sinh hoạt | Giao tiếp hằng ngày, trao đổi tình cảm | Câu rút gọn, khẩu ngữ, từ tình thái (//ơi, nhé, à, đi//) | Thân mật |
+| Nghệ thuật | Tái hiện hình tượng, gợi rung động thẩm mĩ | Hình ảnh gợi cảm, biện pháp tu từ, ngôn từ đa nghĩa | Linh hoạt (giàu tính thẩm mĩ) |
+| Báo chí | Đưa tin thời sự nhanh, xác thực | Thời gian, địa điểm, số liệu cụ thể, tiêu đề cô đọng | Trang trọng / khách quan |
+| Chính luận | Bàn luận, thuyết phục về quan điểm xã hội | Hệ thống luận điểm – lí lẽ – dẫn chứng, giọng hùng hồn, chặt chẽ | Trang trọng |
+| Khoa học | Trình bày quy luật, tri thức, kết quả nghiên cứu | Thuật ngữ chuyên môn, khái niệm chính xác, lô gích khách quan | Trang trọng |
+| Hành chính | Điều hành, quy định, thông báo chính thức | Khuôn mẫu cố định (//Căn cứ, Kính gửi, Đề nghị, Quy định//) | Trang trọng |
+
+**Cách làm từng bước**
+
+1. **Xác định hoàn cảnh và người nhận:** Văn bản này là tin nhắn, lời kể thường ngày, bài báo, bài thơ, sách giáo khoa khoa học, bài bình luận hay thông báo quy định?
+2. **Tìm từ khóa chỉ mục đích:** Thuyết phục bằng lí lẽ → chính luận; đưa tin có ngày giờ/địa điểm → báo chí; định nghĩa/thí nghiệm/quy luật → khoa học; khuôn mẫu điều hành/yêu cầu tuân thủ → hành chính; hình ảnh/cảm xúc/nhịp điệu → nghệ thuật; trò chuyện tự nhiên → sinh hoạt.
+3. **Kiểm tra từ ngữ lạc giọng (nếu đề hỏi lỗi phong cách):** Khoanh tròn các từ trong ngoặc kép, tiếng lóng (//chém gió, toang, siêu đỉnh//), khẩu ngữ (//cậu, tớ, tụi mình, ghê lắm//) nằm trong một văn bản báo cáo hay nghị luận.
+4. **Thay bằng từ trung tính, chuẩn mực:** Ví dụ thay //chém gió nhiều// bằng //nói chuyện riêng nhiều// hoặc //chưa tập trung phát biểu đúng trọng tâm//.
+
+**Các bẫy thường gặp**
+
+- **Bẫy nhầm phong cách khoa học với phong cách chính luận:** Cả hai đều lập luận chặt chẽ, có số liệu. Điểm khác cốt lõi: **khoa học** nhằm chứng minh sự thật khách quan, quy luật tự nhiên – xã hội (không kêu gọi cảm xúc); **chính luận** nhằm bày tỏ lập trường và thuyết phục cộng đồng hành động hay đồng tình với một quan điểm.
+- **Bẫy nhầm phong cách báo chí với phong cách hành chính:** Cả hai đều trang trọng và khách quan. **Báo chí** đưa tin mới có tính thời sự (ai, làm gì, ở đâu, khi nào, vì sao); **hành chính** mang tính pháp lí – khuôn mẫu (đơn, biên bản, quyết định, thông báo yêu cầu chấp hành).
+- **Bẫy đưa văn nói vào bài thi nghị luận THPT:** Viết //mọi người thấy đó, ai chẳng muốn điểm cao đúng không nào// hoặc //bạn ấy bị "toang" môn Toán// làm giảm điểm diễn đạt vì phá vỡ tính trang trọng của bài nghị luận. //Cách gỡ:// Giữ câu đầy đủ chủ – vị và chọn từ ngữ phổ thông chuẩn mực.
+- **Bẫy nhầm nhân vật đối thoại trong truyện với phong cách sinh hoạt của cả văn bản:** Một truyện ngắn có đoạn lời thoại thân mật giữa hai người bạn vẫn thuộc **phong cách ngôn ngữ nghệ thuật** nếu xét toàn tác phẩm (trừ khi đề hỏi riêng lớp ngôn ngữ của câu thoại đó).
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ 1
+Tiêu đề: Chuyển một câu thân mật sang ngôn ngữ trang trọng
+Hãy chuyển câu nhắn sau thành câu phù hợp với một email xin nghỉ học gửi giáo viên chủ nhiệm: //Cô ơi mai em bị ốm quá nên em xin nghỉ một hôm nha cô, có gì em chép bài sau ạ.//
+Lời giải:
+**Cách làm sai:** //Kính gửi cô, mai em bị ốm nên không đi học được nha, cô cho em nghỉ nhé.//
+
+**Phân tích vì sao sai:** Dù có thêm //Kính gửi cô// ở đầu, câu vẫn giữ các từ thân mật – khẩu ngữ như //nha//, //nhé// và viết tắt ý cộc lốc, thiếu thông tin ngày tháng cụ thể theo chuẩn thư từ trang trọng.
+
+**Cách làm đúng:** //Kính thưa cô, vì lí do sức khỏe (em bị sốt), em xin phép cô cho em nghỉ buổi học ngày mai, thứ Năm ngày ... tháng ... năm .... Em xin hứa sẽ chép bài và hoàn thành đầy đủ bài tập của buổi học. Em trân trọng cảm ơn cô!//
+
+**Phân tích vì sao đúng:** Sử dụng đúng nghi thức kính ngữ, trình bày đầy đủ chủ – vị, nêu rõ lí do, mốc thời gian và cam kết, loại bỏ hoàn toàn từ tình thái thân mật.
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ 2
+Tiêu đề: Phân biệt phong cách khoa học và phong cách chính luận
+Xác định phong cách ngôn ngữ của hai đoạn ngắn:
+(1) //Nước đá có khối lượng riêng nhỏ hơn nước lỏng, do đó khi đóng băng, thể tích nước tăng lên và băng nổi trên mặt nước.//
+(2) //Chúng ta không thể thờ ơ trước tình trạng rác thải nhựa đang gia tăng từng ngày; mỗi công dân cần bắt đầu thay đổi từ những lựa chọn tiêu dùng nhỏ nhất hôm nay.//
+Lời giải:
+**Cách làm sai:** Xếp cả hai đoạn vào phong cách khoa học vì đều nhắc đến vấn đề tự nhiên và môi trường.
+
+**Phân tích vì sao sai:** Đoạn (2) không giải thích cơ chế vật lí hay hóa học nào mà bày tỏ thái độ (//không thể thờ ơ//) và kêu gọi hành động xã hội (//mỗi công dân cần bắt đầu thay đổi//).
+
+**Cách làm đúng:** Đoạn (1) thuộc **phong cách ngôn ngữ khoa học**; đoạn (2) thuộc **phong cách ngôn ngữ chính luận**.
+
+**Phân tích vì sao đúng:** Đoạn (1) trình bày quy luật tự nhiên bằng thuật ngữ chuẩn xác (//khối lượng riêng, thể tích, đóng băng//) với giọng khách quan; đoạn (2) bàn về vấn đề xã hội nhằm thuyết phục và thúc đẩy người đọc hành động.
+
+[CÂU HỎI NHANH]
+Câu 1. Đoạn văn sau thuộc **phong cách ngôn ngữ** nào? //Theo thông báo từ ban tổ chức, mọi thí sinh phải có mặt tại phòng thi trước giờ làm bài ba mươi phút và mang theo giấy tờ tùy thân hợp lệ theo quy định.//
+A. Phong cách ngôn ngữ sinh hoạt.
+B. Phong cách ngôn ngữ nghệ thuật.
+C. Phong cách ngôn ngữ chính luận.
+*D. Phong cách ngôn ngữ hành chính.
+Lời giải: Đáp án đúng là D vì đoạn văn có tính khuôn mẫu, khách quan và tính bắt buộc rõ ràng (//Theo thông báo..., mọi thí sinh phải..., theo quy định//), đặc trưng của văn bản hành chính. Phương án A sai vì không phải hội thoại thân mật đời thường. Phương án B sai vì không nhằm xây dựng hình tượng nghệ thuật hay gợi cảm xúc thẩm mĩ. Phương án C sai vì không nêu quan điểm hay tranh luận để thuyết phục người đọc.
+
+Câu 2. Trong các câu sau, câu nào thể hiện **ngôn ngữ thân mật**?
+A. Kính thưa hội đồng, em xin phép trình bày báo cáo nghiên cứu của nhóm mình.
+B. Trước tình hình thời tiết bất lợi, đề nghị các hộ dân chủ động gia cố mái nhà.
+*C. Cậu ơi, chiều nay rảnh không, tụi mình qua thư viện ôn chung mấy đề cũ nhé!
+D. Kết quả thí nghiệm cho thấy nhiệt độ ảnh hưởng trực tiếp tới tốc độ hòa tan của chất rắn.
+Lời giải: Đáp án đúng là C vì sử dụng cách xưng hô thân gần (//cậu, tụi mình//), câu rút gọn tự nhiên (//rảnh không//) và tiểu từ tình thái (//ơi, nhé//) điển hình của ngôn ngữ thân mật. Phương án A là ngôn ngữ trang trọng trong buổi báo cáo. Phương án B mang tính chỉ đạo hành chính trang trọng. Phương án D là câu văn khoa học khách quan, chuẩn mực.
+
+Câu 3. Đặc điểm **nổi bật nhất** của **phong cách ngôn ngữ khoa học** là gì?
+A. Giàu hình ảnh ẩn dụ, biểu cảm và nhịp điệu cá nhân.
+*B. Trừu tượng, khái quát, lí trí, lô gích và chính xác, hạn chế dùng từ ngữ mơ hồ hay cảm thán.
+C. Tự nhiên, phóng khoáng, giàu khẩu ngữ và câu rút gọn.
+D. Luôn sử dụng cấu trúc khuôn mẫu như //Căn cứ...//, //Nay thông báo...//.
+Lời giải: Đáp án đúng là B vì ngôn ngữ khoa học phục vụ việc trình bày tri thức, quy luật khách quan nên đòi hỏi tính chính xác, tính khái quát và lập luận lô gích cao. Phương án A là đặc điểm của phong cách nghệ thuật. Phương án C là đặc điểm của phong cách sinh hoạt. Phương án D là đặc điểm khuôn mẫu của phong cách hành chính.
+
+Câu 4. Xác định lỗi **lệch phong cách ngôn ngữ** trong câu thuộc một bản báo cáo tổng kết trang trọng: //Trong học kì vừa qua, đa số các tổ đã thực hiện rất tốt kế hoạch trực nhật, riêng tổ 3 còn hơi "chém gió" và lơ là trong giờ sinh hoạt.//
+*A. Đưa tiếng lóng, khẩu ngữ thân mật (//"chém gió"//) vào văn bản báo cáo trang trọng.
+B. Dùng quá nhiều thuật ngữ khoa học khó hiểu.
+C. Mắc lỗi thiếu chủ ngữ ở vế đầu tiên.
+D. Lạm dụng phép liệt kê không cùng cấp độ.
+Lời giải: Đáp án đúng là A vì //"chém gió"// là từ khẩu ngữ, tiếng lóng chỉ phù hợp khi trò chuyện thân mật, làm phá vỡ tính nghiêm túc, chuẩn mực của bản báo cáo tổng kết. Phương án B sai vì câu không có thuật ngữ khoa học nào. Phương án C sai vì vế đầu có đầy đủ chủ ngữ //đa số các tổ//. Phương án D sai vì không có phép liệt kê sai cấp độ trong câu.
+
+Câu 5. Một bài viết trên báo nhằm **bày tỏ quan điểm, thuyết phục người đọc** ủng hộ lối sống xanh bằng hệ thống luận điểm, lí lẽ sắc bén và dẫn chứng xã hội thuộc phong cách ngôn ngữ nào?
+A. Phong cách ngôn ngữ khoa học.
+B. Phong cách ngôn ngữ hành chính.
+*C. Phong cách ngôn ngữ chính luận.
+D. Phong cách ngôn ngữ sinh hoạt.
+Lời giải: Đáp án đúng là C vì mục đích trọng tâm là bày tỏ chính kiến và thuyết phục cộng đồng về một vấn đề xã hội bằng luận điểm, lí lẽ và dẫn chứng. Phương án A sai vì bài viết không nhằm giải thích quy luật chuyên môn thuần túy. Phương án B sai vì không phải văn bản điều hành hay quy định khuôn mẫu. Phương án D sai vì không phải lời trò chuyện tự phát hằng ngày.
+
+[BÀI HỌC]
+Nhãn: TV 8
+Tiêu đề: Nghĩa của từ trong ngữ cảnh
+**Cần nhớ**
+
+- **Ngữ cảnh** là toàn bộ câu chữ đứng xung quanh một từ cùng với hoàn cảnh giao tiếp giúp xác định chính xác nghĩa của từ đó.
+- Một từ đặt đứng lẻ thường có thể mang nhiều nghĩa; chỉ khi đặt vào ngữ cảnh mới chốt được đúng **một nghĩa** cụ thể.
+- **Từ đa nghĩa** có một nghĩa gốc và các nghĩa chuyển có **liên hệ** với nghĩa gốc (ví dụ //chân bàn, chân núi// liên hệ với //chân người//).
+- **Từ đồng âm** giống hệt nhau về âm đọc và mặt chữ nhưng nghĩa **hoàn toàn không liên quan** (ví dụ //con đường// và //đường ngọt//).
+- Khi gặp từ lạ trong bài đọc hiểu, hãy dùng manh mối từ các động từ, danh từ, tính từ đi kèm trước và sau nó để suy ra nghĩa.
+- Đề thi thường bẫy bằng cách đưa **nghĩa gốc** vào phương án nhiễu trong khi ngữ cảnh câu đang dùng **nghĩa chuyển**.
+
+**Kiến thức gốc**
+
+Trong tiếng Việt, rất nhiều từ quen thuộc như //chạy, ăn, già, ấm, đầu, chân, tay, đứng, ngọt// có tới năm, bảy nghĩa khác nhau tùy câu. Nếu học thuộc một nghĩa duy nhất trong từ điển mà bỏ qua ngữ cảnh, bạn sẽ trả lời sai cả câu đọc hiểu lẫn câu trắc nghiệm từ vựng.
+
+Bảng dưới đây giúp phân biệt rõ hai hiện tượng rất hay bị hỏi chéo nhau:
+
+| Tiêu chí | Từ đa nghĩa | Từ đồng âm |
+|---|---|---|
+| Quan hệ giữa các nghĩa | **Có liên hệ** (nghĩa chuyển phát triển từ nghĩa gốc nhờ giống nhau hoặc gần nhau) | **Không liên hệ** (trùng âm và mặt chữ hoàn toàn ngẫu nhiên hoặc khác gốc từ) |
+| Ví dụ dễ nhớ | //đầu// (đầu người → đầu bàn, đầu mùa, đầu ngõ); //ấm// (ấm nhiệt độ → ấm áp tình cảm) | //đường// (con đường ≠ đường cát); //bàn// (cái bàn ≠ bàn bạc); //lợi// (lợi ích ≠ lợi răng) |
+| Cách kiểm tra nhanh | Tự hỏi: //Có nét giống nhau về vị trí, hình dáng hay tính chất không?// → Có là đa nghĩa | Nếu không thể tìm ra mối liên hệ hợp lí nào giữa hai nghĩa → đồng âm |
+
+Ngoài ra, **ngữ cảnh** còn quyết định **nghĩa hàm ẩn** và **sắc thái biểu cảm** của từ. Ví dụ từ //ngon// trong //Bát phở rất ngon// chỉ vị giác dễ chịu; nhưng //ngon// trong câu mỉa //Làm ăn thế thì ngon rồi đấy!// lại chuyển hẳn sang nghĩa trái ngược (hỏng bét, tệ hại). Đọc hết cả câu mới không bị từ đơn đánh lừa.
+
+**Cách làm từng bước**
+
+1. **Che các phương án đáp án trước, tự đọc cả câu có chứa từ được hỏi:** Quan sát các từ đứng sát trước và sát sau (chủ thể là người hay vật? động từ/tính từ đi kèm gợi hành động gì?).
+2. **Thử thay từ cần giải thích bằng một cụm từ diễn giải:** Ví dụ gặp //nhà máy chạy thử nghiệm dây chuyền//, thay //chạy// bằng //vận hành, hoạt động// thấy khớp nghĩa cả câu.
+3. **Phân loại nghĩa gốc hay nghĩa chuyển:** Nghĩa đầu tiên, trực tiếp nhất (thường chỉ hoạt động thân thể, bộ phận cơ thể, cảm giác vật lí) là nghĩa gốc; nghĩa mở rộng sang vật khác, tinh thần hay mức độ là nghĩa chuyển.
+4. **Đối chiếu bốn phương án để loại nhiễu:** Loại ngay phương án giải thích đúng từ nhưng **sai ngữ cảnh** (như đưa nghĩa //di chuyển nhanh bằng chân// cho câu //máy móc chạy//).
+
+**Các bẫy thường gặp**
+
+- **Bẫy "đọc nghĩa đầu tiên bật ra trong đầu":** Thấy từ //già// liền chọn //nhiều tuổi//, thấy từ //ấm// liền chọn //nhiệt độ cao//, thấy từ //chạy// liền chọn //vận động bằng chân//. //Cách gỡ:// Buộc bản thân phải kiểm tra danh từ đi kèm ngay cạnh từ đó (//già lửa, ấm tình người, chạy máy//).
+- **Bẫy nhầm từ đồng âm với từ đa nghĩa:** Nghĩ rằng cứ một chữ viết giống nhau mà hai nghĩa khác nhau thì đều là từ đa nghĩa. //Cách gỡ:// Kiểm tra xem hai nghĩa có chung nét hình dáng, chức năng hay nguồn gốc không. //Đường// đi và //đường// mía không có nét nào chung nên là **từ đồng âm**.
+- **Bẫy đoán nghĩa từ lạ bằng cảm giác âm đọc:** Không nhìn câu văn xung quanh mà tự suy diễn theo một tiếng quen mặt. //Cách gỡ:// Luôn gạch chân 2–3 manh mối ngữ cảnh trực tiếp nằm trong cùng câu hoặc câu kế bên (mục đích, kết quả, tính chất đối lập).
+- **Bẫy bỏ sót sắc thái nói mỉa trong ngữ cảnh:** Câu có dấu hiệu châm biếm thì nghĩa thật của từ có thể đảo ngược hoàn toàn so với nghĩa từ điển. //Cách gỡ:// Đọc luôn câu trước và câu sau để bắt đúng giọng văn.
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ 1
+Tiêu đề: Xác định nghĩa của từ đa nghĩa nhờ danh từ đi kèm
+So sánh nghĩa của từ **chín** trong ba câu sau: (1) //Vườn nhãn đã chín vàng.// (2) //Bạn ấy suy nghĩ rất chín trước khi quyết định.// (3) //Nồi cơm chưa chín vì cúp điện giữa chừng.//
+Lời giải:
+**Cách làm sai:** Cho rằng cả ba câu đều dùng nghĩa giống nhau là //trái cây đã tới độ ăn được//.
+
+**Phân tích vì sao sai:** Dù đều là từ đa nghĩa có liên hệ với nghĩa gốc //đã đến độ hoàn chỉnh, đầy đủ//, mỗi ngữ cảnh kích hoạt một sắc thái khác hẳn nhau.
+
+**Cách làm đúng:** Câu (1) là nghĩa gốc (//quả đến giai đoạn phát triển đầy đủ, ăn được//); câu (2) là nghĩa chuyển (//suy nghĩ thấu đáo, kĩ lưỡng, vững vàng//); câu (3) là nghĩa chuyển gần (//thức ăn đã được đun nấu đủ độ để ăn được//).
+
+**Phân tích vì sao đúng:** Xét lần lượt các chủ thể đi kèm (//vườn nhãn//, //suy nghĩ//, //nồi cơm//) giúp chốt đúng từng nét nghĩa của cùng một từ //chín//.
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ 2
+Tiêu đề: Phân biệt từ đa nghĩa và từ đồng âm
+Hai cặp câu sau là **từ đa nghĩa** hay **từ đồng âm**?
+Cặp A: (1) //Cậu bé đang đá bóng.// (2) //Bờ suối có nhiều hòn đá cuội.//
+Cặp B: (1) //Người thợ lau sạch mặt bàn.// (2) //Mặt trời đã mọc ở phía đông.//
+Lời giải:
+**Cách làm sai:** Xếp cả hai cặp vào từ đa nghĩa vì mỗi cặp đều viết giống hệt nhau.
+
+**Phân tích vì sao sai:** Viết giống nhau chưa đủ để kết luận là từ đa nghĩa; hai nghĩa phải có mối liên hệ về nguồn gốc hoặc đặc điểm.
+
+**Cách làm đúng:** Cặp A là **từ đồng âm**; cặp B là **từ đa nghĩa**.
+
+**Phân tích vì sao đúng:** Trong cặp A, //đá// (vung chân tác động mạnh) và //đá// (chất khoáng rắn tự nhiên) không liên hệ gì với nhau (từ khác loại: động từ – danh từ). Trong cặp B, //mặt// đều gợi nét nghĩa chung là //bề mặt phẳng hoặc diện mạo phía ngoài của một vật thể//.
+
+[CÂU HỎI NHANH]
+Câu 1. Xác định nghĩa của từ **chạy** trong câu: //Những năm gần đây, nhà máy đã chạy thử nghiệm dây chuyền đóng gói tự động mới.//
+*A. Vận hành, làm cho máy móc hoạt động để kiểm tra.
+B. Di chuyển thân thể nhanh bằng hai chân.
+C. Cố sức trốn tránh nguy hiểm hoặc thiên tai.
+D. Tìm cách xoay xở tiền bạc gấp rút cho kịp việc.
+Lời giải: Đáp án đúng là A vì danh từ đi kèm là //dây chuyền đóng gói tự động// (máy móc), nên //chạy// mang nghĩa chuyển là vận hành để kiểm tra hoạt động. Phương án B là nghĩa gốc dùng cho người hoặc động vật. Phương án C là nghĩa chuyển trong ngữ cảnh //chạy bão, chạy giặc//. Phương án D là nghĩa chuyển khẩu ngữ trong ngữ cảnh //chạy tiền, chạy việc//.
+
+Câu 2. Trong câu //Bữa cơm tuy đạm bạc nhưng vẫn ấm áp tiếng cười//, từ **ấm áp** được hiểu theo nghĩa nào?
+A. Nghĩa gốc — chỉ nhiệt độ không khí hơi nóng vừa phải.
+B. Nghĩa gốc — chỉ trạng thái hơi nước bốc lên từ nồi cơm.
+C. Nghĩa chuyển — chỉ thời tiết chuyển từ lạnh sang nắng gắt.
+*D. Nghĩa chuyển — gợi cảm giác gần gũi, thân mật, tràn đầy tình cảm gia đình.
+Lời giải: Đáp án đúng là D vì từ //ấm áp// đi kèm với //tiếng cười// trong khung cảnh //bữa cơm tuy đạm bạc//, chuyển từ cảm giác nhiệt độ sang cảm xúc gắn bó tinh thần. Phương án A và B sai vì đều hiểu theo nghĩa vật lí gốc. Phương án C sai vì không hợp ngữ cảnh //tiếng cười// và nghĩa gốc của //ấm áp// cũng không phải //nắng gắt//.
+
+Câu 3. Hai từ **đường** trong hai câu (1) //Con đường làng rợp bóng tre xanh// và (2) //Ly trà này cho hơi nhiều đường nên khá ngọt// có mối quan hệ gì?
+A. Từ đa nghĩa.
+B. Từ đồng nghĩa.
+*C. Từ đồng âm.
+D. Từ trái nghĩa.
+Lời giải: Đáp án đúng là C vì hai từ viết và đọc giống hệt nhau nhưng có nghĩa hoàn toàn tách biệt (một từ chỉ lối đi, một từ chỉ chất tạo vị ngọt), không có mối liên hệ nào với nhau. Phương án A sai vì từ đa nghĩa bắt buộc có sự liên hệ giữa nghĩa gốc và nghĩa chuyển. Phương án B sai vì hai từ không cùng nghĩa. Phương án D sai vì hai từ không đối lập nghĩa.
+
+Câu 4. Từ **già** trong câu nào dưới đây mang nghĩa **"hơi quá mức cần thiết"**?
+A. Cụ ông đã già nhưng trí nhớ vẫn còn rất minh mẫn.
+*B. Mẻ bánh này nướng hơi già lửa nên phần vỏ ngả màu sẫm.
+C. Hàng cây cổ thụ trước đình đã có nhiều cành già khô mục.
+D. Mẹ dặn chỉ chọn quả mướp non, đừng hái quả già vì có nhiều xơ.
+Lời giải: Đáp án đúng là B vì cụm //già lửa// chỉ mức nhiệt hoặc thời gian nướng hơi quá độ so với vừa đủ, làm vỏ bánh sẫm lại. Phương án A dùng nghĩa gốc chỉ tuổi tác cao của con người. Phương án C chỉ cành cây lâu năm. Phương án D chỉ quả đã phát triển quá mức nên cứng và nhiều xơ.
+
+Câu 5. Trong câu //Bà nội luôn chắt chiu từng đồng tiền lẻ để gửi cháu mua sách vở đầu năm học//, căn cứ nào giúp người đọc xác định đúng nghĩa của từ **chắt chiu**?
+A. Từ //chắt chiu// có hai tiếng cùng bắt đầu bằng phụ âm //ch//.
+B. Độ dài của cả câu văn nhiều hơn hai mươi tiếng.
+C. Vị trí của từ //chắt chiu// đứng ngay sau dấu phẩy đầu câu.
+*D. Các cụm từ đi kèm như //từng đồng tiền lẻ// và mục đích //để gửi cháu mua sách vở// gợi rõ nghĩa dành dụm, gom góp cẩn thận và tiết kiệm.
+Lời giải: Đáp án đúng là D vì ngữ cảnh xung quanh (//từng đồng tiền lẻ// + //để gửi cháu mua sách vở//) cung cấp manh mối trực tiếp về hành động gom góp, tiết kiệm từng chút một vì mục đích tốt. Phương án A sai vì hình thức phụ âm lặp không tự quy định nghĩa từ. Phương án B sai vì độ dài câu không quyết định nghĩa từ. Phương án C sai vì câu thậm chí không có dấu phẩy nào đứng trước từ //chắt chiu//.
