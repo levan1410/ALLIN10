@@ -84,7 +84,7 @@ D. Muối ammonium bậc bốn
 Lời giải: Chọn B. Bậc của amine được tính bằng số nguyên tử H của phân tử $\ce{NH3}$ bị thay thế (tức số gốc hydrocarbon gắn trực tiếp vào N). Ở $\ce{(CH3)3C-NH2}$, chỉ có 1 gốc carbon gắn vào nguyên tử N nên đây là amine bậc một.
 
 Câu 2. Trong dung dịch nước, dãy chất nào sau đây xếp đúng theo chiều **tăng dần** lực base?
-A. Dimethylamin < methylamine < ammonia < aniline
+A. Dimethylamine < methylamine < ammonia < aniline
 B. Ammonia < aniline < methylamine < dimethylamine
 C. Methylamine < dimethylamine < ammonia < aniline
 *D. Aniline < ammonia < methylamine < dimethylamine
