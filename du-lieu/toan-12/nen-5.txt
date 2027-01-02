@@ -1,0 +1,1202 @@
+## Chương I. Ứng dụng đạo hàm để khảo sát và vẽ đồ thị hàm số
+
+### Bài 1.15. Tìm khoảng đồng biến, nghịch biến của hàm phân thức hữu tỉ
+
+**Cần nhớ**
+
+Ở bài trước (Bài 1.14), ta đã xét tính đơn điệu của hàm đa thức có tập xác định trên toàn bộ $\mathbb{R}$. Sang bài này, ta làm việc với **hàm phân thức hữu tỉ** (tức là biểu thức có chứa ẩn $x$ ở mẫu số).
+
+Trước hết, hãy nhắc lại hai công thức đạo hàm cốt lõi đã học ở Bài 1.12 và kí hiệu cần dùng:
+
+| Khái niệm / Kí hiệu | Ý nghĩa ngắn gọn |
+|---|---|
+| $\mathbb{R} \setminus \{x_0\}$ | Tập hợp mọi số thực, trừ đi số $x_0$ (đọc là "R trừ phần tử $x_0$"). |
+| $y = \frac{ax + b}{cx + d}$ ($c \ne 0, ad - bc \ne 0$) | **Hàm phân thức bậc nhất trên bậc nhất** (còn gọi là hàm nhất biến). |
+| $y' = \frac{ad - bc}{(cx + d)^2}$ | Công thức tính nhanh đạo hàm của hàm bậc nhất trên bậc nhất. |
+| Dấu `$\|$` trên bảng biến thiên | Kí hiệu hai vạch đứng: hàm số và đạo hàm **không xác định** tại giá trị $x$ đó. |
+
+**Quy trình 4 bước xét tính đơn điệu của hàm phân thức hữu tỉ:**
+
+1. **Bước 1 (Tập xác định):** cho mẫu số khác $0$ để tìm các điểm bị loại $x_0$. Viết $D = \mathbb{R} \setminus \{x_0\}$.
+2. **Bước 2 (Tính đạo hàm $y'$):**
+   - Với hàm bậc nhất trên bậc nhất $y = \frac{ax + b}{cx + d}$, dùng $y' = \frac{ad - bc}{(cx + d)^2}$. Chú ý rằng mẫu số $(cx + d)^2$ luôn dương với mọi $x \in D$, nên dấu của $y'$ chỉ phụ thuộc vào tử số $ad - bc$.
+   - Với hàm bậc hai trên bậc nhất $y = \frac{u(x)}{v(x)}$, dùng quy tắc thương $y' = \frac{u'v - uv'}{v^2}$ rồi giải $y' = 0$ (tức là cho tử số bằng $0$).
+3. **Bước 3 (Lập bảng biến thiên):** xếp các điểm không xác định $x_0$ và các nghiệm của $y' = 0$ theo thứ tự tăng dần. Đặt dấu `$\|$` ngay dưới điểm không xác định $x_0$, rồi xét dấu $y'$ trên từng khoảng.
+4. **Bước 4 (Kết luận):** ghi từng khoảng đồng biến (nơi $y' > 0$) và nghịch biến (nơi $y' < 0$) riêng biệt, nối nhau bằng chữ "và" hoặc dấu chấm phẩy.
+
+**Cảnh báo quan trọng nhất:** với hàm phân thức, **TUYỆT ĐỐI KHÔNG** gộp hai khoảng qua điểm gián đoạn $x_0$ và không dùng dấu hợp $\cup$. Ví dụ: nếu $y' > 0$ trên $(-\infty; 2)$ và $(2; +\infty)$, ta chỉ được viết "đồng biến trên $(-\infty; 2)$ và $(2; +\infty)$", không viết "trên $\mathbb{R} \setminus \{2\}$" hay "trên $(-\infty; 2) \cup (2; +\infty)$".
+
+**Vì sao**
+
+Tại sao ta lại không được gộp hai khoảng qua điểm gián đoạn $x_0$? Hãy xét hàm số quen thuộc $y = -\frac{1}{x}$ có $y' = \frac{1}{x^2} > 0$ với mọi $x \ne 0$.
+
+Nếu nhìn lướt qua, ta có thể tưởng hàm này luôn tăng trên toàn bộ $\mathbb{R} \setminus \{0\}$. Hãy thử chọn hai điểm nằm hai bên số $0$: $x_1 = -1$ và $x_2 = 1$. Rõ ràng $x_1 < x_2$, nhưng ta tính được:
+
+- $y(-1) = -\frac{1}{-1} = 1$.
+- $y(1) = -\frac{1}{1} = -1$.
+
+Ta thấy $x_1 < x_2$ mà $y(x_1) > y(x_2)$ ($1 > -1$)! Như vậy hàm số bị tụt giá trị khi nhảy qua bức tường $x = 0$. Chính vì thế, mỗi khoảng liên tục bên trái và bên phải điểm gián đoạn phải được tách riêng.
+
+**Ví dụ mẫu**
+
+**Ví dụ 1 [Rất dễ].** Tìm khoảng đồng biến, nghịch biến của hàm số $y = \frac{2x - 1}{x + 1}$.
+
+**Lời giải:**
+
+1. **Bước 1 (Tập xác định):** giải $x + 1 \ne 0 \Leftrightarrow x \ne -1$. Vậy $D = \mathbb{R} \setminus \{-1\}$.
+2. **Bước 2 (Đạo hàm):** so với dạng $\frac{ax + b}{cx + d}$, ta có $a = 2, b = -1, c = 1, d = 1$. Áp dụng công thức:
+   $$y' = \frac{2 \cdot 1 - 1 \cdot (-1)}{(x + 1)^2} = \frac{2 + 1}{(x + 1)^2} = \frac{3}{(x + 1)^2}$$
+   Vì $3 > 0$ và $(x + 1)^2 > 0$ với mọi $x \ne -1$, nên $y' > 0$ trên toàn bộ tập xác định $D$.
+3. **Bước 3 (Bảng biến thiên):** đặt dấu hai vạch đứng tại $x = -1$. Ở hai đầu vô cực, lấy tỉ số hệ số bậc nhất: $\lim_{x \to \pm\infty} y = \frac{2}{1} = 2$. Khi $x \to (-1)^-$, mẫu âm gần $0$ và tử gần $-3$ nên $y \to +\infty$; khi $x \to (-1)^+$, mẫu dương gần $0$ và tử gần $-3$ nên $y \to -\infty$.
+
+| $x$ | $-\infty$ | | $-1$ | | $+\infty$ |
+|---|---|---|---|---|---|
+| $y'$ | | $+$ | $\|$ | $+$ | |
+| $y$ | $2$ | $\nearrow$ | $+\infty \| -\infty$ | $\nearrow$ | $2$ |
+
+4. **Bước 4 (Kết luận):** hàm số đồng biến trên $(-\infty; -1)$ và $(-1; +\infty)$.
+
+**Ví dụ 2 [Dễ].** Tìm khoảng đồng biến, nghịch biến của hàm số $y = \frac{-x + 3}{x - 2}$.
+
+**Lời giải:**
+
+1. **Bước 1:** điều kiện $x - 2 \ne 0 \Leftrightarrow x \ne 2$. Vậy $D = \mathbb{R} \setminus \{2\}$.
+2. **Bước 2:** ta có $a = -1, b = 3, c = 1, d = -2$. Tính đạo hàm:
+   $$y' = \frac{(-1) \cdot (-2) - 1 \cdot 3}{(x - 2)^2} = \frac{2 - 3}{(x - 2)^2} = \frac{-1}{(x - 2)^2}$$
+   Vì tử là $-1 < 0$ và mẫu $(x - 2)^2 > 0$ với mọi $x \ne 2$, nên $y' < 0$ với mọi $x \ne 2$.
+3. **Bước 3 (Bảng biến thiên):** tại hai đầu vô cực, $\lim_{x \to \pm\infty} y = \frac{-1}{1} = -1$. Khi $x \to 2^-$, tử gần $1$ và mẫu âm gần $0$ nên $y \to -\infty$; khi $x \to 2^+$, tử gần $1$ và mẫu dương gần $0$ nên $y \to +\infty$.
+
+| $x$ | $-\infty$ | | $2$ | | $+\infty$ |
+|---|---|---|---|---|---|
+| $y'$ | | $-$ | $\|$ | $-$ | |
+| $y$ | $-1$ | $\searrow$ | $-\infty \| +\infty$ | $\searrow$ | $-1$ |
+
+4. **Bước 4:** hàm số nghịch biến trên $(-\infty; 2)$ và $(2; +\infty)$. (Thử $x = 0$: $y'(0) = -\frac{1}{4} < 0$, đúng dấu $-$.)
+
+**Ví dụ 3 [Vừa].** Tìm khoảng đồng biến, nghịch biến của hàm số $y = \frac{x^2 + 3}{x - 1}$.
+
+**Lời giải:**
+
+1. **Bước 1:** điều kiện $x - 1 \ne 0 \Leftrightarrow x \ne 1$. Vậy $D = \mathbb{R} \setminus \{1\}$.
+2. **Bước 2:** áp dụng quy tắc đạo hàm của thương với $u = x^2 + 3$ ($u' = 2x$) và $v = x - 1$ ($v' = 1$):
+   $$y' = \frac{2x(x - 1) - (x^2 + 3) \cdot 1}{(x - 1)^2} = \frac{2x^2 - 2x - x^2 - 3}{(x - 1)^2} = \frac{x^2 - 2x - 3}{(x - 1)^2}$$
+   Giải $y' = 0 \Leftrightarrow x^2 - 2x - 3 = 0 \Leftrightarrow (x + 1)(x - 3) = 0 \Leftrightarrow x = -1$ hoặc $x = 3$ (cả hai đều khác $1$ nên nhận).
+3. **Bước 3 (Bảng biến thiên):** vì mẫu $(x - 1)^2 > 0$, dấu của $y'$ trùng với dấu tam thức bậc hai $x^2 - 2x - 3$ (có $a = 1 > 0$). Theo "trong trái, ngoài cùng": trong khoảng $(-1; 3)$ mang dấu $-$ (tách đôi bởi điểm $x = 1$), ngoài hai khoảng $(-\infty; -1)$ và $(3; +\infty)$ mang dấu $+$. Tính $y(-1) = \frac{1 + 3}{-2} = -2$ và $y(3) = \frac{9 + 3}{2} = 6$.
+
+| $x$ | $-\infty$ | | $-1$ | | $1$ | | $3$ | | $+\infty$ |
+|---|---|---|---|---|---|---|---|---|---|
+| $y'$ | | $+$ | $0$ | $-$ | $\|$ | $-$ | $0$ | $+$ | |
+| $y$ | $-\infty$ | $\nearrow$ | $-2$ | $\searrow$ | $-\infty \| +\infty$ | $\searrow$ | $6$ | $\nearrow$ | $+\infty$ |
+
+4. **Bước 4:** hàm số đồng biến trên $(-\infty; -1)$ và $(3; +\infty)$; nghịch biến trên $(-1; 1)$ và $(1; 3)$.
+
+**Tự làm lại**
+
+Bạn hãy điền vào chỗ trống [......] để tìm khoảng đơn điệu của hàm số $y = \frac{x^2 - x + 1}{x - 1}$ (cùng dạng Ví dụ 3):
+
+1. Tập xác định: $D = \mathbb{R} \setminus \{$ [......] $\}$.
+2. Áp dụng quy tắc thương: $y' = \frac{(2x - 1)(x - 1) - (x^2 - x + 1)}{(x - 1)^2} = \frac{x^2 - 2x}{(x - 1)^2}$.
+3. Giải $y' = 0 \Leftrightarrow x(x -$ [......] $) = 0$. Hai nghiệm xếp tăng dần là $x =$ [......] và $x =$ [......].
+4. Trên hai khoảng ngoài $(-\infty; 0)$ và $(2; +\infty)$, $y'$ mang dấu [......]; trên hai khoảng trong $(0; 1)$ và $(1; 2)$, $y'$ mang dấu [......].
+5. Kết luận: hàm số đồng biến trên [......] và [......]; nghịch biến trên [......] và [......].
+
+Lời giải:
+
+**Bước 1:** Điều kiện $x - 1 \ne 0 \Leftrightarrow x \ne 1$, nên $D = \mathbb{R} \setminus \{1\}$.
+
+**Bước 2:** Kiểm tra lại tử số: $(2x - 1)(x - 1) - (x^2 - x + 1) = (2x^2 - 3x + 1) - x^2 + x - 1 = x^2 - 2x$.
+
+**Bước 3:** Phân tích $x(x - 2) = 0 \Leftrightarrow x = 0$ hoặc $x = 2$ (cả hai đều khác $1$).
+
+**Bước 4:** Vì hệ số trước $x^2$ là $1 > 0$, áp dụng "trong trái, ngoài cùng": trên $(-\infty; 0)$ và $(2; +\infty)$, $y' > 0$ (dấu $+$); trên $(0; 1)$ và $(1; 2)$, $y' < 0$ (dấu $-$).
+
+**Bước 5:** Hàm số đồng biến trên $(-\infty; 0)$ và $(2; +\infty)$; nghịch biến trên $(0; 1)$ và $(1; 2)$. (Giá trị tại hai nghiệm: $y(0) = -1$ và $y(2) = 3$.)
+
+**Luyện tập**
+
+Câu 1. [Rất dễ] Tập xác định của hàm số $y = \frac{3x + 2}{x - 4}$ là $\mathbb{R}$ bỏ đi giá trị $x$ bằng bao nhiêu?
+Gợi ý 1: Hàm phân thức xác định khi mẫu số khác $0$.
+Gợi ý 2: Giải điều kiện $x - 4 \ne 0$.
+Đáp án: $4$
+Lời giải:
+1. Điều kiện xác định: $x - 4 \ne 0 \Leftrightarrow x \ne 4$.
+2. Vậy tập xác định là $D = \mathbb{R} \setminus \{4\}$, bỏ đi giá trị $x = 4$.
+Nếu sai: Đừng quên đổi dấu khi chuyển $-4$ sang vế phải (nhầm thành $-4$). Xem lại Bài 1.7 và Ví dụ 1 Bài 1.15.
+
+Câu 2. [Rất dễ] Khẳng định sau Đúng hay Sai: "Hàm số $y = \frac{x + 1}{x - 1}$ nghịch biến trên $\mathbb{R} \setminus \{1\}$."
+Gợi ý 1: Tính đạo hàm $y'$ để biết hàm giảm trên mỗi khoảng.
+Gợi ý 2: Kiểm tra xem cách viết "nghịch biến trên $\mathbb{R} \setminus \{1\}$" có gộp hai khoảng qua điểm gián đoạn $x = 1$ không.
+Đáp án: Sai
+Lời giải:
+1. Ta có $y' = \frac{1 \cdot (-1) - 1 \cdot 1}{(x - 1)^2} = \frac{-2}{(x - 1)^2} < 0$ với mọi $x \ne 1$.
+2. Tuy nhiên, không được gộp hai khoảng qua điểm gián đoạn $x = 1$. Cách viết đúng phải là "nghịch biến trên $(-\infty; 1)$ và $(1; +\infty)$". Vậy khẳng định Sai.
+Nếu sai: Hãy nhớ ví dụ $x_1 = 0, x_2 = 2$: $y(0) = -1 < y(2) = 3$, nên hàm không hề nghịch biến trên cả tập $\mathbb{R} \setminus \{1\}$. Xem lại phần Vì sao Bài 1.15.
+
+Câu 3. [Rất dễ] Khi viết đạo hàm của hàm số $y = \frac{3x - 2}{x + 2}$ dưới dạng $y' = \frac{m}{(x + 2)^2}$, hãy tìm giá trị của số $m$.
+Gợi ý 1: Xác định bốn hệ số $a = 3, b = -2, c = 1, d = 2$.
+Gợi ý 2: Áp dụng tử số $m = a \cdot d - b \cdot c$ (giữ nguyên dấu trừ của $b = -2$).
+Đáp án: $8$
+Lời giải:
+1. Tính tử số: $m = 3 \cdot 2 - (-2) \cdot 1 = 6 - (-2) = 6 + 2 = 8$.
+2. Do đó $y' = \frac{8}{(x + 2)^2}$, nên $m = 8$.
+Nếu sai: Nếu ra $4$ là bạn quên dấu trừ của $b = -2$ khi tính $6 - (-2)$. Xem lại Ví dụ 1 Bài 1.15.
+
+Câu 4. [Rất dễ] Khẳng định sau Đúng hay Sai: "Hàm số $y = \frac{x - 3}{x + 2}$ đồng biến trên từng khoảng $(-\infty; -2)$ và $(-2; +\infty)$."
+Gợi ý 1: Tìm tập xác định $D = \mathbb{R} \setminus \{-2\}$.
+Gợi ý 2: Tính $a \cdot d - b \cdot c$ với $a = 1, b = -3, c = 1, d = 2$ rồi xét dấu $y'$.
+Đáp án: Đúng
+Lời giải:
+1. Ta có $y' = \frac{1 \cdot 2 - 1 \cdot (-3)}{(x + 2)^2} = \frac{5}{(x + 2)^2} > 0$ với mọi $x \ne -2$.
+2. Vì hai khoảng $(-\infty; -2)$ và $(-2; +\infty)$ được tách riêng, khẳng định Đúng.
+Nếu sai: Kiểm tra lại phép tính $2 - (-3) = 5 > 0$. Xem lại Ví dụ 1 Bài 1.15.
+
+Câu 5. [Dễ] Cho hàm số $y = \frac{2x + 1}{x - 1}$. Hãy: a) Tìm tử số của $y'$ khi mẫu là $(x - 1)^2$; b) Ghi hai khoảng nghịch biến của hàm số (ngăn nhau bởi dấu chấm phẩy).
+Gợi ý 1: Dùng $a = 2, b = 1, c = 1, d = -1$ để tính $a \cdot d - b \cdot c$.
+Gợi ý 2: Tìm điểm không xác định từ mẫu $x - 1 = 0$ để tách hai khoảng.
+Đáp án: a) $-3$; b) $(-\infty; 1); (1; +\infty)$
+Lời giải:
+1. Tập xác định $D = \mathbb{R} \setminus \{1\}$.
+2. Đạo hàm: $y' = \frac{2 \cdot (-1) - 1 \cdot 1}{(x - 1)^2} = \frac{-3}{(x - 1)^2} < 0$ với mọi $x \ne 1$.
+3. Vậy tử số bằng $-3$ và hàm số nghịch biến trên $(-\infty; 1)$ và $(1; +\infty)$.
+Nếu sai: Đừng quên dấu trừ của $-1$ khi nhân $2 \cdot (-1) = -2$. Xem lại Ví dụ 2 Bài 1.15.
+
+Câu 6. [Dễ] Hàm số nào sau đây đồng biến trên từng khoảng xác định của nó?
+A. $y = \frac{2x + 1}{x + 1}$
+B. $y = \frac{x + 2}{x - 1}$
+C. $y = \frac{-x + 1}{x + 2}$
+D. $y = \frac{3 - x}{x + 1}$
+Gợi ý 1: Với từng đáp án, tính nhanh $a \cdot d - b \cdot c$.
+Gợi ý 2: Chọn hàm có $a \cdot d - b \cdot c > 0$.
+Đáp án: A
+Lời giải:
+1. Câu A: $a = 2, b = 1, c = 1, d = 1 \Rightarrow ad - bc = 2 - 1 = 1 > 0$, nên $y' > 0$ trên từng khoảng xác định.
+2. Kiểm tra nhanh các đáp án khác: B có $ad - bc = -1 - 2 = -3 < 0$; C có $ad - bc = -2 - 1 = -3 < 0$; D viết lại là $\frac{-x + 3}{x + 1}$ có $ad - bc = -1 - 3 = -4 < 0$. Chọn A.
+Nếu sai: Ở câu D nhớ xếp lại thứ tự $x$ đứng trước số tự do trước khi đọc hệ số $a, b$. Xem lại Ví dụ 1 Bài 1.15.
+
+Câu 7. [Dễ] Cho hàm số $y = \frac{-2x + 5}{x - 3}$. Hãy viết khoảng đồng biến nằm bên phải điểm không xác định.
+Gợi ý 1: Tìm điểm không xác định từ $x - 3 = 0$.
+Gợi ý 2: Kiểm tra dấu $a \cdot d - b \cdot c = (-2)(-3) - 1 \cdot 5$.
+Đáp án: $(3; +\infty)$
+Lời giải:
+1. Điều kiện xác định: $x \ne 3$.
+2. Đạo hàm: $y' = \frac{(-2) \cdot (-3) - 1 \cdot 5}{(x - 3)^2} = \frac{6 - 5}{(x - 3)^2} = \frac{1}{(x - 3)^2} > 0$ với mọi $x \ne 3$.
+3. Hàm số đồng biến trên $(-\infty; 3)$ và $(3; +\infty)$. Khoảng bên phải $x = 3$ là $(3; +\infty)$.
+Nếu sai: Cẩn thận khi nhân hai số âm $(-2) \cdot (-3) = +6$. Xem lại Ví dụ 1 Bài 1.15.
+
+Câu 8. [Dễ] Cho hàm số $y = \frac{x^2 + 1}{x}$. Hãy: a) Tìm hai nghiệm của $y' = 0$ (xếp tăng dần, ngăn nhau bởi dấu chấm phẩy); b) Viết khoảng nghịch biến nằm bên trái $x = 0$.
+Gợi ý 1: Áp dụng quy tắc thương hoặc viết lại thành $y = x + \frac{1}{x}$ rồi lấy đạo hàm.
+Gợi ý 2: Dùng "trong trái, ngoài cùng" cho tử số $x^2 - 1$ và nhớ tách qua điểm gián đoạn $x = 0$.
+Đáp án: a) $-1; 1$; b) $(-1; 0)$
+Lời giải:
+1. Tập xác định $D = \mathbb{R} \setminus \{0\}$.
+2. Đạo hàm: $y' = \frac{2x \cdot x - (x^2 + 1)}{x^2} = \frac{x^2 - 1}{x^2}$. Giải $y' = 0 \Leftrightarrow x^2 - 1 = 0 \Leftrightarrow x = -1$ hoặc $x = 1$.
+3. Trong khoảng $(-1; 1)$, $y' < 0$, tách qua $x = 0$ thành hai khoảng nghịch biến $(-1; 0)$ và $(0; 1)$. Khoảng bên trái $0$ là $(-1; 0)$.
+Nếu sai: Bỏ sót điểm gián đoạn $x = 0$ sẽ viết nhầm thành $(-1; 1)$. Xem lại Ví dụ 3 Bài 1.15.
+
+Câu 9. [Vừa] Cho hàm số $y = \frac{x^2 - 3x + 6}{x - 2}$. Hàm số nghịch biến trên các khoảng nào sau đây?
+A. $(0; 4)$
+B. $(-\infty; 0)$ và $(4; +\infty)$
+C. $(0; 2)$ và $(2; 4)$
+D. $(-\infty; 2)$ và $(2; +\infty)$
+Gợi ý 1: Tìm điểm gián đoạn từ mẫu $x - 2 = 0$, rồi dùng quy tắc thương tính $y'$.
+Gợi ý 2: Giải tử số của $y'$ bằng $0$, sau đó xét dấu trên $4$ khoảng bị chia bởi các nghiệm và điểm $x = 2$.
+Đáp án: C
+Lời giải:
+1. Tập xác định $D = \mathbb{R} \setminus \{2\}$.
+2. Đạo hàm: $y' = \frac{(2x - 3)(x - 2) - (x^2 - 3x + 6)}{(x - 2)^2} = \frac{(2x^2 - 7x + 6) - (x^2 - 3x + 6)}{(x - 2)^2} = \frac{x^2 - 4x}{(x - 2)^2}$.
+3. Giải $y' = 0 \Leftrightarrow x(x - 4) = 0 \Leftrightarrow x = 0$ hoặc $x = 4$.
+4. Dấu $y'$ cùng dấu với $x^2 - 4x$ ($a = 1 > 0$): mang dấu $-$ trong khoảng $(0; 4)$, tách bởi điểm $x = 2$ thành hai khoảng nghịch biến $(0; 2)$ và $(2; 4)$. Chọn C.
+Nếu sai: Chọn A là gộp qua điểm gián đoạn $x = 2$; chọn B là nhầm sang khoảng đồng biến. Xem lại Ví dụ 3 Bài 1.15.
+
+Câu 10. [Vừa] Cho hàm số $y = \frac{x^2 + 4}{x}$. Tìm hai khoảng đồng biến của hàm số (ngăn nhau bởi dấu chấm phẩy).
+Gợi ý 1: Tìm tập xác định $D = \mathbb{R} \setminus \{0\}$ rồi tính $y'$ theo quy tắc thương.
+Gợi ý 2: Xét dấu tử số của $y'$ với quy tắc "trong trái, ngoài cùng".
+Đáp án: $(-\infty; -2); (2; +\infty)$
+Lời giải:
+1. Tập xác định $D = \mathbb{R} \setminus \{0\}$.
+2. Đạo hàm: $y' = \frac{2x \cdot x - (x^2 + 4)}{x^2} = \frac{x^2 - 4}{x^2}$. Giải $y' = 0 \Leftrightarrow x^2 = 4 \Leftrightarrow x = -2$ hoặc $x = 2$.
+3. Vì hệ số trước $x^2$ là $1 > 0$, nên $y' > 0$ trên $(-\infty; -2)$ và $(2; +\infty)$. Vậy hai khoảng đồng biến là $(-\infty; -2)$ và $(2; +\infty)$.
+Nếu sai: Nhớ rằng $x^2 = 4$ có hai nghiệm là $-2$ và $2$, không được bỏ sót nghiệm âm. Xem lại Ví dụ 3 Bài 1.15.
+
+**Từ khóa tìm video**
+
+- Tìm khoảng đồng biến nghịch biến hàm phân thức toán 12
+- Bảng biến thiên hàm bậc nhất trên bậc nhất và bậc hai trên bậc nhất
+
+### Bài 1.16. Khái niệm cực đại, cực tiểu; phân biệt điểm cực trị và giá trị cực trị
+
+**Cần nhớ**
+
+Ở bảng biến thiên của các bài trước, bạn thường thấy những chỗ mũi tên đang đi lên rồi đổi sang đi xuống (như đỉnh đồi), hoặc đang đi xuống rồi đổi sang đi lên (như đáy thung lũng). Trong Toán 12, những vị trí đổi chiều đó gọi là **cực trị** của hàm số.
+
+**1. Định nghĩa ngắn gọn:**
+- Nếu $x_0$ là điểm nằm trong một khoảng nhỏ $(a; b)$ quanh nó sao cho $f(x_0) > f(x)$ với mọi $x \ne x_0$ trong khoảng đó, ta gọi $x_0$ là **điểm cực đại** (đỉnh đồi cục bộ).
+- Nếu $f(x_0) < f(x)$ với mọi $x \ne x_0$ trong khoảng $(a; b)$ quanh nó, ta gọi $x_0$ là **điểm cực tiểu** (đáy thung lũng cục bộ).
+- **Cực trị** là tên gọi chung cho cực đại và cực tiểu.
+
+**2. Bảng phân biệt 3 cách hỏi rất hay bị nhầm trong đề thi:**
+
+| Câu hỏi trong đề | Đáp án phải ghi là gì? | Kí hiệu thường gặp |
+|---|---|---|
+| **Điểm cực đại (cực tiểu) của hàm số** | Chỉ ghi **hoành độ $x$** | $x_{\text{CĐ}}$ hoặc $x_{\text{CT}}$ |
+| **Giá trị cực đại (cực tiểu) của hàm số** (hoặc **cực đại/cực tiểu của hàm số**) | Chỉ ghi **tung độ $y$** | $y_{\text{CĐ}} = f(x_{\text{CĐ}})$ hoặc $y_{\text{CT}} = f(x_{\text{CT}})$ |
+| **Điểm cực đại (cực tiểu) của đồ thị hàm số** | Ghi cả **cặp tọa độ $(x; y)$** | $M(x_{\text{CĐ}}; y_{\text{CĐ}})$ hoặc $N(x_{\text{CT}}; y_{\text{CT}})$ |
+
+**3. Cách đọc cực trị nhanh từ bảng biến thiên (BBT) hoặc đồ thị:**
+- Mũi tên đổi từ $\nearrow$ sang $\searrow$ (tức $y'$ đổi dấu từ $+$ sang $-$) tại điểm $x_0$ **thuộc tập xác định**: $x_0$ là điểm **cực đại**.
+- Mũi tên đổi từ $\searrow$ sang $\nearrow$ (tức $y'$ đổi dấu từ $-$ sang $+$) tại điểm $x_0$ **thuộc tập xác định**: $x_0$ là điểm **cực tiểu**.
+- Nếu tại $x_0$ có vạch `$\|$` ở **cả dòng $y'$ và dòng $y$** (hàm số không xác định tại $x_0$), thì $x_0$ **KHÔNG** phải là điểm cực trị.
+- Nếu tại $x_0$ chỉ có vạch `$\|$` ở dòng $y'$, nhưng **dòng $y$ vẫn có một giá trị số cụ thể** (hàm liên tục tại $x_0$) và $y'$ đổi dấu qua $x_0$, thì $x_0$ **vẫn là** điểm cực trị.
+
+**Vì sao**
+
+Nhiều học sinh thắc mắc: "Giá trị cực đại là đỉnh thì có bắt buộc phải lớn hơn giá trị cực tiểu là đáy không?" Câu trả lời là **KHÔNG**!
+
+Bởi vì cực trị chỉ xét **cục bộ** (trong một vùng hẹp ngay xung quanh điểm đó). Hãy hình dung hai quả đồi và thung lũng nằm ở hai vùng khác nhau bị ngăn cách bởi một vách núi thẳng đứng (tức điểm gián đoạn):
+
+- Đỉnh đồi bên trái cao $-2$ (tức $y_{\text{CĐ}} = -2$).
+- Đáy thung lũng bên phải cao $2$ (tức $y_{\text{CT}} = 2$).
+
+Ví dụ thật chính là hàm $y = x + \frac{1}{x}$: đạt cực đại bằng $-2$ tại $x = -1$, nhưng lại đạt cực tiểu bằng $2$ tại $x = 1$. Như vậy $y_{\text{CĐ}}$ hoàn toàn có thể nhỏ hơn $y_{\text{CT}}$. Khi gặp câu hỏi so sánh, bạn nhớ nhìn kĩ bảng biến thiên thay vì đoán theo tên gọi.
+
+**Ví dụ mẫu**
+
+**Ví dụ 1 [Rất dễ].** Cho bảng biến thiên của một hàm số $y = f(x)$ xác định và liên tục trên $\mathbb{R}$:
+
+| $x$ | $-\infty$ | | $-1$ | | $2$ | | $+\infty$ |
+|---|---|---|---|---|---|---|---|
+| $y'$ | | $+$ | $0$ | $-$ | $0$ | $+$ | |
+| $y$ | $-\infty$ | $\nearrow$ | $5$ | $\searrow$ | $-4$ | $\nearrow$ | $+\infty$ |
+
+Hãy tìm điểm cực đại, giá trị cực đại, điểm cực tiểu và giá trị cực tiểu của hàm số.
+
+**Lời giải:**
+
+1. Quan sát tại $x = -1$: hàm số xác định, $y'$ đổi dấu từ $+$ sang $-$ (mũi tên đổi từ $\nearrow$ sang $\searrow$). Vậy **điểm cực đại** của hàm số là $x = -1$; **giá trị cực đại** của hàm số là $y_{\text{CĐ}} = 5$.
+2. Quan sát tại $x = 2$: hàm số xác định, $y'$ đổi dấu từ $-$ sang $+$ (mũi tên đổi từ $\searrow$ sang $\nearrow$). Vậy **điểm cực tiểu** của hàm số là $x = 2$; **giá trị cực tiểu** của hàm số là $y_{\text{CT}} = -4$.
+
+**Ví dụ 2 [Dễ].** Cho hàm số $y = f(x)$ có bảng biến thiên sau trên $\mathbb{R}$:
+
+| $x$ | $-\infty$ | | $-1$ | | $1$ | | $+\infty$ |
+|---|---|---|---|---|---|---|---|
+| $y'$ | | $-$ | $0$ | $+$ | $0$ | $-$ | |
+| $y$ | $+\infty$ | $\searrow$ | $-2$ | $\nearrow$ | $2$ | $\searrow$ | $-\infty$ |
+
+Hãy ghi rõ ba đại lượng cho cực đại và cực tiểu: điểm của hàm số, giá trị, và điểm của đồ thị.
+
+**Lời giải:**
+
+1. **Tại cực tiểu** ($y'$ đổi dấu từ $-$ sang $+$ ở $x = -1$, tương ứng $y = -2$):
+   - Điểm cực tiểu của hàm số là $x = -1$.
+   - Giá trị cực tiểu của hàm số là $y_{\text{CT}} = -2$.
+   - Điểm cực tiểu của đồ thị hàm số là $(-1; -2)$.
+2. **Tại cực đại** ($y'$ đổi dấu từ $+$ sang $-$ ở $x = 1$, tương ứng $y = 2$):
+   - Điểm cực đại của hàm số là $x = 1$.
+   - Giá trị cực đại của hàm số là $y_{\text{CĐ}} = 2$.
+   - Điểm cực đại của đồ thị hàm số là $(1; 2)$.
+
+**Ví dụ 3 [Vừa].** Cho hàm số $y = f(x)$ có bảng biến thiên như sau (tập xác định $D = \mathbb{R} \setminus \{1\}$):
+
+| $x$ | $-\infty$ | | $-2$ | | $0$ | | $1$ | | $3$ | | $+\infty$ |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| $y'$ | | $-$ | $\|$ | $+$ | $0$ | $+$ | $\|$ | $-$ | $0$ | $+$ | |
+| $y$ | $+\infty$ | $\searrow$ | $-1$ | $\nearrow$ | $2$ | $\nearrow$ | $+\infty \| +\infty$ | $\searrow$ | $0$ | $\nearrow$ | $+\infty$ |
+
+Hàm số có bao nhiêu điểm cực trị? Chỉ rõ từng điểm.
+
+**Lời giải:**
+
+1. **Xét $x = -2$:** dòng $y'$ có dấu `$\|$` (không có đạo hàm tại $-2$), nhưng dòng $y$ vẫn xác định và bằng $-1$, đồng thời $y'$ đổi dấu từ $-$ sang $+$. Vậy $x = -2$ **là** điểm cực tiểu.
+2. **Xét $x = 0$:** có $y'(0) = 0$, nhưng hai bên số $0$ đạo hàm đều mang dấu $+$ (không đổi dấu). Vậy $x = 0$ **không phải** điểm cực trị.
+3. **Xét $x = 1$:** cả dòng $y'$ và dòng $y$ đều không xác định (dấu `$\|$`). Vậy $x = 1$ **không phải** điểm cực trị.
+4. **Xét $x = 3$:** hàm số xác định ($y(3) = 0$), $y'$ đổi dấu từ $-$ sang $+$. Vậy $x = 3$ **là** điểm cực tiểu.
+5. **Kết luận:** hàm số có đúng $2$ điểm cực trị (cả hai đều là điểm cực tiểu: $x = -2$ và $x = 3$).
+
+**Tự làm lại**
+
+Bạn hãy quan sát bảng biến thiên sau (hàm xác định trên $\mathbb{R}$) rồi điền vào chỗ trống [......]:
+
+| $x$ | $-\infty$ | | $-2$ | | $0$ | | $2$ | | $+\infty$ |
+|---|---|---|---|---|---|---|---|---|---|
+| $y'$ | | $+$ | $0$ | $-$ | $0$ | $+$ | $0$ | $-$ | |
+| $y$ | $-\infty$ | $\nearrow$ | $3$ | $\searrow$ | $-1$ | $\nearrow$ | $3$ | $\searrow$ | $-\infty$ |
+
+1. Hàm số có tổng cộng [......] điểm cực trị.
+2. Các **điểm cực đại của hàm số** là $x =$ [......] và $x =$ [......]; giá trị cực đại là $y_{\text{CĐ}} =$ [......].
+3. **Điểm cực tiểu của đồ thị hàm số** là cặp tọa độ ($x$; $y$) = [......].
+4. **Điểm cực tiểu của hàm số** là $x =$ [......], giá trị cực tiểu là $y_{\text{CT}} =$ [......].
+
+Lời giải:
+
+**Bước 1:** Có $3$ chỗ đạo hàm đổi dấu qua điểm xác định ($x = -2$, $x = 0$, $x = 2$), nên hàm số có $3$ điểm cực trị.
+
+**Bước 2:** Tại $x = -2$ và $x = 2$, $y'$ đều đổi dấu từ $+$ sang $-$. Vậy hai điểm cực đại là $x = -2$ và $x = 2$; giá trị cực đại là $y_{\text{CĐ}} = 3$.
+
+**Bước 3:** Tại $x = 0$, $y'$ đổi dấu từ $-$ sang $+$, với $y(0) = -1$. Điểm cực tiểu của đồ thị hàm số là $(0; -1)$.
+
+**Bước 4:** Điểm cực tiểu của hàm số là $x = 0$, giá trị cực tiểu là $y_{\text{CT}} = -1$.
+
+**Luyện tập**
+
+Câu 1. [Rất dễ] Cho hàm số liên tục trên $\mathbb{R}$ có bảng biến thiên sau. Điểm cực đại của hàm số là $x$ bằng bao nhiêu?
+
+| $x$ | $-\infty$ | | $-1$ | | $3$ | | $+\infty$ |
+|---|---|---|---|---|---|---|---|
+| $y'$ | | $+$ | $0$ | $-$ | $0$ | $+$ | |
+| $y$ | $-\infty$ | $\nearrow$ | $4$ | $\searrow$ | $-2$ | $\nearrow$ | $+\infty$ |
+
+Gợi ý 1: Tìm vị trí $y'$ đổi dấu từ $+$ sang $-$ (mũi tên đi lên rồi đi xuống).
+Gợi ý 2: Câu hỏi là "điểm cực đại của hàm số", nên lấy giá trị ở dòng $x$, không lấy dòng $y$.
+Đáp án: $-1$
+Lời giải:
+1. Tại $x = -1$, $y'$ đổi dấu từ $+$ sang $-$.
+2. Do đó điểm cực đại của hàm số là $x = -1$.
+Nếu sai: Nếu ghi $4$ là bạn đã ghi giá trị cực đại ($y$) thay vì điểm cực đại ($x$). Xem lại bảng phân biệt Bài 1.16.
+
+Câu 2. [Rất dễ] Khẳng định sau Đúng hay Sai: "Giá trị cực đại luôn phải lớn hơn giá trị cực tiểu trong mọi hàm số."
+Gợi ý 1: Nhớ rằng cực trị chỉ mang tính cục bộ trong một khoảng nhỏ quanh điểm đó.
+Gợi ý 2: Xét lại ví dụ hàm số $y = x + \frac{1}{x}$ đã nêu trong phần Vì sao.
+Đáp án: Sai
+Lời giải:
+1. Cực trị chỉ là đỉnh hay đáy cục bộ trong vùng hẹp quanh điểm xét.
+2. Ví dụ $y = x + \frac{1}{x}$ có $y_{\text{CĐ}} = -2$ (tại $x = -1$) nhỏ hơn $y_{\text{CT}} = 2$ (tại $x = 1$). Vậy khẳng định Sai.
+Nếu sai: Đừng nhầm "giá trị cực đại" với "giá trị lớn nhất trên toàn bộ tập xác định". Xem lại phần Vì sao Bài 1.16.
+
+Câu 3. [Rất dễ] Dùng lại bảng biến thiên của Câu 1. Giá trị cực tiểu của hàm số là bao nhiêu?
+Gợi ý 1: Tìm vị trí $y'$ đổi dấu từ $-$ sang $+$.
+Gợi ý 2: "Giá trị cực tiểu" là con số nằm ở dòng $y$.
+Đáp án: $-2$
+Lời giải:
+1. Tại $x = 3$, $y'$ đổi dấu từ $-$ sang $+$.
+2. Giá trị $y$ tương ứng tại $x = 3$ là $y_{\text{CT}} = -2$.
+Nếu sai: Nếu ghi $3$ là bạn ghi nhầm điểm cực tiểu ($x$). Xem lại Ví dụ 1 Bài 1.16.
+
+Câu 4. [Rất dễ] Khẳng định sau Đúng hay Sai: "Điểm cực tiểu của đồ thị hàm số là một cặp tọa độ $(x; y)$, còn điểm cực tiểu của hàm số là một giá trị $x$."
+Gợi ý 1: Nhìn từ "đồ thị" — mỗi điểm trên mặt phẳng tọa độ $Oxy$ cần mấy con số để xác định?
+Gợi ý 2: Đối chiếu dòng 1 và dòng 3 trong bảng phân biệt của mục Cần nhớ.
+Đáp án: Đúng
+Lời giải:
+1. "Điểm cực tiểu của hàm số" chỉ là hoành độ $x_{\text{CT}}$.
+2. "Điểm cực tiểu của đồ thị hàm số" là điểm trên hệ trục $Oxy$ nên có tọa độ $(x_{\text{CT}}; y_{\text{CT}})$. Khẳng định Đúng.
+Nếu sai: Đọc lại bảng phân biệt 3 cách hỏi ở mục Cần nhớ Bài 1.16.
+
+Câu 5. [Dễ] Cho hàm số có bảng biến thiên trên $\mathbb{R}$:
+
+| $x$ | $-\infty$ | | $0$ | | $2$ | | $+\infty$ |
+|---|---|---|---|---|---|---|---|
+| $y'$ | | $+$ | $0$ | $-$ | $0$ | $+$ | |
+| $y$ | $-\infty$ | $\nearrow$ | $5$ | $\searrow$ | $1$ | $\nearrow$ | $+\infty$ |
+
+Hãy viết tọa độ điểm cực tiểu của đồ thị hàm số.
+Gợi ý 1: Tìm chỗ $y'$ đổi dấu từ $-$ sang $+$.
+Gợi ý 2: Viết dưới dạng cặp $(x; y)$.
+Đáp án: $(2; 1)$
+Lời giải:
+1. Tại $x = 2$, $y'$ đổi dấu từ $-$ sang $+$, với giá trị $y(2) = 1$.
+2. Tọa độ điểm cực tiểu của đồ thị hàm số là $(2; 1)$.
+Nếu sai: Kiểm tra xem bạn có viết nhầm thành $(1; 2)$ (đảo ngược $x$ và $y$) hoặc nhầm sang điểm cực đại $(0; 5)$ không. Xem lại Ví dụ 2 Bài 1.16.
+
+Câu 6. [Dễ] Cho bảng biến thiên của một hàm số liên tục trên $\mathbb{R}$:
+
+| $x$ | $-\infty$ | | $-2$ | | $1$ | | $+\infty$ |
+|---|---|---|---|---|---|---|---|
+| $y'$ | | $+$ | $0$ | $-$ | $0$ | $+$ | |
+| $y$ | $-\infty$ | $\nearrow$ | $6$ | $\searrow$ | $-3$ | $\nearrow$ | $+\infty$ |
+
+Khẳng định nào sau đây là ĐÚNG?
+A. Điểm cực đại của hàm số là $x = 6$.
+B. Giá trị cực đại của hàm số bằng $6$.
+C. Điểm cực tiểu của đồ thị hàm số là $(-3; 1)$.
+D. Giá trị cực tiểu của hàm số bằng $1$.
+Gợi ý 1: Tách rõ $x_{\text{CĐ}} = -2$, $y_{\text{CĐ}} = 6$, $x_{\text{CT}} = 1$, $y_{\text{CT}} = -3$.
+Gợi ý 2: Đối chiếu từng phương án A, B, C, D với thông tin vừa tách.
+Đáp án: B
+Lời giải:
+1. A sai vì điểm cực đại của hàm số là $x = -2$ (không phải $6$).
+2. B đúng vì tại $x = -2$, $y'$ đổi dấu từ $+$ sang $-$ và $y_{\text{CĐ}} = 6$.
+3. C sai vì tọa độ điểm cực tiểu của đồ thị phải là $(1; -3)$.
+4. D sai vì giá trị cực tiểu phải là $y_{\text{CT}} = -3$. Chọn B.
+Nếu sai: Nhầm giữa $x$ và $y$ là lỗi phổ biến nhất ở Bài 1.16 — hãy luôn viết cặp $x_{\text{CĐ}}, y_{\text{CĐ}}$ ra nháp trước khi chọn.
+
+Câu 7. [Dễ] Cho bảng biến thiên của hàm số $y = f(x)$ có tập xác định $D = \mathbb{R} \setminus \{1\}$:
+
+| $x$ | $-\infty$ | | $-1$ | | $1$ | | $3$ | | $+\infty$ |
+|---|---|---|---|---|---|---|---|---|---|
+| $y'$ | | $-$ | $0$ | $+$ | $\|$ | $-$ | $0$ | $-$ | |
+| $y$ | $+\infty$ | $\searrow$ | $-2$ | $\nearrow$ | $+\infty \| +\infty$ | $\searrow$ | $0$ | $\searrow$ | $-\infty$ |
+
+Hàm số có bao nhiêu điểm cực trị?
+Gợi ý 1: Kiểm tra lần lượt từng điểm $x = -1, x = 1, x = 3$.
+Gợi ý 2: Loại bỏ điểm không xác định ở cả dòng $y$ và điểm mà $y'$ không đổi dấu.
+Đáp án: $1$
+Lời giải:
+1. Tại $x = -1$: hàm số xác định, $y'$ đổi dấu từ $-$ sang $+$ $\Rightarrow$ là điểm cực tiểu.
+2. Tại $x = 1$: hàm số không xác định $\Rightarrow$ không phải cực trị.
+3. Tại $x = 3$: $y'$ không đổi dấu (trước và sau đều mang dấu $-$) $\Rightarrow$ không phải cực trị.
+4. Vậy hàm số chỉ có đúng $1$ điểm cực trị.
+Nếu sai: Đừng đếm $x = 1$ (gián đoạn) hoặc $x = 3$ (không đổi dấu). Xem lại Ví dụ 3 Bài 1.16.
+
+Câu 8. [Dễ] Một đồ thị hàm số liên tục trên $\mathbb{R}$ đi lên từ $(-3; 1)$ đến $(-1; 4)$, rồi đi xuống đến $(1; 0)$, sau đó lại đi lên đến $(3; 5)$ (giả sử chỉ đổi chiều tại $x = -1$ và $x = 1$). Hãy ghi: a) điểm cực đại của hàm số; b) giá trị cực tiểu của hàm số.
+Gợi ý 1: Tại vị trí nào đồ thị đổi từ đi lên sang đi xuống? Đó là cực đại.
+Gợi ý 2: Ở câu a ghi hoành độ $x$, ở câu b ghi tung độ $y$.
+Đáp án: a) $-1$; b) $0$
+Lời giải:
+1. Tại $(-1; 4)$, đồ thị đổi từ đi lên sang đi xuống $\Rightarrow$ điểm cực đại của hàm số là $x = -1$.
+2. Tại $(1; 0)$, đồ thị đổi từ đi xuống sang đi lên $\Rightarrow$ giá trị cực tiểu của hàm số là $y_{\text{CT}} = 0$.
+Nếu sai: Đừng nhầm với hai đầu mút $(-3; 1)$ và $(3; 5)$ vì đề chưa cho chiều biến thiên bên ngoài. Xem lại Ví dụ 2 Bài 1.16.
+
+Câu 9. [Vừa] Cho hàm số $y = f(x)$ liên tục trên $\mathbb{R}$ có bảng biến thiên sau:
+
+| $x$ | $-\infty$ | | $-2$ | | $0$ | | $2$ | | $+\infty$ |
+|---|---|---|---|---|---|---|---|---|---|
+| $y'$ | | $-$ | $0$ | $+$ | $\|$ | $-$ | $0$ | $-$ | |
+| $y$ | $+\infty$ | $\searrow$ | $-3$ | $\nearrow$ | $4$ | $\searrow$ | $1$ | $\searrow$ | $-\infty$ |
+
+Số điểm cực trị của hàm số là:
+A. $0$
+B. $1$
+C. $3$
+D. $2$
+Gợi ý 1: Nhìn kĩ dòng $y$ tại $x = 0$: hàm số vẫn xác định và liên tục (có giá trị $4$).
+Gợi ý 2: Kiểm tra việc đổi dấu của $y'$ ở cả ba mốc $-2, 0, 2$.
+Đáp án: D
+Lời giải:
+1. Tại $x = -2$: $y$ xác định ($-3$), $y'$ đổi dấu từ $-$ sang $+$ $\Rightarrow$ điểm cực tiểu.
+2. Tại $x = 0$: $y'$ không xác định nhưng hàm số vẫn xác định và liên tục ($y(0) = 4$), đồng thời $y'$ đổi dấu từ $+$ sang $-$ $\Rightarrow$ điểm cực đại.
+3. Tại $x = 2$: $y'$ không đổi dấu ($-$ sang $-$) $\Rightarrow$ không phải cực trị.
+4. Vậy hàm số có $2$ điểm cực trị. Chọn D.
+Nếu sai: Chọn B là bỏ sót điểm $x = 0$ vì thấy dấu `$\|$` ở dòng $y'$. Khi $y$ vẫn xác định liên tục và $y'$ đổi dấu, đó vẫn là cực trị! Xem lại Ví dụ 3 Bài 1.16.
+
+Câu 10. [Vừa] Cho hàm số $y = f(x)$ có bảng biến thiên (xác định trên $\mathbb{R} \setminus \{0\}$):
+
+| $x$ | $-\infty$ | | $-1$ | | $0$ | | $1$ | | $+\infty$ |
+|---|---|---|---|---|---|---|---|---|---|
+| $y'$ | | $+$ | $0$ | $-$ | $\|$ | $-$ | $0$ | $+$ | |
+| $y$ | $-\infty$ | $\nearrow$ | $-2$ | $\searrow$ | $-\infty \| +\infty$ | $\searrow$ | $2$ | $\nearrow$ | $+\infty$ |
+
+Hãy tính tổng $y_{\text{CĐ}} + y_{\text{CT}}$.
+Gợi ý 1: Đọc đúng $y_{\text{CĐ}}$ ở nơi $y'$ đổi từ $+$ sang $-$.
+Gợi ý 2: Đọc đúng $y_{\text{CT}}$ ở nơi $y'$ đổi từ $-$ sang $+$, rồi cộng hai giá trị.
+Đáp án: $0$
+Lời giải:
+1. Tại $x = -1$: $y'$ đổi dấu từ $+$ sang $-$ $\Rightarrow y_{\text{CĐ}} = -2$.
+2. Tại $x = 1$: $y'$ đổi dấu từ $-$ sang $+$ $\Rightarrow y_{\text{CT}} = 2$.
+3. Tại $x = 0$: hàm số không xác định nên không phải cực trị.
+4. Tổng $y_{\text{CĐ}} + y_{\text{CT}} = (-2) + 2 = 0$.
+Nếu sai: Không được thấy $-2 < 2$ mà đảo lại tên cực đại và cực tiểu. Xem lại phần Vì sao Bài 1.16.
+
+**Từ khóa tìm video**
+
+- Phân biệt điểm cực trị giá trị cực trị điểm cực trị đồ thị
+- Đọc cực trị từ bảng biến thiên và đồ thị toán 12
+
+### Bài 1.17. Quy trình tìm cực trị của hàm đa thức và hàm phân thức bằng dấu đạo hàm cấp một
+
+**Cần nhớ**
+
+Ở Bài 1.16, bạn đã biết đọc cực trị từ bảng biến thiên có sẵn. Sang bài này, bạn tự tay **lập bảng xét dấu đạo hàm $y'$** từ công thức hàm số để tìm ra toàn bộ cực trị.
+
+**Quy trình 4 bước tìm cực trị bằng dấu đạo hàm cấp một (Quy tắc 1):**
+
+1. **Bước 1 (Tập xác định):** tìm tập xác định $D$ của hàm số (hàm đa thức có $D = \mathbb{R}$; hàm phân thức phải cho mẫu số khác $0$).
+2. **Bước 2 (Tính đạo hàm và tìm điểm tới hạn):** tính $y'$, sau đó giải phương trình $y' = 0$ để tìm các nghiệm thuộc $D$ (và ghi nhận cả các điểm không xác định $x_0$).
+3. **Bước 3 (Lập bảng xét dấu $y'$ / bảng biến thiên):** xếp các điểm tìm được theo thứ tự tăng dần và xét dấu $y'$ trên từng khoảng.
+4. **Bước 4 (Kết luận):**
+   - Nếu $y'$ đổi dấu từ $+$ sang $-$ qua $x_0 \in D$: $x_0$ là **điểm cực đại** (tính $y_{\text{CĐ}} = f(x_0)$).
+   - Nếu $y'$ đổi dấu từ $-$ sang $+$ qua $x_0 \in D$: $x_0$ là **điểm cực tiểu** (tính $y_{\text{CT}} = f(x_0)$).
+   - Nếu $y'$ **không đổi dấu** qua $x_0$ (như nghiệm kép), hoặc $x_0 \notin D$: $x_0$ **không phải** điểm cực trị.
+
+**Nhận diện nhanh ba dạng hàm quen gặp:**
+- **Hàm phân thức bậc nhất trên bậc nhất** $y = \frac{ax + b}{cx + d}$ ($ad - bc \ne 0$): đạo hàm $y' = \frac{ad - bc}{(cx + d)^2}$ luôn giữ một dấu trên mỗi khoảng xác định $\Rightarrow$ **không bao giờ có cực trị**.
+- **Hàm bậc ba** $y = ax^3 + bx^2 + cx + d$: có $2$ cực trị (khi $y' = 0$ có $2$ nghiệm phân biệt) hoặc $0$ cực trị (khi $y' = 0$ vô nghiệm hoặc có nghiệm kép).
+- **Hàm bậc bốn trùng phương** $y = ax^4 + bx^2 + c$: có $1$ cực trị hoặc $3$ cực trị.
+
+**Vì sao**
+
+Nhiều bạn mắc bẫy: hễ giải $y' = 0$ ra nghiệm $x_0$ là kết luận ngay "$x_0$ là điểm cực trị". Điều đó là **SAI**!
+
+Để hiểu rõ, hãy xét hàm số $y = x^3$ có $y' = 3x^2$. Khi giải $y' = 0$, ta được nghiệm $x = 0$. Nhưng nhìn dấu $y'$:
+- Bên trái $0$ (chọn $x = -1$): $y'(-1) = 3(-1)^2 = 3 > 0$ (đang đi lên).
+- Bên phải $0$ (chọn $x = 1$): $y'(1) = 3(1)^2 = 3 > 0$ (vẫn đi lên tiếp).
+
+Đồ thị chỉ tạm dừng bằng phẳng một tích tắc tại $x = 0$ rồi lại đi lên tiếp, không hề tạo ra đỉnh đồi hay đáy thung lũng. Vì vậy, điều kiện bắt buộc để có cực trị là **$y'$ phải đổi dấu** qua $x_0$, chứ không chỉ cần $y'(x_0) = 0$.
+
+**Ví dụ mẫu**
+
+**Ví dụ 1 [Rất dễ].** Tìm các điểm cực trị và giá trị cực trị của hàm số $y = x^3 - 3x + 2$.
+
+**Lời giải:**
+
+1. **Bước 1:** hàm đa thức nên $D = \mathbb{R}$.
+2. **Bước 2:** $y' = 3x^2 - 3$. Giải $y' = 0 \Leftrightarrow 3x^2 = 3 \Leftrightarrow x^2 = 1 \Leftrightarrow x = -1$ hoặc $x = 1$.
+3. **Bước 3:** vì $a_{y'} = 3 > 0$, theo "trong trái, ngoài cùng": trên $(-1; 1)$ mang dấu $-$; trên hai khoảng ngoài mang dấu $+$. Tính $y(-1) = (-1)^3 - 3(-1) + 2 = 4$ và $y(1) = 1 - 3 + 2 = 0$.
+
+| $x$ | $-\infty$ | | $-1$ | | $1$ | | $+\infty$ |
+|---|---|---|---|---|---|---|---|
+| $y'$ | | $+$ | $0$ | $-$ | $0$ | $+$ | |
+| $y$ | $-\infty$ | $\nearrow$ | $4$ | $\searrow$ | $0$ | $\nearrow$ | $+\infty$ |
+
+4. **Bước 4:** hàm số đạt cực đại tại $x = -1$ ($y_{\text{CĐ}} = 4$) và đạt cực tiểu tại $x = 1$ ($y_{\text{CT}} = 0$).
+
+**Ví dụ 2 [Dễ].** Chứng minh hàm số $y = x^3 - 3x^2 + 3x + 1$ không có cực trị.
+
+**Lời giải:**
+
+1. **Bước 1:** $D = \mathbb{R}$.
+2. **Bước 2:** tính đạo hàm $y' = 3x^2 - 6x + 3 = 3(x^2 - 2x + 1) = 3(x - 1)^2$.
+3. Giải $y' = 0 \Leftrightarrow x = 1$ (nghiệm kép).
+4. **Bước 3:** vì $(x - 1)^2 \ge 0$ với mọi $x \in \mathbb{R}$, nên $y' \ge 0$ trên cả $(-\infty; 1)$ và $(1; +\infty)$.
+
+| $x$ | $-\infty$ | | $1$ | | $+\infty$ |
+|---|---|---|---|---|---|
+| $y'$ | | $+$ | $0$ | $+$ | |
+| $y$ | $-\infty$ | $\nearrow$ | $2$ | $\nearrow$ | $+\infty$ |
+
+5. **Bước 4:** đạo hàm không đổi dấu qua $x = 1$, nên hàm số **không có cực trị**.
+
+**Ví dụ 3 [Vừa].** Tìm các điểm cực trị và giá trị cực trị của hàm số phân thức $y = \frac{x^2 - x + 1}{x - 1}$.
+
+**Lời giải:**
+
+1. **Bước 1:** điều kiện $x - 1 \ne 0 \Leftrightarrow x \ne 1$. Vậy $D = \mathbb{R} \setminus \{1\}$.
+2. **Bước 2:** dùng quy tắc thương tính đạo hàm:
+   $$y' = \frac{(2x - 1)(x - 1) - (x^2 - x + 1)}{(x - 1)^2} = \frac{x^2 - 2x}{(x - 1)^2}$$
+   Giải $y' = 0 \Leftrightarrow x(x - 2) = 0 \Leftrightarrow x = 0$ hoặc $x = 2$ (đều thuộc $D$).
+3. **Bước 3:** lập bảng biến thiên (chú ý đặt vạch `$\|$` tại $x = 1$). Dấu $y'$ cùng dấu $x^2 - 2x$ ($a = 1 > 0$). Tính $y(0) = \frac{1}{-1} = -1$ và $y(2) = \frac{4 - 2 + 1}{1} = 3$.
+
+| $x$ | $-\infty$ | | $0$ | | $1$ | | $2$ | | $+\infty$ |
+|---|---|---|---|---|---|---|---|---|---|
+| $y'$ | | $+$ | $0$ | $-$ | $\|$ | $-$ | $0$ | $+$ | |
+| $y$ | $-\infty$ | $\nearrow$ | $-1$ | $\searrow$ | $-\infty \| +\infty$ | $\searrow$ | $3$ | $\nearrow$ | $+\infty$ |
+
+4. **Bước 4:** hàm số đạt cực đại tại $x = 0$ ($y_{\text{CĐ}} = -1$) và đạt cực tiểu tại $x = 2$ ($y_{\text{CT}} = 3$). (Lưu ý: dù $y_{\text{CĐ}} = -1 < y_{\text{CT}} = 3$, điều này vẫn hoàn toàn đúng!)
+
+**Tự làm lại**
+
+Bạn hãy điền vào chỗ trống [......] để tìm cực trị của hàm số $y = x^4 - 2x^2 + 3$:
+
+1. Tập xác định: $D =$ [......]. Đạo hàm $y' =$ [......].
+2. Phân tích $y' = 4x(x^2 -$ [......] $) = 0$. Ba nghiệm xếp tăng dần là [......], [......], [......].
+3. Dấu của $y'$ trên 4 khoảng lần lượt là: trên $(-\infty; -1)$ dấu [......]; trên $(-1; 0)$ dấu [......]; trên $(0; 1)$ dấu [......]; trên $(1; +\infty)$ dấu [......].
+4. Tính giá trị tại các nghiệm: $y(-1) =$ [......]; $y(0) =$ [......]; $y(1) =$ [......].
+5. Kết luận: hàm số đạt cực đại tại $x =$ [......] ($y_{\text{CĐ}} =$ [......]); đạt cực tiểu tại $x =$ [......] và $x =$ [......] ($y_{\text{CT}} =$ [......]).
+
+Lời giải:
+
+**Bước 1:** Tập xác định $D = \mathbb{R}$. Đạo hàm $y' = 4x^3 - 4x$.
+
+**Bước 2:** Phân tích $y' = 4x(x^2 - 1) = 0 \Leftrightarrow x = -1$, $x = 0$ hoặc $x = 1$.
+
+**Bước 3:** Thử dấu $y'$ tại $-2, -0{,}5, 0{,}5, 2$: trên $(-\infty; -1)$ dấu $-$; trên $(-1; 0)$ dấu $+$; trên $(0; 1)$ dấu $-$; trên $(1; +\infty)$ dấu $+$.
+
+**Bước 4:** $y(-1) = 1 - 2 + 3 = 2$; $y(0) = 3$; $y(1) = 1 - 2 + 3 = 2$.
+
+**Bước 5:** Hàm số đạt cực đại tại $x = 0$ ($y_{\text{CĐ}} = 3$); đạt cực tiểu tại $x = -1$ và $x = 1$ ($y_{\text{CT}} = 2$).
+
+**Luyện tập**
+
+Câu 1. [Rất dễ] Tìm điểm cực tiểu của hàm số $y = x^2 - 4x + 7$.
+Gợi ý 1: Tính $y'$ rồi giải $y' = 0$.
+Gợi ý 2: Kiểm tra dấu $y'$ bên trái và bên phải nghiệm vừa tìm.
+Đáp án: $2$
+Lời giải:
+1. $D = \mathbb{R}$. Đạo hàm $y' = 2x - 4 = 0 \Leftrightarrow x = 2$.
+2. Với $x < 2$, $y' < 0$; với $x > 2$, $y' > 0$. Vậy $y'$ đổi dấu từ $-$ sang $+$, nên điểm cực tiểu là $x = 2$.
+Nếu sai: Nếu ghi $3$ là bạn đã tính giá trị cực tiểu $y(2) = 3$ thay vì điểm cực tiểu $x = 2$. Xem lại Bài 1.16.
+
+Câu 2. [Rất dễ] Khẳng định sau Đúng hay Sai: "Hàm số $y = \frac{2x + 1}{x - 3}$ không có cực trị."
+Gợi ý 1: Tính đạo hàm của hàm phân thức bậc nhất trên bậc nhất.
+Gợi ý 2: Xem $y'$ có thể đổi dấu hay bằng $0$ được không.
+Đáp án: Đúng
+Lời giải:
+1. Ta có $y' = \frac{2 \cdot (-3) - 1 \cdot 1}{(x - 3)^2} = \frac{-7}{(x - 3)^2} < 0$ với mọi $x \ne 3$.
+2. Vì $y'$ không đổi dấu trên mỗi khoảng xác định nên hàm số không có cực trị. Khẳng định Đúng.
+Nếu sai: Ghi nhớ quy tắc: hàm bậc nhất trên bậc nhất không bao giờ có cực trị. Xem lại mục Cần nhớ Bài 1.17.
+
+Câu 3. [Rất dễ] Hàm số $y = x^3 + 3x^2 + 3x - 2$ có bao nhiêu điểm cực trị?
+Gợi ý 1: Tính đạo hàm $y'$ và đặt nhân tử $3$ ra ngoài.
+Gợi ý 2: Đưa $y'$ về dạng bình phương một tổng để xem nó có đổi dấu không.
+Đáp án: $0$
+Lời giải:
+1. Đạo hàm: $y' = 3x^2 + 6x + 3 = 3(x + 1)^2 \ge 0$ với mọi $x \in \mathbb{R}$.
+2. Dù $y'(-1) = 0$, nhưng $y'$ không đổi dấu qua $x = -1$. Vậy hàm số có $0$ điểm cực trị.
+Nếu sai: Nếu trả lời $1$ là bạn mắc bẫy hễ $y' = 0$ thì có cực trị. Xem lại phần Vì sao và Ví dụ 2 Bài 1.17.
+
+Câu 4. [Rất dễ] Khẳng định sau Đúng hay Sai: "Hàm số $y = x^3 - 3x$ đạt cực đại tại $x = 1$."
+Gợi ý 1: Tính $y' = 3x^2 - 3$ và giải $y' = 0$.
+Gợi ý 2: Xét dấu $y'$ bằng quy tắc "trong trái, ngoài cùng" để phân biệt cực đại và cực tiểu.
+Đáp án: Sai
+Lời giải:
+1. $y' = 3x^2 - 3 = 0 \Leftrightarrow x = -1$ hoặc $x = 1$.
+2. Vì $a_{y'} = 3 > 0$: $y'$ mang dấu $+$ trên $(-\infty; -1)$, dấu $-$ trên $(-1; 1)$, dấu $+$ trên $(1; +\infty)$.
+3. Do đó $x = -1$ là điểm cực đại, còn $x = 1$ là điểm cực tiểu. Khẳng định Sai.
+Nếu sai: Rất hay nhầm giữa hai nghiệm $x = -1$ và $x = 1$ — hãy lập bảng xét dấu rõ ràng. Xem lại Ví dụ 1 Bài 1.17.
+
+Câu 5. [Dễ] Tìm giá trị cực đại của hàm số $y = -x^3 + 3x^2 + 1$.
+Gợi ý 1: Tính $y' = -3x^2 + 6x$, cẩn thận hệ số âm đứng trước $x^2$.
+Gợi ý 2: Xác định điểm cực đại từ bảng xét dấu, rồi thay điểm đó vào hàm $y$ ban đầu.
+Đáp án: $5$
+Lời giải:
+1. $D = \mathbb{R}$. Đạo hàm $y' = -3x^2 + 6x = -3x(x - 2) = 0 \Leftrightarrow x = 0$ hoặc $x = 2$.
+2. Vì $a_{y'} = -3 < 0$, theo "trong trái, ngoài cùng": dấu $-$ trên $(-\infty; 0)$, dấu $+$ trên $(0; 2)$, dấu $-$ trên $(2; +\infty)$.
+3. Tại $x = 2$, $y'$ đổi từ $+$ sang $-$ $\Rightarrow$ đạt cực đại tại $x = 2$. Giá trị cực đại: $y(2) = -8 + 12 + 1 = 5$.
+Nếu sai: Chọn nhầm $x = 0$ (ra $1$) là quên dấu âm của hệ số $-3$ trong $y'$. Xem lại Bài 1.14 và Bài 1.17.
+
+Câu 6. [Dễ] Điểm cực tiểu của đồ thị hàm số $y = x^3 - 3x^2 + 4$ là:
+A. $(2; 0)$
+B. $(0; 4)$
+C. $(2; 4)$
+D. $(0; 2)$
+Gợi ý 1: Tính $y' = 3x^2 - 6x$ rồi giải $y' = 0$.
+Gợi ý 2: Tìm điểm cực tiểu $x_{\text{CT}}$ rồi tính $y(x_{\text{CT}})$ để lập cặp tọa độ $(x; y)$.
+Đáp án: A
+Lời giải:
+1. $y' = 3x^2 - 6x = 3x(x - 2) = 0 \Leftrightarrow x = 0$ hoặc $x = 2$.
+2. Vì $a_{y'} = 3 > 0$: $y'$ đổi từ $-$ sang $+$ tại $x = 2$ (cực tiểu), đổi từ $+$ sang $-$ tại $x = 0$ (cực đại).
+3. Tính $y(2) = 8 - 12 + 4 = 0$. Vậy điểm cực tiểu của đồ thị hàm số là $(2; 0)$. Chọn A.
+Nếu sai: Chọn B là nhầm sang điểm cực đại của đồ thị. Xem lại Ví dụ 1 Bài 1.17.
+
+Câu 7. [Dễ] Hàm số $y = x^4 - 8x^2 + 5$ có bao nhiêu điểm cực tiểu?
+A. $1$
+B. $2$
+C. $3$
+D. $0$
+Gợi ý 1: Tính $y' = 4x^3 - 16x$ và giải $y' = 0$ để được ba nghiệm.
+Gợi ý 2: Đếm số lần $y'$ đổi dấu từ $-$ sang $+$.
+Đáp án: B
+Lời giải:
+1. $D = \mathbb{R}$. Đạo hàm $y' = 4x(x^2 - 4) = 0 \Leftrightarrow x = -2, 0, 2$.
+2. Thử dấu trên $4$ khoảng: $(-\infty; -2)$ dấu $-$; $(-2; 0)$ dấu $+$; $(0; 2)$ dấu $-$; $(2; +\infty)$ dấu $+$.
+3. Đạo hàm đổi dấu từ $-$ sang $+$ tại đúng $2$ điểm: $x = -2$ và $x = 2$. Chọn B.
+Nếu sai: Chọn C là đếm cả điểm cực đại $x = 0$ thay vì chỉ đếm điểm cực tiểu. Xem lại Tự làm lại Bài 1.17.
+
+Câu 8. [Dễ] Cho hàm số $y = \frac{x^2 + 3}{x - 1}$. Hãy tìm: a) điểm cực đại của hàm số; b) giá trị cực tiểu của hàm số.
+Gợi ý 1: Dùng đạo hàm đã tính ở Ví dụ 3 Bài 1.15: $y' = \frac{x^2 - 2x - 3}{(x - 1)^2}$.
+Gợi ý 2: Xét dấu qua hai nghiệm $-1$ và $3$ (cùng điểm gián đoạn $x = 1$).
+Đáp án: a) $-1$; b) $6$
+Lời giải:
+1. $D = \mathbb{R} \setminus \{1\}$. Đạo hàm $y' = \frac{x^2 - 2x - 3}{(x - 1)^2} = 0 \Leftrightarrow x = -1$ hoặc $x = 3$.
+2. Bảng xét dấu: $y' > 0$ trên $(-\infty; -1)$ và $(3; +\infty)$; $y' < 0$ trên $(-1; 1)$ và $(1; 3)$.
+3. Đạt cực đại tại $x = -1$; đạt cực tiểu tại $x = 3$ với $y_{\text{CT}} = y(3) = \frac{9 + 3}{2} = 6$.
+Nếu sai: Kiểm tra lại dấu tại $x = -1$ và $x = 3$; đừng quên thế $x = 3$ vào hàm $y$ ban đầu ở câu b. Xem lại Ví dụ 3 Bài 1.17.
+
+Câu 9. [Vừa] Cho hàm số $y = x + \frac{4}{x}$. Tọa độ điểm cực tiểu của đồ thị hàm số là:
+A. $(-2; -4)$
+B. $(0; 4)$
+C. $(2; -4)$
+D. $(2; 4)$
+Gợi ý 1: Nhớ đạo hàm của $\frac{1}{x}$ là $-\frac{1}{x^2}$, suy ra $y' = 1 - \frac{4}{x^2}$.
+Gợi ý 2: Giải $y' = 0$ để được hai nghiệm $x = -2, x = 2$, rồi lập bảng xét dấu qua $-2, 0, 2$.
+Đáp án: D
+Lời giải:
+1. $D = \mathbb{R} \setminus \{0\}$. Đạo hàm $y' = 1 - \frac{4}{x^2} = \frac{x^2 - 4}{x^2} = 0 \Leftrightarrow x = -2$ hoặc $x = 2$.
+2. Dấu $y'$ cùng dấu $x^2 - 4$: $(-\infty; -2)$ dấu $+$; $(-2; 0)$ dấu $-$; $(0; 2)$ dấu $-$; $(2; +\infty)$ dấu $+$.
+3. Tại $x = 2$, $y'$ đổi dấu từ $-$ sang $+$ $\Rightarrow$ điểm cực tiểu. Tính $y(2) = 2 + \frac{4}{2} = 4$. Vậy điểm cực tiểu của đồ thị là $(2; 4)$. Chọn D.
+Nếu sai: Chọn A là nhầm sang điểm cực đại $(-2; -4)$; chọn B là quên $x = 0$ không thuộc tập xác định. Xem lại Ví dụ 3 Bài 1.17.
+
+Câu 10. [Vừa] Cho hàm số $y = x^4 - 4x^2 + 1$. Hãy tính tổng $y_{\text{CĐ}} + y_{\text{CT}}$.
+Gợi ý 1: Tính $y' = 4x^3 - 8x = 4x(x^2 - 2)$ rồi giải $y' = 0$.
+Gợi ý 2: Thay $x = 0$ và $x^2 = 2$ trực tiếp vào công thức hàm $y$ để không cần khai căn phức tạp.
+Đáp án: $-2$
+Lời giải:
+1. $D = \mathbb{R}$. Đạo hàm $y' = 4x(x^2 - 2) = 0 \Leftrightarrow x = 0$ hoặc $x = \pm\sqrt{2}$.
+2. Thử dấu: $(-\infty; -\sqrt{2})$ dấu $-$; $(-\sqrt{2}; 0)$ dấu $+$; $(0; \sqrt{2})$ dấu $-$; $(\sqrt{2}; +\infty)$ dấu $+$.
+3. Cực đại tại $x = 0$: $y_{\text{CĐ}} = 1$. Cực tiểu tại $x = \pm\sqrt{2}$ (có $x^2 = 2$, $x^4 = 4$): $y_{\text{CT}} = 4 - 4 \cdot 2 + 1 = -3$.
+4. Tổng $y_{\text{CĐ}} + y_{\text{CT}} = 1 + (-3) = -2$.
+Nếu sai: Khi thay $x = \pm\sqrt{2}$, chỉ cần nhớ $x^2 = 2$ và $x^4 = (x^2)^2 = 4$ để tránh sai dấu. Xem lại Tự làm lại Bài 1.17.
+
+**Từ khóa tìm video**
+
+- Quy trình tìm cực trị hàm đa thức và phân thức bằng đạo hàm
+- Bẫy đạo hàm bằng 0 nhưng không phải cực trị toán 12
+
+### Bài 1.18. Khái niệm GTLN, GTNN; phân biệt với cực trị và cách đọc từ đồ thị, bảng biến thiên
+
+**Cần nhớ**
+
+Ở Bài 1.16 và 1.17, ta đã tìm các "đỉnh đồi" và "đáy thung lũng" cục bộ (gọi là cực trị). Sang bài này, ta xét câu hỏi mang tính toàn cục hơn: trên **một tập $D$ xác định trước**, đâu là điểm cao nhất và đâu là điểm thấp nhất thực sự?
+
+**1. Định nghĩa ngắn gọn:**
+Cho hàm số $y = f(x)$ xác định trên tập $D$.
+- Số $M$ gọi là **giá trị lớn nhất (GTLN)** của $f$ trên $D$, kí hiệu $M = \max_{x \in D} f(x)$, nếu:
+  1. $f(x) \le M$ với **mọi** $x \in D$, và
+  2. **Tồn tại ít nhất một** điểm $x_0 \in D$ sao cho $f(x_0) = M$ (bắt buộc phải chạm tới được!).
+- Số $m$ gọi là **giá trị nhỏ nhất (GTNN)** của $f$ trên $D$, kí hiệu $m = \min_{x \in D} f(x)$, nếu:
+  1. $f(x) \ge m$ với **mọi** $x \in D$, và
+  2. **Tồn tại ít nhất một** điểm $x_0 \in D$ sao cho $f(x_0) = m$.
+
+**2. Bảng phân biệt Cực trị với GTLN, GTNN:**
+
+| Tiêu chí | Cực đại / Cực tiểu | GTLN ($\max$) / GTNN ($\min$) |
+|---|---|---|
+| Phạm vi so sánh | **Cục bộ** (chỉ so trong một khoảng nhỏ quanh $x_0$) | **Toàn cục** (so trên **toàn bộ** tập $D$ đang xét) |
+| Có thể đạt ở đầu mút đoạn $[a; b]$ không? | **Không** (chỉ ở bên trong) | **Có** (rất hay rơi đúng vào $a$ hoặc $b$) |
+| Số lượng giá trị | Có thể có nhiều giá trị cực đại / cực tiểu khác nhau | Nếu tồn tại thì chỉ có **duy nhất $1$** số $\max$ và **duy nhất $1$** số $\min$ |
+| Nếu là hàm số $y$ tăng/giảm tới $\pm\infty$ hoặc đầu mút ngoặc tròn | Không ảnh hưởng tới cực trị ở bên trong | Có thể làm **không tồn tại** $\max$ hoặc $\min$ |
+
+**3. Cách đọc từ đồ thị và bảng biến thiên (BBT):**
+- Nhìn **dòng $y$** (tung độ): điểm **cao nhất** có thể chạm tới là $\max$; điểm **thấp nhất** có thể chạm tới là $\min$.
+- Chú ý **dấu ngoặc**:
+  - **Ngoặc vuông** `[` hoặc `]`: điểm đầu mút **thuộc** tập $D$, nên giá trị $y$ tại đó **được phép** lấy làm $\max$ hoặc $\min$.
+  - **Ngoặc tròn** `(` hoặc `)`: điểm đầu mút **không thuộc** tập $D$. Nếu giá trị cao nhất (hoặc thấp nhất) chỉ nằm ở đầu mút ngoặc tròn, hàm số **không có** GTLN (hoặc GTNN) tại đó.
+  - Có mũi tên đi tới $+\infty$: **không có** GTLN. Có mũi tên đi tới $-\infty$: **không có** GTNN.
+
+**Vì sao**
+
+Tại sao cần điều kiện thứ hai ("bắt buộc phải tồn tại $x_0 \in D$ sao cho $f(x_0) = M$")? Hãy tưởng tượng bạn xét hàm $y = x$ trên khoảng mở $(0; 5)$.
+
+Mọi số $x$ trong khoảng $(0; 5)$ đều nhỏ hơn $5$. Nhưng có số nào **thuộc** khoảng $(0; 5)$ mà bằng đúng $5$ không? Không!
+
+Bạn chọn $4{,}9$ thì còn số $4{,}99$ lớn hơn; chọn $4{,}999$ thì lại có $4{,}9999$ lớn hơn nữa. Vì không thể chỉ ra một con số lớn nhất cuối cùng trong $(0; 5)$, ta phải nói hàm số **không có GTLN** trên khoảng $(0; 5)$. Ngược lại, trên đoạn đóng $[0; 5]$ (có ngoặc vuông), số $5$ thuộc tập đang xét nên GTLN bằng $5$ (đạt tại $x = 5$).
+
+**Ví dụ mẫu**
+
+**Ví dụ 1 [Rất dễ].** Cho hàm số $y = f(x)$ liên tục trên đoạn $[-1; 3]$ có bảng biến thiên sau:
+
+| $x$ | $-1$ | | $1$ | | $3$ |
+|---|---|---|---|---|---|
+| $y'$ | | $+$ | $0$ | $-$ | |
+| $y$ | $2$ | $\nearrow$ | $5$ | $\searrow$ | $-1$ |
+
+Tìm $\max_{[-1; 3]} f(x)$ và $\min_{[-1; 3]} f(x)$.
+
+**Lời giải:**
+
+1. Đọc tất cả các mốc giá trị trên dòng $y$ (vì cả hai đầu mút đều dùng ngoặc vuông nên đều thuộc đoạn $[-1; 3]$): $f(-1) = 2$, $f(1) = 5$, $f(3) = -1$.
+2. Số lớn nhất trong ba giá trị là $5$ (đạt tại $x = 1$). Vậy $\max_{[-1; 3]} f(x) = 5$.
+3. Số nhỏ nhất trong ba giá trị là $-1$ (đạt tại $x = 3$). Vậy $\min_{[-1; 3]} f(x) = -1$.
+
+**Ví dụ 2 [Dễ].** Cho hàm số $y = f(x)$ liên tục trên đoạn $[-2; 3]$ có bảng biến thiên:
+
+| $x$ | $-2$ | | $-1$ | | $1$ | | $3$ |
+|---|---|---|---|---|---|---|---|
+| $y'$ | | $+$ | $0$ | $-$ | $0$ | $+$ | |
+| $y$ | $-3$ | $\nearrow$ | $1$ | $\searrow$ | $-2$ | $\nearrow$ | $4$ |
+
+Hãy chỉ ra GTLN, GTNN trên $[-2; 3]$ và so sánh với giá trị cực đại, cực tiểu.
+
+**Lời giải:**
+
+1. Cực trị nằm ở bên trong đoạn: giá trị cực đại là $y_{\text{CĐ}} = 1$ (tại $x = -1$); giá trị cực tiểu là $y_{\text{CT}} = -2$ (tại $x = 1$).
+2. Đọc thêm hai đầu mút: $f(-2) = -3$ và $f(3) = 4$.
+3. So sánh cả 4 số $\{-3; 1; -2; 4\}$:
+   - $\max_{[-2; 3]} f(x) = 4$ (đạt tại đầu mút $x = 3$, **lớn hơn** giá trị cực đại $1$).
+   - $\min_{[-2; 3]} f(x) = -3$ (đạt tại đầu mút $x = -2$, **nhỏ hơn** giá trị cực tiểu $-2$).
+4. Kết luận này nhắc lại một sự thật quan trọng: GTLN và GTNN hoàn toàn có thể rơi vào hai đầu mút, không nhất thiết trùng với cực trị.
+
+**Ví dụ 3 [Vừa].** Đọc GTLN và GTNN (nếu có) của hai hàm số từ bảng biến thiên sau:
+
+a) Trên khoảng $(-1; 3)$:
+
+| $x$ | $-1$ | | $1$ | | $3$ |
+|---|---|---|---|---|---|
+| $y'$ | | $-$ | $0$ | $+$ | |
+| $y$ | $4$ | $\searrow$ | $-2$ | $\nearrow$ | $5$ |
+
+b) Trên khoảng $(0; +\infty)$:
+
+| $x$ | $0$ | | $2$ | | $+\infty$ |
+|---|---|---|---|---|---|
+| $y'$ | | $+$ | $0$ | $-$ | |
+| $y$ | $-\infty$ | $\nearrow$ | $3$ | $\searrow$ | $1$ |
+
+**Lời giải:**
+
+1. **Câu a:** trên $(-1; 3)$, hai đầu mút $x = -1$ và $x = 3$ dùng ngoặc tròn nên **không** thuộc tập xét. Mốc thấp nhất là $y = -2$ đạt tại $x = 1 \in (-1; 3)$, nên $\min_{(-1; 3)} f(x) = -2$. Đầu cao nhất $y = 5$ chỉ tiến tới khi $x \to 3^-$ (không đạt được), nên hàm số **không có GTLN** trên $(-1; 3)$.
+2. **Câu b:** trên $(0; +\infty)$, hàm đi từ $-\infty$ lên $3$ (tại $x = 2$), rồi giảm dần về $1$ (khi $x \to +\infty$). Vì $x = 2$ thuộc tập xét nên $\max_{(0; +\infty)} f(x) = 3$. Vì nhánh bên trái tiến về $-\infty$ nên hàm số **không có GTNN** trên $(0; +\infty)$.
+
+**Tự làm lại**
+
+Bạn hãy quan sát bảng biến thiên của hàm số $y = f(x)$ trên nửa khoảng $[-2; 2)$ và điền vào chỗ trống [......]:
+
+| $x$ | $-2$ | | $-1$ | | $1$ | | $2$ |
+|---|---|---|---|---|---|---|---|
+| $y'$ | | $-$ | $0$ | $+$ | $0$ | $-$ | |
+| $y$ | $4$ | $\searrow$ | $-3$ | $\nearrow$ | $4$ | $\searrow$ | $0$ |
+
+1. Đầu mút $x = -2$ dùng ngoặc [......] nên giá trị $f(-2) = 4$ **thuộc** tập giá trị; đầu mút $x = 2$ dùng ngoặc [......] nên không thuộc tập xét.
+2. Giá trị nhỏ nhất trên $[-2; 2)$ là $m =$ [......], đạt tại $x =$ [......].
+3. Giá trị lớn nhất trên $[-2; 2)$ là $M =$ [......], đạt tại hai điểm là $x =$ [......] và $x =$ [......].
+
+Lời giải:
+
+**Bước 1:** Đầu mút $x = -2$ dùng ngoặc **vuông** (`[`) nên $f(-2) = 4$ được tính; đầu mút $x = 2$ dùng ngoặc **tròn** (`)`) nên không được tính.
+
+**Bước 2:** Điểm thấp nhất trên dòng $y$ là $-3$, đạt tại $x = -1 \in [-2; 2)$. Vậy $\min_{[-2; 2)} f(x) = -3$.
+
+**Bước 3:** Điểm cao nhất trên dòng $y$ là $4$, đạt tại cả $x = -2$ và $x = 1$ (đều thuộc $[-2; 2)$). Vậy $\max_{[-2; 2)} f(x) = 4$.
+
+**Luyện tập**
+
+Câu 1. [Rất dễ] Cho hàm số liên tục trên đoạn $[-2; 2]$ có bảng biến thiên sau. Tìm $\max_{[-2; 2]} f(x)$.
+
+| $x$ | $-2$ | | $0$ | | $2$ |
+|---|---|---|---|---|---|
+| $y'$ | | $+$ | $0$ | $-$ | |
+| $y$ | $1$ | $\nearrow$ | $5$ | $\searrow$ | $-3$ |
+
+Gợi ý 1: Đọc ba giá trị trên dòng $y$.
+Gợi ý 2: Chọn số lớn nhất trong ba giá trị đó.
+Đáp án: $5$
+Lời giải:
+1. Ba mốc giá trị trên dòng $y$ là $1$, $5$ và $-3$.
+2. Số lớn nhất là $5$ (đạt tại $x = 0 \in [-2; 2]$). Vậy $\max_{[-2; 2]} f(x) = 5$.
+Nếu sai: Đừng ghi $x = 0$; câu hỏi GTLN luôn hỏi giá trị $y$. Xem lại Ví dụ 1 Bài 1.18.
+
+Câu 2. [Rất dễ] Khẳng định sau Đúng hay Sai: "Giá trị lớn nhất của hàm số trên đoạn $[a; b]$ luôn bằng giá trị cực đại của hàm số đó."
+Gợi ý 1: Nhớ lại Ví dụ 2 trong bài học này.
+Gợi ý 2: Giá trị ở đầu mút đoạn $[a; b]$ có thể cao hơn đỉnh cực đại bên trong không?
+Đáp án: Sai
+Lời giải:
+1. Giá trị lớn nhất trên $[a; b]$ có thể đạt tại một trong hai đầu mút $a$ hoặc $b$, thậm chí hàm không có cực trị nào vẫn có GTLN.
+2. Ví dụ 2 cho thấy $\max = 4 > y_{\text{CĐ}} = 1$. Vậy khẳng định Sai.
+Nếu sai: Xem lại bảng phân biệt giữa Cực trị và GTLN, GTNN ở Bài 1.18.
+
+Câu 3. [Rất dễ] Dùng lại bảng biến thiên của Câu 1 (trên đoạn $[-2; 2]$). Tìm $\min_{[-2; 2]} f(x)$.
+Gợi ý 1: So sánh ba mốc giá trị $1$, $5$ và $-3$ trên dòng $y$.
+Gợi ý 2: Kiểm tra xem đầu mút $x = 2$ có dùng ngoặc vuông không.
+Đáp án: $-3$
+Lời giải:
+1. Vì $x = 2$ thuộc đoạn $[-2; 2]$, nên $f(2) = -3$ được tính.
+2. Số nhỏ nhất trong $\{1; 5; -3\}$ là $-3$. Vậy $\min_{[-2; 2]} f(x) = -3$.
+Nếu sai: Đừng bỏ sót giá trị ở đầu mút khi đoạn dùng ngoặc vuông. Xem lại Ví dụ 1 Bài 1.18.
+
+Câu 4. [Rất dễ] Khẳng định sau Đúng hay Sai: "Nếu hàm số chỉ tiến tới $7$ khi $x$ tiến tới đầu mút ngoặc tròn và mọi giá trị trên khoảng đều nhỏ hơn $7$ thì hàm số không có GTLN trên khoảng đó."
+Gợi ý 1: Kiểm tra điều kiện thứ hai trong định nghĩa GTLN ở mục Cần nhớ.
+Gợi ý 2: Có tồn tại $x_0$ trong khoảng sao cho $f(x_0) = 7$ không?
+Đáp án: Đúng
+Lời giải:
+1. Vì mọi $x$ thuộc khoảng đều cho $f(x) < 7$, không tồn tại điểm $x_0$ nào đạt giá trị $7$.
+2. Do đó hàm số không có GTLN trên khoảng đó. Khẳng định Đúng.
+Nếu sai: Đọc lại phần Vì sao Bài 1.18.
+
+Câu 5. [Dễ] Cho hàm số liên tục trên đoạn $[-1; 4]$ có bảng biến thiên sau. Ghi: a) $\max_{[-1; 4]} f(x)$; b) $\min_{[-1; 4]} f(x)$.
+
+| $x$ | $-1$ | | $2$ | | $4$ |
+|---|---|---|---|---|---|
+| $y'$ | | $-$ | $0$ | $+$ | |
+| $y$ | $6$ | $\searrow$ | $-2$ | $\nearrow$ | $3$ |
+
+Gợi ý 1: Liệt kê ba giá trị trên dòng $y$: $6$, $-2$ và $3$.
+Gợi ý 2: So sánh để lấy số lớn nhất (câu a) và số nhỏ nhất (câu b).
+Đáp án: a) $6$; b) $-2$
+Lời giải:
+1. Ba mốc giá trị là $f(-1) = 6$, $f(2) = -2$, $f(4) = 3$.
+2. Do đó $\max_{[-1; 4]} f(x) = 6$ (tại $x = -1$) và $\min_{[-1; 4]} f(x) = -2$ (tại $x = 2$).
+Nếu sai: Nếu ghi câu a là $3$ thì bạn quên so sánh với đầu mút trái $x = -1$. Xem lại Ví dụ 2 Bài 1.18.
+
+Câu 6. [Dễ] Cho hàm số liên tục trên khoảng $(0; 3)$ có bảng biến thiên:
+
+| $x$ | $0$ | | $1$ | | $3$ |
+|---|---|---|---|---|---|
+| $y'$ | | $+$ | $0$ | $-$ | |
+| $y$ | $-\infty$ | $\nearrow$ | $4$ | $\searrow$ | $0$ |
+
+Khẳng định nào sau đây là ĐÚNG?
+A. GTLN bằng $4$ và GTNN bằng $0$.
+B. Không có GTLN và GTNN bằng $0$.
+C. GTLN bằng $4$ và không có GTNN.
+D. Không có GTLN và không có GTNN.
+Gợi ý 1: Kiểm tra điểm $x = 1$ có nằm trong $(0; 3)$ để đạt được $y = 4$ không.
+Gợi ý 2: Nhìn đầu bên trái (tiến tới $-\infty$) để quyết định hàm có GTNN không.
+Đáp án: C
+Lời giải:
+1. Vì $x = 1 \in (0; 3)$ và $y$ luôn $\le 4$, nên GTLN bằng $4$.
+2. Khi $x \to 0^+$, $y \to -\infty$, nên hàm số không có GTNN. Chọn C.
+Nếu sai: Chọn A là mắc bẫy nhìn số $0$ ở bên phải tưởng là GTNN mà quên nhánh $-\infty$. Xem lại Ví dụ 3 Bài 1.18.
+
+Câu 7. [Dễ] Cho hàm số liên tục trên đoạn $[-3; 2]$ có bảng biến thiên sau. Giá trị $x$ làm hàm số đạt GTNN là bao nhiêu?
+
+| $x$ | $-3$ | | $-1$ | | $1$ | | $2$ |
+|---|---|---|---|---|---|---|---|
+| $y'$ | | $-$ | $0$ | $+$ | $0$ | $-$ | |
+| $y$ | $2$ | $\searrow$ | $-4$ | $\nearrow$ | $3$ | $\searrow$ | $1$ |
+
+Gợi ý 1: Tìm giá trị nhỏ nhất trên dòng $y$ trước.
+Gợi ý 2: Đề bài hỏi **giá trị $x$** làm hàm số đạt GTNN, hãy gióng thẳng lên dòng $x$.
+Đáp án: $-1$
+Lời giải:
+1. Trên dòng $y$, số nhỏ nhất trong $\{2; -4; 3; 1\}$ là $-4$.
+2. Gióng lên dòng $x$, giá trị $y = -4$ đạt tại $x = -1$.
+Nếu sai: Nếu ghi $-4$ là bạn đã ghi GTNN ($y$) thay vì điểm đạt GTNN ($x$). Xem lại yêu cầu đề bài.
+
+Câu 8. [Dễ] Cho hàm số có bảng biến thiên trên nửa khoảng $(-2; 2]$. Tìm GTLN của hàm số trên $(-2; 2]$.
+
+| $x$ | $-2$ | | $0$ | | $2$ |
+|---|---|---|---|---|---|
+| $y'$ | | $+$ | $0$ | $-$ | |
+| $y$ | $-1$ | $\nearrow$ | $5$ | $\searrow$ | $1$ |
+
+Gợi ý 1: Xác định điểm đạt giá trị cao nhất trên dòng $y$.
+Gợi ý 2: Kiểm tra xem điểm $x = 0$ có thuộc $(-2; 2]$ không.
+Đáp án: $5$
+Lời giải:
+1. Hàm số tăng từ $-1$ lên $5$ (tại $x = 0$) rồi giảm xuống $1$ (tại $x = 2$).
+2. Vì $x = 0 \in (-2; 2]$, giá trị lớn nhất là $\max_{(-2; 2]} f(x) = 5$.
+Nếu sai: Chú ý đề hỏi GTLN (đạt tại $0$ bên trong), không phải GTNN (ở đầu mút ngoặc tròn $-2$). Xem lại Tự làm lại Bài 1.18.
+
+Câu 9. [Vừa] Cho hàm số có bảng biến thiên trên $(-\infty; 2]$:
+
+| $x$ | $-\infty$ | | $-1$ | | $1$ | | $2$ |
+|---|---|---|---|---|---|---|---|
+| $y'$ | | $+$ | $0$ | $-$ | $0$ | $+$ | |
+| $y$ | $-\infty$ | $\nearrow$ | $3$ | $\searrow$ | $-2$ | $\nearrow$ | $4$ |
+
+Trên $(-\infty; 2]$, khẳng định nào sau đây là ĐÚNG?
+A. GTLN bằng $4$ tại $x = 2$, không có GTNN.
+B. GTLN bằng $3$ tại $x = -1$, GTNN bằng $-2$ tại $x = 1$.
+C. GTLN bằng $4$ tại $x = 2$, GTNN bằng $-2$ tại $x = 1$.
+D. Không có GTLN, GTNN bằng $-2$ tại $x = 1$.
+Gợi ý 1: So sánh hai giá trị cao là $y_{\text{CĐ}} = 3$ và đầu mút $f(2) = 4$ (nhớ $x = 2$ có ngoặc vuông).
+Gợi ý 2: Nhìn đầu bên trái khi $x \to -\infty$ để kiểm tra GTNN.
+Đáp án: A
+Lời giải:
+1. Giá trị cao nhất trên $(-\infty; 2]$ là $4$, đạt tại đầu mút $x = 2$ (ngoặc vuông nên thuộc tập xét).
+2. Khi $x \to -\infty$, $y \to -\infty$ nên không có GTNN. Chọn A.
+Nếu sai: Chọn B hoặc C là nhầm giữa cực tiểu ($-2$) và GTNN toàn cục. Xem lại Ví dụ 2 và Ví dụ 3 Bài 1.18.
+
+Câu 10. [Vừa] Cho hàm số có bảng biến thiên trên nửa khoảng $[-2; 3)$:
+
+| $x$ | $-2$ | | $0$ | | $2$ | | $3$ |
+|---|---|---|---|---|---|---|---|
+| $y'$ | | $-$ | $0$ | $+$ | $0$ | $-$ | |
+| $y$ | $5$ | $\searrow$ | $-1$ | $\nearrow$ | $4$ | $\searrow$ | $-1$ |
+
+Tính tổng $\max_{[-2; 3)} f(x) + \min_{[-2; 3)} f(x)$.
+Gợi ý 1: Tìm điểm cao nhất trong $\{5; 4\}$ và kiểm tra có thuộc $[-2; 3)$ không.
+Gợi ý 2: Dù $x = 3$ dùng ngoặc tròn, kiểm tra xem giá trị $-1$ có đạt được tại một điểm khác **bên trong** $[-2; 3)$ không.
+Đáp án: $4$
+Lời giải:
+1. Mốc cao nhất là $5$, đạt tại $x = -2 \in [-2; 3)$ (ngoặc vuông) $\Rightarrow \max_{[-2; 3)} f(x) = 5$.
+2. Mốc thấp nhất là $-1$: dù không lấy ở $x = 3$, nhưng hàm vẫn **đạt được** $y = -1$ tại $x = 0 \in [-2; 3)$ $\Rightarrow \min_{[-2; 3)} f(x) = -1$.
+3. Tổng $\max + \min = 5 + (-1) = 4$.
+Nếu sai: Đừng vội kết luận không có GTNN chỉ vì đầu mút ngoặc tròn $3$ có số $-1$ — hãy kiểm tra xem điểm nào bên trong cũng đạt $-1$. Xem lại Tự làm lại Bài 1.18.
+
+**Từ khóa tìm video**
+
+- Phân biệt giá trị lớn nhất nhỏ nhất và cực trị toán 12
+- Đọc GTLN GTNN từ đồ thị và bảng biến thiên dấu ngoặc tròn vuông
+
+### Bài 1.19. Quy tắc 3 bước tìm GTLN, GTNN của hàm số liên tục trên một đoạn [a; b]
+
+**Cần nhớ**
+
+Ở Bài 1.18, bạn đã biết cách đọc GTLN và GTNN từ bảng biến thiên. Với trường hợp đặc biệt nhưng xuất hiện nhiều nhất trong đề thi — **tìm GTLN, GTNN của hàm số liên tục trên một đoạn đóng $[a; b]$** — ta có một quy tắc cực gọn, **không cần lập bảng biến thiên**.
+
+**Điều kiện kiểm tra trước khi làm:** đảm bảo hàm số $f(x)$ **liên tục** trên đoạn $[a; b]$ (với hàm đa thức thì luôn liên tục; với hàm phân thức phải kiểm tra **không có** nghiệm mẫu nào nằm trong $[a; b]$).
+
+**Quy tắc 3 bước tìm GTLN, GTNN của $f(x)$ trên đoạn $[a; b]$:**
+
+1. **Bước 1 (Tìm các điểm tới hạn bên trong đoạn):** tính đạo hàm $f'(x)$. Giải $f'(x) = 0$ (và tìm nơi $f'(x)$ không xác định nếu có), rồi **CHỈ GIỮ LẠI** các điểm $x_1, x_2, \dots$ nằm **bên trong khoảng $(a; b)$**. Loại bỏ mọi điểm nằm ngoài $[a; b]$.
+2. **Bước 2 (Tính giá trị hàm số):** thay tất cả các điểm vào **hàm số $f(x)$ ban đầu** để tính:
+   - Hai đầu mút: $f(a)$ và $f(b)$.
+   - Các điểm đã giữ lại ở Bước 1: $f(x_1), f(x_2), \dots$
+3. **Bước 3 (So sánh và kết luận):**
+   - Số lớn nhất trong các giá trị vừa tính là $\max_{[a; b]} f(x)$.
+   - Số nhỏ nhất trong các giá trị vừa tính là $\min_{[a; b]} f(x)$.
+
+**Bảng nhắc lỗi sai hay gặp nhất:**
+
+| Lỗi thường mắc | Cách tránh |
+|---|---|
+| Quên loại nghiệm nằm ngoài khoảng $(a; b)$ | Ngay sau khi giải $f'(x) = 0$, ghi rõ chữ **"(nhận)"** hoặc **"(loại)"** cạnh mỗi nghiệm. |
+| Thay nhầm $x$ vào $f'(x)$ thay vì $f(x)$ | Gạch chân công thức hàm ban đầu $f(x)$ trước khi tính Bước 2. |
+| Quên tính hai đầu mút $f(a)$ và $f(b)$ | Luôn viết $f(a) = \dots$ và $f(b) = \dots$ lên hai dòng đầu tiên của Bước 2. |
+
+**Vì sao**
+
+Tại sao ta lại không cần lập bảng biến thiên khi hàm liên tục trên đoạn đóng $[a; b]$?
+
+Bởi vì theo một định lí quan trọng của giải tích (định lí Weierstrass), mọi hàm số liên tục trên một đoạn đóng $[a; b]$ **chắc chắn** có GTLN và GTNN. Những giá trị cao nhất hay thấp nhất đó chỉ có thể rơi vào một trong hai nơi:
+- Hoặc tại **hai đầu mút** $a$ và $b$.
+- Hoặc tại **điểm cực trị bên trong** $(a; b)$ (nơi $f'(x) = 0$ hoặc không xác định).
+
+Vì ta đã gom **tất cả** các ứng cử viên đó lại rồi so sánh trực tiếp, số lớn nhất chắc chắn là $\max$ và số nhỏ nhất chắc chắn là $\min$. Một điểm nằm ngoài $(a; b)$ không phải ứng cử viên vì nó không nằm trong đoạn đang xét — nếu lỡ tính nhầm nó vào, kết quả sẽ sai hoàn toàn!
+
+**Ví dụ mẫu**
+
+**Ví dụ 1 [Rất dễ].** Tìm GTLN và GTNN của hàm số $f(x) = x^2 - 4x + 1$ trên đoạn $[0; 3]$.
+
+**Lời giải:**
+
+1. Hàm đa thức nên liên tục trên $[0; 3]$.
+2. **Bước 1:** $f'(x) = 2x - 4$. Giải $f'(x) = 0 \Leftrightarrow 2x - 4 = 0 \Leftrightarrow x = 2$. Vì $0 < 2 < 3$, ta **nhận** $x = 2$.
+3. **Bước 2:** tính giá trị tại hai đầu mút và điểm $x = 2$:
+   - $f(0) = 0^2 - 4 \cdot 0 + 1 = 1$.
+   - $f(3) = 3^2 - 4 \cdot 3 + 1 = 9 - 12 + 1 = -2$.
+   - $f(2) = 2^2 - 4 \cdot 2 + 1 = 4 - 8 + 1 = -3$.
+4. **Bước 3:** so sánh ba số $\{1; -2; -3\}$:
+   - $\max_{[0; 3]} f(x) = 1$ (đạt tại $x = 0$).
+   - $\min_{[0; 3]} f(x) = -3$ (đạt tại $x = 2$).
+
+**Ví dụ 2 [Dễ].** Tìm GTLN và GTNN của hàm số $f(x) = x^3 - 3x^2 - 9x + 2$ trên đoạn $[0; 4]$.
+
+**Lời giải:**
+
+1. Hàm đa thức nên liên tục trên $[0; 4]$.
+2. **Bước 1:** $f'(x) = 3x^2 - 6x - 9$. Giải $f'(x) = 0 \Leftrightarrow x^2 - 2x - 3 = 0 \Leftrightarrow x = -1$ hoặc $x = 3$.
+   - $x = -1 \notin (0; 4)$ $\Rightarrow$ **loại**.
+   - $x = 3 \in (0; 4)$ $\Rightarrow$ **nhận**.
+3. **Bước 2:** tính ba giá trị:
+   - $f(0) = 2$.
+   - $f(4) = 4^3 - 3 \cdot 4^2 - 9 \cdot 4 + 2 = 64 - 48 - 36 + 2 = -18$.
+   - $f(3) = 3^3 - 3 \cdot 3^2 - 9 \cdot 3 + 2 = 27 - 27 - 27 + 2 = -25$.
+4. **Bước 3:** so sánh $\{2; -18; -25\}$:
+   - $\max_{[0; 4]} f(x) = 2$ (đạt tại $x = 0$).
+   - $\min_{[0; 4]} f(x) = -25$ (đạt tại $x = 3$).
+
+**Ví dụ 3 [Vừa].** Tìm GTLN và GTNN của hàm số phân thức $f(x) = \frac{2x - 1}{x + 1}$ trên đoạn $[0; 2]$.
+
+**Lời giải:**
+
+1. **Kiểm tra điều kiện:** mẫu số $x + 1 = 0 \Leftrightarrow x = -1 \notin [0; 2]$. Do đó hàm số liên tục trên đoạn $[0; 2]$.
+2. **Bước 1:** tính đạo hàm $f'(x) = \frac{2 \cdot 1 - 1 \cdot (-1)}{(x + 1)^2} = \frac{3}{(x + 1)^2} > 0$ với mọi $x \in [0; 2]$. Phương trình $f'(x) = 0$ vô nghiệm.
+3. **Bước 2:** chỉ cần tính giá trị tại hai đầu mút:
+   - $f(0) = \frac{2 \cdot 0 - 1}{0 + 1} = -1$.
+   - $f(2) = \frac{2 \cdot 2 - 1}{2 + 1} = \frac{3}{3} = 1$.
+4. **Bước 3:** so sánh $\{-1; 1\}$:
+   - $\min_{[0; 2]} f(x) = -1$ (đạt tại $x = 0$).
+   - $\max_{[0; 2]} f(x) = 1$ (đạt tại $x = 2$).
+
+**Tự làm lại**
+
+Bạn hãy điền vào chỗ trống [......] để tìm GTLN và GTNN của $f(x) = x^3 - 3x + 1$ trên đoạn $[-2; 2]$:
+
+1. **Bước 1:** $f'(x) =$ [......]. Giải $f'(x) = 0$ được hai nghiệm $x =$ [......] và $x =$ [......]. Cả hai đều thuộc khoảng $(-2; 2)$ nên đều **nhận**.
+2. **Bước 2:** Tính 4 giá trị:
+   - $f(-2) = (-2)^3 - 3(-2) + 1 =$ [......].
+   - $f(2) = 2^3 - 3 \cdot 2 + 1 =$ [......].
+   - $f(-1) = (-1)^3 - 3(-1) + 1 =$ [......].
+   - $f(1) = 1^3 - 3 \cdot 1 + 1 =$ [......].
+3. **Bước 3:** Kết luận: $\max_{[-2; 2]} f(x) =$ [......] (đạt tại $x = -1$ và $x = 2$); $\min_{[-2; 2]} f(x) =$ [......] (đạt tại $x = -2$ và $x = 1$).
+
+Lời giải:
+
+**Bước 1:** $f'(x) = 3x^2 - 3$. Giải $f'(x) = 0 \Leftrightarrow x^2 = 1 \Leftrightarrow x = -1$ hoặc $x = 1$ (đều thuộc $(-2; 2)$).
+
+**Bước 2:**
+- $f(-2) = -8 + 6 + 1 = -1$.
+- $f(2) = 8 - 6 + 1 = 3$.
+- $f(-1) = -1 + 3 + 1 = 3$.
+- $f(1) = 1 - 3 + 1 = -1$.
+
+**Bước 3:** $\max_{[-2; 2]} f(x) = 3$ (đạt tại $x = -1$ và $x = 2$); $\min_{[-2; 2]} f(x) = -1$ (đạt tại $x = -2$ và $x = 1$).
+
+**Luyện tập**
+
+Câu 1. [Rất dễ] Tìm GTLN của hàm số $f(x) = x^2 - 2x + 5$ trên đoạn $[0; 3]$.
+Gợi ý 1: Tìm nghiệm của $f'(x) = 2x - 2 = 0$ xem có nằm trong $(0; 3)$ không.
+Gợi ý 2: Tính $f(0), f(1), f(3)$ rồi chọn số lớn nhất.
+Đáp án: $8$
+Lời giải:
+1. $f'(x) = 2x - 2 = 0 \Leftrightarrow x = 1 \in (0; 3)$ (nhận).
+2. Tính $f(0) = 5$; $f(1) = 4$; $f(3) = 9 - 6 + 5 = 8$.
+3. Vậy $\max_{[0; 3]} f(x) = 8$ (đạt tại $x = 3$).
+Nếu sai: Đừng quên tính hai đầu mút $0$ và $3$ mà chỉ tính tại $x = 1$. Xem lại Ví dụ 1 Bài 1.19.
+
+Câu 2. [Rất dễ] Khẳng định sau Đúng hay Sai: "Khi tìm GTLN, GTNN của $f(x)$ trên $[a; b]$, nếu nghiệm của $f'(x) = 0$ nằm ngoài khoảng $(a; b)$ thì ta vẫn giữ lại để so sánh."
+Gợi ý 1: Đọc lại Bước 1 trong Quy tắc 3 bước.
+Gợi ý 2: Những điểm nằm ngoài $[a; b]$ có thuộc phạm vi đang xét không?
+Đáp án: Sai
+Lời giải:
+1. Ta chỉ giữ lại các nghiệm nằm bên trong khoảng $(a; b)$.
+2. Nghiệm nằm ngoài $(a; b)$ phải loại bỏ vì không thuộc đoạn đang xét. Vậy khẳng định Sai.
+Nếu sai: Xem lại Ví dụ 2 Bài 1.19 (đã loại $x = -1 \notin (0; 4)$).
+
+Câu 3. [Rất dễ] Tìm GTNN của hàm số $f(x) = x^3 - 3x + 2$ trên đoạn $[0; 2]$.
+Gợi ý 1: Tính $f'(x) = 3x^2 - 3$ và nhớ chỉ giữ nghiệm thuộc $(0; 2)$.
+Gợi ý 2: Tính $f(0), f(1), f(2)$ rồi chọn số nhỏ nhất.
+Đáp án: $0$
+Lời giải:
+1. $f'(x) = 3x^2 - 3 = 0 \Leftrightarrow x = -1$ (loại) hoặc $x = 1$ (nhận).
+2. Tính $f(0) = 2$; $f(1) = 1 - 3 + 2 = 0$; $f(2) = 8 - 6 + 2 = 4$.
+3. Vậy $\min_{[0; 2]} f(x) = 0$ (đạt tại $x = 1$).
+Nếu sai: Kiểm tra lại dấu khi tính $f(1)$ và đừng giữ nghiệm $x = -1 \notin (0; 2)$. Xem lại Ví dụ 2 Bài 1.19.
+
+Câu 4. [Rất dễ] Khẳng định sau Đúng hay Sai: "Hàm số $f(x) = \frac{x + 2}{x - 1}$ liên tục trên đoạn $[2; 4]$."
+Gợi ý 1: Tìm giá trị $x$ làm mẫu số bằng $0$.
+Gợi ý 2: Kiểm tra xem giá trị đó có nằm trong đoạn $[2; 4]$ hay không.
+Đáp án: Đúng
+Lời giải:
+1. Điều kiện xác định: $x - 1 \ne 0 \Leftrightarrow x \ne 1$.
+2. Vì $1 \notin [2; 4]$, hàm số xác định và liên tục trên toàn bộ đoạn $[2; 4]$. Khẳng định Đúng.
+Nếu sai: Luôn giải mẫu số bằng $0$ rồi kiểm tra vị trí của nghiệm đó so với đoạn $[a; b]$. Xem lại Ví dụ 3 Bài 1.19.
+
+Câu 5. [Dễ] Cho hàm số $f(x) = -x^2 + 4x + 1$ trên đoạn $[0; 5]$. Hãy tìm: a) $\max_{[0; 5]} f(x)$; b) $\min_{[0; 5]} f(x)$.
+Gợi ý 1: Tính $f'(x) = -2x + 4$, giải $f'(x) = 0$.
+Gợi ý 2: Tính $f(0), f(2), f(5)$, cẩn thận dấu trừ trước $-x^2$ (tức $-(x^2)$ chứ không phải $(-x)^2$).
+Đáp án: a) $5$; b) $-4$
+Lời giải:
+1. $f'(x) = -2x + 4 = 0 \Leftrightarrow x = 2 \in (0; 5)$ (nhận).
+2. Tính: $f(0) = 1$; $f(2) = -4 + 8 + 1 = 5$; $f(5) = -25 + 20 + 1 = -4$.
+3. Vậy $\max_{[0; 5]} f(x) = 5$ và $\min_{[0; 5]} f(x) = -4$.
+Nếu sai: Nếu tính $f(2) = 13$ là bạn nhầm $-2^2$ thành $+4$. Xem lại Ví dụ 1 Bài 1.19.
+
+Câu 6. [Dễ] GTNN của hàm số $f(x) = x^3 - 3x^2 + 4$ trên đoạn $[1; 4]$ là:
+A. $2$
+B. $0$
+C. $20$
+D. $-4$
+Gợi ý 1: Tính $f'(x) = 3x^2 - 6x$, loại nghiệm không thuộc $(1; 4)$.
+Gợi ý 2: So sánh $f(1), f(2), f(4)$ để chọn số nhỏ nhất.
+Đáp án: B
+Lời giải:
+1. $f'(x) = 3x^2 - 6x = 3x(x - 2) = 0 \Leftrightarrow x = 0$ (loại) hoặc $x = 2$ (nhận).
+2. Tính $f(1) = 1 - 3 + 4 = 2$; $f(2) = 8 - 12 + 4 = 0$; $f(4) = 64 - 48 + 4 = 20$.
+3. Số nhỏ nhất là $0$ (đạt tại $x = 2$). Chọn B.
+Nếu sai: Chọn A là quên thử nghiệm $x = 2$; chọn C là nhầm sang GTLN. Xem lại Ví dụ 2 Bài 1.19.
+
+Câu 7. [Dễ] GTLN của hàm số $f(x) = \frac{x - 1}{x + 1}$ trên đoạn $[0; 3]$ là:
+A. $-1$
+B. $0$
+C. $\frac{1}{2}$
+D. $1$
+Gợi ý 1: Kiểm tra điểm gián đoạn $x = -1 \notin [0; 3]$ rồi tính $f'(x)$.
+Gợi ý 2: So sánh hai đầu mút $f(0)$ và $f(3)$.
+Đáp án: C
+Lời giải:
+1. Hàm liên tục trên $[0; 3]$. Đạo hàm $f'(x) = \frac{1 \cdot 1 - 1 \cdot (-1)}{(x + 1)^2} = \frac{2}{(x + 1)^2} > 0$ (vô nghiệm).
+2. Tính hai đầu mút: $f(0) = \frac{-1}{1} = -1$; $f(3) = \frac{2}{4} = \frac{1}{2}$.
+3. Vậy $\max_{[0; 3]} f(x) = \frac{1}{2}$. Chọn C.
+Nếu sai: Chọn D là lấy nhầm tiệm cận ngang $y = 1$ (không đạt được trên $[0; 3]$). Xem lại Ví dụ 3 Bài 1.19.
+
+Câu 8. [Dễ] Tìm tổng $\max_{[0; 2]} f(x) + \min_{[0; 2]} f(x)$ của hàm số $f(x) = x^4 - 2x^2 + 3$.
+Gợi ý 1: Tính $f'(x) = 4x^3 - 4x = 4x(x^2 - 1)$ và chỉ giữ nghiệm trong khoảng $(0; 2)$.
+Gợi ý 2: Tính $f(0), f(1), f(2)$ rồi cộng số lớn nhất với số nhỏ nhất.
+Đáp án: $13$
+Lời giải:
+1. $f'(x) = 4x(x^2 - 1) = 0 \Leftrightarrow x = -1$ (loại), $x = 0$ (đầu mút), $x = 1$ (nhận).
+2. Tính: $f(0) = 3$; $f(1) = 1 - 2 + 3 = 2$; $f(2) = 16 - 8 + 3 = 11$.
+3. Ta có $\max = 11$ và $\min = 2$. Tổng $\max + \min = 11 + 2 = 13$.
+Nếu sai: Nhớ kiểm tra lại $2^4 = 16$ và $2 \cdot 2^2 = 8$. Xem lại Ví dụ 2 Bài 1.19.
+
+Câu 9. [Vừa] GTLN của hàm số $f(x) = x + \frac{4}{x}$ trên đoạn $[1; 3]$ là:
+A. $4$
+B. $\frac{13}{3}$
+C. $3$
+D. $5$
+Gợi ý 1: Tính $f'(x) = 1 - \frac{4}{x^2}$, giải $f'(x) = 0$ và giữ nghiệm trong $(1; 3)$.
+Gợi ý 2: So sánh $f(1)$, $f(2)$ và $f(3)$ (quy đổi $\frac{13}{3}$ sang số thập phân để dễ so sánh).
+Đáp án: D
+Lời giải:
+1. Hàm liên tục trên $[1; 3]$ (vì $0 \notin [1; 3]$). Đạo hàm $f'(x) = 1 - \frac{4}{x^2} = 0 \Leftrightarrow x^2 = 4 \Leftrightarrow x = -2$ (loại) hoặc $x = 2$ (nhận).
+2. Tính: $f(1) = 1 + 4 = 5$; $f(2) = 2 + 2 = 4$; $f(3) = 3 + \frac{4}{3} = \frac{13}{3} \approx 4{,}33$.
+3. Số lớn nhất là $5$ (đạt tại $x = 1$). Chọn D.
+Nếu sai: Chọn A là nhầm sang GTNN ($4$); chọn B là nghĩ đầu mút lớn hơn $x = 3$ luôn cho giá trị lớn hơn. Xem lại Ví dụ 2 Bài 1.19.
+
+Câu 10. [Vừa] Cho hàm số $f(x) = \frac{x^2 + 3}{x + 1}$ trên đoạn $[0; 2]$. Tính giá trị $\max_{[0; 2]} f(x) + \min_{[0; 2]} f(x)$.
+Gợi ý 1: Kiểm tra mẫu $x + 1 = 0 \Leftrightarrow x = -1 \notin [0; 2]$ rồi dùng quy tắc thương tính $f'(x)$.
+Gợi ý 2: Giữ nghiệm của $f'(x) = 0$ thuộc $(0; 2)$, tính ba giá trị $f(0), f(1), f(2)$ rồi cộng số lớn nhất và số nhỏ nhất.
+Đáp án: $5$
+Lời giải:
+1. Hàm liên tục trên $[0; 2]$ vì $-1 \notin [0; 2]$.
+2. Đạo hàm: $f'(x) = \frac{2x(x + 1) - (x^2 + 3)}{(x + 1)^2} = \frac{x^2 + 2x - 3}{(x + 1)^2}$.
+3. Giải $f'(x) = 0 \Leftrightarrow (x + 3)(x - 1) = 0 \Leftrightarrow x = -3$ (loại) hoặc $x = 1$ (nhận).
+4. Tính: $f(0) = \frac{3}{1} = 3$; $f(1) = \frac{4}{2} = 2$; $f(2) = \frac{7}{3} \approx 2{,}33$.
+5. Ta có $\max = 3$ (tại $x = 0$) và $\min = 2$ (tại $x = 1$). Tổng $\max + \min = 3 + 2 = 5$.
+Nếu sai: Đừng quên dấu trừ trước cả biểu thức $(x^2 + 3)$ khi rút gọn tử số đạo hàm. Xem lại Ví dụ 3 Bài 1.19.
+
+**Từ khóa tìm video**
+
+- Quy tắc 3 bước tìm giá trị lớn nhất nhỏ nhất trên đoạn toán 12
+- Tìm max min hàm đa thức và hàm phân thức trên đoạn

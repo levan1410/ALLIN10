@@ -1,0 +1,205 @@
+# HÓA HỌC 12, CHƯƠNG 4. Bản gọn đủ ý thi THPT, QĐ01 và V-ACT.
+
+[CHƯƠNG]
+Nhãn: CHƯƠNG 4 · POLYMER
+Tiêu đề: Polymer
+
+[BÀI HỌC]
+Nhãn: 6.1
+Tiêu đề: Đại cương polymer: trùng hợp và trùng ngưng
+**Polymer** là hợp chất có phân tử khối rất lớn, cấu tạo do nhiều **mắt xích** nhỏ liên kết lặp đi lặp lại với nhau. Để tránh nhầm thuật ngữ ngay từ đầu, cần tách rõ ba khái niệm:
+
+- **Monomer:** phân tử nhỏ ban đầu tham gia phản ứng tạo polymer (ví dụ ethylene $\ce{CH2=CH2}$).
+- **Mắt xích:** đơn vị cấu trúc lặp lại nằm trong mạch polymer (ví dụ $\ce{-CH2-CH2-}$).
+- **Hệ số polymer hóa ($n$):** số mắt xích trung bình trong một phân tử polymer, tính theo công thức:
+
+$$n = \frac{M_{\text{polymer}}}{M_{\text{mắt xích}}}$$
+
+**Hai phương pháp tổng hợp polymer chính:**
+
+| Tiêu chí so sánh | Phản ứng trùng hợp | Phản ứng trùng ngưng |
+|---|---|---|
+| Đặc điểm monomer | Có liên kết bội ($\ce{C=C}$) hoặc vòng kém bền (vd: caprolactam) | Có ít nhất **2 nhóm chức** phản ứng được ($\ce{-OH}$, $\ce{-COOH}$, $\ce{-NH2}$...) |
+| Sản phẩm phụ phân tử nhỏ | **Không** có | **Có** (thường giải phóng $\ce{H2O}$) |
+| Khối lượng mol polymer | $M_{\text{polymer}} = n \cdot M_{\text{monomer}}$ | Nhỏ hơn $n \cdot \sum M_{\text{monomer}}$ do mất $\ce{H2O}$ |
+| Ví dụ điển hình | PE, PP, PVC, PS, PMMA, cao su buna, tơ nitron | Nylon-6,6, nhựa phenol-formaldehyde (bakelite) |
+
+**Lưu ý riêng với nylon-6 (capron):** có thể điều chế bằng **trùng hợp** mở vòng caprolactam hoặc **trùng ngưng** $\varepsilon$-aminocaproic acid ($\ce{H2N-[CH2]5-COOH}$).
+
+**Ba cách phân loại polymer hay gặp trong đề thi:**
+
+- **Theo nguồn gốc:**
+  - *Thiên nhiên* (có sẵn trong tự nhiên): tinh bột, cellulose, bông, len, tơ tằm, cao su thiên nhiên.
+  - *Bán tổng hợp (nhân tạo)* (chế biến hóa học từ polymer thiên nhiên): tơ visco, tơ cellulose acetate.
+  - *Tổng hợp* (con người tổng hợp hoàn toàn): PE, PP, PVC, nylon-6,6, cao su buna.
+- **Theo cấu trúc mạch:**
+  - *Không phân nhánh:* PE, PVC, amylose, cellulose.
+  - *Phân nhánh:* amylopectin, glycogen.
+  - *Mạng không gian:* cao su lưu hóa, nhựa bakelite (nhựa phenol-formaldehyde).
+- **Theo phương pháp điều chế:** polymer trùng hợp và polymer trùng ngưng.
+
+**Tính chất vật lí chung:** đa số polymer là chất rắn, không bay hơi, không có nhiệt độ nóng chảy xác định (nóng chảy dần trong một khoảng nhiệt độ). Hầu hết không tan trong nước và các dung môi thông thường. Nhựa **nhiệt dẻo** (PE, PP, PVC, PS, PMMA) mềm lại khi đun nóng nên tái chế được bằng cách nung chảy; nhựa **nhiệt rắn** (bakelite) bị phân hủy chứ không nóng chảy lại khi đun nóng.
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ 1
+Tiêu đề: Tính hệ số polymer hóa và hàm lượng nguyên tố trong PVC, PE
+Cho $\ce{C} = 12$, $\ce{H} = 1$, $\ce{Cl} = 35{,}5$.
+
+a) Một mẫu PVC ($\ce{(-CH2-CHCl-)_n}$) có phân tử khối trung bình là $250\,000\text{ amu}$. Tính hệ số polymer hóa trung bình $n$ và phần trăm khối lượng nguyên tố chlorine trong mẫu PVC đó.
+b) Một mẫu polyethylene (PE, $\ce{(-CH2-CH2-)_n}$) có hệ số polymer hóa trung bình $n = 3500$. Tính phân tử khối trung bình của mẫu PE này.
+Lời giải:
+1. Giải ý a — tính khối lượng mol một mắt xích PVC ($\ce{-CH2-CHCl-}$, tức $\ce{C2H3Cl}$):
+
+$$M_{\text{mắt xích PVC}} = 2 \times 12 + 3 \times 1 + 35{,}5 = 62{,}5\text{ g/mol}$$
+
+2. Hệ số polymer hóa trung bình của mẫu PVC là:
+
+$$n = \frac{M_{\text{polymer}}}{M_{\text{mắt xích}}} = \frac{250\,000}{62{,}5} = 4000$$
+
+3. Phần trăm khối lượng $\ce{Cl}$ trong cả mẫu PVC đúng bằng phần trăm khối lượng $\ce{Cl}$ trong một mắt xích:
+
+$$\%\ce{Cl} = \frac{35{,}5}{62{,}5} \times 100\% = 56{,}8\%$$
+
+4. Giải ý b — tính khối lượng mol một mắt xích PE ($\ce{-CH2-CH2-}$, tức $\ce{C2H4}$):
+
+$$M_{\text{mắt xích PE}} = 2 \times 12 + 4 \times 1 = 28\text{ g/mol} \implies M_{\text{PE}} = 3500 \times 28 = 98\,000\text{ amu}$$
+
+[CÂU HỎI NHANH]
+Câu 1. Monomer nào sau đây tham gia phản ứng **trùng ngưng** để tạo thành polymer?
+A. $\ce{CH2=CH2}$ (ethylene)
+B. $\ce{CH2=CHCl}$ (vinyl chloride)
+*C. $\ce{H2N-[CH2]5-COOH}$ ($\varepsilon$-aminocaproic acid)
+D. $\ce{C6H5-CH=CH2}$ (styrene)
+Lời giải: Chọn C. Phản ứng trùng ngưng cần monomer có ít nhất hai nhóm chức có khả năng phản ứng với nhau (như $\ce{-NH2}$ và $\ce{-COOH}$ trong $\varepsilon$-aminocaproic acid). Ba chất A, B, D chỉ có liên kết đôi $\ce{C=C}$ nên tham gia phản ứng trùng hợp.
+
+Câu 2. Một mẫu polypropylene (PP, $\ce{(-CH2-CH(CH3)-)_n}$, cho $\ce{C} = 12$, $\ce{H} = 1$) có phân tử khối trung bình là $168\,000\text{ amu}$. Hệ số polymer hóa trung bình $n$ của mẫu PP đó là bao nhiêu?
+*A. $4000$
+B. $6000$
+C. $2800$
+D. $3000$
+Lời giải: Chọn A. Một mắt xích PP là $\ce{C3H6}$, có $M_{\text{mắt xích}} = 3 \times 12 + 6 \times 1 = 42\text{ g/mol}$. Suy ra $n = 168\,000 / 42 = 4000$.
+
+Câu 3. Polymer nào sau đây có cấu trúc mạch **mạng không gian**?
+A. Polyethylene (PE)
+B. Amylose
+C. Poly(vinyl chloride) (PVC)
+*D. Cao su lưu hóa
+Lời giải: Chọn D. Khi lưu hóa cao su bằng lưu huỳnh, các cầu nối disulfide ($\ce{-S-S-}$) liên kết các mạch polymer với nhau tạo cấu trúc mạng không gian, giúp cao su bền cơ học và đàn hồi hơn. PE, amylose và PVC đều có mạch không phân nhánh.
+
+Câu 4. Vật liệu nào sau đây thuộc loại polymer **bán tổng hợp** (nhân tạo)?
+A. Tinh bột
+*B. Tơ visco
+C. Tơ nylon-6,6
+D. Cao su buna
+Lời giải: Chọn B. Tơ visco được chế biến hóa học từ cellulose thiên nhiên nên thuộc nhóm bán tổng hợp (nhân tạo). Tinh bột là polymer thiên nhiên; tơ nylon-6,6 và cao su buna là polymer tổng hợp.
+
+Câu 5. Cho $\ce{C} = 12$, $\ce{H} = 1$, $\ce{Cl} = 35{,}5$. Phần trăm khối lượng nguyên tố chlorine trong PVC ($\ce{(-CH2-CHCl-)_n}$) là bao nhiêu?
+A. $35{,}5\%$
+B. $48{,}6\%$
+*C. $56{,}8\%$
+D. $62{,}5\%$
+Lời giải: Chọn C. Một mắt xích PVC có $M = 2 \times 12 + 3 \times 1 + 35{,}5 = 62{,}5\text{ g/mol}$. Suy ra $\%\ce{Cl} = (35{,}5 / 62{,}5) \times 100\% = 56{,}8\%$.
+
+[BÀI HỌC]
+Nhãn: 6.2
+Tiêu đề: Chất dẻo, tơ, cao su và vật liệu composite
+Bốn nhóm vật liệu polymer ứng dụng rộng rãi nhất trong đời sống và đề thi là **chất dẻo**, **tơ**, **cao su** và **vật liệu composite**.
+
+**1. Chất dẻo phổ biến** (tính dẻo là khả năng bị biến dạng dưới tác dụng của nhiệt và áp suất rồi giữ nguyên hình dạng mới):
+
+| Chất dẻo (kí hiệu) | Monomer điều chế | $M_{\text{mắt xích}}$ | Phản ứng & ứng dụng tiêu biểu |
+|---|---|---|---|
+| **PE** (polyethylene) | $\ce{CH2=CH2}$ | $28$ | Trùng hợp; túi nilon, màng bọc thực phẩm |
+| **PP** (polypropylene) | $\ce{CH2=CH-CH3}$ | $42$ | Trùng hợp; hộp nhựa, chai lọ, bao dệt |
+| **PVC** (poly(vinyl chloride)) | $\ce{CH2=CHCl}$ | $62{,}5$ | Trùng hợp; ống dẫn nước, vỏ dây điện |
+| **PS** (polystyrene) | $\ce{C6H5-CH=CH2}$ | $104$ | Trùng hợp; hộp xốp, vỏ thiết bị điện tử |
+| **PMMA** (thủy tinh hữu cơ) | $\ce{CH2=C(CH3)-COOCH3}$ | $100$ | Trùng hợp; kính chắn, thấu kính quang học |
+
+**2. Tơ** (polymer mạch dài, mảnh, có độ bền nhất định khi kéo sợi):
+
+- **Tơ thiên nhiên:** bông (thành phần chính cellulose), len (protein), tơ tằm (protein).
+- **Tơ bán tổng hợp (nhân tạo):** tơ visco, tơ cellulose acetate (đều xuất phát từ cellulose).
+- **Tơ tổng hợp:**
+  - **Nylon-6,6** (tơ polyamide, **trùng ngưng**): từ hexamethylenediamine $\ce{H2N-[CH2]6-NH2}$ và adipic acid $\ce{HOOC-[CH2]4-COOH}$ ($M_{\text{mắt xích}} = 226$).
+  - **Capron / nylon-6** (tơ polyamide): từ caprolactam (trùng hợp) hoặc $\varepsilon$-aminocaproic acid (trùng ngưng) ($M_{\text{mắt xích}} = 113$).
+  - **Nitron / olon** (polyacrylonitrile, **trùng hợp**): từ acrylonitrile $\ce{CH2=CH-CN}$ ($M_{\text{mắt xích}} = 53$), dùng dệt vải ấm giống len.
+
+**Mẹo tránh bẫy:** tơ **polyamide** (nylon-6,6, capron) và tơ **protein** (len, tơ tằm) chứa liên kết amide $\ce{-CO-NH-}$ nên **kém bền** trong dung dịch **acid mạnh và kiềm mạnh** (dễ bị thủy phân đứt mạch).
+
+**3. Cao su** (vật liệu có **tính đàn hồi** — bị biến dạng khi tác dụng lực và tự quay lại hình dạng cũ khi thôi lực):
+
+- **Cao su thiên nhiên:** polymer của isoprene ($\ce{CH2=C(CH3)-CH=CH2}$, $M_{\text{mắt xích}} = 68$), chủ yếu dạng //cis//-1,4-polyisoprene.
+- **Lưu hóa cao su:** đun nóng cao su với lưu huỳnh tạo cầu nối $\ce{-S-S-}$ giữa các mạch, tăng độ đàn hồi, bền nhiệt và chống mài mòn.
+- **Cao su tổng hợp:**
+  - **Cao su buna:** trùng hợp buta-1,3-diene ($\ce{CH2=CH-CH=CH2}$, $M_{\text{mắt xích}} = 54$).
+  - **Cao su buna-S:** **đồng trùng hợp** buta-1,3-diene với styrene ($\ce{C6H5-CH=CH2}$).
+  - **Cao su buna-N:** **đồng trùng hợp** buta-1,3-diene với acrylonitrile ($\ce{CH2=CH-CN}$), chịu dầu tốt.
+
+**4. Vật liệu composite:** là vật liệu tổ hợp gồm ít nhất hai vật liệu khác nhau ghép lại để tạo tính năng vượt trội hơn từng chất riêng lẻ:
+
+- **Vật liệu nền** (thường là nhựa polymer như epoxy, polyester): đóng vai trò **liên kết** các thành phần cốt lại với nhau và truyền ứng suất.
+- **Vật liệu cốt** (sợi thủy tinh, sợi carbon, bột gỗ...): đóng vai trò **chịu lực**, tăng độ bền cơ học và độ cứng.
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ 2
+Tiêu đề: Tính lượng PVC thu được và tỉ lệ mắt xích trong cao su buna-N
+Cho $\ce{C} = 12$, $\ce{H} = 1$, $\ce{N} = 14$, $\ce{Cl} = 35{,}5$.
+
+a) Từ $280\text{ kg}$ ethylene ($\ce{C2H4}$, $M = 28\text{ g/mol}$), người ta điều chế PVC ($\ce{(-CH2-CHCl-)_n}$, $M_{\text{mắt xích}} = 62{,}5\text{ g/mol}$) qua chuỗi phản ứng với hiệu suất toàn quá trình $H = 75\%$. Tính khối lượng PVC thu được.
+b) Một loại cao su buna-N (đồng trùng hợp buta-1,3-diene $\ce{C4H6}$ và acrylonitrile $\ce{C3H3N}$) chứa khoảng $8{,}70\%$ khối lượng nitrogen. Xác định tỉ lệ số mắt xích buta-1,3-diene : acrylonitrile (làm tròn số nguyên gần nhất).
+Lời giải:
+1. Giải ý a — theo sơ đồ bảo toàn nguyên tử carbon ($\ce{C2H4 -> C2H3Cl -> (-C2H3Cl-)_n}$), $1\text{ kmol}$ ethylene tạo $1\text{ kmol}$ mắt xích PVC:
+
+$$n_{\ce{C2H4}} = \frac{280}{28} = 10\text{ kmol}$$
+
+2. Với hiệu suất chung $75\%$, khối lượng PVC thu được là:
+
+$$m_{\text{PVC}} = 10 \times 0{,}75 \times 62{,}5 = 468{,}75\text{ kg}$$
+
+3. Giải ý b — gọi tỉ lệ số mắt xích buta-1,3-diene ($M = 54$) : acrylonitrile ($M = 53$) là $a : b$. Mỗi mắt xích acrylonitrile chứa $1$ nguyên tử N ($M = 14$), nên:
+
+$$\%\ce{N} = \frac{14b}{54a + 53b} \times 100\% = 8{,}70\% \implies \frac{14b}{54a + 53b} = 0{,}087$$
+
+4. Chia cả tử và mẫu vế trái cho $b$ và giải tỉ số $a/b$:
+
+$$\frac{14}{54(a/b) + 53} = 0{,}087 \implies 54\frac{a}{b} + 53 = \frac{14}{0{,}087} \approx 160{,}92$$
+
+$$\implies \frac{a}{b} = \frac{160{,}92 - 53}{54} \approx 2{,}00 \implies a : b = 2 : 1$$
+
+*(Kiểm tra ngược: $\frac{14 \times 1}{54 \times 2 + 53 \times 1} = \frac{14}{161} \approx 8{,}70\%$, khớp chính xác.)*
+
+[CÂU HỎI NHANH]
+Câu 1. Chất dẻo thủy tinh hữu cơ (PMMA) được tổng hợp bằng phản ứng trùng hợp monomer nào sau đây?
+A. $\ce{CH2=CH2}$
+B. $\ce{CH2=CH-CH3}$
+C. $\ce{C6H5-CH=CH2}$
+*D. $\ce{CH2=C(CH3)-COOCH3}$
+Lời giải: Chọn D. PMMA là poly(methyl methacrylate), được điều chế bằng trùng hợp methyl methacrylate ($\ce{CH2=C(CH3)-COOCH3}$). A tạo PE, B tạo PP, C tạo PS.
+
+Câu 2. Loại tơ nào sau đây được điều chế bằng phản ứng **trùng ngưng** giữa hexamethylenediamine và adipic acid?
+A. Tơ nitron
+*B. Tơ nylon-6,6
+C. Tơ visco
+D. Tơ tằm
+Lời giải: Chọn B. Tơ nylon-6,6 là tơ polyamide tạo ra khi trùng ngưng $\ce{H2N-[CH2]6-NH2}$ với $\ce{HOOC-[CH2]4-COOH}$ (tách $\ce{H2O}$). Tơ nitron điều chế bằng trùng hợp; visco là bán tổng hợp; tơ tằm là thiên nhiên.
+
+Câu 3. Cao su buna-N (có khả năng chịu dầu tốt) được sản xuất bằng cách đồng trùng hợp buta-1,3-diene với chất nào?
+A. Styrene ($\ce{C6H5-CH=CH2}$)
+B. Vinyl chloride ($\ce{CH2=CHCl}$)
+*C. Acrylonitrile ($\ce{CH2=CH-CN}$)
+D. Isoprene ($\ce{CH2=C(CH3)-CH=CH2}$)
+Lời giải: Chọn C. Cao su buna-N là sản phẩm đồng trùng hợp giữa buta-1,3-diene và acrylonitrile (chữ N chỉ nguyên tử nitrogen trong nhóm $\ce{-CN}$). Đồng trùng hợp với styrene tạo cao su buna-S.
+
+Câu 4. Trong cấu tạo của vật liệu composite, vai trò chính của **vật liệu nền** (thường là polymer) là gì?
+A. Chỉ để tăng khối lượng và giảm giá thành của vật liệu
+B. Trực tiếp chịu toàn bộ lực kéo và lực uốn chính thay cho vật liệu cốt
+C. Làm xúc tác để phản ứng trùng hợp diễn ra ở nhiệt độ phòng
+*D. Liên kết các thành phần vật liệu cốt lại với nhau và truyền ứng suất giữa chúng
+Lời giải: Chọn D. Trong vật liệu composite, vật liệu cốt (sợi thủy tinh, sợi carbon...) chịu lực chính, còn vật liệu nền (polymer) liên kết các phần cốt, bảo vệ cốt và truyền ứng suất giữa chúng.
+
+Câu 5. Từ $560\text{ kg}$ ethylene ($\ce{C2H4}$, $M = 28\text{ g/mol}$) điều chế PVC ($M_{\text{mắt xích}} = 62{,}5\text{ g/mol}$) với hiệu suất toàn quá trình $75\%$. Khối lượng PVC thu được là bao nhiêu?
+*A. $937{,}5\text{ kg}$
+B. $1250{,}0\text{ kg}$
+C. $625{,}0\text{ kg}$
+D. $750{,}0\text{ kg}$
+Lời giải: Chọn A. Số kmol ethylene là $560 / 28 = 20\text{ kmol}$. Cứ $1\text{ kmol}$ ethylene cho tối đa $1\text{ kmol}$ mắt xích PVC, nên với hiệu suất $75\%$, khối lượng PVC là $20 \times 0{,}75 \times 62{,}5 = 937{,}5\text{ kg}$.

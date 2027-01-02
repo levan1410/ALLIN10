@@ -1,0 +1,198 @@
+# HÓA HỌC 12, CHƯƠNG 2. Bản gọn đủ ý thi THPT, QĐ01 và V-ACT.
+
+[CHƯƠNG]
+Nhãn: CHƯƠNG 2 · CARBOHYDRATE
+Tiêu đề: Carbohydrate
+
+[BÀI HỌC]
+Nhãn: 4.1
+Tiêu đề: Glucose và fructose
+**Carbohydrate** là hợp chất hữu cơ tạp chức, thường có công thức chung $\ce{C_n(H2O)_m}$ (ví dụ: đường trong máu, đường mía, tinh bột, chất xơ). Trong nhóm đường đơn (**monosaccharide**, loại carbohydrate không bị thủy phân thành phân tử nhỏ hơn), **glucose** và **fructose** là hai chất quan trọng nhất, cùng có công thức phân tử $\ce{C6H12O6}$ ($M = 180\text{ g/mol}$).
+
+Hai chất này là **đồng phân cấu tạo** của nhau (cùng công thức phân tử nhưng khác cách sắp xếp nhóm chức). Trong dung dịch nước, chúng tồn tại ở cân bằng giữa **dạng mạch vòng** (chiếm gần như toàn bộ) và **dạng mạch hở** (tỉ lệ rất nhỏ).
+
+- **Glucose** (có trong quả nho chín, máu người): dạng mạch hở là **polyhydroxy aldehyde** $\ce{CH2OH-[CHOH]4-CHO}$ (5 nhóm hydroxyl $\ce{-OH}$ và 1 nhóm aldehyde $\ce{-CHO}$ ở C1). Ở dạng vòng 6 cạnh, glucose có hai dạng là $\alpha$-glucose và $\beta$-glucose, khác nhau vị trí nhóm **$\ce{-OH}$ hemiacetal** (nhóm $\ce{-OH}$ gắn vào carbon C1 trong vòng).
+- **Fructose** (có nhiều trong mật ong, trái cây ngọt): dạng mạch hở là **polyhydroxy ketone** $\ce{CH2OH-[CHOH]3-CO-CH2OH}$ (5 nhóm $\ce{-OH}$ và 1 nhóm ketone $\ce{C=O}$ ở C2). Ở dạng vòng 5 cạnh, fructose có nhóm **$\ce{-OH}$ hemiketal** ở C2.
+
+Nhớ nhanh: trong dung dịch, dạng vòng và dạng mạch hở chuyển hóa qua lại liên tục. Do đó, glucose vẫn cho đầy đủ phản ứng của nhóm $\ce{-CHO}$ dù dạng vòng không còn nhóm $\ce{-CHO}$ tự do.
+
+| Tiêu chí so sánh | Glucose ($\ce{C6H12O6}$) | Fructose ($\ce{C6H12O6}$) |
+|---|---|---|
+| Nhóm chức dạng mạch hở | 5 nhóm $\ce{-OH}$, 1 nhóm $\ce{-CHO}$ (aldose) | 5 nhóm $\ce{-OH}$, 1 nhóm $\ce{C=O}$ (ketose) |
+| Dạng vòng chủ yếu trong nước | Vòng 6 cạnh ($\alpha$- và $\beta$-glucose) | Vòng 5 cạnh ($\alpha$- và $\beta$-fructose) |
+| $\ce{Cu(OH)2}$ nhiệt độ thường | Hòa tan, dung dịch **xanh lam** | Hòa tan, dung dịch **xanh lam** |
+| $\ce{Cu(OH)2}$/$\ce{NaOH}$, $t^\circ$ | Kết tủa đỏ gạch $\ce{Cu2O}$ | Kết tủa đỏ gạch $\ce{Cu2O}$ |
+| Thuốc thử Tollens ($\ce{[Ag(NH3)2]OH}$, $t^\circ$) | Tráng bạc (**1 mol → 2 mol $\ce{Ag}$**) | Tráng bạc (**1 mol → 2 mol $\ce{Ag}$**) |
+| Nước bromine ($\ce{Br2}$) | **Mất màu** (tạo gluconic acid) | **Không** mất màu |
+
+**Bẫy cực hay gặp:** vì sao fructose không có nhóm $\ce{-CHO}$ mà vẫn tráng bạc và tạo kết tủa đỏ gạch $\ce{Cu2O}$? Vì cả hai thuốc thử này đều ở **môi trường kiềm**, và trong môi trường kiềm, fructose chuyển hóa thuận nghịch thành glucose. Ngược lại, nước bromine có môi trường acid/trung tính nên không chuyển hóa fructose thành glucose → dùng **nước bromine** để phân biệt glucose và fructose.
+
+Các phương trình hóa học trọng tâm (đã cân bằng):
+
+- **Với thuốc thử Tollens** (nhóm $\ce{-CHO}$ khử ion $\ce{Ag+}$ thành bạc kim loại bám thành ống nghiệm):
+
+$$\ce{CH2OH-[CHOH]4-CHO} + 2\ce{[Ag(NH3)2]OH} \xrightarrow{t^\circ} \ce{CH2OH-[CHOH]4-COONH4} + 2\ce{Ag}\downarrow + 3\ce{NH3} + \ce{H2O}$$
+
+- **Với nước bromine** (chỉ glucose phản ứng):
+
+$$\ce{CH2OH-[CHOH]4-CHO} + \ce{Br2} + \ce{H2O} \longrightarrow \ce{CH2OH-[CHOH]4-COOH} + 2\ce{HBr}$$
+
+- **Phản ứng riêng của nhóm $\ce{-OH}$ hemiacetal** (dạng vòng glucose tác dụng với $\ce{CH3OH}$ có xúc tác $\ce{HCl}$ khan tạo methyl glucoside, làm vòng không mở ra được nữa).
+- **Lên men rượu** (dưới tác dụng của enzyme nấm men, không cần $\ce{O2}$):
+
+$$\ce{C6H12O6} \xrightarrow{\text{enzyme}} 2\ce{C2H5OH} + 2\ce{CO2}\uparrow$$
+
+- Ngoài lên men rượu, glucose còn **lên men lactic** tạo lactic acid ($\ce{CH3-CH(OH)-COOH}$) trong quá trình làm sữa chua, muối dưa.
+
+**Ứng dụng chính:** glucose là nguồn cung cấp năng lượng trực tiếp cho tế bào, dùng pha dịch truyền tĩnh mạch, tráng gương, sản xuất ethanol; fructose tạo vị ngọt tự nhiên trong thực phẩm (ngọt hơn glucose và saccharose).
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ 1
+Tiêu đề: Tính lượng bạc tráng gương và sản phẩm lên men glucose
+Cho $36\text{ g}$ glucose ($\ce{C6H12O6}$, $M = 180\text{ g/mol}$).
+
+a) Cho toàn bộ lượng glucose trên tác dụng hết với thuốc thử Tollens dư (đun nóng). Tính khối lượng $\ce{Ag}$ ($M = 108\text{ g/mol}$) thu được.
+b) Đem $36\text{ g}$ glucose khác đi lên men rượu với hiệu suất $H = 80\%$. Tính khối lượng ethanol ($\ce{C2H5OH}$, $M = 46\text{ g/mol}$) và thể tích khí $\ce{CO2}$ thu được ở điều kiện chuẩn ($25\,^\circ\text{C}$, $1\text{ bar}$; $1\text{ mol}$ khí chiếm $24{,}79\text{ L}$).
+Lời giải:
+1. Tính số mol glucose ban đầu:
+
+$$n_{\text{glucose}} = \frac{36}{180} = 0{,}20\text{ mol}$$
+
+2. Giải ý a (tráng bạc): cứ $1\text{ mol}$ glucose tạo ra $2\text{ mol}$ $\ce{Ag}$. Suy ra:
+
+$$n_{\ce{Ag}} = 2 \times 0{,}20 = 0{,}40\text{ mol} \implies m_{\ce{Ag}} = 0{,}40 \times 108 = 43{,}2\text{ g}$$
+
+3. Giải ý b (lên men rượu): viết phương trình lên men:
+
+$$\ce{C6H12O6} \xrightarrow{\text{enzyme}} 2\ce{C2H5OH} + 2\ce{CO2}\uparrow$$
+
+Tính xuôi từ chất đầu sang sản phẩm với hiệu suất $80\%$, ta nhân với $0{,}80$:
+
+$$n_{\ce{C2H5OH}} = n_{\ce{CO2}} = 2 \times 0{,}20 \times 0{,}80 = 0{,}32\text{ mol}$$
+
+4. Đổi sang khối lượng ethanol và thể tích $\ce{CO2}$ ở điều kiện chuẩn:
+
+$$m_{\ce{C2H5OH}} = 0{,}32 \times 46 = 14{,}72\text{ g}; \quad V_{\ce{CO2}} = 0{,}32 \times 24{,}79 = 7{,}9328\text{ L} \approx 7{,}93\text{ L}$$
+
+[CÂU HỎI NHANH]
+Câu 1. Thuốc thử nào sau đây dùng để phân biệt dung dịch glucose và dung dịch fructose ở nhiệt độ thường?
+*A. Nước bromine ($\ce{Br2}$)
+B. Thuốc thử Tollens ($\ce{[Ag(NH3)2]OH}$)
+C. $\ce{Cu(OH)2}$ trong môi trường kiềm ở nhiệt độ thường
+D. $\ce{Cu(OH)2}$ trong môi trường kiềm khi đun nóng
+Lời giải: Chọn A. Glucose có nhóm $\ce{-CHO}$ nên làm mất màu nước bromine; fructose không phản ứng với nước bromine vì môi trường không có kiềm để chuyển hóa thành glucose. Cả B, C, D đều cho hiện tượng giống nhau ở hai dung dịch.
+
+Câu 2. Trong dung dịch nước, phân tử glucose tồn tại chủ yếu ở dạng cấu trúc nào?
+A. Mạch hở chứa một nhóm ketone
+B. Mạch vòng 5 cạnh
+*C. Mạch vòng 6 cạnh ($\alpha$-glucose và $\beta$-glucose)
+D. Polyme mạch thẳng
+Lời giải: Chọn C. Trong dung dịch nước, gần như toàn bộ phân tử glucose đóng vòng tạo hai dạng vòng 6 cạnh là $\alpha$-glucose và $\beta$-glucose, chỉ có một tỉ lệ rất nhỏ ở dạng mạch hở chứa nhóm aldehyde.
+
+Câu 3. Đun nóng $9{,}0\text{ g}$ glucose ($\ce{C6H12O6}$, $M = 180\text{ g/mol}$) với thuốc thử Tollens dư đến phản ứng hoàn toàn. Khối lượng $\ce{Ag}$ ($M = 108\text{ g/mol}$) thu được là bao nhiêu?
+A. $5{,}4\text{ g}$
+*B. $10{,}8\text{ g}$
+C. $16{,}2\text{ g}$
+D. $21{,}6\text{ g}$
+Lời giải: Chọn B. Số mol glucose là $9{,}0 / 180 = 0{,}05\text{ mol}$. Vì $1\text{ mol}$ glucose tạo $2\text{ mol}$ $\ce{Ag}$, ta có $n_{\ce{Ag}} = 2 \times 0{,}05 = 0{,}10\text{ mol}$, suy ra $m_{\ce{Ag}} = 0{,}10 \times 108 = 10{,}8\text{ g}$.
+
+Câu 4. Phát biểu nào sau đây **đúng** về phân tử fructose?
+A. Không hòa tan được $\ce{Cu(OH)2}$ ở nhiệt độ thường
+B. Làm mất màu nước bromine ở nhiệt độ thường
+C. Là đường đôi cấu tạo từ hai phân tử glucose
+*D. Có phản ứng tráng bạc với thuốc thử Tollens khi đun nóng
+Lời giải: Chọn D. Trong môi trường kiềm của thuốc thử Tollens, fructose chuyển hóa thuận nghịch thành glucose nên vẫn khử ion $\ce{Ag+}$ thành $\ce{Ag}$. A sai vì fructose có nhiều nhóm $\ce{-OH}$ liền kề; B sai vì fructose không phản ứng với $\ce{Br2}$; C sai vì fructose là đường đơn.
+
+Câu 5. Lên men rượu $45\text{ g}$ glucose ($\ce{C6H12O6}$, $M = 180\text{ g/mol}$) với hiệu suất $75\%$. Khối lượng ethanol ($\ce{C2H5OH}$, $M = 46\text{ g/mol}$) thu được là bao nhiêu?
+*A. $17{,}25\text{ g}$
+B. $23{,}00\text{ g}$
+C. $11{,}50\text{ g}$
+D. $14{,}72\text{ g}$
+Lời giải: Chọn A. Số mol glucose là $45 / 180 = 0{,}25\text{ mol}$. Theo phương trình, $1\text{ mol}$ glucose tạo $2\text{ mol}$ ethanol; với hiệu suất $75\%$, ta có $n_{\ce{C2H5OH}} = 2 \times 0{,}25 \times 0{,}75 = 0{,}375\text{ mol}$, suy ra $m = 0{,}375 \times 46 = 17{,}25\text{ g}$.
+
+[BÀI HỌC]
+Nhãn: 4.2
+Tiêu đề: Saccharose, maltose, tinh bột và cellulose
+Khi hai đơn vị đường đơn nối với nhau qua **liên kết glycoside** (liên kết $\ce{-O-}$ tạo thành bằng cách tách một phân tử $\ce{H2O}$ giữa hai nhóm $\ce{-OH}$), ta thu được đường đôi (**disaccharide**, $\ce{C12H22O11}$, $M = 342\text{ g/mol}$). Khi rất nhiều đơn vị glucose nối tiếp nhau tạo mạch dài, ta thu được đường đa (**polysaccharide**, $\ce{(C6H10O5)_n}$, khối lượng mol mỗi mắt xích là $162\text{ g/mol}$).
+
+| Carbohydrate | Đơn vị cấu tạo & liên kết glycoside | Mở vòng / tráng bạc? | Đặc điểm nhận biết quan trọng |
+|---|---|---|---|
+| **Saccharose** ($\ce{C12H22O11}$, đường mía) | 1 $\alpha$-glucose + 1 $\beta$-fructose; **$\alpha$-1,2-glycoside** | **Không** (không còn $\ce{-OH}$ hemiacetal/hemiketal) | Hòa tan $\ce{Cu(OH)2}$ tạo màu xanh lam; không mất màu $\ce{Br2}$ |
+| **Maltose** ($\ce{C12H22O11}$, đường mạch nha) | 2 glucose; **$\alpha$-1,4-glycoside** | **Có** (còn 1 nhóm $\ce{-OH}$ hemiacetal tự do) | Tráng bạc tỉ lệ **1 : 2**; mất màu $\ce{Br2}$; tạo $\ce{Cu2O}$ đỏ gạch |
+| **Tinh bột** ($\ce{(C6H10O5)_n}$) | **Amylose** ($\alpha$-1,4, không nhánh, xoắn) + **Amylopectin** ($\alpha$-1,4 và $\alpha$-1,6, phân nhánh) | **Không** | Gặp **$\ce{I2}$** tạo màu **xanh tím** (đun nóng mất màu, nguội hiện lại) |
+| **Cellulose** ($\ce{(C6H10O5)_n}$) | $\beta$-glucose; **$\beta$-1,4-glycoside** (mạch không nhánh, kéo dài thành sợi) | **Không** | Không tan trong nước; tan trong **nước Schweizer** ($\ce{[Cu(NH3)4](OH)2}$) |
+
+**Lưu ý dễ mất điểm:** tinh bột và cellulose có cùng công thức viết gọn $\ce{(C6H10O5)_n}$ nhưng **không phải đồng phân** của nhau, vì hệ số $n$ khác nhau và đơn vị cấu tạo khác nhau ($\alpha$-glucose so với $\beta$-glucose).
+
+**Phản ứng thủy phân** (cắt đứt liên kết glycoside bằng nước, **chỉ xảy ra trong môi trường acid hoặc có enzyme**, **không** xảy ra trong môi trường kiềm):
+
+- Saccharose: $\ce{C12H22O11} + \ce{H2O} \xrightarrow{\ce{H+}\text{ hoặc enzyme, } t^\circ} \ce{C6H12O6}\ (\text{glucose}) + \ce{C6H12O6}\ (\text{fructose})$
+- Maltose: $\ce{C12H22O11} + \ce{H2O} \xrightarrow{\ce{H+}\text{ hoặc enzyme, } t^\circ} 2\ce{C6H12O6}\ (\text{glucose})$
+- Tinh bột / cellulose: $\ce{(C6H10O5)_n} + n\ce{H2O} \xrightarrow{\ce{H+}\text{ hoặc enzyme, } t^\circ} n\ce{C6H12O6}\ (\text{glucose})$
+
+Mẹo nhớ nhanh khi làm bài **thủy phân rồi tráng bạc**: $1\text{ mol}$ saccharose thủy phân cho $1\text{ mol}$ glucose và $1\text{ mol}$ fructose, cả hai đều tráng bạc → tổng tạo tối đa **$4\text{ mol}$ $\ce{Ag}$**. Tương tự, $1\text{ mol}$ maltose thủy phân cho $2\text{ mol}$ glucose → cũng tạo tối đa **$4\text{ mol}$ $\ce{Ag}$**.
+
+**Phản ứng đặc trưng khác:**
+
+- **Hồ tinh bột + $\ce{I2}$:** phân tử iodine chui vào khoảng trống bên trong vòng xoắn của amylose tạo phức **màu xanh tím**. Khi đun nóng, vòng xoắn duỗi ra nên mất màu xanh tím; khi để nguội, vòng xoắn co lại nên màu xanh tím xuất hiện trở lại.
+- **Cellulose + $\ce{HNO3}$ đặc:** mỗi mắt xích cellulose còn **3 nhóm $\ce{-OH}$ tự do**, nên viết gọn là $\ce{[C6H7O2(OH)3]_n}$. Phản ứng với $\ce{HNO3}$ đặc (xúc tác $\ce{H2SO4}$ đặc, đun nóng) tạo **cellulose trinitrate** (dùng làm thuốc súng không khói, khối lượng mol mắt xích là $297\text{ g/mol}$):
+
+$$\ce{[C6H7O2(OH)3]_n} + 3n\ce{HNO3} \xrightarrow{\ce{H2SO4}\text{ đặc, } t^\circ} \ce{[C6H7O2(ONO2)3]_n} + 3n\ce{H2O}$$
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ 2
+Tiêu đề: Thủy phân saccharose tráng bạc và tổng hợp cellulose trinitrate
+a) Thủy phân hoàn toàn $34{,}2\text{ g}$ saccharose ($\ce{C12H22O11}$, $M = 342\text{ g/mol}$) trong môi trường acid, trung hòa acid dư rồi cho toàn bộ sản phẩm tác dụng với thuốc thử Tollens dư ($t^\circ$). Tính khối lượng $\ce{Ag}$ ($M = 108\text{ g/mol}$) tối đa thu được.
+b) Cho $16{,}2\text{ kg}$ cellulose ($M_{\text{mắt xích}} = 162\text{ g/mol}$) phản ứng với $\ce{HNO3}$ đặc dư ($\ce{H2SO4}$ đặc, $t^\circ$), hiệu suất đạt $90\%$. Tính khối lượng cellulose trinitrate ($\ce{[C6H7O2(ONO2)3]_n}$, $M_{\text{mắt xích}} = 297\text{ g/mol}$) thu được.
+Lời giải:
+1. Giải ý a — tính số mol saccharose:
+
+$$n_{\text{saccharose}} = \frac{34{,}2}{342} = 0{,}10\text{ mol}$$
+
+2. Thủy phân $0{,}10\text{ mol}$ saccharose tạo ra $0{,}10\text{ mol}$ glucose và $0{,}10\text{ mol}$ fructose. Vì trong môi trường kiềm của thuốc thử Tollens cả hai đều cho phản ứng tráng bạc theo tỉ lệ $1 : 2$, tổng số mol $\ce{Ag}$ thu được là:
+
+$$n_{\ce{Ag}} = 2 \times 0{,}10 + 2 \times 0{,}10 = 0{,}40\text{ mol} \implies m_{\ce{Ag}} = 0{,}40 \times 108 = 43{,}2\text{ g}$$
+
+3. Giải ý b — tính theo $1$ mắt xích (đổi đơn vị sang kmol để khớp với kg):
+
+$$n_{\text{mắt xích cellulose}} = \frac{16{,}2}{162} = 0{,}10\text{ kmol}$$
+
+4. Theo phương trình, $1\text{ kmol}$ mắt xích cellulose tạo $1\text{ kmol}$ mắt xích cellulose trinitrate. Với hiệu suất $H = 90\%$:
+
+$$m_{\text{cellulose trinitrate}} = 0{,}10 \times 0{,}90 \times 297 = 26{,}73\text{ kg}$$
+
+[CÂU HỎI NHANH]
+Câu 1. Disaccharide nào sau đây cho phản ứng tráng bạc với thuốc thử Tollens khi đun nóng?
+A. Saccharose
+*B. Maltose
+C. Tinh bột
+D. Cellulose
+Lời giải: Chọn B. Maltose cấu tạo từ hai đơn vị glucose qua liên kết $\alpha$-1,4-glycoside, vẫn còn một nhóm $\ce{-OH}$ hemiacetal tự do nên mở vòng được trong dung dịch và cho phản ứng tráng bạc. Saccharose không còn nhóm $\ce{-OH}$ hemiacetal hay hemiketal tự do; tinh bột và cellulose là polysaccharide.
+
+Câu 2. Trong phân tử **amylose** (thành phần mạch không phân nhánh của tinh bột), các đơn vị $\alpha$-glucose nối với nhau bằng loại liên kết nào?
+A. Liên kết peptide
+B. Liên kết $\beta$-1,4-glycoside
+C. Liên kết $\alpha$-1,2-glycoside
+*D. Liên kết $\alpha$-1,4-glycoside
+Lời giải: Chọn D. Amylose là mạch không phân nhánh gồm các mắt xích $\alpha$-glucose liên kết $\alpha$-1,4-glycoside. (Nhánh của amylopectin mới có thêm liên kết $\alpha$-1,6-glycoside; cellulose là $\beta$-1,4-glycoside; saccharose là $\alpha$-1,2-glycoside.)
+
+Câu 3. Thủy phân hoàn toàn $17{,}1\text{ g}$ saccharose ($\ce{C12H22O11}$, $M = 342\text{ g/mol}$), trung hòa dung dịch rồi cho toàn bộ sản phẩm tác dụng với thuốc thử Tollens dư ($t^\circ$). Khối lượng $\ce{Ag}$ ($M = 108\text{ g/mol}$) thu được là bao nhiêu?
+A. $10{,}8\text{ g}$
+B. $16{,}2\text{ g}$
+*C. $21{,}6\text{ g}$
+D. $43{,}2\text{ g}$
+Lời giải: Chọn C. Ta có $n_{\text{saccharose}} = 17{,}1 / 342 = 0{,}05\text{ mol}$, thủy phân tạo $0{,}05\text{ mol}$ glucose và $0{,}05\text{ mol}$ fructose. Cả hai đều tráng bạc theo tỉ lệ $1 : 2$, nên $n_{\ce{Ag}} = 4 \times 0{,}05 = 0{,}20\text{ mol}$, suy ra $m_{\ce{Ag}} = 0{,}20 \times 108 = 21{,}6\text{ g}$.
+
+Câu 4. Nhỏ vài giọt dung dịch $\ce{I2}$ vào ống nghiệm chứa hồ tinh bột ở nhiệt độ thường, sau đó đun nóng rồi để nguội. Hiện tượng quan sát được đúng thứ tự là gì?
+A. Xuất hiện màu vàng, đun nóng chuyển màu xanh tím, để nguội mất màu
+*B. Xuất hiện màu xanh tím, đun nóng mất màu, để nguội màu xanh tím xuất hiện trở lại
+C. Xuất hiện kết tủa trắng, đun nóng tan ra, để nguội kết tủa lại
+D. Không đổi màu ở nhiệt độ thường, đun nóng mới chuyển màu xanh tím
+Lời giải: Chọn B. Phân tử $\ce{I2}$ chui vào lõi xoắn của amylose tạo màu xanh tím ở nhiệt độ thường; khi đun nóng mạch duỗi ra nên mất màu, để nguội mạch xoắn lại nên màu xanh tím xuất hiện trở lại.
+
+Câu 5. Cho $32{,}4\text{ kg}$ cellulose ($M_{\text{mắt xích}} = 162\text{ g/mol}$) tác dụng với $\ce{HNO3}$ đặc dư ($\ce{H2SO4}$ đặc, $t^\circ$), hiệu suất $80\%$. Khối lượng cellulose trinitrate ($M_{\text{mắt xích}} = 297\text{ g/mol}$) thu được là bao nhiêu?
+*A. $47{,}52\text{ kg}$
+B. $59{,}40\text{ kg}$
+C. $23{,}76\text{ kg}$
+D. $35{,}64\text{ kg}$
+Lời giải: Chọn A. Số kmol mắt xích cellulose là $32{,}4 / 162 = 0{,}20\text{ kmol}$. Với hiệu suất $80\%$, khối lượng cellulose trinitrate là $0{,}20 \times 0{,}80 \times 297 = 47{,}52\text{ kg}$.

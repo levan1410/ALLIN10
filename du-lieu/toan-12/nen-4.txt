@@ -1,0 +1,956 @@
+## Chương I. Ứng dụng đạo hàm để khảo sát và vẽ đồ thị hàm số
+
+### Bài 1.11. Đạo hàm là gì và bảng công thức đạo hàm của hàm đa thức cơ bản
+
+**Cần nhớ**
+
+Ở bài này, ta dùng lại quy tắc lũy thừa (Bài 1.2), hằng đẳng thức $(a + b)^2 = a^2 + 2ab + b^2$ (Bài 1.4), hệ trục tọa độ $Oxy$ (Bài 1.9) và giới hạn dạng $\frac{0}{0}$ (Bài 1.10). Đây là bài bản lề mở thẳng vào công cụ quan trọng nhất của Toán 12: **đạo hàm**.
+
+Hãy làm quen với các kí hiệu mới trong bảng dưới đây trước khi đọc công thức:
+
+| Kí hiệu | Cách đọc | Ý nghĩa ngắn gọn |
+|---|---|---|
+| $\Delta x$ | "đen-ta x" | **Số gia của biến**: độ tăng thêm rất nhỏ từ $x_0$ sang $x_0 + \Delta x$. |
+| $\Delta y$ | "đen-ta y" | **Số gia của hàm**: độ thay đổi của $y$, tính bằng $f(x_0 + \Delta x) - f(x_0)$. |
+| $f'(x_0)$ | "ép phẩy tại x không" | **Đạo hàm của $f$ tại điểm $x_0$** (là một con số cụ thể). |
+| $f'(x)$ hay $y'$ | "ép phẩy của x", "y phẩy" | **Hàm số đạo hàm** (một công thức theo $x$ cho biết tốc độ thay đổi tại mọi điểm). |
+| $c, k$ | "xê", "ca" | Các **hằng số** (những con số cố định, không chứa chữ $x$, như $5$, $-3$, $\frac{1}{2}$). |
+
+**1. Định nghĩa đạo hàm tại một điểm $x_0$**
+
+Cho hàm số $y = f(x)$ xác định quanh điểm $x_0$. **Đạo hàm của $f$ tại $x_0$** là giới hạn (nếu có):
+
+$$f'(x_0) = \lim_{\Delta x \to 0} \frac{f(x_0 + \Delta x) - f(x_0)}{\Delta x}$$
+
+Nói nôm na, ta cho $x$ nhích khỏi $x_0$ một khoảng $\Delta x$ cực nhỏ, rồi tính tỉ số "độ đổi của $y$ chia cho độ đổi của $x$". Số mà tỉ số đó tiến sát về chính là $f'(x_0)$.
+
+**2. Bảng công thức đạo hàm cơ bản (trọng tâm hàm đa thức)**
+
+Thay vì tính giới hạn mỗi lần làm bài, ta dùng bảng công thức đã rút sẵn:
+
+| Hàm số | Đạo hàm | Ghi chú ngắn |
+|---|---|---|
+| $y = c$ ($c$ là hằng số) | $y' = 0$ | Số đứng riêng lẻ có đạo hàm bằng $0$. |
+| $y = x$ | $y' = 1$ | Chữ $x$ bậc $1$ biến thành $1$. |
+| $y = x^n$ ($n \in \mathbb{N}, n \ge 1$) | $y' = n \cdot x^{n-1}$ | Kéo số mũ $n$ xuống phía trước, rồi giảm số mũ đi $1$. |
+| $y = x^2$ | $y' = 2x$ | Kéo $2$ xuống, mũ $2 - 1 = 1$. |
+| $y = x^3$ | $y' = 3x^2$ | Kéo $3$ xuống, mũ $3 - 1 = 2$. |
+| $y = x^4$ | $y' = 4x^3$ | Kéo $4$ xuống, mũ $4 - 1 = 3$. |
+| $y = \sqrt{x}$ ($x > 0$) | $y' = \frac{1}{2\sqrt{x}}$ | Ghi nhớ thêm để nhận diện nhanh. |
+| $y = \frac{1}{x}$ ($x \ne 0$) | $y' = -\frac{1}{x^2}$ | Ghi nhớ thêm để dùng sang Bài 1.12. |
+
+**3. Quy tắc tính đạo hàm của tổng, hiệu và nhân hằng số**
+
+Với các hàm $u, v$ phụ thuộc vào $x$ và hằng số $k$:
+
+- $(u + v)' = u' + v'$ và $(u - v)' = u' - v'$: đạo hàm từng số hạng rồi giữ nguyên dấu cộng, trừ.
+- $(k \cdot u)' = k \cdot u'$: giữ nguyên hệ số $k$ đứng trước, chỉ lấy đạo hàm của $u$.
+- Hệ quả nhanh: $(a \cdot x + b)' = a$ (với $a, b$ là hằng số).
+
+**4. Hai ý nghĩa gắn liền với đạo hàm**
+
+- **Ý nghĩa hình học:** $f'(x_0)$ là **hệ số góc** của đường thẳng tiếp tuyến với đồ thị tại điểm $M(x_0; f(x_0))$. Phương trình tiếp tuyến tại điểm đó là $y = f'(x_0) \cdot (x - x_0) + f(x_0)$.
+- **Ý nghĩa chuyển động:** nếu $s(t)$ là quãng đường đi được theo thời gian $t$, thì **vận tốc tức thời** tại thời điểm $t$ là $v(t) = s'(t)$.
+
+Chú ý: KHÔNG được lấy đạo hàm từng phần rồi nhân khi gặp phép nhân hai biểu thức có $x$. Phép nhân và phép chia sẽ học quy tắc riêng ở Bài 1.12.
+
+**Vì sao**
+
+Hãy hình dung bạn đi xe máy và quãng đường $s$ (mét) sau $t$ giây được tính bằng $s(t) = t^2$. Nếu chỉ lấy quãng đường từ giây $2$ đến giây $3$ chia cho $1$ giây, bạn nhận được vận tốc **trung bình** trong cả $1$ giây đó, chưa phải con số kim đồng hồ chỉ đúng lúc $t = 2$.
+
+Để biết vận tốc đúng khoảnh khắc $t = 2$, ta thu hẹp khoảng thời gian $\Delta t$ ngày càng sát về $0$:
+
+| Khoảng thời gian $\Delta t$ | Thời điểm $t = 2 + \Delta t$ | Quãng đường $s(t) = t^2$ | Vận tốc trung bình $\frac{s(t) - s(2)}{\Delta t}$ |
+|---|---|---|---|
+| $1$ giây | $3$ | $9$ | $\frac{9 - 4}{1} = 5$ |
+| $0{,}5$ giây | $2{,}5$ | $6{,}25$ | $\frac{6{,}25 - 4}{0{,}5} = 4{,}5$ |
+| $0{,}1$ giây | $2{,}1$ | $4{,}41$ | $\frac{4{,}41 - 4}{0{,}1} = 4{,}1$ |
+| $0{,}01$ giây | $2{,}01$ | $4{,}0401$ | $\frac{4{,}0401 - 4}{0{,}01} = 4{,}01$ |
+
+Càng thu hẹp $\Delta t$, vận tốc trung bình càng tiến sát về số $4$ — đó chính là $s'(2) = 2 \cdot 2 = 4$. Vậy đạo hàm chính là **tốc độ thay đổi tức thời** của $y$ khi $x$ nhích lên một chút.
+
+Nhờ hình dung đó, hai công thức đầu bảng trở nên rất tự nhiên. Một hằng số $y = 5$ giống như đứng yên một chỗ: $x$ tăng bao nhiêu thì $y$ vẫn bằng $5$, độ đổi bằng $0$, nên $(5)' = 0$.
+
+Còn với $y = x^2$, hãy tưởng tượng hình vuông cạnh $x$ được nới thêm bề rộng $\Delta x$. Diện tích tăng thêm gồm hai dải chữ nhật $x \cdot \Delta x$ và một ô góc nhỏ $(\Delta x)^2$. Chia cho $\Delta x$ rồi cho $\Delta x \to 0$, ta được $2x + \Delta x \to 2x$.
+
+**Ví dụ mẫu**
+
+**Ví dụ 1 [Rất dễ].** Tính đạo hàm của hai hàm đa thức sau:
+
+a) $y = x^4 - 3x^2 + 5$
+
+b) $y = 2x^3 - x + 7$
+
+**Lời giải câu a):**
+
+1. Tách đạo hàm từng số hạng theo quy tắc tổng, hiệu: $y' = (x^4)' - (3x^2)' + (5)'$.
+2. Áp dụng công thức cơ bản cho từng phần: $(x^4)' = 4x^3$; $(3x^2)' = 3 \cdot (x^2)' = 3 \cdot 2x = 6x$; $(5)' = 0$ (vì $5$ là hằng số).
+3. Ghép lại: $y' = 4x^3 - 6x + 0 = 4x^3 - 6x$.
+
+**Lời giải câu b):**
+
+1. Tách từng số hạng: $y' = (2x^3)' - (x)' + (7)'$.
+2. Áp dụng công thức: $(2x^3)' = 2 \cdot 3x^2 = 6x^2$; $(x)' = 1$; $(7)' = 0$.
+3. Ghép lại (giữ nguyên dấu trừ trước số $1$): $y' = 6x^2 - 1$.
+
+**Ví dụ 2 [Dễ].** Cho $f(x) = x^2 + 3x$. Dùng định nghĩa đạo hàm để tính $f'(2)$, rồi kiểm tra lại bằng bảng công thức.
+
+**Lời giải:**
+
+1. Tính $f(2)$: thay $x = 2$ được $f(2) = 2^2 + 3 \cdot 2 = 4 + 6 = 10$.
+2. Tính $f(2 + \Delta x)$ bằng hằng đẳng thức $(a + b)^2$ (Bài 1.4):
+   $$f(2 + \Delta x) = (2 + \Delta x)^2 + 3(2 + \Delta x) = 4 + 4\Delta x + (\Delta x)^2 + 6 + 3\Delta x = 10 + 7\Delta x + (\Delta x)^2$$
+3. Tính số gia $\Delta y = f(2 + \Delta x) - f(2) = 7\Delta x + (\Delta x)^2$.
+4. Chia cho $\Delta x$ (vì $\Delta x \to 0$ nên $\Delta x \ne 0$, rút gọn được $\Delta x$):
+   $$f'(2) = \lim_{\Delta x \to 0} \frac{\Delta x(7 + \Delta x)}{\Delta x} = \lim_{\Delta x \to 0} (7 + \Delta x) = 7$$
+5. Kiểm tra chéo bằng công thức: $f'(x) = 2x + 3$, thay $x = 2$ được $f'(2) = 2 \cdot 2 + 3 = 7$, khớp hoàn toàn.
+
+**Ví dụ 3 [Vừa].** Cho hàm số $f(x) = x^3 - 3x^2 + 2x - 1$. Hãy:
+
+a) Tính đạo hàm $f'(x)$.
+
+b) Tính giá trị $f'(1)$ và $f'(-1)$.
+
+c) Tìm tất cả các giá trị $x$ sao cho $f'(x) = 2$.
+
+**Lời giải:**
+
+1. **Câu a:** lấy đạo hàm từng số hạng: $(x^3)' = 3x^2$, $(-3x^2)' = -3 \cdot 2x = -6x$, $(2x)' = 2$, $(-1)' = 0$. Vậy $f'(x) = 3x^2 - 6x + 2$.
+2. **Câu b:** thay từng số vào công thức $f'(x)$ (nhớ bọc ngoặc khi thay số âm, theo Bài 1.2):
+   - $f'(1) = 3 \cdot 1^2 - 6 \cdot 1 + 2 = 3 - 6 + 2 = -1$.
+   - $f'(-1) = 3 \cdot (-1)^2 - 6 \cdot (-1) + 2 = 3 + 6 + 2 = 11$.
+3. **Câu c:** giải phương trình $f'(x) = 2$, tức $3x^2 - 6x + 2 = 2$. Trừ $2$ ở hai vế được $3x^2 - 6x = 0$.
+4. Đặt nhân tử chung $3x$: $3x(x - 2) = 0$. Suy ra $x = 0$ hoặc $x = 2$.
+
+**Tự làm lại**
+
+Bạn hãy tự điền vào chỗ trống [......] cho hàm số $g(x) = x^3 - 6x^2 + 9x + 4$:
+
+1. Lấy đạo hàm từng số hạng: $(x^3)' =$ [......]; $(-6x^2)' =$ [......]; $(9x)' =$ [......]; $(4)' =$ [......]. Vậy $g'(x) =$ [......].
+2. Tính $g'(2)$ bằng cách thay $x = 2$ vào $g'(x)$: $g'(2) = 3 \cdot 2^2 - 12 \cdot 2 + 9 =$ [......].
+3. Giải $g'(x) = 9$: viết phương trình $3x^2 - 12x + 9 = 9$, rút gọn thành $3x^2 - 12x =$ [......].
+4. Đặt nhân tử chung $3x$ được $3x($ [......] $) = 0$. Suy ra hai nghiệm là $x =$ [......] và $x =$ [......].
+
+Lời giải:
+
+**Bước 1:** Ta có $(x^3)' = 3x^2$, $(-6x^2)' = -12x$, $(9x)' = 9$, $(4)' = 0$. Vậy $g'(x) = 3x^2 - 12x + 9$.
+
+**Bước 2:** Thay $x = 2$ vào $g'(x)$: $g'(2) = 3 \cdot 4 - 24 + 9 = 12 - 24 + 9 = -3$.
+
+**Bước 3:** Trừ $9$ ở cả hai vế của $3x^2 - 12x + 9 = 9$, ta được $3x^2 - 12x = 0$.
+
+**Bước 4:** Đặt nhân tử chung $3x(x - 4) = 0$. Do đó $x = 0$ hoặc $x = 4$. (Thử lại: $g'(0) = 9$ và $g'(4) = 48 - 48 + 9 = 9$, đều đúng.)
+
+**Luyện tập**
+
+Câu 1. [Rất dễ] Tính đạo hàm của hàm số $y = x^3 + 5$.
+Gợi ý 1: Tách thành $(x^3)' + (5)'$.
+Gợi ý 2: Dùng $(x^n)' = n \cdot x^{n-1}$ với $n = 3$, và nhớ đạo hàm của hằng số $5$ bằng $0$.
+Đáp án: $3x^2$
+Lời giải:
+1. Tách đạo hàm tổng: $y' = (x^3)' + (5)'$.
+2. Ta có $(x^3)' = 3x^2$ và $(5)' = 0$. Vậy $y' = 3x^2$.
+Nếu sai: Nếu ghi $3x^2 + 5$ là quên lấy đạo hàm của hằng số $5$. Xem lại bảng công thức Bài 1.11.
+
+Câu 2. [Rất dễ] Khẳng định sau Đúng hay Sai: "Đạo hàm của hàm hằng $y = 17$ bằng $0$ với mọi $x \in \mathbb{R}$."
+Gợi ý 1: Hằng số $17$ có thay đổi khi $x$ thay đổi không?
+Gợi ý 2: Tra dòng đầu tiên trong bảng công thức đạo hàm cơ bản $(c)' = \dots$.
+Đáp án: Đúng
+Lời giải:
+1. Vì $17$ là hằng số (không phụ thuộc vào $x$), áp dụng công thức $(c)' = 0$.
+2. Do đó $y' = 0$ với mọi $x \in \mathbb{R}$. Khẳng định Đúng.
+Nếu sai: Đừng nhầm $(17)'$ với $(17x)' = 17$. Xem lại phần Vì sao và bảng công thức Bài 1.11.
+
+Câu 3. [Rất dễ] Tính đạo hàm của hàm số $y = 4x^2 - 7x + 3$.
+Gợi ý 1: Lấy đạo hàm riêng từng số hạng: $4x^2$, $-7x$ và $3$.
+Gợi ý 2: Giữ nguyên dấu trừ trước đạo hàm của $7x$.
+Đáp án: $8x - 7$
+Lời giải:
+1. Ta có $(4x^2)' = 4 \cdot 2x = 8x$, $(-7x)' = -7$ và $(3)' = 0$.
+2. Cộng lại: $y' = 8x - 7$.
+Nếu sai: Thường quên hạ số mũ của $x^2$ (viết thành $4x - 7$) hoặc quên mất dấu trừ của $-7$. Xem lại Ví dụ 1 Bài 1.11.
+
+Câu 4. [Rất dễ] Cho hàm số $f(x) = 2x^3 - 5x + 1$. Tính giá trị $f'(1)$.
+Gợi ý 1: Tìm công thức đạo hàm $f'(x)$ trước, không thay số $1$ vào $f(x)$ trước.
+Gợi ý 2: Sau khi có $f'(x)$, mới thay $x = 1$ vào công thức đó.
+Đáp án: $1$
+Lời giải:
+1. Tính đạo hàm: $f'(x) = 2 \cdot 3x^2 - 5 + 0 = 6x^2 - 5$.
+2. Thay $x = 1$: $f'(1) = 6 \cdot 1^2 - 5 = 6 - 5 = 1$.
+Nếu sai: Nếu tính ra $-2$ là bạn thay $x = 1$ vào $f(x)$ thay vì $f'(x)$. Xem lại Ví dụ 3 Bài 1.11.
+
+Câu 5. [Dễ] Đạo hàm của hàm số $y = x^4 - 2x^2 + 3x - 8$ là:
+A. $4x^3 - 4x + 3 - 8$
+B. $4x^3 - 4x + 3$
+C. $4x^4 - 4x^2 + 3$
+D. $3x^3 - 2x + 3$
+Gợi ý 1: Kéo số mũ xuống và giảm số mũ đi $1$ ở từng số hạng có $x$.
+Gợi ý 2: Kiểm tra xem hằng số $-8$ sau khi lấy đạo hàm còn lại không.
+Đáp án: B
+Lời giải:
+1. Lấy đạo hàm từng số hạng: $(x^4)' = 4x^3$, $(-2x^2)' = -4x$, $(3x)' = 3$, $(-8)' = 0$.
+2. Ghép lại: $y' = 4x^3 - 4x + 3$. Chọn B.
+Nếu sai: Chọn A là quên đạo hàm $-8$ bằng $0$; chọn C là quên giảm số mũ đi $1$; chọn D là nhầm hệ số. Xem lại bảng công thức Bài 1.11.
+
+Câu 6. [Dễ] Cho hàm số $f(x) = -x^3 + 4x^2 - x + 2$. Tính: a) $f'(0)$; b) $f'(2)$.
+Gợi ý 1: Tìm biểu thức $f'(x)$, cẩn thận giữ dấu trừ của $-x^3$ và đạo hàm của $-x$ là $-1$.
+Gợi ý 2: Lần lượt thay $x = 0$ và $x = 2$ vào $f'(x)$.
+Đáp án: a) $-1$; b) $3$
+Lời giải:
+1. Tính đạo hàm: $f'(x) = -3x^2 + 8x - 1$.
+2. Câu a: $f'(0) = -3 \cdot 0^2 + 8 \cdot 0 - 1 = -1$.
+3. Câu b: $f'(2) = -3 \cdot 2^2 + 8 \cdot 2 - 1 = -12 + 16 - 1 = 3$.
+Nếu sai: Hay nhầm $(-x)' = 0$ hoặc tính $-3 \cdot 2^2$ thành $36$ (quên lũy thừa trước khi nhân). Xem lại Bài 1.2 và Ví dụ 3 Bài 1.11.
+
+Câu 7. [Dễ] Hệ số góc của đường thẳng tiếp tuyến với đồ thị hàm số $y = x^2 - 4x + 5$ tại điểm có hoành độ $x_0 = 4$ bằng bao nhiêu?
+Gợi ý 1: Nhớ ý nghĩa hình học: hệ số góc của tiếp tuyến tại $x_0$ chính là $y'(x_0)$.
+Gợi ý 2: Tính $y' = 2x - 4$ rồi thay $x = 4$.
+Đáp án: $4$
+Lời giải:
+1. Tính đạo hàm: $y' = 2x - 4$.
+2. Hệ số góc tiếp tuyến tại $x_0 = 4$ là $k = y'(4) = 2 \cdot 4 - 4 = 4$.
+Nếu sai: Nếu ra $5$ là bạn đã thay $x = 4$ vào công thức $y$ thay vì đạo hàm $y'$. Xem lại mục Ý nghĩa hình học ở Bài 1.11.
+
+Câu 8. [Dễ] Một chất điểm chuyển động theo phương trình quãng đường $s(t) = 3t^2 + 2t$ ($t$ tính bằng giây, $s$ tính bằng mét). Vận tốc tức thời $v(t) = s'(t)$ tại $t = 4$ giây bằng bao nhiêu mét trên giây? (Chỉ ghi con số.)
+Gợi ý 1: Đạo hàm $s(t)$ theo biến $t$ giống hệt đạo hàm theo biến $x$.
+Gợi ý 2: Thay $t = 4$ vào $v(t)$ vừa tìm được.
+Đáp án: $26$
+Lời giải:
+1. Vận tốc tức thời là $v(t) = s'(t) = 3 \cdot 2t + 2 = 6t + 2$.
+2. Tại $t = 4$: $v(4) = 6 \cdot 4 + 2 = 24 + 2 = 26$.
+Nếu sai: Nếu ra $56$ là bạn tính quãng đường $s(4)$ thay vì vận tốc $s'(4)$. Xem lại mục Ý nghĩa chuyển động và phần Vì sao của Bài 1.11.
+
+Câu 9. [Vừa] Cho hàm số $f(x) = \frac{1}{3}x^3 - 2x^2 + 3x - 5$. Hãy: a) Tìm $f'(x)$; b) Giải phương trình $f'(x) = 0$ (ghi hai nghiệm cách nhau dấu chấm phẩy, xếp tăng dần).
+Gợi ý 1: Khi tính đạo hàm của $\frac{1}{3}x^3$, giữ nguyên hệ số $\frac{1}{3}$ rồi nhân với $3x^2$.
+Gợi ý 2: Sau khi được phương trình bậc hai $f'(x) = 0$, dùng biệt thức $\Delta$ ở Bài 1.6 để tìm nghiệm.
+Đáp án: a) $x^2 - 4x + 3$; b) $1; 3$
+Lời giải:
+1. Câu a: $f'(x) = \frac{1}{3} \cdot 3x^2 - 2 \cdot 2x + 3 - 0 = x^2 - 4x + 3$.
+2. Câu b: giải $x^2 - 4x + 3 = 0$ với $a = 1, b = -4, c = 3$. Ta có $\Delta = (-4)^2 - 4 \cdot 1 \cdot 3 = 16 - 12 = 4 > 0$ ($\sqrt{\Delta} = 2$).
+3. Hai nghiệm là $x_1 = \frac{4 - 2}{2} = 1$ và $x_2 = \frac{4 + 2}{2} = 3$.
+Nếu sai: Chú ý $\frac{1}{3} \cdot 3 = 1$ nên số hạng đầu còn đúng $x^2$, không còn $3x^2$. Xem lại Bài 1.6 và Bài 1.11.
+
+Câu 10. [Vừa] Cho hàm số $f(x) = x^3 - 3x$. Phương trình tiếp tuyến của đồ thị hàm số tại điểm $M(2; 2)$ là:
+A. $y = 9x + 2$
+B. $y = 9x - 2$
+C. $y = 9x + 16$
+D. $y = 9x - 16$
+Gợi ý 1: Tính hệ số góc $f'(2)$ tại $x_0 = 2$.
+Gợi ý 2: Thay $x_0 = 2$, $f(2) = 2$ và $f'(2)$ vào công thức tiếp tuyến $y = f'(x_0)(x - x_0) + f(x_0)$ rồi nhân phá ngoặc.
+Đáp án: D
+Lời giải:
+1. Tính đạo hàm $f'(x) = 3x^2 - 3$. Hệ số góc tại $x_0 = 2$ là $f'(2) = 3 \cdot 4 - 3 = 9$.
+2. Áp dụng công thức tiếp tuyến: $y = 9(x - 2) + 2 = 9x - 18 + 2 = 9x - 16$. Chọn D.
+Nếu sai: Chọn A là thay nhầm $+2$ mà quên nhân $9 \cdot (-2)$; chọn C là quên đổi dấu $-18 + 2$. Xem lại Bài 1.4 và mục Ý nghĩa hình học của Bài 1.11.
+
+**Từ khóa tìm video**
+
+- Khái niệm đạo hàm và công thức đạo hàm cơ bản lớp 11
+- Tính đạo hàm hàm đa thức và phương trình tiếp tuyến dễ hiểu
+
+### Bài 1.12. Quy tắc tính đạo hàm của tích, thương, hàm phân thức và hàm hợp đơn giản
+
+**Cần nhớ**
+
+Ở bài này, ta dùng lại quy tắc nhân đa thức và thu gọn (Bài 1.4), điều kiện mẫu khác $0$ (Bài 1.7) và bảng công thức đạo hàm cơ bản (Bài 1.11). Các quy tắc dưới đây cho phép bạn lấy đạo hàm cho tích, thương, hàm phân thức và lũy thừa/căn thức của một biểu thức theo $x$.
+
+Kí hiệu $u = u(x)$ và $v = v(x)$ chỉ hai biểu thức đều phụ thuộc vào $x$; $u'$ và $v'$ là đạo hàm tương ứng của chúng.
+
+| Quy tắc | Công thức | Điều kiện và lưu ý quan trọng |
+|---|---|---|
+| Đạo hàm của tích | $(u \cdot v)' = u' \cdot v + u \cdot v'$ | Cộng hai tích chéo; tuyệt đối **không** bằng $u' \cdot v'$. |
+| Đạo hàm của thương | $\left(\frac{u}{v}\right)' = \frac{u' \cdot v - u \cdot v'}{v^2}$ | $v \ne 0$. Phải đúng thứ tự tử trừ: $u'v$ đứng **trước**, $uv'$ đứng **sau**. |
+| Đạo hàm của $\frac{1}{v}$ | $\left(\frac{1}{v}\right)' = -\frac{v'}{v^2}$ | $v \ne 0$. Là trường hợp đặc biệt của quy tắc thương khi $u = 1$ ($u' = 0$). |
+| Công thức nhanh phân thức $\frac{ax + b}{cx + d}$ | $\left(\frac{ax + b}{cx + d}\right)' = \frac{a \cdot d - b \cdot c}{(cx + d)^2}$ | $c \ne 0$, $x \ne -\frac{d}{c}$. Bắt buộc xếp số hạng chứa $x$ đứng **trước** số tự do. |
+| Đạo hàm hàm hợp chung | $[f(u)]' = f'(u) \cdot u'$ | Đạo hàm lớp ngoài (giữ nguyên "ruột" $u$), rồi nhân thêm đạo hàm $u'$. |
+| Hàm hợp lũy thừa | $(u^n)' = n \cdot u^{n-1} \cdot u'$ | Với $n \in \mathbb{N}, n \ge 1$. Rất hay quên nhân $u'$ ở cuối! |
+| Hàm hợp căn bậc hai | $(\sqrt{u})' = \frac{u'}{2\sqrt{u}}$ | Áp dụng khi biểu thức dưới căn dương: $u > 0$. |
+
+Mẹo nhớ công thức nhanh $\frac{ax + b}{cx + d}$: vẽ khung hai hàng hai cột $\begin{matrix} a & b \\ c & d \end{matrix}$. Ta lấy "chéo chính trừ chéo phụ" $a \cdot d - b \cdot c$ đặt lên tử. Mẫu luôn giữ nguyên là $(cx + d)^2$.
+
+**Vì sao**
+
+**Tại sao $(u \cdot v)'$ không bằng $u' \cdot v'$?** Hãy thử ngay bằng một ví dụ bé nhất: chọn $u = x$ và $v = x$. Khi nhân lại, $u \cdot v = x^2$ nên đạo hàm thật là $2x$. Trong khi đó $u' \cdot v' = 1 \cdot 1 = 1$, hoàn toàn sai!
+
+Để hiểu bản chất, hãy tưởng tượng một hình chữ nhật có chiều dài $u$ và chiều rộng $v$, nên diện tích là $S = u \cdot v$. Khi $x$ nhích thêm $\Delta x$, chiều dài thêm $\Delta u$ và chiều rộng thêm $\Delta v$. Diện tích nở thêm hai dải $v \cdot \Delta u$ và $u \cdot \Delta v$, cộng ô góc nhỏ $\Delta u \cdot \Delta v$. Khi chia cho $\Delta x \to 0$, ô góc nhỏ biến mất và còn lại đúng $u' \cdot v + u \cdot v'$.
+
+**Tại sao hàm phân thức $\frac{ax + b}{cx + d}$ có công thức nhanh $\frac{ad - bc}{(cx + d)^2}$?** Ta áp dụng thẳng quy tắc thương với $u = ax + b$ ($u' = a$) và $v = cx + d$ ($v' = c$):
+
+$$y' = \frac{a(cx + d) - c(ax + b)}{(cx + d)^2} = \frac{acx + ad - acx - bc}{(cx + d)^2} = \frac{ad - bc}{(cx + d)^2}$$
+
+Hai cụm $acx$ và $-acx$ tự triệt tiêu nhau hoàn toàn, chỉ còn $ad - bc$. Hiểu bước chứng minh ngắn này giúp bạn không sợ nhầm công thức.
+
+**Tại sao hàm hợp phải nhân thêm $u'$?** Hãy nghĩ tới hai bánh răng ăn khớp: mỗi lần $x$ quay $1$ vòng thì $u$ quay nhanh gấp $2$ vòng, và mỗi lần $u$ quay $1$ vòng thì $y$ quay nhanh gấp $3$ vòng. Vậy khi $x$ quay $1$ vòng, $y$ phải quay gấp $3 \cdot 2 = 6$ vòng — đó chính là tích $f'(u) \cdot u'$.
+
+**Ví dụ mẫu**
+
+**Ví dụ 1 [Rất dễ].** Tính đạo hàm của hàm số $y = \frac{2x + 3}{x - 1}$ ($x \ne 1$) bằng quy tắc thương, sau đó kiểm chứng bằng công thức nhanh.
+
+**Lời giải:**
+
+1. Đặt tử $u = 2x + 3$ ($u' = 2$) và mẫu $v = x - 1$ ($v' = 1$).
+2. Áp dụng quy tắc thương $\frac{u'v - uv'}{v^2}$:
+   $$y' = \frac{2(x - 1) - (2x + 3) \cdot 1}{(x - 1)^2}$$
+3. Nhân phá ngoặc ở tử (chú ý dấu trừ trước $(2x + 3)$ phải đổi dấu cả hai số hạng, theo Bài 1.1):
+   $$2x - 2 - 2x - 3 = -5$$
+4. Kết quả: $y' = -\frac{5}{(x - 1)^2}$.
+5. Kiểm chứng bằng công thức nhanh: xếp $a = 2, b = 3, c = 1, d = -1$. Ta tính $a \cdot d - b \cdot c = 2 \cdot (-1) - 3 \cdot 1 = -2 - 3 = -5$, suy ra $y' = -\frac{5}{(x - 1)^2}$. Hai cách khớp nhau.
+
+**Ví dụ 2 [Dễ].** Tính đạo hàm của hai hàm số sau:
+
+a) $y = (2x - 1)(x^2 + 3)$
+
+b) $y = (3x - 2)^4$
+
+**Lời giải câu a):**
+
+1. Đây là tích của $u = 2x - 1$ ($u' = 2$) và $v = x^2 + 3$ ($v' = 2x$).
+2. Áp dụng $(u \cdot v)' = u'v + uv'$:
+   $$y' = 2(x^2 + 3) + (2x - 1) \cdot 2x$$
+3. Nhân phá ngoặc và thu gọn: $2x^2 + 6 + 4x^2 - 2x = 6x^2 - 2x + 6$.
+4. Kiểm tra chéo: khai triển trước được $y = 2x^3 - x^2 + 6x - 3$, lấy đạo hàm cũng ra $6x^2 - 2x + 6$.
+
+**Lời giải câu b):**
+
+1. Nhận diện hàm hợp: lớp ngoài là lũy thừa mũ $4$ ($u^4$), "ruột" bên trong là $u = 3x - 2$ (có $u' = 3$).
+2. Áp dụng $(u^4)' = 4 \cdot u^3 \cdot u'$:
+   $$y' = 4(3x - 2)^3 \cdot 3 = 12(3x - 2)^3$$
+
+**Ví dụ 3 [Vừa].** Tính đạo hàm của hai hàm số sau:
+
+a) $y = \frac{x^2 + 2x - 1}{x + 1}$ ($x \ne -1$)
+
+b) $y = \sqrt{2x + 5}$ ($x > -\frac{5}{2}$)
+
+**Lời giải câu a):**
+
+1. Không dùng được công thức nhanh $\frac{ad - bc}{(cx + d)^2}$ vì tử có bậc $2$. Ta đặt $u = x^2 + 2x - 1$ ($u' = 2x + 2$) và $v = x + 1$ ($v' = 1$).
+2. Áp dụng quy tắc thương:
+   $$y' = \frac{(2x + 2)(x + 1) - (x^2 + 2x - 1) \cdot 1}{(x + 1)^2}$$
+3. Nhân $(2x + 2)(x + 1) = 2x^2 + 2x + 2x + 2 = 2x^2 + 4x + 2$.
+4. Bỏ ngoặc có dấu trừ phía trước rồi rút gọn tử:
+   $$(2x^2 + 4x + 2) - x^2 - 2x + 1 = x^2 + 2x + 3$$
+5. Kết luận: $y' = \frac{x^2 + 2x + 3}{(x + 1)^2}$.
+
+**Lời giải câu b):**
+
+1. Nhận diện hàm hợp căn bậc hai $\sqrt{u}$ với ruột $u = 2x + 5$ ($u' = 2$).
+2. Áp dụng $(\sqrt{u})' = \frac{u'}{2\sqrt{u}}$:
+   $$y' = \frac{2}{2\sqrt{2x + 5}}$$
+3. Rút gọn thừa số $2$ ở cả tử và mẫu: $y' = \frac{1}{\sqrt{2x + 5}}$.
+
+**Tự làm lại**
+
+Bạn hãy điền vào chỗ trống [......] để tính đạo hàm của hai hàm giống Ví dụ 3:
+
+a) $y = \frac{x^2 + x + 1}{x - 1}$ ($x \ne 1$)
+
+b) $y = \sqrt{4x - 3}$ ($x > \frac{3}{4}$)
+
+1. Ở câu a, đặt $u = x^2 + x + 1$ nên $u' =$ [......]; đặt $v = x - 1$ nên $v' =$ [......].
+2. Lập tử số $u'v - uv' = (2x + 1)(x - 1) -$ [......].
+3. Nhân $(2x + 1)(x - 1) = 2x^2 - x - 1$. Bỏ ngoặc sau dấu trừ và thu gọn tử được: $x^2 -$ [......] $-$ [......]. Vậy $y' =$ [......].
+4. Ở câu b, đặt ruột $u = 4x - 3$ có $u' =$ [......]. Áp dụng $(\sqrt{u})' = \frac{u'}{2\sqrt{u}}$ và rút gọn được $y' =$ [......].
+
+Lời giải:
+
+**Bước 1:** Ta có $u' = 2x + 1$ và $v' = 1$.
+
+**Bước 2:** Tử số theo quy tắc thương là $(2x + 1)(x - 1) - (x^2 + x + 1) \cdot 1$.
+
+**Bước 3:** Nhân phá ngoặc được $2x^2 - 2x + x - 1 = 2x^2 - x - 1$. Trừ tiếp $(x^2 + x + 1)$ (đổi dấu cả ba hạng tử): $2x^2 - x - 1 - x^2 - x - 1 = x^2 - 2x - 2$. Vậy $y' = \frac{x^2 - 2x - 2}{(x - 1)^2}$.
+
+**Bước 4:** Với $u = 4x - 3$, ta có $u' = 4$. Do đó $y' = \frac{4}{2\sqrt{4x - 3}} = \frac{2}{\sqrt{4x - 3}}$.
+
+**Luyện tập**
+
+Câu 1. [Rất dễ] Khẳng định sau Đúng hay Sai: "Với hai hàm số có đạo hàm $u$ và $v$, ta luôn có $(u \cdot v)' = u' \cdot v'$."
+Gợi ý 1: Thử lấy ví dụ $u = x$ và $v = x$ rồi tính hai vế xem có bằng nhau không.
+Gợi ý 2: Đối chiếu với công thức đúng của đạo hàm tích trong bảng Cần nhớ.
+Đáp án: Sai
+Lời giải:
+1. Công thức đúng phải là $(u \cdot v)' = u'v + uv'$.
+2. Thử với $u = x, v = x$: vế trái $(x^2)' = 2x$, vế phải $1 \cdot 1 = 1 \ne 2x$. Khẳng định Sai.
+Nếu sai: Đây là lỗi nhầm hay gặp nhất khi mới học đạo hàm. Xem lại phần Vì sao của Bài 1.12.
+
+Câu 2. [Rất dễ] Với $x \ne 2$, tính đạo hàm của hàm số $y = \frac{x + 1}{x - 2}$.
+Gợi ý 1: Xác định 4 hệ số $a = 1, b = 1, c = 1, d = -2$.
+Gợi ý 2: Áp dụng công thức nhanh $\frac{ad - bc}{(cx + d)^2}$ rồi kiểm tra dấu của tử.
+Đáp án: $-\frac{3}{(x - 2)^2}$
+Lời giải:
+1. Tính tử số: $a \cdot d - b \cdot c = 1 \cdot (-2) - 1 \cdot 1 = -2 - 1 = -3$.
+2. Giữ mẫu bình phương: $y' = \frac{-3}{(x - 2)^2} = -\frac{3}{(x - 2)^2}$.
+Nếu sai: Quên dấu trừ của $d = -2$ sẽ tính ra $1$. Luôn lấy kèm dấu đứng trước từng hệ số. Xem lại Ví dụ 1 Bài 1.12.
+
+Câu 3. [Rất dễ] Tính đạo hàm của hàm số $y = (x + 2)^3$ (viết ở dạng lũy thừa rút gọn).
+Gợi ý 1: Dùng công thức hàm hợp $(u^3)' = 3u^2 \cdot u'$ với $u = x + 2$.
+Gợi ý 2: Đạo hàm của $x + 2$ bằng $1$.
+Đáp án: $3(x + 2)^2$
+Lời giải:
+1. Đặt $u = x + 2$, suy ra $u' = 1$.
+2. Áp dụng công thức: $y' = 3(x + 2)^2 \cdot 1 = 3(x + 2)^2$.
+Nếu sai: Hay viết nhầm thành $(x + 2)^2$ (quên số $3$) hoặc $3x^2$ (bỏ mất $+2$). Xem lại bảng quy tắc Bài 1.12.
+
+Câu 4. [Rất dễ] Cho hàm số $y = \frac{1}{x + 1}$ ($x \ne -1$). Tính giá trị $y'(1)$.
+Gợi ý 1: Dùng công thức $\left(\frac{1}{v}\right)' = -\frac{v'}{v^2}$ với $v = x + 1$.
+Gợi ý 2: Thay $x = 1$ vào $y'(x)$ vừa tìm.
+Đáp án: $-\frac{1}{4}$
+Lời giải:
+1. Ta có $v = x + 1$, $v' = 1$, suy ra $y' = -\frac{1}{(x + 1)^2}$.
+2. Thay $x = 1$: $y'(1) = -\frac{1}{(1 + 1)^2} = -\frac{1}{4}$.
+Nếu sai: Nếu ra $+\frac{1}{4}$ là quên dấu trừ ở công thức $\left(\frac{1}{v}\right)' = -\frac{v'}{v^2}$. Xem lại bảng công thức Bài 1.12.
+
+Câu 5. [Dễ] Tính đạo hàm của hàm số $y = (2x - 3)(x + 4)$ rồi thu gọn về đa thức.
+Gợi ý 1: Đặt $u = 2x - 3, v = x + 4$ rồi áp dụng $(uv)' = u'v + uv'$.
+Gợi ý 2: Nhân phá ngoặc và cộng các số hạng cùng bậc.
+Đáp án: $4x + 5$
+Lời giải:
+1. Ta có $u' = 2$ và $v' = 1$.
+2. Áp dụng quy tắc tích: $y' = 2(x + 4) + (2x - 3) \cdot 1 = 2x + 8 + 2x - 3 = 4x + 5$.
+Nếu sai: Lấy nhầm $u' \cdot v' = 2 \cdot 1 = 2$ là dùng sai quy tắc. Xem lại Ví dụ 2a Bài 1.12.
+
+Câu 6. [Dễ] Với $x \ne \frac{1}{2}$, tính đạo hàm của hàm số $y = \frac{3 - x}{2x - 1}$.
+Gợi ý 1: Xếp lại tử số cho chữ $x$ đứng trước số tự do: $3 - x = -x + 3$.
+Gợi ý 2: Lấy $a = -1, b = 3, c = 2, d = -1$ rồi tính $ad - bc$.
+Đáp án: $-\frac{5}{(2x - 1)^2}$
+Lời giải:
+1. Viết lại $y = \frac{-x + 3}{2x - 1}$, xác định $a = -1, b = 3, c = 2, d = -1$.
+2. Tính $ad - bc = (-1)(-1) - 3 \cdot 2 = 1 - 6 = -5$.
+3. Kết quả: $y' = -\frac{5}{(2x - 1)^2}$.
+Nếu sai: Rất hay đọc nhầm $a = 3, b = -1$ mà không đổi chỗ $-x$ lên trước, dẫn tới sai dấu thành $+\frac{5}{(2x - 1)^2}$. Xem lại lưu ý xếp thứ tự ở Bài 1.12.
+
+Câu 7. [Dễ] Đạo hàm của hàm số $y = (2x + 1)^5$ là:
+A. $10(2x + 1)^4$
+B. $5(2x + 1)^4$
+C. $2(2x + 1)^4$
+D. $10(2x + 1)^5$
+Gợi ý 1: Áp dụng $(u^5)' = 5u^4 \cdot u'$ với $u = 2x + 1$.
+Gợi ý 2: Tính $u' = (2x + 1)' = 2$ rồi nhân với $5$.
+Đáp án: A
+Lời giải:
+1. Đặt $u = 2x + 1$ nên $u' = 2$.
+2. Ta có $y' = 5(2x + 1)^4 \cdot 2 = 10(2x + 1)^4$. Chọn A.
+Nếu sai: Chọn B là quên nhân thêm đạo hàm của ruột $u' = 2$; chọn D là quên hạ số mũ từ $5$ xuống $4$. Xem lại Ví dụ 2b Bài 1.12.
+
+Câu 8. [Dễ] Cho hàm số $f(x) = \sqrt{3x + 1}$ ($x > -\frac{1}{3}$). Hãy: a) Tính $f'(x)$; b) Tính $f'(1)$.
+Gợi ý 1: Áp dụng công thức hàm hợp $(\sqrt{u})' = \frac{u'}{2\sqrt{u}}$ với $u = 3x + 1$.
+Gợi ý 2: Thay $x = 1$ vào $f'(x)$ và nhớ $\sqrt{4} = 2$.
+Đáp án: a) $\frac{3}{2\sqrt{3x + 1}}$; b) $\frac{3}{4}$
+Lời giải:
+1. Câu a: ruột $u = 3x + 1$ có $u' = 3$, nên $f'(x) = \frac{3}{2\sqrt{3x + 1}}$.
+2. Câu b: thay $x = 1$ được $f'(1) = \frac{3}{2\sqrt{3 \cdot 1 + 1}} = \frac{3}{2\sqrt{4}} = \frac{3}{4}$.
+Nếu sai: Rất hay quên nhân $u' = 3$ ở tử hoặc quên số $2$ đứng trước $\sqrt{3x + 1}$ ở mẫu. Xem lại Ví dụ 3b Bài 1.12.
+
+Câu 9. [Vừa] Với $x \ne -2$, tính đạo hàm của hàm số $y = \frac{x^2 + 3x + 1}{x + 2}$ (thu gọn tử số).
+Gợi ý 1: Áp dụng quy tắc thương $\frac{u'v - uv'}{v^2}$ với $u = x^2 + 3x + 1$ và $v = x + 2$.
+Gợi ý 2: Nhân $(2x + 3)(x + 2)$ rồi nhớ đổi dấu cả ba số hạng trong ngoặc $-(x^2 + 3x + 1)$.
+Đáp án: $\frac{x^2 + 4x + 5}{(x + 2)^2}$
+Lời giải:
+1. Ta có $u' = 2x + 3$ và $v' = 1$.
+2. Lập tử số: $(2x + 3)(x + 2) - (x^2 + 3x + 1) = (2x^2 + 7x + 6) - x^2 - 3x - 1$.
+3. Thu gọn tử: $(2x^2 - x^2) + (7x - 3x) + (6 - 1) = x^2 + 4x + 5$. Vậy $y' = \frac{x^2 + 4x + 5}{(x + 2)^2}$.
+Nếu sai: Quên đổi dấu $+3x$ và $+1$ ở ngoặc thứ hai là lỗi hay gặp nhất. Xem lại Bài 1.1 và Ví dụ 3a Bài 1.12.
+
+Câu 10. [Vừa] Đạo hàm của hàm số $y = \frac{2x - 5}{x + 2}$ tại $x = 0$ bằng:
+A. $\frac{1}{4}$
+B. $-\frac{9}{4}$
+C. $\frac{9}{4}$
+D. $-\frac{1}{4}$
+Gợi ý 1: Xác định $a = 2, b = -5, c = 1, d = 2$ rồi tính tử số $ad - bc$ (cẩn thận trừ đi số âm).
+Gợi ý 2: Thay $x = 0$ vào mẫu $(x + 2)^2$.
+Đáp án: C
+Lời giải:
+1. Tính tử: $ad - bc = 2 \cdot 2 - (-5) \cdot 1 = 4 + 5 = 9$.
+2. Do đó $y'(x) = \frac{9}{(x + 2)^2}$. Thay $x = 0$ được $y'(0) = \frac{9}{(0 + 2)^2} = \frac{9}{4}$. Chọn C.
+Nếu sai: Chọn D là tính nhầm $4 - (-5)$ thành $4 - 5 = -1$; chọn B là đặt sai dấu âm. Xem lại quy tắc trừ số âm ở Bài 1.1 và công thức nhanh Bài 1.12.
+
+**Từ khóa tìm video**
+
+- Quy tắc tính đạo hàm tích thương hàm phân thức lớp 11
+- Đạo hàm hàm hợp đơn giản mất gốc toán 11
+
+### Bài 1.13. Khái niệm đồng biến, nghịch biến; đọc khoảng đơn điệu từ đồ thị và bảng biến thiên
+
+**Cần nhớ**
+
+Ở bài này, ta dùng lại kí hiệu khoảng, đoạn, vô cực (Bài 1.7), bảng xét dấu cùng kí hiệu hai gạch dọc $\|$ (Bài 1.8), cách đọc đồ thị từ trái sang phải (Bài 1.9) và khái niệm đạo hàm $f'(x)$ (Bài 1.11). Nắm chắc cách đọc ở bài này, bạn sẽ xử lí được ngay phần lớn câu hỏi mở đầu của đề Toán 12.
+
+Hãy làm quen với các thuật ngữ và kí hiệu mới sau:
+
+| Thuật ngữ / Kí hiệu | Cách đọc | Ý nghĩa ngắn gọn |
+|---|---|---|
+| **Đồng biến** trên $K$ | "đồng biến" (tăng) | Khi $x$ tăng trên $K$ thì $y$ cũng tăng (từ trái sang phải, đồ thị **đi lên**). |
+| **Nghịch biến** trên $K$ | "nghịch biến" (giảm) | Khi $x$ tăng trên $K$ thì $y$ lại giảm (từ trái sang phải, đồ thị **đi xuống**). |
+| **Đơn điệu** trên $K$ | "đơn điệu" | Tên gọi chung cho hàm số chỉ đồng biến hoặc chỉ nghịch biến trên khoảng $K$. |
+| **Bảng biến thiên (BBT)** | "bảng biến thiên" | Bảng 3 dòng gồm $x$, $y'$ (dấu đạo hàm) và $y$ (chiều đi lên/xuống kèm giá trị). |
+| $\nearrow$ | "mũi tên đi lên" | Đặt ở dòng $y$, báo hiệu hàm số đang tăng (đồng biến). |
+| $\searrow$ | "mũi tên đi xuống" | Đặt ở dòng $y$, báo hiệu hàm số đang giảm (nghịch biến). |
+| $\|$ | "hai gạch dọc" | Đánh dấu giá trị $x$ làm hàm số hoặc đạo hàm không xác định. |
+
+**1. Định nghĩa đồng biến, nghịch biến trên khoảng $K$**
+
+Với hai số bất kì $x_1, x_2$ cùng thuộc khoảng $K$ thỏa mãn $x_1 < x_2$:
+
+- Hàm số **đồng biến** trên $K$ nếu $f(x_1) < f(x_2)$ ($x$ càng lớn, $y$ càng lớn).
+- Hàm số **nghịch biến** trên $K$ nếu $f(x_1) > f(x_2)$ ($x$ càng lớn, $y$ càng nhỏ).
+- Hàm số **không đổi** (hàm hằng) trên $K$ nếu $f(x_1) = f(x_2)$ ($y$ giữ nguyên một giá trị).
+
+**2. Liên hệ giữa dấu đạo hàm và chiều biến thiên**
+
+Trên một khoảng $K$ mà hàm số $y = f(x)$ có đạo hàm:
+
+- Nếu $f'(x) > 0$ với mọi $x \in K$ thì hàm số **đồng biến** trên $K$. (Vẫn đúng nếu $f'(x) \ge 0$ và $f'(x) = 0$ chỉ tại hữu hạn điểm rời rạc.)
+- Nếu $f'(x) < 0$ với mọi $x \in K$ thì hàm số **nghịch biến** trên $K$. (Vẫn đúng nếu $f'(x) \le 0$ và $f'(x) = 0$ chỉ tại hữu hạn điểm rời rạc.)
+- Nếu $f'(x) = 0$ với mọi $x \in K$ thì hàm số **không đổi** trên $K$.
+
+**3. Hai nguyên tắc bắt buộc khi đọc và ghi khoảng đơn điệu**
+
+- **Luôn đọc trên dòng $x$ (trục hoành $Ox$):** dù đề cho bảng điểm hay BBT, khoảng đồng biến/nghịch biến luôn là khoảng của biến $x$, tuyệt đối **không** lấy số của $y$.
+- **Không gộp hai khoảng tách rời bằng dấu $\cup$:** khi hai khoảng bị ngăn bởi điểm không xác định $\|$ hoặc một khoảng đổi chiều ở giữa, ta viết tách rời bằng chữ "và". Ví dụ: nghịch biến trên $(-\infty; 0)$ và trên $(0; +\infty)$. Không ghi $(-\infty; 0) \cup (0; +\infty)$ hay $\mathbb{R} \setminus \{0\}$.
+
+Ngoài ra, nếu hàm số đồng biến trên khoảng $K$ thì nó cũng đồng biến trên mọi khoảng con nằm gọn bên trong $K$.
+
+**Vì sao**
+
+Hãy hình dung bạn đi bộ trên một dãy đồi từ **trái sang phải** (tức $x$ luôn tăng dần theo bước chân). Khi bước lên dốc (độ cao $y$ tăng), đoạn đường đó biểu diễn hàm đồng biến; khi đổ dốc (độ cao $y$ giảm), đoạn đường đó là hàm nghịch biến; còn đoạn đường bằng phẳng là hàm hằng.
+
+Vì sao ta luôn báo khoảng theo $x$ chứ không báo theo $y$? Trong đời thực, người chỉ đường sẽ nói "từ km số $1$ đến km số $3$, đường dốc lên". Không ai nói "từ độ cao $50$ m đến $100$ m, đường dốc lên", vì cả sườn lên lẫn sườn xuống đều đi qua dải độ cao đó.
+
+Còn vì sao cấm gộp hai khoảng bị đứt bằng dấu $\cup$? Xét hàm $y = \frac{1}{x}$: bên trái số $0$, đồ thị đi xuống; bên phải số $0$, đồ thị cũng đi xuống. Nhưng thử chọn $x_1 = -1$ và $x_2 = 1$: ta có $x_1 < x_2$, thế mà $y(-1) = -1 < 1 = y(1)$. Điều đó vi phạm định nghĩa nghịch biến, nên phải ghi tách riêng từng khoảng.
+
+**Ví dụ mẫu**
+
+**Ví dụ 1 [Rất dễ].** Trên đoạn $[-3; 4]$, đồ thị hàm số $y = f(x)$ đi qua bốn điểm trong bảng sau (giữa hai điểm liên tiếp, đồ thị luôn đi lên đều hoặc đi xuống đều):
+
+| $x$ | $-3$ | $-1$ | $2$ | $4$ |
+|---|---|---|---|---|
+| $y = f(x)$ | $2$ | $5$ | $-1$ | $3$ |
+
+Hãy đọc các khoảng đồng biến và nghịch biến của hàm số.
+
+**Lời giải:**
+
+1. Đọc lần lượt từng khoảng của biến $x$ từ trái sang phải và nhìn chiều thay đổi của $y$:
+   - Từ $x = -3$ đến $x = -1$: $y$ tăng từ $2$ lên $5$, nên đồ thị đi lên. Hàm số **đồng biến** trên $(-3; -1)$.
+   - Từ $x = -1$ đến $x = 2$: $y$ giảm từ $5$ xuống $-1$, nên đồ thị đi xuống. Hàm số **nghịch biến** trên $(-1; 2)$.
+   - Từ $x = 2$ đến $x = 4$: $y$ tăng từ $-1$ lên $3$, nên đồ thị đi lên. Hàm số **đồng biến** trên $(2; 4)$.
+2. Kết luận: đồng biến trên $(-3; -1)$ và $(2; 4)$; nghịch biến trên $(-1; 2)$. (Chú ý: không ghi khoảng theo giá trị $y$ như $(2; 5)$ hay $(-1; 5)$.)
+
+**Ví dụ 2 [Dễ].** Cho bảng biến thiên của hàm số $y = g(x)$ xác định trên $\mathbb{R}$:
+
+| $x$ | $-\infty$ | | $-1$ | | $2$ | | $+\infty$ |
+|---|---|---|---|---|---|---|---|
+| $y'$ | | $+$ | $0$ | $-$ | $0$ | $+$ | |
+| $y$ | $-\infty$ | $\nearrow$ | $4$ | $\searrow$ | $-1$ | $\nearrow$ | $+\infty$ |
+
+a) Đọc các khoảng đồng biến và nghịch biến của hàm số.
+
+b) Không cần công thức của $g(x)$, hãy so sánh $g(0)$ và $g(1)$.
+
+**Lời giải:**
+
+1. **Câu a:** đối chiếu dấu dòng $y'$ (hoặc mũi tên dòng $y$) rồi đọc mốc tương ứng ở dòng $x$:
+   - Trên $(-\infty; -1)$: $y'$ mang dấu $+$, mũi tên $\nearrow$ → đồng biến.
+   - Trên $(-1; 2)$: $y'$ mang dấu $-$, mũi tên $\searrow$ → nghịch biến.
+   - Trên $(2; +\infty)$: $y'$ mang dấu $+$, mũi tên $\nearrow$ → đồng biến.
+   Vậy hàm số đồng biến trên $(-\infty; -1)$ và $(2; +\infty)$; nghịch biến trên $(-1; 2)$.
+2. **Câu b:** kiểm tra xem $0$ và $1$ có cùng nằm trong một khoảng đơn điệu không: cả $0$ và $1$ đều thuộc $(-1; 2)$, nơi $g$ **nghịch biến**. Vì $0 < 1$ nên chiều bất đẳng thức đảo ngược: $g(0) > g(1)$.
+
+**Ví dụ 3 [Vừa].** Cho hàm số $h(x) = \frac{2x - 1}{x - 1}$ ($x \ne 1$) có bảng biến thiên:
+
+| $x$ | $-\infty$ | | $1$ | | $+\infty$ |
+|---|---|---|---|---|---|
+| $y'$ | | $-$ | $\|$ | $-$ | |
+| $y$ | $2$ | $\searrow$ | $-\infty$ $\|$ $+\infty$ | $\searrow$ | $2$ |
+
+a) Viết đúng khoảng nghịch biến của hàm số.
+
+b) Dùng hai số $x_1 = 0$ và $x_2 = 2$ để giải thích vì sao **không** được ghi "hàm số nghịch biến trên $\mathbb{R} \setminus \{1\}$".
+
+**Lời giải:**
+
+1. **Câu a:** tại $x = 1$ có dấu $\|$ (hàm số không xác định), nên nó chia trục số thành hai khoảng tách rời. Trên mỗi khoảng, $y' < 0$ (mũi tên $\searrow$). Cách viết đúng là: hàm số nghịch biến trên $(-\infty; 1)$ và trên $(1; +\infty)$.
+2. **Câu b:** tính trực tiếp hai giá trị: $h(0) = \frac{2 \cdot 0 - 1}{0 - 1} = \frac{-1}{-1} = 1$, và $h(2) = \frac{2 \cdot 2 - 1}{2 - 1} = \frac{3}{1} = 3$.
+3. Ta thấy $0 < 2$, nhưng $h(0) = 1 < 3 = h(2)$ (khi $x$ tăng từ $0$ vượt qua chỗ đứt $1$ sang $2$, giá trị $y$ lại tăng chứ không giảm). Do đó tuyệt đối không được gộp thành $\mathbb{R} \setminus \{1\}$ hay $(-\infty; 1) \cup (1; +\infty)$.
+
+**Tự làm lại**
+
+Cho bảng biến thiên của hàm số $y = k(x)$ xác định trên $\mathbb{R}$:
+
+| $x$ | $-\infty$ | | $-2$ | | $0$ | | $2$ | | $+\infty$ |
+|---|---|---|---|---|---|---|---|---|---|
+| $y'$ | | $-$ | $0$ | $+$ | $0$ | $-$ | $0$ | $+$ | |
+| $y$ | $+\infty$ | $\searrow$ | $-3$ | $\nearrow$ | $1$ | $\searrow$ | $-3$ | $\nearrow$ | $+\infty$ |
+
+Hãy điền vào chỗ trống [......]:
+
+1. Các khoảng mà $y'$ mang dấu $+$ (mũi tên $\nearrow$) là [......] và [......]. Vậy hàm số đồng biến trên hai khoảng đó.
+2. Các khoảng mà $y'$ mang dấu $-$ (mũi tên $\searrow$) là [......] và [......]. Vậy hàm số nghịch biến trên hai khoảng đó.
+3. Hai số $0{,}5$ và $1{,}5$ cùng nằm trong khoảng [......], là khoảng hàm số đang [......].
+4. Vì $0{,}5 < 1{,}5$ nên so sánh hai giá trị được: $k(0{,}5)$ [......] $k(1{,}5)$.
+
+Lời giải:
+
+**Bước 1:** Nhìn dòng $y'$ có dấu $+$ ở cột giữa $-2$ với $0$, và cột bên phải $2$. Đọc lên dòng $x$: hai khoảng đồng biến là $(-2; 0)$ và $(2; +\infty)$.
+
+**Bước 2:** Dòng $y'$ có dấu $-$ ở bên trái $-2$, và giữa $0$ với $2$. Hai khoảng nghịch biến là $(-\infty; -2)$ và $(0; 2)$.
+
+**Bước 3:** Cả $0{,}5$ và $1{,}5$ đều nằm giữa $0$ và $2$, tức thuộc khoảng $(0; 2)$, nơi hàm số **nghịch biến**.
+
+**Bước 4:** Trên khoảng nghịch biến, $x$ lớn hơn cho $y$ nhỏ hơn. Vì $0{,}5 < 1{,}5$ nên $k(0{,}5) > k(1{,}5)$.
+
+**Luyện tập**
+
+Câu 1. [Rất dễ] Cho hàm số $y = f(x)$ xác định trên $\mathbb{R}$ có $y' > 0$ trên $(-\infty; 2)$ và $y' < 0$ trên $(2; +\infty)$. Hàm số đồng biến trên khoảng nào?
+Gợi ý 1: Nhớ quy tắc: hàm đồng biến ở khoảng mà đạo hàm $y'$ mang dấu dương ($y' > 0$).
+Gợi ý 2: Đọc đúng khoảng trên trục $x$ ứng với $y' > 0$.
+Đáp án: $(-\infty; 2)$
+Lời giải:
+1. Vì $f'(x) > 0$ với mọi $x \in (-\infty; 2)$ nên hàm số đồng biến trên $(-\infty; 2)$.
+2. Trên $(2; +\infty)$, $f'(x) < 0$ nên hàm nghịch biến.
+Nếu sai: Nếu viết $(2; +\infty)$ là nhầm giữa đồng biến và nghịch biến. Xem lại Mục 2 Bài 1.13.
+
+Câu 2. [Rất dễ] Khẳng định sau Đúng hay Sai: "Khi đọc khoảng đồng biến từ bảng biến thiên, ta đọc các mốc số ở dòng $y$ (dòng dưới cùng)."
+Gợi ý 1: Khoảng đồng biến luôn là khoảng của biến số nào ($x$ hay $y$)?
+Gợi ý 2: Nhớ lại ví dụ đi bộ trên đồi ở phần Vì sao.
+Đáp án: Sai
+Lời giải:
+1. Khoảng đồng biến hay nghịch biến luôn được đọc theo **biến $x$** (dòng trên cùng của BBT, ứng với trục hoành $Ox$).
+2. Dòng $y$ chỉ cho biết chiều mũi tên tăng hay giảm và giá trị cực trị/giới hạn. Khẳng định Sai.
+Nếu sai: Đây là lỗi nhầm phổ biến nhất khi mới đọc BBT. Xem lại Mục 3 và Ví dụ 1 Bài 1.13.
+
+Câu 3. [Rất dễ] Cho bảng biến thiên của hàm số $y = f(x)$ trên $\mathbb{R}$:
+
+| $x$ | $-\infty$ | | $-1$ | | $3$ | | $+\infty$ |
+|---|---|---|---|---|---|---|---|
+| $y'$ | | $-$ | $0$ | $+$ | $0$ | $-$ | |
+| $y$ | $+\infty$ | $\searrow$ | $-2$ | $\nearrow$ | $5$ | $\searrow$ | $-\infty$ |
+
+Ghi theo biến $x$: a) Khoảng đồng biến; b) Hai khoảng nghịch biến (ngăn nhau bởi dấu chấm phẩy).
+Gợi ý 1: Tìm ô có dấu $+$ (mũi tên $\nearrow$) ở câu a, rồi gióng lên dòng $x$.
+Gợi ý 2: Tìm hai ô có dấu $-$ (mũi tên $\searrow$) ở câu b, không dùng kí hiệu $\cup$.
+Đáp án: a) $(-1; 3)$; b) $(-\infty; -1); (3; +\infty)$
+Lời giải:
+1. Dòng $y'$ mang dấu $+$ trên khoảng $(-1; 3)$, nên khoảng đồng biến là $(-1; 3)$.
+2. Dòng $y'$ mang dấu $-$ trên hai khoảng $(-\infty; -1)$ và $(3; +\infty)$, nên đó là hai khoảng nghịch biến.
+Nếu sai: Nếu ghi $(-2; 5)$ ở câu a là bạn đã đọc nhầm sang dòng $y$ thay vì dòng $x$. Xem lại Ví dụ 2 Bài 1.13.
+
+Câu 4. [Rất dễ] Một hàm số xác định trên $\mathbb{R}$ có $y' > 0$ trên $(-\infty; -2)$, $y' < 0$ trên $(-2; 1)$ và $y' > 0$ trên $(1; +\infty)$. Hỏi hàm số đó có bao nhiêu khoảng đồng biến?
+Gợi ý 1: Đếm số khoảng riêng biệt mà tại đó $y' > 0$.
+Gợi ý 2: Hai khoảng $(-\infty; -2)$ và $(1; +\infty)$ có bị ngăn cách nhau không?
+Đáp án: $2$
+Lời giải:
+1. Có hai khoảng mà $y'$ mang dấu $+$, đó là $(-\infty; -2)$ và $(1; +\infty)$.
+2. Giữa chúng là khoảng nghịch biến $(-2; 1)$ nên ta đếm thành $2$ khoảng đồng biến riêng biệt.
+Nếu sai: Đừng đếm cả khoảng mang dấu $-$ vào (sẽ thành $3$). Xem lại bảng tóm tắt Bài 1.13.
+
+Câu 5. [Dễ] Trên đoạn $[-2; 5]$, đồ thị hàm số $y = g(x)$ đi qua bốn điểm $(-2; 4)$, $(1; -2)$, $(4; 6)$ và $(5; 3)$ (giữa hai điểm liên tiếp, đồ thị luôn đi lên đều hoặc đi xuống đều). Hàm số đồng biến trên khoảng nào?
+Gợi ý 1: Xét sự tăng/giảm của $y$ trên ba khoảng $[-2; 1]$, $[1; 4]$ và $[4; 5]$.
+Gợi ý 2: Chọn khoảng mà khi $x$ tăng thì $y$ cũng tăng, rồi viết theo biến $x$.
+Đáp án: $(1; 4)$
+Lời giải:
+1. Trên $[-2; 1]$: $y$ giảm từ $4$ xuống $-2$ (nghịch biến).
+2. Trên $[1; 4]$: $y$ tăng từ $-2$ lên $6$ (đồng biến).
+3. Trên $[4; 5]$: $y$ giảm từ $6$ xuống $3$ (nghịch biến). Vậy hàm đồng biến trên $(1; 4)$.
+Nếu sai: Nếu ghi $(-2; 6)$ là bạn lại ghi khoảng của $y$ thay vì của $x$. Xem lại Ví dụ 1 Bài 1.13.
+
+Câu 6. [Dễ] Trên đoạn $[-3; 5]$, đồ thị hàm số $y = p(x)$ đi qua bốn điểm $(-3; -2)$, $(-1; 4)$, $(2; 4)$ và $(5; -1)$ (giữa hai điểm liên tiếp, đồ thị luôn đi lên đều, nằm ngang hoặc đi xuống đều). Hàm số không đổi (hàm hằng) trên khoảng nào?
+Gợi ý 1: Tìm hai điểm liên tiếp có cùng tung độ $y$.
+Gợi ý 2: Đọc khoảng giữa hai hoành độ $x$ tương ứng của cặp điểm đó.
+Đáp án: $(-1; 2)$
+Lời giải:
+1. Quan sát tung độ của bốn điểm: $-2, 4, 4, -1$.
+2. Từ $x = -1$ đến $x = 2$, giá trị $y$ luôn giữ nguyên bằng $4$. Vậy hàm số không đổi trên $(-1; 2)$.
+Nếu sai: Đừng trả lời bằng số $4$ (đó là giá trị của hàm, đề hỏi khoảng trên trục $x$). Xem lại Mục 1 Bài 1.13.
+
+Câu 7. [Dễ] Cho bảng biến thiên của hàm số $y = h(x)$ trên $\mathbb{R}$:
+
+| $x$ | $-\infty$ | | $-1$ | | $0$ | | $1$ | | $+\infty$ |
+|---|---|---|---|---|---|---|---|---|---|
+| $y'$ | | $-$ | $0$ | $+$ | $0$ | $-$ | $0$ | $+$ | |
+| $y$ | $+\infty$ | $\searrow$ | $0$ | $\nearrow$ | $1$ | $\searrow$ | $0$ | $\nearrow$ | $+\infty$ |
+
+Ghi theo biến $x$: a) Hai khoảng đồng biến; b) Hai khoảng nghịch biến (mỗi câu ngăn nhau bởi dấu chấm phẩy).
+Gợi ý 1: Cột có dấu $+$ ứng với đồng biến; cột có dấu $-$ ứng với nghịch biến.
+Gợi ý 2: Cẩn thận không bỏ sót mốc $0$ ở giữa $-1$ và $1$.
+Đáp án: a) $(-1; 0); (1; +\infty)$; b) $(-\infty; -1); (0; 1)$
+Lời giải:
+1. Dòng $y'$ mang dấu $+$ trên $(-1; 0)$ và $(1; +\infty)$, đó là hai khoảng đồng biến.
+2. Dòng $y'$ mang dấu $-$ trên $(-\infty; -1)$ và $(0; 1)$, đó là hai khoảng nghịch biến.
+Nếu sai: Rất hay đọc nhầm giá trị dòng $y$ là $0$ với $1$ hoặc gộp hai khoảng lại với nhau. Xem lại Tự làm lại của Bài 1.13.
+
+Câu 8. [Dễ] Hàm số $y = \frac{1}{x}$ có $y' = -\frac{1}{x^2} < 0$ với mọi $x \ne 0$ và không xác định tại $x = 0$. Cách kết luận nào dưới đây là **đúng**?
+A. Hàm số nghịch biến trên $(-\infty; 0)$ và trên $(0; +\infty)$.
+B. Hàm số nghịch biến trên $\mathbb{R} \setminus \{0\}$.
+C. Hàm số nghịch biến trên $(-\infty; 0) \cup (0; +\infty)$.
+D. Hàm số nghịch biến trên $\mathbb{R}$.
+Gợi ý 1: Điểm $x = 0$ làm hàm không xác định, chia trục số thành hai khoảng tách rời.
+Gợi ý 2: Nhớ quy tắc cấm dùng dấu hợp $\cup$ hay $\mathbb{R} \setminus \{0\}$ khi kết luận đơn điệu.
+Đáp án: A
+Lời giải:
+1. Tại $x = 0$, hàm số không xác định nên ta bắt buộc phải viết tách hai khoảng $(-\infty; 0)$ và $(0; +\infty)$ bằng chữ "và".
+2. Các cách B, C, D đều gộp hai khoảng bị đứt (thử $x_1 = -1 < x_2 = 1$ nhưng $y(-1) = -1 < 1 = y(1)$). Chọn A.
+Nếu sai: Chọn B hoặc C là dính bẫy gộp khoảng quen thuộc nhất của Chương I. Xem lại Ví dụ 3 Bài 1.13.
+
+Câu 9. [Vừa] Cho bảng biến thiên của hàm số $y = f(x)$ có điểm không xác định $x = 0$:
+
+| $x$ | $-\infty$ | | $-2$ | | $0$ | | $3$ | | $+\infty$ |
+|---|---|---|---|---|---|---|---|---|---|
+| $y'$ | | $+$ | $0$ | $-$ | $\|$ | $-$ | $0$ | $+$ | |
+| $y$ | $-\infty$ | $\nearrow$ | $1$ | $\searrow$ | $-\infty$ $\|$ $+\infty$ | $\searrow$ | $5$ | $\nearrow$ | $+\infty$ |
+
+Trong hai khoảng nghịch biến của $f$, khoảng nào chứa điểm $x = 1$?
+Gợi ý 1: Tìm hai khoảng tách rời mà $y'$ mang dấu $-$ (lưu ý bị chia đôi tại $x = 0$).
+Gợi ý 2: Kiểm tra số $x = 1$ nằm trong khoảng nào trong hai khoảng đó.
+Đáp án: $(0; 3)$
+Lời giải:
+1. Vì $x = 0$ mang dấu $\|$, hai khoảng nghịch biến của $f$ là $(-2; 0)$ và $(0; 3)$ (không gộp thành $(-2; 3)$).
+2. Vì $0 < 1 < 3$, điểm $x = 1$ nằm trong khoảng $(0; 3)$.
+Nếu sai: Nếu viết $(-2; 3)$ là bạn đã quên dấu $\|$ tại $x = 0$. Xem lại Ví dụ 3 Bài 1.13.
+
+Câu 10. [Vừa] Cho hàm số $y = f(x)$ có $y' > 0$ trên $(-1; 4)$ và $y' < 0$ trên $(-\infty; -1)$ và $(4; +\infty)$. Hàm số đồng biến trên khoảng nào dưới đây?
+A. $(-2; 3)$
+B. $(0; 3)$
+C. $(0; 5)$
+D. $(-\infty; 4)$
+Gợi ý 1: Hàm đồng biến trên $(-1; 4)$ nên cũng đồng biến trên mọi khoảng con nằm gọn trong $(-1; 4)$.
+Gợi ý 2: Kiểm tra cả hai đầu mút của từng đáp án xem có thỏa mãn $-1 \le \text{đầu trái}$ và $\text{đầu phải} \le 4$ không.
+Đáp án: B
+Lời giải:
+1. Khoảng đồng biến lớn nhất là $(-1; 4)$.
+2. Kiểm tra từng đáp án: A chứa phần $(-2; -1)$ (nghịch biến); C chứa phần $(4; 5)$ (nghịch biến); D chứa $(-\infty; -1)$ (nghịch biến); chỉ B là $(0; 3)$ nằm hoàn toàn bên trong $(-1; 4)$. Chọn B.
+Nếu sai: Nhiều bạn chỉ thấy một phần khoảng giao nhau với $(-1; 4)$ đã chọn vội A hoặc C. Cả hai đầu mút phải nằm trong $[-1; 4]$. Xem lại Mục 3 Bài 1.13.
+
+**Từ khóa tìm video**
+
+- Đồng biến nghịch biến đọc đồ thị và bảng biến thiên toán 12
+- Quy tắc không dùng dấu hợp khi xét tính đơn điệu
+
+### Bài 1.14. Tìm khoảng đồng biến, nghịch biến của hàm đa thức bằng bảng biến thiên
+
+**Cần nhớ**
+
+Ở bài này, ta ghép các mảnh kiến thức đã có: giải phương trình bậc hai bằng $\Delta$ (Bài 1.6), xét dấu biểu thức bậc nhất và bậc hai (Bài 1.8). Ta cũng dùng lại giới hạn đa thức tại $\pm\infty$ (Bài 1.10), đạo hàm đa thức (Bài 1.11) và cách đọc BBT (Bài 1.13).
+
+**Quy trình 4 bước chuẩn tìm khoảng đơn điệu của hàm đa thức**
+
+1. **Tìm tập xác định:** với mọi hàm đa thức (không có $x$ ở mẫu, không có $x$ dưới căn), ta luôn có $D = \mathbb{R} = (-\infty; +\infty)$.
+2. **Tính đạo hàm $y'$ và giải $y' = 0$:** tìm tất cả các nghiệm thực của phương trình $y' = 0$.
+3. **Lập bảng biến thiên (BBT) 3 dòng ($x$, $y'$, $y$):** xếp các nghiệm lên dòng $x$ tăng dần từ trái sang phải, ghi $0$ dưới mỗi nghiệm ở dòng $y'$ và điền dấu $+, -$ vào từng khoảng. Sau đó tính $y$ tại các nghiệm, hai đầu giới hạn $\pm\infty$, rồi vẽ mũi tên $\nearrow$ (dưới $+$) và $\searrow$ (dưới $-$).
+4. **Kết luận:** liệt kê từng khoảng đồng biến, từng khoảng nghịch biến trên dòng $x$ (dùng chữ "và", không dùng dấu $\cup$).
+
+**Bảng tra nhanh các dạng hàm đa thức hay gặp trong Toán 12**
+
+| Dạng hàm đa thức | Đạo hàm $y'$ | Cách xét dấu $y'$ | Kết quả điển hình |
+|---|---|---|---|
+| Bậc hai: $ax^2 + bx + c$ | Bậc nhất $2ax + b$ (có $1$ nghiệm) | "Phải cùng, trái khác" (Bài 1.8) | $1$ khoảng đồng biến, $1$ khoảng nghịch biến |
+| Bậc ba ($\Delta_{y'} > 0$) | Bậc hai có $2$ nghiệm $x_1 < x_2$ | "Trong trái, ngoài cùng" (Bài 1.8) | Chia thành $3$ khoảng xen kẽ dấu |
+| Bậc ba ($\Delta_{y'} \le 0$) | Bậc hai vô nghiệm hoặc nghiệm kép | Luôn cùng dấu hệ số $a$ (Bài 1.8) | Luôn đồng biến ($a > 0$) hoặc nghịch biến ($a < 0$) trên $\mathbb{R}$ |
+| Bậc bốn trùng phương: $ax^4 + bx^2 + c$ | $4ax^3 + 2bx = 2x(2ax^2 + b)$ ($1$ hoặc $3$ nghiệm) | Thay $1$ số thử vào mỗi khoảng (hoặc nhân dấu từng nhân tử) | $2$ khoảng (nếu $1$ nghiệm) hoặc $4$ khoảng xen kẽ dấu (nếu $3$ nghiệm) |
+
+**Vì sao**
+
+Cả bài học này chỉ ghép một dây chuyền khép kín: lấy đạo hàm để biết tốc độ đổi (Bài 1.11), xét dấu đạo hàm để biết lúc nào tăng hay giảm (Bài 1.8), rồi đọc kết quả trên BBT (Bài 1.13). Khi nắm rõ từng bước nối nhau, bạn không cần học thuộc hàng loạt mẫu riêng lẻ.
+
+Một thắc mắc rất hay gặp là: với hàm $y = x^3$, đạo hàm là $y' = 3x^2$. Tại $x = 0$, ta có $y'(0) = 0$. Vậy sao vẫn kết luận hàm **đồng biến trên toàn bộ $(-\infty; +\infty)$** mà không tách tại $0$? Hãy nhìn bảng giá trị của $y = x^3$ quanh $0$:
+
+| $x$ | $-1$ | $-0{,}5$ | $0$ | $0{,}5$ | $1$ |
+|---|---|---|---|---|---|
+| $y = x^3$ | $-1$ | $-0{,}125$ | $0$ | $0{,}125$ | $1$ |
+
+Khi $x$ đi từ âm sang dương qua $0$, giá trị $y$ vẫn tăng liên tục không bị tụt hay đứt gãy (chỉ tạm bằng phẳng đúng một điểm duy nhất $x = 0$). Khác hẳn với điểm $x = 0$ của hàm $\frac{1}{x}$ vốn làm hàm không xác định nên bắt buộc phải tách hai khoảng.
+
+**Ví dụ mẫu**
+
+**Ví dụ 1 [Rất dễ].** Tìm khoảng đồng biến, nghịch biến của hàm số bậc hai $y = x^2 - 4x + 3$.
+
+**Lời giải:**
+
+1. **Bước 1 (Tập xác định):** đây là đa thức nên $D = \mathbb{R}$.
+2. **Bước 2 (Đạo hàm và nghiệm):** $y' = 2x - 4$. Giải $y' = 0 \Leftrightarrow 2x - 4 = 0 \Leftrightarrow x = 2$.
+3. **Bước 3 (Bảng biến thiên):** với nhị thức $2x - 4$, hệ số trước $x$ là $2 > 0$, nên theo "phải cùng, trái khác": bên phải $2$ mang dấu $+$, bên trái $2$ mang dấu $-$. Tại $x = 2$: $y(2) = 2^2 - 4 \cdot 2 + 3 = -1$. Hai đầu $\lim_{x \to \pm\infty} y = +\infty$.
+
+| $x$ | $-\infty$ | | $2$ | | $+\infty$ |
+|---|---|---|---|---|---|
+| $y'$ | | $-$ | $0$ | $+$ | |
+| $y$ | $+\infty$ | $\searrow$ | $-1$ | $\nearrow$ | $+\infty$ |
+
+4. **Bước 4 (Kết luận):** hàm số đồng biến trên $(2; +\infty)$; nghịch biến trên $(-\infty; 2)$. (Thử $x = 0$: $y'(0) = -4 < 0$, đúng dấu $-$.)
+
+**Ví dụ 2 [Dễ].** Tìm khoảng đồng biến, nghịch biến của hàm số bậc ba $y = -x^3 + 3x^2 - 2$.
+
+**Lời giải:**
+
+1. **Bước 1:** tập xác định $D = \mathbb{R}$.
+2. **Bước 2:** tính đạo hàm $y' = -3x^2 + 6x$. Giải $y' = 0 \Leftrightarrow -3x(x - 2) = 0 \Leftrightarrow x = 0$ hoặc $x = 2$.
+3. **Bước 3:** xếp nghiệm tăng dần $0 < 2$. Hệ số đứng trước $x^2$ trong $y'$ là $-3 < 0$ (âm), nên theo "trong trái, ngoài cùng": khoảng giữa $(0; 2)$ mang dấu $+$; hai khoảng ngoài $(-\infty; 0)$ và $(2; +\infty)$ mang dấu $-$. Tính giá trị: $y(0) = -2$, $y(2) = -8 + 12 - 2 = 2$; giới hạn $\lim_{x \to -\infty} y = +\infty$, $\lim_{x \to +\infty} y = -\infty$ (vì hệ số bậc ba là $-1 < 0$).
+
+| $x$ | $-\infty$ | | $0$ | | $2$ | | $+\infty$ |
+|---|---|---|---|---|---|---|---|
+| $y'$ | | $-$ | $0$ | $+$ | $0$ | $-$ | |
+| $y$ | $+\infty$ | $\searrow$ | $-2$ | $\nearrow$ | $2$ | $\searrow$ | $-\infty$ |
+
+4. **Bước 4:** hàm số đồng biến trên $(0; 2)$; nghịch biến trên $(-\infty; 0)$ và trên $(2; +\infty)$. (Thử $x = 1$: $y'(1) = -3 + 6 = 3 > 0$, đúng.)
+
+**Ví dụ 3 [Vừa].** Tìm khoảng đồng biến, nghịch biến của hàm bậc bốn trùng phương $y = x^4 - 2x^2 + 3$.
+
+**Lời giải:**
+
+1. **Bước 1:** tập xác định $D = \mathbb{R}$.
+2. **Bước 2:** tính đạo hàm $y' = 4x^3 - 4x = 4x(x^2 - 1) = 4x(x - 1)(x + 1)$. Giải $y' = 0$ được ba nghiệm: $x = -1$, $x = 0$, $x = 1$.
+3. **Bước 3:** xếp tăng dần $-1 < 0 < 1$, chia trục số thành $4$ khoảng. Thử trực tiếp $1$ giá trị $x$ trong mỗi khoảng vào $y' = 4x^3 - 4x$:
+   - Khoảng $(-\infty; -1)$, chọn $x = -2$: $y'(-2) = 4(-8) - 4(-2) = -32 + 8 = -24 < 0$ (dấu $-$).
+   - Khoảng $(-1; 0)$, chọn $x = -0{,}5$: $y'(-0{,}5) = 4(-0{,}125) - 4(-0{,}5) = -0{,}5 + 2 = 1{,}5 > 0$ (dấu $+$).
+   - Khoảng $(0; 1)$, chọn $x = 0{,}5$: $y'(0{,}5) = 0{,}5 - 2 = -1{,}5 < 0$ (dấu $-$).
+   - Khoảng $(1; +\infty)$, chọn $x = 2$: $y'(2) = 32 - 8 = 24 > 0$ (dấu $+$).
+   Tính $y(-1) = 1 - 2 + 3 = 2$, $y(0) = 3$, $y(1) = 2$ và hai đầu $\lim_{x \to \pm\infty} y = +\infty$.
+
+| $x$ | $-\infty$ | | $-1$ | | $0$ | | $1$ | | $+\infty$ |
+|---|---|---|---|---|---|---|---|---|---|
+| $y'$ | | $-$ | $0$ | $+$ | $0$ | $-$ | $0$ | $+$ | |
+| $y$ | $+\infty$ | $\searrow$ | $2$ | $\nearrow$ | $3$ | $\searrow$ | $2$ | $\nearrow$ | $+\infty$ |
+
+4. **Bước 4:** hàm số đồng biến trên $(-1; 0)$ và trên $(1; +\infty)$; nghịch biến trên $(-\infty; -1)$ và trên $(0; 1)$.
+
+**Tự làm lại**
+
+Bạn hãy điền vào chỗ trống [......] để tìm khoảng đơn điệu của hàm trùng phương $y = x^4 - 8x^2 + 5$ (cùng dạng Ví dụ 3):
+
+1. Tập xác định: $D =$ [......]. Đạo hàm $y' =$ [......].
+2. Phân tích nhân tử: $y' = 4x(x^2 -$ [......] $) = 0$. Ba nghiệm xếp tăng dần là [......], [......], [......].
+3. Thử dấu $y'$ trên $4$ khoảng: tại $x = -3$, $y'(-3) = -60$ (dấu [......]); tại $x = -1$, $y'(-1) = 12$ (dấu [......]); tại $x = 1$, $y'(1) = -12$ (dấu [......]); tại $x = 3$, $y'(3) = 60$ (dấu [......]).
+4. Tính giá trị tại các nghiệm: $y(-2) =$ [......]; $y(0) =$ [......]; $y(2) =$ [......].
+5. Kết luận: hàm số đồng biến trên [......] và [......]; nghịch biến trên [......] và [......].
+
+Lời giải:
+
+**Bước 1:** Tập xác định $D = \mathbb{R}$. Đạo hàm $y' = 4x^3 - 16x$.
+
+**Bước 2:** Phân tích $y' = 4x(x^2 - 4) = 0 \Leftrightarrow x = 0$ hoặc $x^2 = 4 \Leftrightarrow x = \pm 2$. Ba nghiệm xếp tăng dần là $-2, 0, 2$.
+
+**Bước 3:** Dấu của $y'$ lần lượt là: trên $(-\infty; -2)$ dấu $-$; trên $(-2; 0)$ dấu $+$; trên $(0; 2)$ dấu $-$; trên $(2; +\infty)$ dấu $+$. (Kiểm lại: $y'(-3) = 4(-27) - 16(-3) = -60 < 0$; $y'(-1) = -4 + 16 = 12 > 0$; $y'(1) = -12 < 0$; $y'(3) = 60 > 0$.)
+
+**Bước 4:** $y(-2) = 16 - 32 + 5 = -11$; $y(0) = 5$; $y(2) = 16 - 32 + 5 = -11$.
+
+**Bước 5:** Hàm số đồng biến trên $(-2; 0)$ và $(2; +\infty)$; nghịch biến trên $(-\infty; -2)$ và $(0; 2)$.
+
+**Luyện tập**
+
+Câu 1. [Rất dễ] Tìm giá trị $x$ làm cho $y' = 0$ đối với hàm số bậc hai $y = -x^2 + 6x - 1$.
+Gợi ý 1: Tính đạo hàm $y'$ trước.
+Gợi ý 2: Giải phương trình bậc nhất $y' = 0$ theo Bài 1.5.
+Đáp án: $3$
+Lời giải:
+1. Đạo hàm: $y' = -2x + 6$.
+2. Giải $-2x + 6 = 0 \Leftrightarrow -2x = -6 \Leftrightarrow x = 3$.
+Nếu sai: Quên đổi dấu khi chuyển $+6$ sang vế phải sẽ ra $-3$. Xem lại Bài 1.5 và Ví dụ 1 Bài 1.14.
+
+Câu 2. [Rất dễ] Hàm số bậc hai $y = x^2 + 2x - 5$ đồng biến trên khoảng nào?
+Gợi ý 1: Tính $y' = 2x + 2$ và tìm nghiệm của $y' = 0$.
+Gợi ý 2: Hệ số trước $x$ trong $y'$ là $2 > 0$, nên áp dụng "phải cùng, trái khác" để chọn khoảng mang dấu $+$.
+Đáp án: $(-1; +\infty)$
+Lời giải:
+1. $y' = 2x + 2 = 0 \Leftrightarrow x = -1$.
+2. Vì $a_{y'} = 2 > 0$, $y' > 0$ bên phải số $-1$, tức trên $(-1; +\infty)$. Vậy hàm đồng biến trên $(-1; +\infty)$.
+Nếu sai: Nếu ghi $(-\infty; -1)$ là bạn chọn nhầm khoảng nghịch biến. Xem lại Ví dụ 1 Bài 1.14.
+
+Câu 3. [Rất dễ] Khẳng định sau Đúng hay Sai: "Hàm số $y = x^3 + 3x + 2$ đồng biến trên toàn bộ $\mathbb{R}$."
+Gợi ý 1: Tính đạo hàm $y'$ của hàm số.
+Gợi ý 2: Xem $y'$ có luôn lớn hơn $0$ với mọi số thực $x$ không (nhớ $x^2 \ge 0$).
+Đáp án: Đúng
+Lời giải:
+1. Tính đạo hàm: $y' = 3x^2 + 3$.
+2. Vì $x^2 \ge 0$ với mọi $x \in \mathbb{R}$, suy ra $y' = 3x^2 + 3 \ge 3 > 0$ với mọi $x \in \mathbb{R}$.
+3. Do đó hàm số đồng biến trên $\mathbb{R}$. Khẳng định Đúng.
+Nếu sai: Đừng cố giải $3x^2 + 3 = 0$ để tìm nghiệm bằng mọi giá; khi $\Delta < 0$ thì $y'$ luôn cùng dấu với $a$. Xem lại bảng tra nhanh Bài 1.14.
+
+Câu 4. [Rất dễ] Cho hàm số $y = x^3 - 3x^2 - 9x + 1$. Hãy: a) Tính $y'$; b) Tìm hai nghiệm của $y' = 0$ (xếp tăng dần, ngăn nhau bởi dấu chấm phẩy).
+Gợi ý 1: Đạo hàm từng số hạng theo Bài 1.11.
+Gợi ý 2: Chia cả hai vế phương trình $y' = 0$ cho $3$ rồi dùng công thức nghiệm $\Delta$ ở Bài 1.6.
+Đáp án: a) $3x^2 - 6x - 9$; b) $-1; 3$
+Lời giải:
+1. Câu a: $y' = 3x^2 - 6x - 9$.
+2. Câu b: $3x^2 - 6x - 9 = 0 \Leftrightarrow x^2 - 2x - 3 = 0$. Ta có $\Delta = (-2)^2 - 4 \cdot 1 \cdot (-3) = 16 > 0$ ($\sqrt{\Delta} = 4$).
+3. Hai nghiệm là $x_1 = \frac{2 - 4}{2} = -1$ và $x_2 = \frac{2 + 4}{2} = 3$.
+Nếu sai: Rất hay quên dấu trừ của $-9$ hoặc tính sai dấu $-4ac$. Xem lại Bài 1.6 và Bài 1.11.
+
+Câu 5. [Dễ] Tìm khoảng nghịch biến của hàm số $y = x^3 - 3x^2 + 2$.
+Gợi ý 1: Tính $y' = 3x^2 - 6x$ rồi giải $y' = 0$ để được hai nghiệm $0$ và $2$.
+Gợi ý 2: Hệ số trước $x^2$ trong $y'$ là $3 > 0$; dùng "trong trái, ngoài cùng" để chọn khoảng mang dấu $-$.
+Đáp án: $(0; 2)$
+Lời giải:
+1. $D = \mathbb{R}$. Đạo hàm $y' = 3x^2 - 6x = 3x(x - 2) = 0 \Leftrightarrow x = 0$ hoặc $x = 2$.
+2. Vì hệ số $a_{y'} = 3 > 0$, khoảng trong $(0; 2)$ mang dấu $-$ (trái dấu $a_{y'}$), hai khoảng ngoài mang dấu $+$.
+3. Vậy hàm số nghịch biến trên $(0; 2)$. (Thử $x = 1$: $y'(1) = 3 - 6 = -3 < 0$, đúng.)
+Nếu sai: Rất hay nhầm chọn hai khoảng ngoài do quên nhìn yêu cầu hỏi "nghịch biến". Xem lại Bài 1.8 và Ví dụ 2 Bài 1.14.
+
+Câu 6. [Dễ] Tìm khoảng đồng biến của hàm số $y = -x^3 + 3x + 4$.
+Gợi ý 1: Tính $y'$ và cẩn thận giữ nguyên dấu trừ đứng trước $-x^3$.
+Gợi ý 2: Vì hệ số trước $x^2$ trong $y'$ âm ($-3 < 0$), khoảng bên **trong** hai nghiệm lại mang dấu $+$.
+Đáp án: $(-1; 1)$
+Lời giải:
+1. $D = \mathbb{R}$. Đạo hàm $y' = -3x^2 + 3 = 0 \Leftrightarrow x^2 = 1 \Leftrightarrow x = -1$ hoặc $x = 1$.
+2. Vì $a_{y'} = -3 < 0$, theo "trong trái, ngoài cùng", khoảng giữa $(-1; 1)$ mang dấu $+$.
+3. Vậy hàm số đồng biến trên $(-1; 1)$. (Thử $x = 0$: $y'(0) = 3 > 0$, đúng.)
+Nếu sai: Bỏ sót nghiệm âm $x = -1$ hoặc nhầm dấu $a_{y'}$ là dương sẽ ra sai. Xem lại Ví dụ 2 Bài 1.14.
+
+Câu 7. [Dễ] Hàm số $y = -x^3 + 3x^2 - 3x + 5$ có tính đơn điệu như thế nào trên $\mathbb{R}$?
+A. Đồng biến trên $\mathbb{R}$
+B. Nghịch biến trên $(-\infty; 1)$ và đồng biến trên $(1; +\infty)$
+C. Nghịch biến trên $\mathbb{R}$
+D. Đồng biến trên $(-\infty; 1)$ và nghịch biến trên $(1; +\infty)$
+Gợi ý 1: Tính $y'$ và đặt nhân tử $-3$ ra ngoài để thu gọn thành bình phương một hiệu.
+Gợi ý 2: Kiểm tra dấu của $-3(x - 1)^2$ với mọi số thực $x$.
+Đáp án: C
+Lời giải:
+1. Đạo hàm: $y' = -3x^2 + 6x - 3 = -3(x^2 - 2x + 1) = -3(x - 1)^2$.
+2. Vì $(x - 1)^2 \ge 0$ nên $y' \le 0$ với mọi $x \in \mathbb{R}$ (chỉ bằng $0$ tại đúng một điểm $x = 1$).
+3. Theo Bài 1.13, hàm số nghịch biến trên toàn bộ $\mathbb{R}$. Chọn C.
+Nếu sai: Chọn B hoặc D là tưởng hễ $y' = 0$ tại $x = 1$ thì phải đổi dấu qua $1$. Nghiệm kép không làm đổi dấu! Xem lại phần Vì sao Bài 1.14.
+
+Câu 8. [Dễ] Cho hàm số $y = \frac{1}{3}x^3 - x^2 - 3x + 2$. Tìm: a) Khoảng nghịch biến; b) Hai khoảng đồng biến (ngăn nhau bởi dấu chấm phẩy).
+Gợi ý 1: Tính $y' = x^2 - 2x - 3$ rồi giải $y' = 0$.
+Gợi ý 2: Áp dụng "trong trái, ngoài cùng" với $a_{y'} = 1 > 0$.
+Đáp án: a) $(-1; 3)$; b) $(-\infty; -1); (3; +\infty)$
+Lời giải:
+1. $y' = x^2 - 2x - 3 = 0 \Leftrightarrow (x + 1)(x - 3) = 0 \Leftrightarrow x = -1$ hoặc $x = 3$.
+2. Vì $a_{y'} = 1 > 0$, khoảng giữa $(-1; 3)$ mang dấu $-$ (nghịch biến); hai khoảng ngoài $(-\infty; -1)$ và $(3; +\infty)$ mang dấu $+$ (đồng biến).
+3. Kiểm thử $x = 0 \in (-1; 3)$: $y'(0) = -3 < 0$, đúng.
+Nếu sai: Kiểm tra lại hệ số $\frac{1}{3} \cdot 3 = 1$ và thứ tự hai nghiệm $-1 < 3$. Xem lại Bài 1.11 và Ví dụ 2 Bài 1.14.
+
+Câu 9. [Vừa] Cho hàm số bậc bốn trùng phương $y = \frac{1}{2}x^4 - 4x^2 + 3$. Hãy: a) Tìm ba nghiệm của $y' = 0$ (xếp tăng dần, ngăn nhau bởi dấu chấm phẩy); b) Viết hai khoảng đồng biến của hàm số (ngăn nhau bởi dấu chấm phẩy).
+Gợi ý 1: Tính $y' = 2x^3 - 8x$, đặt $2x$ làm nhân tử chung để giải $y' = 0$.
+Gợi ý 2: Thử bốn giá trị $x = -3, -1, 1, 3$ vào $y'$ để xác định dấu trên cả $4$ khoảng.
+Đáp án: a) $-2; 0; 2$; b) $(-2; 0); (2; +\infty)$
+Lời giải:
+1. Câu a: $y' = \frac{1}{2} \cdot 4x^3 - 8x = 2x^3 - 8x = 2x(x^2 - 4) = 0 \Leftrightarrow x = -2$, $x = 0$ hoặc $x = 2$.
+2. Câu b: thử dấu $y' = 2x^3 - 8x$ trên bốn khoảng:
+   - $x = -3 \in (-\infty; -2)$: $y'(-3) = -54 + 24 = -30 < 0$ (dấu $-$).
+   - $x = -1 \in (-2; 0)$: $y'(-1) = -2 + 8 = 6 > 0$ (dấu $+$).
+   - $x = 1 \in (0; 2)$: $y'(1) = 2 - 8 = -6 < 0$ (dấu $-$).
+   - $x = 3 \in (2; +\infty)$: $y'(3) = 54 - 24 = 30 > 0$ (dấu $+$).
+3. Vậy hàm số đồng biến trên $(-2; 0)$ và $(2; +\infty)$.
+Nếu sai: Rất hay quên nghiệm $x = 0$ hoặc nghiệm âm $x = -2$. Xem lại Ví dụ 3 Bài 1.14.
+
+Câu 10. [Vừa] Hàm số $y = -x^4 + 2x^2 + 3$ đồng biến trên các khoảng nào dưới đây?
+A. $(-1; 0)$ và $(1; +\infty)$
+B. $(-\infty; -1)$ và $(1; +\infty)$
+C. $(0; 1)$ và $(1; +\infty)$
+D. $(-\infty; -1)$ và $(0; 1)$
+Gợi ý 1: Tính $y' = -4x^3 + 4x$ rồi tìm ba nghiệm của $y' = 0$.
+Gợi ý 2: Thử giá trị $x = -2, -0{,}5, 0{,}5, 2$ vào $y'$ — chú ý dấu âm của $-4x^3$!
+Đáp án: D
+Lời giải:
+1. $D = \mathbb{R}$. Đạo hàm $y' = -4x^3 + 4x = -4x(x^2 - 1) = 0 \Leftrightarrow x = -1, 0, 1$.
+2. Thử dấu trên bốn khoảng:
+   - $x = -2$: $y'(-2) = -4(-8) + 4(-2) = 32 - 8 = 24 > 0$ (dấu $+$).
+   - $x = -0{,}5$: $y'(-0{,}5) = -4(-0{,}125) + 4(-0{,}5) = 0{,}5 - 2 = -1{,}5 < 0$ (dấu $-$).
+   - $x = 0{,}5$: $y'(0{,}5) = -0{,}5 + 2 = 1{,}5 > 0$ (dấu $+$).
+   - $x = 2$: $y'(2) = -32 + 8 = -24 < 0$ (dấu $-$).
+3. Chọn hai khoảng mang dấu $+$: $(-\infty; -1)$ và $(0; 1)$. Chọn D.
+Nếu sai: Chọn A là quên để ý hệ số $-4$ đứng trước $x^3$ bị âm, dẫn tới đảo ngược hoàn toàn bảng dấu. Xem lại Ví dụ 3 Bài 1.14.
+
+**Từ khóa tìm video**
+
+- Tìm khoảng đồng biến nghịch biến hàm bậc ba bậc bốn toán 12
+- Lập bảng biến thiên hàm đa thức từng bước dễ hiểu
