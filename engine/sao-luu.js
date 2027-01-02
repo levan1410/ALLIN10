@@ -183,7 +183,23 @@
       [30,60,90].includes(x.phut) && Array.isArray(x.nghi) && x.nghi.every(n => Number.isInteger(n) && n >= 0 && n <= 6)
       ? { mon: x.mon, phut: x.phut, nghi: [...new Set(x.nghi)], thi: typeof x.thi === 'string' ? x.thi : '' } : null,
     'ontap.on-lai': x => Number.isInteger(x.bac) && x.bac >= 0 && x.bac <= 3 && so(x.goc) && so(x.hoc)
-      ? { bac: x.bac, goc: x.goc, hoc: x.hoc } : null
+      ? { bac: x.bac, goc: x.goc, hoc: x.hoc } : null,
+    'ontap.ki-nang': x => ({
+      dat: !!x.dat,
+      lichSu: Array.isArray(x.lichSu) ? x.lichSu.slice(-20).filter(v => v === 0 || v === 1) : [],
+      onMoc: Number.isInteger(x.onMoc) && x.onMoc >= 0 && x.onMoc <= 3 ? x.onMoc : 0,
+      hanOn: so(x.hanOn) || 0,
+      truotLien: Number.isInteger(x.truotLien) && x.truotLien >= 0 ? Math.min(x.truotLien, 10) : 0,
+      tamVung: !!x.tamVung,
+      hong: !!x.hong,
+      nguon: ['hoc', 'dau-vao', 'on'].includes(x.nguon) ? x.nguon : 'hoc'
+    }),
+    'ontap.dau-vao': x => la(x.chon) && so(x.conLai) !== null && x.conLai >= 0 && x.conLai <= 3600
+      ? {
+          chon: Object.fromEntries(cap(x.chon).filter(([k, v]) => /^\d{1,2}$/.test(k) && (v === 'chua-hoc' || (Number.isInteger(v) && v >= 0 && v <= 3)))),
+          conLai: x.conLai,
+          daNop: !!x.daNop
+        } : null
   };
   function loc(k, ds) {
     const r = {};

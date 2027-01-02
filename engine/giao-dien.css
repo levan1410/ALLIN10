@@ -1825,3 +1825,21 @@ mark[data-ghi] { background:var(--amber-soft); color:var(--ink); font-weight:700
   /* Chữ dưới 16px thì iPhone tự phóng to trang khi chạm vào ô nhập. */
   .viec-rieng input[name],.truong :is(input,select,textarea) { font-size:16px; }
 }
+
+/* ---- Bài kiểm tra đầu vào (Gói 2) ---- */
+.dau-vao { display:grid; gap:16px; }
+.dv-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+.dv-phan { display:grid; gap:10px; align-content:start; }
+.dv-phan .btn { justify-self:start; }
+.dv-cac-cau { display:grid; gap:14px; }
+.dv-chan-cau { margin-top:10px; }
+.dv-gio { font-size:20px; }
+.dv-actions { justify-content:flex-start; margin-top:4px; }
+.dv-3cot { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; margin-top:12px; }
+.dv-3cot h3 { font-family:var(--serif); font-size:17px; font-weight:600; margin-bottom:8px; }
+.dv-3cot ul { list-style:none; display:grid; gap:6px; font-size:13.8px; }
+.dv-3cot li { padding:6px 0; border-top:1px dashed var(--line); overflow-wrap:anywhere; }
+.dv-3cot li:first-child { border-top:0; }
+@media (max-width:760px) {
+  .dv-grid, .dv-3cot { grid-template-columns:minmax(0,1fr); }
+}

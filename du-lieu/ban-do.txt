@@ -1,0 +1,136 @@
+# Bản đồ kĩ năng ôn thi ALLIN10 (lớp 12 mất gốc, 3 kì thi 2027)
+# Cột: mã | tên | bài học | cần trước | kì thi | ưu tiên
+# - bài học: khóa bài của Hoc.khoa() (dạng <môn>/nen/<khóa> hoặc <môn>/bai/<khóa>). Bài chưa soạn web tự bỏ qua.
+# - cần trước: mã kĩ năng cách nhau bằng dấu phẩy, hoặc - nếu không cần trước.
+# - kì thi: TN (Tốt nghiệp THPT), QDA (QĐ01), VACT (V-ACT).
+# - ưu tiên: 1 (bắt buộc lấy điểm chắc), 2 (cốt lõi nâng điểm), 3 (mục tiêu cao).
+
+# --- TOÁN (48 kĩ năng, 25 ưu tiên 1) ---
+T-01 | Cộng trừ số nguyên, quy tắc dấu ngoặc | toan-12/nen/Chương I|Bài 1.1 | - | TN, QDA, VACT | 1
+T-02 | Nhân chia số âm, lũy thừa, thứ tự phép tính | toan-12/nen/Chương I|Bài 1.2 | T-01 | TN, QDA, VACT | 1
+T-03 | Phân số: rút gọn, quy đồng, bốn phép tính | toan-12/nen/Chương I|Bài 1.3 | T-02 | TN, QDA, VACT | 1
+T-04 | Biến đổi biểu thức, nhân đa thức, hằng đẳng thức | toan-12/nen/Chương I|Bài 1.4 | T-03 | TN, QDA, VACT | 1
+T-05 | Phương trình bậc nhất một ẩn, chuyển vế đổi dấu | toan-12/nen/Chương I|Bài 1.5 | T-04 | TN, QDA, VACT | 1
+T-06 | Phương trình bậc hai một ẩn, công thức Δ | toan-12/nen/Chương I|Bài 1.6 | T-05 | TN, QDA, VACT | 1
+T-07 | Tập xác định và kí hiệu khoảng, đoạn, vô cực | toan-12/nen/Chương I|Bài 1.7 | T-06 | TN, QDA, VACT | 1
+T-08 | Xét dấu biểu thức bậc nhất, bậc hai | toan-12/nen/Chương I|Bài 1.8 | T-07 | TN, QDA, VACT | 1
+T-09 | Hệ trục Oxy và đọc đồ thị hàm số | toan-12/nen/Chương I|Bài 1.9 | T-07 | TN, QDA, VACT | 1
+T-10 | Giới hạn cơ bản tại vô cực và tại một điểm | toan-12/nen/Chương I|Bài 1.10 | T-07 | TN, QDA, VACT | 1
+T-11 | Đạo hàm và bảng công thức đạo hàm đa thức | toan-12/nen/Chương I|Bài 1.11 | T-04, T-10 | TN, QDA, VACT | 1
+T-12 | Đạo hàm tích, thương, phân thức, hàm hợp cơ bản | toan-12/nen/Chương I|Bài 1.12 | T-11 | TN, QDA, VACT | 1
+T-13 | Đọc khoảng đồng biến, nghịch biến từ đồ thị và BBT | toan-12/nen/Chương I|Bài 1.13 | T-09, T-11 | TN, QDA, VACT | 1
+T-14 | Tìm khoảng đồng biến, nghịch biến hàm đa thức | toan-12/nen/Chương I|Bài 1.14 | T-08, T-13 | TN, QDA, VACT | 1
+T-15 | Tìm khoảng đơn điệu hàm phân thức hữu tỉ | toan-12/nen/Chương I|Bài 1.15 | T-12, T-14 | TN, QDA, VACT | 2
+T-16 | Khái niệm cực đại, cực tiểu từ đồ thị và BBT | toan-12/nen/Chương I|Bài 1.16 | T-13 | TN, QDA, VACT | 1
+T-17 | Tìm cực trị hàm đa thức và phân thức | toan-12/nen/Chương I|Bài 1.17 | T-14, T-16 | TN, QDA, VACT | 1
+T-18 | Khái niệm GTLN, GTNN từ đồ thị và BBT | toan-12/nen/Chương I|Bài 1.18 | T-16 | TN, QDA, VACT | 1
+T-19 | Tìm GTLN, GTNN trên một đoạn | toan-12/nen/Chương I|Bài 1.19 | T-17, T-18 | TN, QDA, VACT | 1
+T-20 | Tìm GTLN, GTNN trên khoảng hoặc nửa khoảng | toan-12/nen/Chương I|Bài 1.20 | T-19 | TN, QDA | 2
+T-21 | Đường tiệm cận ngang | toan-12/nen/Chương I|Bài 1.21 | T-10 | TN, QDA, VACT | 1
+T-22 | Đường tiệm cận đứng | toan-12/nen/Chương I|Bài 1.22 | T-10 | TN, QDA, VACT | 1
+T-23 | Đường tiệm cận xiên | toan-12/nen/Chương I|Bài 1.23 | T-21, T-22 | TN, QDA | 2
+T-24 | Khảo sát và vẽ đồ thị hàm bậc ba | toan-12/nen/Chương I|Bài 1.24 | T-14, T-17 | TN, QDA, VACT | 2
+T-25 | Khảo sát hàm phân thức bậc nhất trên bậc nhất | toan-12/nen/Chương I|Bài 1.25 | T-15, T-21, T-22 | TN, QDA, VACT | 2
+T-26 | Khảo sát hàm phân thức bậc hai trên bậc nhất | toan-12/nen/Chương I|Bài 1.26 | T-17, T-23 | TN, QDA | 2
+T-27 | Nhận dạng đồ thị và đọc dấu các hệ số | toan-12/nen/Chương I|Bài 1.27 | T-24, T-25 | TN, QDA, VACT | 2
+T-28 | Tốc độ thay đổi tức thời | toan-12/nen/Chương I|Bài 1.28 | T-19 | TN, QDA, VACT | 2
+T-29 | Tối ưu hóa hình học và kinh tế cơ bản | toan-12/nen/Chương I|Bài 1.29 | T-28 | TN, QDA | 2
+T-30 | Ứng dụng đạo hàm nâng cao (ghép trục, tham số) | toan-12/bai/MỤC TIÊU 10 · 2.5 | T-24, T-25 | TN, QDA | 3
+T-31 | Vectơ và các phép toán trong không gian | toan-12/bai/BÀI 6 · 3.1 | T-04 | TN, QDA, VACT | 1
+T-32 | Hệ trục tọa độ Oxyz và biểu thức tọa độ | toan-12/bai/BÀI 7 & 8 · 3.2 | T-31 | TN, QDA, VACT | 1
+T-33 | Mẫu số liệu ghép nhóm và đọc bảng tần số | toan-12/bai/NỀN TẢNG · 4.1 | T-03 | TN, QDA, VACT | 1
+T-34 | Khoảng biến thiên và khoảng tứ phân vị | toan-12/bai/BÀI 9 · 4.2 | T-33 | TN, QDA, VACT | 1
+T-35 | Phương sai và độ lệch chuẩn ghép nhóm | toan-12/bai/BÀI 10 · 4.3 | T-33 | TN, QDA | 2
+T-36 | Nguyên hàm và bảng nguyên hàm cơ bản | toan-12/bai/BÀI 11 · 5.1 | T-11 | TN, QDA, VACT | 1
+T-37 | Tích phân xác định và tính chất | toan-12/bai/BÀI 12 · 5.2 | T-36 | TN, QDA, VACT | 1
+T-38 | Diện tích hình phẳng và thể tích khối tròn xoay | toan-12/bai/BÀI 13 · 5.3 | T-37 | TN, QDA | 2
+T-39 | Tích phân hàm ẩn và ứng dụng nâng cao | toan-12/bai/MỤC TIÊU 10 · 5.4 | T-37 | TN, QDA | 3
+T-40 | Tích có hướng và phương trình mặt phẳng | toan-12/bai/BÀI 14 · 6.1 | T-32 | TN, QDA | 2
+T-41 | Đường thẳng, vị trí tương đối, góc và khoảng cách | toan-12/bai/BÀI 15 & 16 · 6.2 | T-40 | TN, QDA | 2
+T-42 | Phương trình mặt cầu | toan-12/bai/BÀI 17 · 6.3 | T-32 | TN, QDA | 2
+T-43 | Mô hình hóa 3D và cực trị không gian | toan-12/bai/MỤC TIÊU 10 · 6.4|Tuyệt kỹ 1: Mô hình hóa chuyển động 3D (UAV – radar – vành đai bảo vệ, kiểu đề 2026) | T-41, T-42 | TN, QDA | 3
+T-44 | Xác suất có điều kiện và công thức nhân | toan-12/bai/BÀI 18 · 7.1 | T-03 | TN, QDA, VACT | 2
+T-45 | Xác suất toàn phần và công thức Bayes | toan-12/bai/BÀI 19 · 7.2 | T-44 | TN, QDA | 2
+T-46 | Tổ hợp và bài toán đếm nâng cao | toan-12/bai/MỤC TIÊU 10 · 7.3 | T-44 | QDA, VACT | 3
+T-47 | Quy hoạch tuyến tính hai biến | toan-12/bai/CHUYÊN ĐỀ 2 · 8.2 | T-08 | VACT, QDA | 2
+T-48 | Cầu nối Toán 10–11 (lượng giác, mũ, lôgarit, dãy số) | toan-12/bai/CẦU NỐI · 8.4 | T-06 | TN, QDA, VACT | 2
+
+# --- VẬT LÍ (24 kĩ năng, 11 ưu tiên 1) ---
+L-01 | Sai số phép đo và hệ số góc đồ thị | vat-li-12/bai/0.2 | - | TN, QDA | 1
+L-02 | Cấu trúc chất và sự chuyển thể | vat-li-12/bai/1.1 | - | TN, QDA, VACT | 1
+L-03 | Nhiệt độ và các thang đo °C, K, °F | vat-li-12/bai/1.2 | L-02 | TN, QDA | 1
+L-04 | Nội năng và Định luật I nhiệt động lực học | vat-li-12/bai/1.3 | L-02 | TN, QDA, VACT | 1
+L-05 | Công thức nhiệt lượng, nóng chảy, hóa hơi | vat-li-12/bai/1.4 | L-03 | TN, QDA, VACT | 1
+L-06 | Thực hành đo c, λ, L | vat-li-12/bai/THỰC HÀNH 1 · 1.5 | L-01, L-05 | TN, QDA | 2
+L-07 | Cân bằng nhiệt nhiều giai đoạn và hao phí | vat-li-12/bai/DẠNG 1 · 1.8 | L-05 | TN, QDA | 2
+L-08 | Mô hình động học phân tử khí lí tưởng | vat-li-12/bai/2.1 | L-02 | TN, QDA | 2
+L-09 | Đẳng quá trình, phương trình trạng thái, Clapeyron | vat-li-12/bai/2.2 | L-03, L-08 | TN, QDA, VACT | 1
+L-10 | Áp suất động học và động năng phân tử | vat-li-12/bai/2.3 | L-09 | TN, QDA | 2
+L-11 | Nội năng khí lí tưởng, công và chu trình | vat-li-12/bai/2.4 | L-04, L-09 | TN, QDA | 2
+L-12 | Bơm khí, xả khí và cột thủy ngân | vat-li-12/bai/DẠNG 1 · 2.5 | L-09 | TN, QDA | 3
+L-13 | Từ trường và cảm ứng từ dòng điện đặc biệt | vat-li-12/bai/3.1 | - | TN, QDA, VACT | 1
+L-14 | Lực từ và lực Lorentz | vat-li-12/bai/3.2 | L-13 | TN, QDA | 1
+L-15 | Từ thông, cảm ứng điện từ, Faraday và Lenz | vat-li-12/bai/3.4 | L-13 | TN, QDA | 1
+L-16 | Dòng điện xoay chiều và máy phát điện | vat-li-12/bai/3.5 | L-15 | TN, QDA | 2
+L-17 | Máy biến áp và truyền tải điện năng | vat-li-12/bai/3.6 | L-16 | TN, QDA | 2
+L-18 | Điện từ trường và sóng điện từ | vat-li-12/bai/3.7 | L-15 | TN, QDA | 2
+L-19 | Cấu trúc hạt nhân, độ hụt khối, năng lượng liên kết | vat-li-12/bai/4.2 | - | TN, QDA, VACT | 1
+L-20 | Phản ứng hạt nhân, phân hạch, nhiệt hạch | vat-li-12/bai/4.3 | L-19 | TN, QDA | 2
+L-21 | Hiện tượng và định luật phóng xạ | vat-li-12/bai/4.6 | L-19 | TN, QDA, VACT | 1
+L-22 | Vật lí 10: động học, động lực học, công, năng lượng | vat-li-12/bai/BỔ TRỢ 10.1 | - | QDA, VACT | 2
+L-23 | Vật lí 11: dao động cơ và sóng cơ | vat-li-12/bai/BỔ TRỢ 11.1 | L-22 | QDA, VACT | 2
+L-24 | Vật lí 11: điện trường và mạch điện | vat-li-12/bai/BỔ TRỢ 11.2 | L-22 | QDA, VACT | 2
+
+# --- HÓA HỌC (20 kĩ năng, 10 ưu tiên 1) ---
+H-01 | Ester: danh pháp, đồng phân, tính chất vật lí | hoa-hoc-12/bai/1.2a | - | TN, QDA, VACT | 1
+H-02 | Chất béo và acid béo | hoa-hoc-12/bai/1.2b | H-01 | TN, QDA | 1
+H-03 | Thủy phân và xà phòng hóa ester | hoa-hoc-12/bai/1.3a | H-01 | TN, QDA, VACT | 1
+H-04 | Xà phòng và chất giặt rửa | hoa-hoc-12/bai/2.1 | H-02, H-03 | TN, QDA | 2
+H-05 | Glucose và fructose | hoa-hoc-12/bai/4.1 | - | TN, QDA, VACT | 1
+H-06 | Saccharose, maltose, tinh bột, cellulose | hoa-hoc-12/bai/4.2 | H-05 | TN, QDA | 1
+H-07 | Amine: cấu tạo, danh pháp, tính base | hoa-hoc-12/bai/5.1 | - | TN, QDA | 1
+H-08 | Amino acid, peptide, protein và enzyme | hoa-hoc-12/bai/5.2 | H-07 | TN, QDA | 1
+H-09 | Đại cương polymer: trùng hợp, trùng ngưng | hoa-hoc-12/bai/6.1 | - | TN, QDA, VACT | 1
+H-10 | Chất dẻo, tơ, cao su, composite | hoa-hoc-12/bai/6.2 | H-09 | TN, QDA | 2
+H-11 | Thế điện cực chuẩn và pin Galvani | hoa-hoc-12/bai/7.1 | - | TN, QDA | 1
+H-12 | Điện phân và định luật Faraday | hoa-hoc-12/bai/7.2 | H-11 | TN, QDA | 2
+H-13 | Đại cương kim loại và dãy điện hóa | hoa-hoc-12/bai/8.1 | H-11 | TN, QDA | 1
+H-14 | Tách kim loại, hợp kim và ăn mòn kim loại | hoa-hoc-12/bai/8.2 | H-13 | TN, QDA | 2
+H-15 | Nguyên tố nhóm IA và hợp chất | hoa-hoc-12/bai/9.1 | H-13 | TN, QDA | 2
+H-16 | Nguyên tố nhóm IIA và nước cứng | hoa-hoc-12/bai/9.2 | H-13 | TN, QDA | 2
+H-17 | Kim loại chuyển tiếp thứ nhất và chuẩn độ | hoa-hoc-12/bai/10.1 | H-13 | TN, QDA | 3
+H-18 | Sơ lược phức chất | hoa-hoc-12/bai/10.2 | H-17 | TN, QDA | 3
+H-19 | Hóa 10: bảng tuần hoàn, liên kết, oxi hóa – khử | hoa-hoc-12/bai/BỔ TRỢ 10.1 | - | QDA, VACT | 2
+H-20 | Hóa 11: cân bằng, hydrocarbon, dẫn xuất, phổ IR/MS | hoa-hoc-12/bai/BỔ TRỢ 11.1 | H-19 | QDA, VACT | 2
+
+# --- NGỮ VĂN & TIẾNG VIỆT (16 kĩ năng, 8 ưu tiên 1) ---
+V-01 | Đọc hiểu tổng quát và tìm ý chính | ngu-van-12/bai/ĐỌC HIỂU 0.4 | - | TN, QDA, VACT | 1
+V-02 | Đọc hiểu thơ và biện pháp tu từ | ngu-van-12/bai/ĐỌC HIỂU 1.4 | V-01 | TN, QDA, VACT | 1
+V-03 | Đọc hiểu truyện và nhân vật | ngu-van-12/bai/ĐỌC HIỂU 2.4 | V-01 | TN, QDA, VACT | 1
+V-04 | Đọc hiểu kí và văn bản nghị luận | ngu-van-12/bai/ĐỌC HIỂU 3.4 | V-01 | TN, QDA | 2
+V-05 | Đọc hiểu văn bản thông tin | ngu-van-12/bai/ĐỌC HIỂU 4.4 | V-01 | TN, QDA, VACT | 1
+V-06 | Đọc hiểu kịch và văn bản đa phương thức | ngu-van-12/bai/ĐỌC HIỂU 5.4 | V-01 | TN, QDA | 3
+V-07 | Đọc hiểu văn học dân gian và trung đại | ngu-van-12/bai/ĐỌC HIỂU 6.4 | V-01 | QDA, VACT | 2
+V-08 | Đọc hiểu tổng hợp theo chùm | ngu-van-12/bai/ĐỌC HIỂU 7.4 | V-02, V-03 | QDA, VACT | 2
+V-09 | Chính tả và dùng từ đúng nghĩa | ngu-van-12/bai/TV 1 | - | QDA, VACT | 1
+V-10 | Từ dễ nhầm, từ Hán Việt và nghĩa ngữ cảnh | ngu-van-12/bai/TV 2 | V-09 | QDA, VACT | 1
+V-11 | Lỗi ngữ pháp, lô gích và câu mơ hồ | ngu-van-12/bai/TV 3 | V-09 | QDA, VACT | 1
+V-12 | Biện pháp tu từ, liên kết và phong cách ngôn ngữ | ngu-van-12/bai/TV 4 | V-09 | TN, QDA, VACT | 1
+V-13 | Tác giả, tác phẩm Ngữ văn 12 | ngu-van-12/bai/TÁC PHẨM 1 | V-01 | TN, QDA | 2
+V-14 | Chuyên đề Hồ Chí Minh | ngu-van-12/bai/HCM 1 | V-13 | TN, QDA | 2
+V-15 | Viết đoạn và bài nghị luận 120 phút | ngu-van-12/bai/VIẾT 1 | V-01 | TN | 2
+V-16 | Văn học lớp 10–11 (dân gian, trung đại, thơ Mới) | ngu-van-12/bai/BỔ TRỢ 1 | V-01 | QDA, VACT | 3
+
+# --- TIẾNG ANH, LÔ GÍCH & SUY LUẬN KHOA HỌC (12 kĩ năng, 6 ưu tiên 1) ---
+A-01 | Từ loại, trật tự từ và thì động từ | v-act/bai/1.3 | - | VACT | 1
+A-02 | Bị động, tường thuật, hòa hợp chủ – vị | v-act/bai/5.3 | A-01 | VACT | 1
+A-03 | Mệnh đề quan hệ, câu điều kiện, liên từ | v-act/bai/9.3 | A-01 | VACT | 1
+A-04 | Từ vựng chủ đề, tiền tố – hậu tố, collocation | v-act/bai/15.5 | - | VACT | 1
+A-05 | Cụm động từ, tìm lỗi sai và viết lại câu | v-act/bai/19.3 | A-02, A-03 | VACT | 2
+A-06 | Đọc hiểu tiếng Anh, sắp xếp hội thoại, điền khuyết | v-act/bai/22.3 | A-04 | VACT | 2
+A-07 | Suy luận điều kiện và câu mệnh đề lô gích | v-act/bai/LG 1 | - | VACT | 1
+A-08 | Sắp xếp thứ tự, vị trí và ghép nhóm | v-act/bai/LG 2 | A-07 | VACT | 1
+A-09 | Đọc bảng số liệu và biểu đồ | v-act/bai/SL 1 | - | VACT | 2
+A-10 | Phần trăm, tỉ lệ và mức tăng giảm | v-act/bai/SL 2 | A-09 | VACT | 2
+A-11 | Đọc thí nghiệm (biến độc lập, phụ thuộc, đối chứng) | v-act/bai/KH 1 | - | VACT | 2
+A-12 | Suy luận khoa học tổng hợp (Lí, Hóa, Sinh, Sử, Địa) | v-act/bai/KH 2 | A-11 | VACT | 2

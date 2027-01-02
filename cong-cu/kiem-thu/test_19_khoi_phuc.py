@@ -14,10 +14,12 @@ def thu(p):
         'video':{bai,ten:'Mẫu',url:'https://youtu.be/'+'x'.repeat(11),tu:1,den:2,ghi:[{t:1,chu:'Mốc'}]},
         'lop':{ten:'Mẫu',thuTu:1,url:'https://example.org/'},'ngay-hoc':{hoc:true},
         'dong-ho':{nghi:false,den:0,con:720000},'ke-hoach':{mon:ma,phut:30,nghi:[0]},
-        'on-lai':{bac:1,hoc:t,goc:t}
+        'on-lai':{bac:1,hoc:t,goc:t},
+        'ki-nang':{dat:true,lichSu:[1,1,1,1,0],onMoc:1,hanOn:t+86400000,truotLien:0,tamVung:false,hong:false,nguon:'hoc'},
+        'dau-vao':{chon:{'0':1,'1':'chua-hoc'},conLai:800,daNop:false}
       };
       for(const [k,v] of Object.entries(duLieu))
-        if(!SaoLuu.ghiBang('ontap.'+k,k==='ngay-hoc'?ngay:bai,v))throw Error(k);
+        if(!SaoLuu.ghiBang('ontap.'+k,k==='ngay-hoc'?ngay:k==='dau-vao'?'phan-0':k==='ki-nang'?'T-01':bai,v))throw Error(k);
       localStorage.setItem('ontap.mon.'+ma,JSON.stringify({hoc:{b:t},nen:{hoc:{n:t}}}));
       localStorage.setItem('ontap.nen','dark');
       localStorage.setItem('ontap.che-cong-thuc','1');

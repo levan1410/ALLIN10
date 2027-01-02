@@ -177,7 +177,7 @@
     app.innerHTML = '<div id="nhacSaoLuu" class="nhac-on lt-dai no-print" role="status" hidden></div><section id="homNay" aria-label="Hôm nay học gì"></section>' +
       '<div class="editorial-hero gioi-thieu" style="grid-template-columns:1fr;"><div>' + (web.nhan ? '<div class="eyebrow">' + trongDong(web.nhan) + '</div>' : '') +
       '<h1>' + trongDong(web.tieuDe || web.ten) + '</h1>' + (web.gioiThieu ? '<p>' + trongDong(web.gioiThieu) + '</p>' : '') + '</div></div>' +
-      '<div id="daiLich"></div>' +
+      '<div id="daiLich"></div><div id="daiDauVao" class="no-print"></div>' +
       '<div class="mon-grid">' + cacMon.map((x) => {
         if (!x.mon || x.loi.length) return '<div class="mon-card"><h2>' + thoat(x.ma) + '</h2><div class="bao-loi">' + H.veLoi(x.loi) + '</div></div>';
         return '<a class="mon-card" href="#' + x.ma + '"><div class="mon-dau"><div class="brand-mark">' + thoat(x.mon.kiHieu) + '</div><h2>' + trongDong(x.mon.tenNgan) + '</h2></div>' +
@@ -189,6 +189,13 @@
     Hoc.trangChu($('homNay'));
     veNhacSaoLuu();
     K.layLich().then((t) => { if (t && t.ki.length && luot === luotMo && $('daiLich')) $('daiLich').innerHTML = L.veDai(t, L.homNay()); }).catch(() => { /* chưa tải được thì bỏ dòng lịch thi */ });
+    if ($('daiDauVao')) {
+      const dv = S.docBang('ontap.dau-vao');
+      const nop = Object.values(dv).filter((x) => x.daNop).length;
+      $('daiDauVao').innerHTML = '<a class="lt-dai" href="#hoc/dau-vao"><span class="lt-dai-ten">Bài đầu vào</span><span class="lt-dai-chu">' +
+        (nop >= 4 ? 'Đã xong 4/4 phần · Xem lại danh sách đã vững và đang hổng' : nop ? 'Đã nộp ' + nop + '/4 phần · Làm tiếp để biết lỗ hổng' : '4 phần ngắn để biết nên bắt đầu từ đâu (bỏ qua cũng học được)') +
+        '</span><span aria-hidden="true">→</span></a>';
+    }
     cacMon.filter((x) => x.mon && !x.loi.length).forEach((x) => K.layCamNang(x.ma, x.mon.fileCn).catch(() => null).then((cn) => {
       const o = luot === luotMo && app.querySelector('[data-hoc="' + x.ma + '"]');
       if (!o) return;
