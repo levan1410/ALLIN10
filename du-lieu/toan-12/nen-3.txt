@@ -1,0 +1,1019 @@
+## Chương I. Ứng dụng đạo hàm để khảo sát và vẽ đồ thị hàm số
+
+### Bài 1.7. Tập xác định cơ bản (mẫu khác 0, căn thức) và cách đọc kí hiệu khoảng, đoạn, vô cực
+
+**Cần nhớ**
+
+Ở bài này, ta dùng lại quy tắc chuyển vế đổi dấu khi giải phương trình bậc nhất (Bài 1.5), cách giải phương trình bậc hai (Bài 1.6), quy tắc dấu nhân chia (Bài 1.2) và hai điều kiện quen thuộc đã biết từ trước: không được chia cho $0$ (Bài 1.3) và số âm không có căn bậc hai thực (Bài 1.6). Bạn cũng gặp lại các dấu so sánh $<$ ("nhỏ hơn"), $>$ ("lớn hơn") và tập số thực $\mathbb{R}$.
+
+Từ bài này trở đi, Toán 12 dùng rất nhiều kí hiệu tập hợp để ghi gọn một dải số thực. Bạn hãy đọc chậm bảng dưới đây để nắm chắc cách đọc và ý nghĩa từng kí hiệu mới ngay lần đầu gặp:
+
+| Kí hiệu | Cách đọc | Ý nghĩa và ví dụ |
+|---|---|---|
+| $\le$ | "nhỏ hơn hoặc bằng" | Bao gồm cả trường hợp bằng. Ví dụ $x \le 3$ gồm $3$ và mọi số nhỏ hơn $3$. |
+| $\ge$ | "lớn hơn hoặc bằng" | Bao gồm cả trường hợp bằng. Ví dụ $x \ge -2$ gồm $-2$ và mọi số lớn hơn $-2$. |
+| $\in$ và $\notin$ | "thuộc" và "không thuộc" | Chỉ một số có nằm trong tập hợp hay không. Ví dụ $2 \in \mathbb{R}$, còn $0 \notin \{1; 2\}$. |
+| $\mid$ | "sao cho" | Ngăn cách biến số với điều kiện của nó. Ví dụ $\{x \in \mathbb{R} \mid x > 1\}$ đọc là "tập các số thực $x$ sao cho $x$ lớn hơn $1$". |
+| $\setminus$ | "hiệu" (bỏ đi) | $\mathbb{R} \setminus \{2\}$ đọc là "tập số thực bỏ đi số $2$", tức gồm mọi số thực khác $2$. |
+| $\cup$ | "hợp" | Gộp chung hai tập hợp lại. Ví dụ $(-\infty; 2) \cup (2; +\infty)$ cũng là mọi số thực khác $2$. |
+| $+\infty$ | "dương vô cực" | Chỉ hướng tăng mãi mãi sang bên phải trục số, không có điểm dừng. |
+| $-\infty$ | "âm vô cực" | Chỉ hướng giảm mãi mãi sang bên trái trục số, không có điểm dừng. |
+
+**1. Cách đọc và viết kí hiệu khoảng, đoạn, nửa khoảng**
+
+Khi viết một dải số liên tục trên trục số, ta luôn đặt **số bé ở bên trái**, **số lớn ở bên phải**, ngăn cách bằng **dấu chấm phẩy ($;$)**. Loại dấu ngoặc cho biết có lấy hai đầu mút hay không: **ngoặc tròn** $($ và $)$ là **không lấy** đầu mút (ứng với $<, >$), còn **ngoặc vuông** $[$ và $]$ là **có lấy** đầu mút (ứng với $\le, \ge$).
+
+| Kí hiệu | Tên gọi | Tập hợp số thực tương ứng | Có lấy đầu mút không? |
+|---|---|---|---|
+| $(a; b)$ | Khoảng từ $a$ đến $b$ | $\{x \in \mathbb{R} \mid a < x < b\}$ | Không lấy $a$, không lấy $b$ |
+| $[a; b]$ | Đoạn từ $a$ đến $b$ | $\{x \in \mathbb{R} \mid a \le x \le b\}$ | Lấy cả $a$ và $b$ |
+| $[a; b)$ | Nửa khoảng | $\{x \in \mathbb{R} \mid a \le x < b\}$ | Lấy $a$, không lấy $b$ |
+| $(a; b]$ | Nửa khoảng | $\{x \in \mathbb{R} \mid a < x \le b\}$ | Không lấy $a$, lấy $b$ |
+| $(a; +\infty)$ | Khoảng từ $a$ đến dương vô cực | $\{x \in \mathbb{R} \mid x > a\}$ | Không lấy $a$ |
+| $[a; +\infty)$ | Nửa khoảng | $\{x \in \mathbb{R} \mid x \ge a\}$ | Lấy $a$ |
+| $(-\infty; b)$ | Khoảng từ âm vô cực đến $b$ | $\{x \in \mathbb{R} \mid x < b\}$ | Không lấy $b$ |
+| $(-\infty; b]$ | Nửa khoảng | $\{x \in \mathbb{R} \mid x \le b\}$ | Lấy $b$ |
+| $(-\infty; +\infty)$ | Toàn bộ trục số thực | $\mathbb{R}$ | Không có đầu mút |
+
+Quy tắc bắt buộc phải nhớ: **$-\infty$ và $+\infty$ luôn đi kèm ngoặc tròn**, không bao giờ dùng ngoặc vuông $[$ hay $]$ sát cạnh vô cực.
+
+**2. Cách giải bất phương trình bậc nhất (cẩn thận khi chia số âm)**
+
+Một **bất phương trình** là mệnh đề chứa dấu $<, >, \le$ hoặc $\ge$ kèm ẩn $x$ (ví dụ $2x - 6 \ge 0$). Bạn vẫn được chuyển vế đổi dấu y hệt phương trình ở Bài 1.5. Điểm khác duy nhất cần ghi nhớ thật kĩ là: **khi nhân hoặc chia cả hai vế cho một số âm, bạn bắt buộc phải đổi chiều dấu bất đẳng thức** ($<$ đổi thành $>$, $\le$ đổi thành $\ge$, và ngược lại).
+
+**3. Khái niệm hàm số và 4 quy tắc tìm tập xác định cơ bản**
+
+Biểu thức dạng $y = f(x)$ (đọc là "y bằng ép của x") biểu diễn một **hàm số**: mỗi khi thay một số $x$ hợp lệ vào công thức, ta tính ra đúng một giá trị $y$ tương ứng. **Tập xác định** (thường kí hiệu là $D$, đọc là "tập xác định Đê") là tập hợp tất cả các số thực $x$ làm cho phép tính trong $f(x)$ **có nghĩa**.
+
+| Dạng hàm số | Điều kiện để biểu thức có nghĩa | Cách ghi kết quả thường gặp |
+|---|---|---|
+| Đa thức (không có mẫu chứa $x$, không có căn chứa $x$) | Không bị ràng buộc gì | $D = \mathbb{R}$ |
+| Phân thức $\frac{A(x)}{B(x)}$ (mẫu chứa $x$) | Mẫu số khác $0$: $B(x) \ne 0$ | $D = \mathbb{R} \setminus \{\text{nghiệm của } B(x) = 0\}$ |
+| Căn bậc hai $\sqrt{A(x)}$ đứng ở tử hoặc đứng riêng | Biểu thức dưới căn không âm: $A(x) \ge 0$ | Giải bất phương trình rồi ghi dạng nửa khoảng $[a; +\infty)$ hoặc $(-\infty; b]$ |
+| Căn bậc hai nằm dưới mẫu $\frac{C(x)}{\sqrt{A(x)}}$ | Vừa cần $A(x) \ge 0$ vừa cần $A(x) \ne 0$, gộp thành $A(x) > 0$ | Giải bất phương trình rồi ghi dạng khoảng $(a; +\infty)$ hoặc $(-\infty; b)$ |
+
+Nếu hàm số vừa có căn vừa có mẫu, bạn phải đặt **đồng thời tất cả** các điều kiện và lấy phần chung thỏa mãn cả hai.
+
+**Vì sao**
+
+Hãy hình dung hàm số như một chiếc máy xay sinh tố chỉ nhận đúng loại nguyên liệu an toàn. Nếu bạn bỏ đá cuội vào, máy hỏng ngay. Trong Toán học, số thực làm mẫu bằng $0$ hoặc làm biểu thức dưới căn bậc hai bị âm chính là những "hòn đá cuội" khiến phép tính không cho ra số thực nào, nên ta phải loại chúng ra khỏi tập xác định $D$.
+
+Với dấu ngoặc của khoảng và đoạn, bạn hãy tưởng tượng một hàng rào có vạch sơn ranh giới ở mốc $3$ và mốc $7$. Kí hiệu đoạn $[3; 7]$ giống như bạn được phép giẫm chân lên cả vạch $3$ lẫn vạch $7$. Còn khoảng $(3; 7)$ giống như vạch sơn bị cấm giẫm vào: bạn được bước sát tới $3{,}0001$ hay $6{,}9999$, nhưng không được đứng đúng lên số $3$ hay số $7$. Riêng $+\infty$ và $-\infty$ không phải con số cụ thể mà chỉ là hướng kéo dài vô tận, nên không ai chạm tới được để giẫm lên — vì thế sát cạnh vô cực luôn phải là ngoặc tròn.
+
+Tại sao chia hai vế bất phương trình cho số âm lại phải đảo chiều? Hãy thử bằng hai số quen thuộc: ta biết chắc $2 < 5$ (có $2$ nghìn đồng thì ít tiền hơn có $5$ nghìn đồng). Nếu nhân cả hai bên với $-1$, ta được $-2$ và $-5$: bây giờ nợ $2$ nghìn đồng lại **nhiều tiền hơn** nợ $5$ nghìn đồng, nên $-2 > -5$. Mỗi lần nhân hoặc chia với số âm, toàn bộ trục số bị lật ngược trái sang phải, khiến thứ tự lớn bé đảo ngược theo.
+
+**Ví dụ mẫu**
+
+**Ví dụ 1 [Rất dễ].** Thực hiện hai yêu cầu sau:
+
+a) Viết tập hợp $\{x \in \mathbb{R} \mid -2 < x \le 5\}$ dưới dạng nửa khoảng.
+
+b) Tìm tập xác định của hàm số $y = \frac{x + 3}{x - 4}$.
+
+**Lời giải câu a):**
+
+1. Kiểm tra hai đầu mút: số bé là $-2$ viết bên trái, số lớn là $5$ viết bên phải (vì $-2 < 5$).
+2. Nhìn dấu bất đẳng thức ở đầu $-2$: dấu $<$ không có dấu bằng, nên bên trái dùng ngoặc tròn $($.
+3. Nhìn dấu bất đẳng thức ở đầu $5$: dấu $\le$ có dấu bằng, nên bên phải dùng ngoặc vuông $]$.
+4. Kết quả viết gọn là $(-2; 5]$.
+
+**Lời giải câu b):**
+
+1. Quan sát biểu thức: hàm số là phân thức có mẫu chứa biến $x$ là $x - 4$, không có căn thức.
+2. Đặt điều kiện mẫu khác $0$: $x - 4 \ne 0$.
+3. Giải như phương trình ở Bài 1.5 (chuyển $-4$ sang vế phải, đổi thành $+4$): $x \ne 4$.
+4. Tập xác định gồm mọi số thực trừ đi số $4$: $D = \mathbb{R} \setminus \{4\}$. (Ta cũng có thể viết cách khác là $D = (-\infty; 4) \cup (4; +\infty)$.)
+
+**Ví dụ 2 [Dễ].** Tìm tập xác định của hai hàm số chứa căn bậc hai sau:
+
+a) $y = \sqrt{2x - 6}$
+
+b) $y = \sqrt{8 - 2x}$
+
+**Lời giải câu a):**
+
+1. Vì căn bậc hai đứng riêng (không nằm dưới mẫu), biểu thức có nghĩa khi phần dưới căn không âm: $2x - 6 \ge 0$.
+2. Chuyển $-6$ sang vế phải và đổi dấu: $2x \ge 6$.
+3. Chia cả hai vế cho $2$. Vì $2$ là **số dương**, ta giữ nguyên chiều $\ge$: $x \ge 3$.
+4. Đổi sang kí hiệu nửa khoảng: lấy mọi số lớn hơn $3$ và lấy cả mốc $3$ (ngoặc vuông), nên $D = [3; +\infty)$.
+5. Thử lại: tại $x = 3$, $\sqrt{2 \cdot 3 - 6} = \sqrt{0} = 0$ (hợp lệ); tại $x = 2$, $\sqrt{4 - 6} = \sqrt{-2}$ (không có nghĩa, đúng vì $2 \notin [3; +\infty)$).
+
+**Lời giải câu b):**
+
+1. Đặt điều kiện biểu thức dưới căn không âm: $8 - 2x \ge 0$.
+2. Chuyển $8$ sang vế phải và đổi dấu: $-2x \ge -8$.
+3. Chia cả hai vế cho $-2$. Vì $-2$ là **số âm**, ta **bắt buộc đổi chiều** $\ge$ thành $\le$: $x \le \frac{-8}{-2}$, tức $x \le 4$.
+4. Đổi sang kí hiệu nửa khoảng: $x$ nhỏ hơn hoặc bằng $4$ nghĩa là đi từ $-\infty$ tới mốc $4$ (lấy cả $4$ nên dùng ngoặc vuông): $D = (-\infty; 4]$.
+5. Thử lại: tại $x = 0$, $\sqrt{8 - 0} = \sqrt{8}$ (hợp lệ); tại $x = 5$, $\sqrt{8 - 10} = \sqrt{-2}$ (không có nghĩa, đúng vì $5$ bị loại).
+
+**Ví dụ 3 [Vừa].** Tìm tập xác định của hàm số:
+
+$$y = \frac{\sqrt{x + 1}}{x - 3}$$
+
+**Lời giải:**
+
+1. Quan sát biểu thức: hàm số có cả căn bậc hai ở tử ($\sqrt{x + 1}$) lẫn mẫu chứa biến ($x - 3$). Ta phải đặt đồng thời hai điều kiện:
+   - Dưới căn không âm: $x + 1 \ge 0$.
+   - Mẫu số khác $0$: $x - 3 \ne 0$.
+2. Giải riêng từng điều kiện (dùng chuyển vế đổi dấu):
+   - $x + 1 \ge 0 \Leftrightarrow x \ge -1$, tức $x \in [-1; +\infty)$.
+   - $x - 3 \ne 0 \Leftrightarrow x \ne 3$.
+3. Kiểm tra xem giá trị bị loại $x = 3$ có nằm trong $[-1; +\infty)$ không: vì $3 > -1$ nên $3$ nằm bên trong nửa khoảng đó, ta phải loại bỏ số $3$.
+4. Kết luận tập xác định: $D = [-1; +\infty) \setminus \{3\}$. (Cũng có thể viết thành $D = [-1; 3) \cup (3; +\infty)$.)
+
+**Tự làm lại**
+
+Bạn hãy lấy giấy nháp và điền vào các chỗ trống [......] để tìm tập xác định của hàm số cùng dạng với Ví dụ 3:
+
+$$y = \frac{\sqrt{x - 2}}{x - 5}$$
+
+1. Hàm số có căn ở tử và mẫu chứa biến, nên cần đồng thời hai điều kiện: $x - 2$ [......] $0$ và $x - 5$ [......] $0$.
+2. Giải điều kiện thứ nhất: $x \ge$ [......], tương ứng nửa khoảng [......].
+3. Giải điều kiện thứ hai: $x \ne$ [......].
+4. Kiểm tra: số [......] có lớn hơn hoặc bằng $2$ không? Vì [......], ta phải bỏ số đó khỏi nửa khoảng.
+5. Tập xác định viết gọn là: $D =$ [......].
+
+Lời giải:
+
+**Bước 1:** Đặt đồng thời hai điều kiện: $x - 2 \ge 0$ (phần dưới căn ở tử không âm) và $x - 5 \ne 0$ (mẫu khác $0$).
+
+**Bước 2:** Chuyển $-2$ sang vế phải đổi thành $+2$: $x \ge 2$, tương ứng nửa khoảng $[2; +\infty)$.
+
+**Bước 3:** Chuyển $-5$ sang vế phải đổi thành $+5$: $x \ne 5$.
+
+**Bước 4:** So sánh thấy $5 > 2$, nên số $5$ nằm trong nửa khoảng $[2; +\infty)$ và bắt buộc phải bỏ đi.
+
+**Bước 5:** Tập xác định của hàm số là $D = [2; +\infty) \setminus \{5\}$ (hoặc viết $D = [2; 5) \cup (5; +\infty)$). Thử kiểm tra tại $x = 2$ được $\frac{\sqrt{0}}{-3} = 0$ (hợp lệ), tại $x = 5$ mẫu bằng $0$ (bị loại).
+
+**Luyện tập**
+
+Câu 1. [Rất dễ] Viết tập hợp $\{x \in \mathbb{R} \mid -3 \le x < 4\}$ dưới dạng nửa khoảng.
+Gợi ý 1: Đặt số bé ($-3$) bên trái, số lớn ($4$) bên phải, ngăn nhau bởi dấu chấm phẩy.
+Gợi ý 2: Dấu $\le$ dùng ngoặc vuông $[$, còn dấu $<$ dùng ngoặc tròn $)$.
+Đáp án: $[-3; 4)$
+Lời giải:
+1. Hai đầu mút xếp từ bé đến lớn là $-3$ và $4$.
+2. Tại $-3$ có dấu $\le$ (lấy đầu mút) nên dùng ngoặc vuông $[$.
+3. Tại $4$ có dấu $<$ (không lấy đầu mút) nên dùng ngoặc tròn $)$. Vậy tập hợp là $[-3; 4)$.
+Nếu sai: Nếu viết $(-3; 4]$ là đổi nhầm hai loại ngoặc; nếu viết $[4; -3)$ là xếp sai thứ tự số lớn trước số bé. Xem lại bảng kí hiệu ở mục Cần nhớ của Bài 1.7.
+
+Câu 2. [Rất dễ] Tìm tập xác định của hàm số $y = \frac{5}{x + 2}$.
+Gợi ý 1: Hàm số có mẫu chứa $x$, hãy cho mẫu số khác $0$.
+Gợi ý 2: Chuyển $+2$ sang vế phải đổi dấu thành $-2$, rồi viết kết quả dạng $D = \mathbb{R} \setminus \{\dots\}$.
+Đáp án: $D = \mathbb{R} \setminus \{-2\}$
+Lời giải:
+1. Điều kiện để phân thức có nghĩa là mẫu số khác $0$: $x + 2 \ne 0$.
+2. Chuyển $+2$ sang vế phải, đổi dấu: $x \ne -2$.
+3. Vậy tập xác định là $D = \mathbb{R} \setminus \{-2\}$. (Có thể viết $(-\infty; -2) \cup (-2; +\infty)$.)
+Nếu sai: Rất hay quên đổi dấu nên viết loại số $2$ thay vì $-2$. Thử thay $x = -2$ vào mẫu thấy $-2 + 2 = 0$, đúng là số phải loại. Xem lại Ví dụ 1b của Bài 1.7.
+
+Câu 3. [Rất dễ] Khẳng định sau Đúng hay Sai: "Kí hiệu đoạn $[1; 5]$ gồm các số thực $x$ thỏa mãn $1 < x < 5$."
+Gợi ý 1: Quan sát loại dấu ngoặc đang dùng trong $[1; 5]$ là ngoặc vuông hay ngoặc tròn.
+Gợi ý 2: Ngoặc vuông có lấy hai đầu mút $1$ và $5$ hay không?
+Đáp án: Sai
+Lời giải:
+1. Kí hiệu $[1; 5]$ dùng hai dấu ngoặc vuông, nghĩa là **có lấy** cả hai đầu mút $1$ và $5$.
+2. Do đó $[1; 5] = \{x \in \mathbb{R} \mid 1 \le x \le 5\}$. Còn $1 < x < 5$ là khoảng $(1; 5)$. Vậy khẳng định Sai.
+Nếu sai: Thường lẫn ý nghĩa giữa ngoặc vuông (có dấu $=$) và ngoặc tròn (không có dấu $=$). Xem lại bảng kí hiệu khoảng, đoạn ở Bài 1.7.
+
+Câu 4. [Rất dễ] Tìm tập xác định của hàm số $y = x^2 - 4x + 7$.
+Gợi ý 1: Quan sát xem biểu thức có chứa mẫu số chứa $x$ hoặc căn bậc hai chứa $x$ không.
+Gợi ý 2: Biểu thức này là một đa thức; với đa thức, mọi số thực đều tính ra được giá trị.
+Đáp án: $D = \mathbb{R}$
+Lời giải:
+1. Hàm số $y = x^2 - 4x + 7$ không có biến $x$ ở mẫu số và cũng không có biến $x$ dưới dấu căn.
+2. Thay bất kì số thực $x$ nào vào ta đều tính được giá trị $y$ hợp lệ.
+3. Vậy tập xác định là $D = \mathbb{R}$ (hay $(-\infty; +\infty)$).
+Nếu sai: Nhiều bạn hay tự đi giải $x^2 - 4x + 7 = 0$ dù đề không hề có mẫu số. Chỉ giải điều kiện khi xuất hiện mẫu chứa $x$ hoặc căn chứa $x$. Xem lại bảng 4 quy tắc ở mục Cần nhớ của Bài 1.7.
+
+Câu 5. [Dễ] Tìm tập xác định của hàm số $y = \sqrt{3x - 12}$.
+Gợi ý 1: Căn bậc hai đứng riêng nên đặt biểu thức dưới căn $\ge 0$.
+Gợi ý 2: Chuyển $-12$ sang vế phải rồi chia cho $3$ (số dương, giữ nguyên chiều bất đẳng thức).
+Đáp án: $D = [4; +\infty)$
+Lời giải:
+1. Điều kiện xác định: $3x - 12 \ge 0$.
+2. Chuyển $-12$ sang phải: $3x \ge 12$.
+3. Chia cả hai vế cho $3 > 0$ (giữ nguyên chiều): $x \ge 4$.
+4. Viết theo kí hiệu nửa khoảng: $D = [4; +\infty)$.
+Nếu sai: Nếu ghi $(4; +\infty)$ là bạn đã quên rằng căn bậc hai của $0$ vẫn tồn tại ($\sqrt{0} = 0$), nên phải dùng ngoặc vuông tại $4$. Xem lại Ví dụ 2a của Bài 1.7.
+
+Câu 6. [Dễ] Tìm tập xác định của hàm số $y = \sqrt{6 - 2x}$.
+Gợi ý 1: Đặt $6 - 2x \ge 0$ rồi chuyển $6$ sang vế phải thành $-6$.
+Gợi ý 2: Khi chia cả hai vế cho $-2$ (số âm), nhớ **đổi chiều** dấu $\ge$ thành $\le$.
+Đáp án: $D = (-\infty; 3]$
+Lời giải:
+1. Điều kiện xác định: $6 - 2x \ge 0$.
+2. Chuyển $6$ sang phải: $-2x \ge -6$.
+3. Chia cả hai vế cho $-2 < 0$ và **đổi chiều** dấu bất đẳng thức: $x \le \frac{-6}{-2}$, tức $x \le 3$.
+4. Viết dưới dạng nửa khoảng: $D = (-\infty; 3]$.
+Nếu sai: Lỗi kinh điển là quên đổi chiều nên ra $[3; +\infty)$. Thử thay $x = 4$ vào đề sẽ gặp $\sqrt{6 - 8} = \sqrt{-2}$ vô nghĩa, phát hiện ra ngay. Xem lại Ví dụ 2b của Bài 1.7.
+
+Câu 7. [Dễ] Tìm tập xác định của hàm số $y = \frac{1}{\sqrt{x - 5}}$.
+Gợi ý 1: Ở đây căn bậc hai nằm **dưới mẫu số**, nên phần dưới căn vừa phải không âm vừa phải khác $0$.
+Gợi ý 2: Gộp hai điều kiện thành $x - 5 > 0$ (dấu lớn hơn hẳn, không có dấu bằng).
+Đáp án: $D = (5; +\infty)$
+Lời giải:
+1. Vì $\sqrt{x - 5}$ nằm dưới mẫu, ta cần $x - 5 \ge 0$ và $\sqrt{x - 5} \ne 0$, gộp chung thành $x - 5 > 0$.
+2. Giải bất phương trình: $x > 5$.
+3. Vì không lấy đầu mút $5$, ta dùng ngoặc tròn: $D = (5; +\infty)$.
+Nếu sai: Nếu viết $[5; +\infty)$ là bạn quên rằng tại $x = 5$, mẫu số bằng $\sqrt{0} = 0$ (bị cấm chia cho $0$). Xem lại hàng cuối bảng quy tắc tìm tập xác định ở Bài 1.7.
+
+Câu 8. [Dễ] Trong các cách viết sau, cách viết nào **đúng** theo quy ước kí hiệu khoảng, đoạn?
+A. $(-\infty; 3]$
+B. $[-\infty; 3]$
+C. $(-\infty; +\infty]$
+D. $[2; +\infty]$
+Gợi ý 1: Nhớ quy tắc loại ngoặc bắt buộc phải đặt cạnh kí hiệu $-\infty$ và $+\infty$.
+Gợi ý 2: Loại hết những phương án đặt ngoặc vuông $[$ hoặc $]$ sát cạnh vô cực.
+Đáp án: A
+Lời giải:
+1. Hai kí hiệu $-\infty$ và $+\infty$ không phải con số cụ thể nên luôn phải đi kèm **ngoặc tròn**.
+2. Kiểm tra từng đáp án: B đặt ngoặc vuông ngay trước $-\infty$, C và D đặt ngoặc vuông ngay sau $+\infty$ nên đều sai quy ước.
+3. Chỉ A viết $(-\infty; 3]$ đúng quy ước (ngoặc tròn cạnh $-\infty$, ngoặc vuông cạnh $3$ để lấy cả $3$). Chọn A.
+Nếu sai: Thường nhầm rằng ghi đoạn có thể đặt ngoặc vuông ở cả hai đầu bất kể là vô cực. Xem lại phần Vì sao và bảng kí hiệu ở Bài 1.7.
+
+Câu 9. [Vừa] Tìm tập xác định của hàm số $y = \frac{x + 1}{x^2 - 9}$.
+Gợi ý 1: Đặt mẫu số $x^2 - 9 \ne 0$, tức là giải phương trình bậc hai khuyết $b$: $x^2 - 9 = 0$ để tìm các giá trị bị loại.
+Gợi ý 2: Nhớ rằng $x^2 = 9$ có **hai** nghiệm đối nhau là $3$ và $-3$.
+Đáp án: $D = \mathbb{R} \setminus \{-3; 3\}$
+Lời giải:
+1. Hàm số có mẫu chứa biến, điều kiện xác định là $x^2 - 9 \ne 0$.
+2. Giải phương trình $x^2 - 9 = 0 \Leftrightarrow x^2 = 9 \Leftrightarrow x = 3$ hoặc $x = -3$ (theo Bài 1.6).
+3. Loại bỏ cả hai giá trị $-3$ và $3$ khỏi $\mathbb{R}$, ta được $D = \mathbb{R} \setminus \{-3; 3\}$.
+Nếu sai: Hay chỉ loại mỗi số $3$ mà quên nghiệm âm $-3$. Thử thay $x = -3$ vào mẫu thấy $(-3)^2 - 9 = 9 - 9 = 0$, chứng tỏ $-3$ cũng phải bị loại. Xem lại trường hợp khuyết $b$ ở Bài 1.6.
+
+Câu 10. [Vừa] Tập xác định của hàm số $y = \frac{\sqrt{x + 2}}{x - 1}$ là:
+A. $D = [-2; +\infty)$
+B. $D = (-2; +\infty) \setminus \{1\}$
+C. $D = [-2; +\infty) \setminus \{1\}$
+D. $D = \mathbb{R} \setminus \{1\}$
+Gợi ý 1: Đặt đồng thời cả hai điều kiện: biểu thức dưới căn ở tử $\ge 0$ và mẫu số $\ne 0$.
+Gợi ý 2: Kiểm tra riêng đầu mút $x = -2$ (có lấy không?) và số $x = 1$ (có nằm trong dải $x \ge -2$ không?).
+Đáp án: C
+Lời giải:
+1. Điều kiện xác định gồm hai ý: $x + 2 \ge 0$ và $x - 1 \ne 0$.
+2. Giải từng ý: $x \ge -2$ (ứng với $[-2; +\infty)$, **có lấy $-2$** vì căn nằm ở tử và tại $x = -2$ mẫu bằng $-3 \ne 0$) và $x \ne 1$.
+3. Vì $1 > -2$ nên số $1$ nằm trong $[-2; +\infty)$ và phải loại bỏ. Vậy $D = [-2; +\infty) \setminus \{1\}$. Chọn C.
+Nếu sai: Chọn A là quên điều kiện mẫu khác $0$; chọn B là loại nhầm cả đầu mút $-2$; chọn D là quên điều kiện căn bậc hai. Xem lại Ví dụ 3 của Bài 1.7.
+
+**Từ khóa tìm video**
+
+- Tập xác định hàm số mẫu khác 0 căn thức mất gốc lớp 10
+- Cách đọc kí hiệu khoảng đoạn nửa khoảng vô cực toán 10
+
+### Bài 1.8. Xét dấu biểu thức bậc nhất, bậc hai và lập bảng xét dấu
+
+**Cần nhớ**
+
+Ở bài này, ta dùng lại cách giải phương trình bậc nhất (Bài 1.5), biệt thức $\Delta$ và công thức nghiệm phương trình bậc hai (Bài 1.6), quy tắc dấu khi nhân chia (Bài 1.2) và kí hiệu khoảng, đoạn, vô cực (Bài 1.7). Đây là kĩ năng trụ cột mà Toán 12 dùng liên tục khi đọc dấu đạo hàm $y'$ để biết hàm số đi lên hay đi xuống.
+
+**Xét dấu** một biểu thức $f(x)$ nghĩa là trả lời rõ: với những giá trị $x$ nào thì $f(x) > 0$ (ghi dấu $+$), $f(x) = 0$ (ghi số $0$), $f(x) < 0$ (ghi dấu $-$) và tại $x$ nào biểu thức không xác định (ghi kí hiệu **hai gạch dọc $\|$**).
+
+**1. Xét dấu nhị thức bậc nhất $f(x) = ax + b$ ($a \ne 0$)**
+
+Một **nhị thức bậc nhất** có duy nhất một nghiệm $x_0 = -\frac{b}{a}$ (tức giải $ax + b = 0$). Ta áp dụng quy tắc **"Phải cùng, trái khác"**: bên **phải** nghiệm $x_0$ ($x > x_0$), $f(x)$ **cùng dấu** với hệ số $a$; bên **trái** nghiệm $x_0$ ($x < x_0$), $f(x)$ **trái dấu** với hệ số $a$.
+
+| $x$ | $-\infty$ | | $x_0 = -\frac{b}{a}$ | | $+\infty$ |
+|---|---|---|---|---|---|
+| $ax + b$ | | Trái dấu với $a$ | $0$ | Cùng dấu với $a$ | |
+
+**2. Xét dấu tam thức bậc hai $f(x) = ax^2 + bx + c$ ($a \ne 0$)**
+
+Với **tam thức bậc hai**, trước hết ta tính biệt thức $\Delta = b^2 - 4ac$ (Bài 1.6). Dấu của $f(x)$ phụ thuộc hoàn toàn vào dấu của $\Delta$ và dấu của hệ số $a$ đứng trước $x^2$:
+
+| Trường hợp của $\Delta$ | Nghiệm của $f(x) = 0$ | Quy tắc dấu của $f(x)$ |
+|---|---|---|
+| $\Delta < 0$ | Vô nghiệm | **Luôn cùng dấu với $a$** với mọi $x \in \mathbb{R}$ (không đổi dấu). |
+| $\Delta = 0$ | Nghiệm kép $x_0 = -\frac{b}{2a}$ | $f(x_0) = 0$; với mọi $x \ne x_0$, **luôn cùng dấu với $a$**. |
+| $\Delta > 0$ | Hai nghiệm $x_1 < x_2$ | **"Trong trái, ngoài cùng"**: trên $(x_1; x_2)$ **trái dấu** với $a$; trên $(-\infty; x_1)$ và $(x_2; +\infty)$ **cùng dấu** với $a$. |
+
+Minh họa bảng xét dấu cho trường hợp thường gặp nhất ($\Delta > 0$, $x_1 < x_2$):
+
+| $x$ | $-\infty$ | | $x_1$ | | $x_2$ | | $+\infty$ |
+|---|---|---|---|---|---|---|---|
+| $f(x)$ | | Cùng dấu $a$ | $0$ | Trái dấu $a$ | $0$ | Cùng dấu $a$ | |
+
+**3. Quy trình 4 bước lập bảng xét dấu tích hoặc thương**
+
+1. **Tìm nghiệm và xếp thứ tự:** giải riêng từng nhân tử trên tử và dưới mẫu bằng $0$, rồi xếp tất cả các nghiệm lên dòng $x$ theo thứ tự **tăng dần từ trái sang phải**, kẹp giữa $-\infty$ và $+\infty$.
+2. **Xét dấu từng dòng:** mỗi nhân tử một dòng riêng; ghi số $0$ tại nghiệm của nó và điền dấu $+$ hoặc $-$ ở từng khoảng theo quy tắc bậc nhất hoặc bậc hai.
+3. **Tổng hợp dòng cuối:** tại nghiệm của **tử** ghi số $0$; tại nghiệm của **mẫu** ghi hai gạch dọc $\|$ (không xác định). Trong mỗi khoảng, nhân dấu các dòng theo cột dọc: số lượng dấu $-$ **chẵn** ra $+$, **lẻ** ra $-$ (theo Bài 1.2).
+4. **Thử lại bằng một con số đẹp:** chọn một giá trị $x$ nằm trong một khoảng bất kì rồi thay vào đề ban đầu để kiểm tra dấu cuối cùng.
+
+**Vì sao**
+
+**Tại sao nhị thức bậc nhất có quy tắc "phải cùng, trái khác"?** Hãy hình dung biểu thức $f(x) = 2x - 6$ giống như nhiệt độ (theo độ C) ở phút thứ $x$. Tại $x = 3$, nhiệt độ đúng bằng $0$ độ. Vì hệ số đứng trước $x$ là $a = +2 > 0$, mỗi phút tăng thêm thì nhiệt độ lại **tăng** thêm $2$ độ: nên bên phải số $3$ ($x > 3$), nhiệt độ luôn dương (cùng dấu $+2$). Ngược lại, lùi về bên trái số $3$ ($x < 3$), nhiệt độ bị hạ xuống dưới $0$ (dấu $-$). Nếu $a < 0$, nhiệt độ giảm dần khi $x$ tăng, nên dấu hai bên đảo ngược lại.
+
+**Tại sao tam thức bậc hai có hai nghiệm $x_1 < x_2$ lại "trong trái, ngoài cùng"?** Khi có hai nghiệm, tam thức luôn viết được dạng tích $f(x) = a(x - x_1)(x - x_2)$. Ta xét dấu của hai ngoặc $(x - x_1)$ và $(x - x_2)$ trên ba khoảng như bảng dưới đây:
+
+| Khoảng của $x$ | Dấu của $(x - x_1)$ | Dấu của $(x - x_2)$ | Tích $(x - x_1)(x - x_2)$ | Sau khi nhân thêm $a$ |
+|---|---|---|---|---|
+| Bên trái: $x < x_1$ | $-$ | $-$ | $(-) \cdot (-) = +$ | **Cùng dấu** với $a$ |
+| Ở giữa: $x_1 < x < x_2$ | $+$ | $-$ | $(+) \cdot (-) = -$ | **Trái dấu** với $a$ |
+| Bên phải: $x > x_2$ | $+$ | $+$ | $(+) \cdot (+) = +$ | **Cùng dấu** với $a$ |
+
+Nhìn cột cuối, ta hiểu ngay câu "trong trái, ngoài cùng" mà không cần học vẹt. Còn khi $\Delta < 0$ (ví dụ $f(x) = x^2 + 4$), vì $x^2 \ge 0$ nên $x^2 + 4 \ge 4 > 0$ với mọi $x$, biểu thức không bao giờ chạm tới số $0$ nên giữ nguyên một dấu suốt trục số.
+
+**Ví dụ mẫu**
+
+**Ví dụ 1 [Rất dễ].** Xét dấu nhị thức $f(x) = -2x + 6$ và lập bảng xét dấu.
+
+**Lời giải:**
+
+1. Tìm nghiệm: giải $-2x + 6 = 0 \Leftrightarrow -2x = -6 \Leftrightarrow x = \frac{-6}{-2} = 3$.
+2. Xác định dấu hệ số đứng trước $x$: $a = -2 < 0$ (mang dấu âm).
+3. Áp dụng quy tắc "phải cùng, trái khác": bên phải $x = 3$ mang dấu $-$ (cùng dấu $a$); bên trái $x = 3$ mang dấu $+$ (trái dấu $a$).
+
+| $x$ | $-\infty$ | | $3$ | | $+\infty$ |
+|---|---|---|---|---|---|
+| $-2x + 6$ | | $+$ | $0$ | $-$ | |
+
+4. Thử lại: với $x = 0 \in (-\infty; 3)$, $f(0) = 6 > 0$ (đúng dấu $+$); với $x = 4 \in (3; +\infty)$, $f(4) = -2(4) + 6 = -2 < 0$ (đúng dấu $-$).
+5. Kết luận: $f(x) > 0$ khi $x \in (-\infty; 3)$; $f(x) = 0$ khi $x = 3$; $f(x) < 0$ khi $x \in (3; +\infty)$.
+
+**Ví dụ 2 [Dễ].** Xét dấu tam thức bậc hai $g(x) = x^2 - 5x + 4$ và tìm khoảng để $g(x) < 0$.
+
+**Lời giải:**
+
+1. Xác định hệ số: $a = 1 > 0$, $b = -5$, $c = 4$.
+2. Tính biệt thức $\Delta = (-5)^2 - 4 \cdot 1 \cdot 4 = 25 - 16 = 9 > 0$ ($\sqrt{\Delta} = 3$).
+3. Phương trình $g(x) = 0$ có hai nghiệm phân biệt: $x_1 = \frac{5 - 3}{2} = 1$ và $x_2 = \frac{5 + 3}{2} = 4$ (xếp $1 < 4$).
+4. Áp dụng "trong trái, ngoài cùng" với $a = 1 > 0$: khoảng giữa $(1; 4)$ mang dấu $-$ (trái dấu $a$); hai khoảng ngoài $(-\infty; 1)$ và $(4; +\infty)$ mang dấu $+$ (cùng dấu $a$).
+
+| $x$ | $-\infty$ | | $1$ | | $4$ | | $+\infty$ |
+|---|---|---|---|---|---|---|---|
+| $g(x)$ | | $+$ | $0$ | $-$ | $0$ | $+$ | |
+
+5. Thử lại: với $x = 2 \in (1; 4)$, $g(2) = 2^2 - 5 \cdot 2 + 4 = -2 < 0$ (đúng). Vậy $g(x) < 0$ khi $x \in (1; 4)$.
+
+**Ví dụ 3 [Vừa].** Lập bảng xét dấu biểu thức $P(x) = \frac{x - 2}{x + 3}$ và tìm tập nghiệm bất phương trình $P(x) \le 0$.
+
+**Lời giải:**
+
+1. Tìm nghiệm của tử và mẫu:
+   - Tử: $x - 2 = 0 \Leftrightarrow x = 2$ (hệ số $a = 1 > 0$).
+   - Mẫu: $x + 3 = 0 \Leftrightarrow x = -3$ (hệ số $a = 1 > 0$).
+2. Xếp nghiệm tăng dần trên dòng $x$: $-3 < 2$. Lập bảng xét dấu 4 dòng (tại $x = -3$ mẫu bằng $0$ nên dòng $P(x)$ ghi $\|$):
+
+| $x$ | $-\infty$ | | $-3$ | | $2$ | | $+\infty$ |
+|---|---|---|---|---|---|---|---|
+| $x - 2$ | | $-$ | $-$ | $-$ | $0$ | $+$ | |
+| $x + 3$ | | $-$ | $0$ | $+$ | $+$ | $+$ | |
+| $P(x)$ | | $+$ | $\|$ | $-$ | $0$ | $+$ | |
+
+3. Giải thích dấu dòng cuối theo từng cột:
+   - Trên $(-\infty; -3)$: $(-)$ chia $(-)$ ra $+$.
+   - Trên $(-3; 2)$: $(-)$ chia $(+)$ ra $-$.
+   - Trên $(2; +\infty)$: $(+)$ chia $(+)$ ra $+$.
+4. Đọc nghiệm của $P(x) \le 0$: ta lấy khoảng mang dấu $-$ là $(-3; 2)$, đồng thời **lấy cả $x = 2$** (tại đó $P(2) = 0$) nhưng **loại $x = -3$** (tại đó $P(x)$ không xác định). Vậy tập nghiệm là $x \in (-3; 2]$.
+5. Thử lại: tại $x = 0 \in (-3; 2]$, $P(0) = \frac{-2}{3} < 0$ (đúng); tại $x = 2$, $P(2) = 0 \le 0$ (đúng).
+
+**Tự làm lại**
+
+Bạn hãy tự lập bảng xét dấu bằng cách điền vào chỗ trống [......] cho bài toán cùng dạng với Ví dụ 3: tìm tập nghiệm bất phương trình $Q(x) = \frac{x + 1}{x - 4} \le 0$.
+
+1. Nghiệm của tử $x + 1 = 0$ là $x =$ [......]; nghiệm của mẫu $x - 4 = 0$ là $x =$ [......].
+2. Xếp hai nghiệm tăng dần từ trái sang phải: [......] đứng trước, [......] đứng sau.
+3. Điền dấu của $Q(x)$ trên ba khoảng: trên $(-\infty; -1)$ là dấu [......]; trên $(-1; 4)$ là dấu [......]; trên $(4; +\infty)$ là dấu [......].
+4. Tại $x = -1$, dòng $Q(x)$ ghi [......]; tại $x = 4$, dòng $Q(x)$ ghi kí hiệu [......] vì mẫu bằng $0$.
+5. Vậy $Q(x) \le 0$ khi $x$ thuộc nửa khoảng [......].
+
+Lời giải:
+
+**Bước 1:** Nghiệm của tử là $x = -1$; nghiệm của mẫu là $x = 4$.
+
+**Bước 2:** Xếp theo thứ tự tăng dần: $-1 < 4$ (nên $-1$ đứng trước, $4$ đứng sau).
+
+**Bước 3:** Cả hai nhân tử đều có hệ số $a = 1 > 0$. Trên $(-\infty; -1)$, tử âm và mẫu âm nên $Q(x)$ mang dấu $+$. Trên $(-1; 4)$, tử dương và mẫu âm nên $Q(x)$ mang dấu $-$. Trên $(4; +\infty)$, cả hai đều dương nên $Q(x)$ mang dấu $+$.
+
+**Bước 4:** Tại $x = -1$, $Q(-1) = 0$ nên ghi $0$. Tại $x = 4$, mẫu bằng $0$ nên ghi hai gạch dọc $\|$.
+
+**Bước 5:** Do yêu cầu $Q(x) \le 0$, ta lấy khoảng mang dấu $-$ kèm đầu mút $-1$ (ngoặc vuông) và loại đầu mút $4$ (ngoặc tròn). Vậy tập nghiệm là $x \in [-1; 4)$. (Thử $x = 0 \in [-1; 4)$: $Q(0) = -\frac{1}{4} < 0$, đúng.)
+
+**Luyện tập**
+
+Câu 1. [Rất dễ] Tìm nghiệm của nhị thức bậc nhất $f(x) = 3x - 9$.
+Gợi ý 1: Cho $f(x) = 0$, tức giải phương trình $3x - 9 = 0$.
+Gợi ý 2: Chuyển $-9$ sang vế phải rồi chia cho $3$.
+Đáp án: $x = 3$
+Lời giải:
+1. Giải $3x - 9 = 0 \Leftrightarrow 3x = 9$.
+2. Chia cả hai vế cho $3$: $x = 3$.
+Nếu sai: Quên đổi dấu khi chuyển $-9$ sang phải sẽ ra $x = -3$. Xem lại Bài 1.5 và Ví dụ 1 của Bài 1.8.
+
+Câu 2. [Rất dễ] Tìm tất cả các giá trị $x$ sao cho $2x - 8 > 0$ (viết dưới dạng khoảng).
+Gợi ý 1: Tìm nghiệm của $2x - 8 = 0$ trước.
+Gợi ý 2: Áp dụng "phải cùng, trái khác" với hệ số $a = 2 > 0$, chọn khoảng mang dấu $+$.
+Đáp án: $(4; +\infty)$
+Lời giải:
+1. Nghiệm của $2x - 8 = 0$ là $x = 4$.
+2. Hệ số $a = 2 > 0$ nên bên phải số $4$ mang dấu $+$ (cùng dấu $a$), bên trái mang dấu $-$.
+3. Ta cần $2x - 8 > 0$ (dấu $+$, không lấy $0$) nên $x \in (4; +\infty)$.
+Nếu sai: Nếu viết $[4; +\infty)$ là lấy nhầm cả dấu bằng dù đề chỉ ghi $>$. Xem lại quy tắc ngoặc tròn ở Bài 1.7 và quy tắc bậc nhất ở Bài 1.8.
+
+Câu 3. [Rất dễ] Tìm tất cả các giá trị $x$ sao cho $-x + 5 < 0$ (viết dưới dạng khoảng).
+Gợi ý 1: Tìm nghiệm của $-x + 5 = 0$, sau đó xác định dấu của hệ số $a$ đứng trước $x$.
+Gợi ý 2: Vì $a = -1 < 0$, bên phải nghiệm mang dấu $-$ (cùng dấu $a$).
+Đáp án: $(5; +\infty)$
+Lời giải:
+1. Giải $-x + 5 = 0 \Leftrightarrow x = 5$.
+2. Hệ số $a = -1 < 0$. Áp dụng "phải cùng, trái khác": bên phải $5$ mang dấu $-$, bên trái $5$ mang dấu $+$.
+3. Ta cần $-x + 5 < 0$ (dấu $-$), nên $x \in (5; +\infty)$.
+Nếu sai: Rất dễ chọn nhầm $(-\infty; 5)$ do tưởng dấu $<$ lúc nào cũng lấy phía bên trái. Thử thay $x = 6$ được $-6 + 5 = -1 < 0$, đúng! Xem lại Ví dụ 1 của Bài 1.8.
+
+Câu 4. [Rất dễ] Khẳng định sau Đúng hay Sai: "Với mọi số thực $x$, biểu thức $f(x) = x^2 + 4$ luôn nhận giá trị dương."
+Gợi ý 1: Tính biệt thức $\Delta$ của $x^2 + 0x + 4$ hoặc nhớ bình phương $x^2$ luôn không âm.
+Gợi ý 2: Kiểm tra dấu của $a = 1$ và cộng thêm $4$ xem có bao giờ bằng $0$ hay âm không.
+Đáp án: Đúng
+Lời giải:
+1. Biểu thức có $a = 1 > 0, b = 0, c = 4$, nên $\Delta = 0^2 - 4 \cdot 1 \cdot 4 = -16 < 0$.
+2. Khi $\Delta < 0$, tam thức luôn cùng dấu với $a = 1 > 0$ (hoặc lập luận $x^2 \ge 0 \Rightarrow x^2 + 4 \ge 4 > 0$). Vậy khẳng định Đúng.
+Nếu sai: Có thể bạn nhầm $x^2 + 4 = 0$ có nghiệm $x = -2$, nhưng $(-2)^2 + 4 = 8 > 0$. Xem lại bảng ba trường hợp $\Delta$ ở Bài 1.8.
+
+Câu 5. [Dễ] Tìm tập nghiệm của bất phương trình $x^2 - 4x + 3 < 0$ (viết dưới dạng khoảng).
+Gợi ý 1: Tính $\Delta$ để tìm hai nghiệm của $x^2 - 4x + 3 = 0$.
+Gợi ý 2: Vì hệ số $a = 1 > 0$, áp dụng "trong trái, ngoài cùng" rồi chọn khoảng mang dấu $-$.
+Đáp án: $(1; 3)$
+Lời giải:
+1. Với $a = 1, b = -4, c = 3$: $\Delta = (-4)^2 - 4 \cdot 1 \cdot 3 = 16 - 12 = 4 > 0$ ($\sqrt{\Delta} = 2$).
+2. Hai nghiệm: $x_1 = \frac{4 - 2}{2} = 1$ và $x_2 = \frac{4 + 2}{2} = 3$.
+3. Do $a = 1 > 0$, phần **trong** hai nghiệm $(1; 3)$ trái dấu với $a$ nên mang dấu $-$. Vậy tập nghiệm là $(1; 3)$.
+Nếu sai: Nếu viết $(-\infty; 1) \cup (3; +\infty)$ là chọn nhầm khoảng mang dấu $+$. Thử $x = 2$: $4 - 8 + 3 = -1 < 0$, đúng! Xem lại Ví dụ 2 của Bài 1.8.
+
+Câu 6. [Dễ] Cho tam thức bậc hai $f(x) = -x^2 + 6x - 5$ (có hai nghiệm $x = 1$ và $x = 5$). Hãy tính giá trị tại hai điểm nằm ngoài và trong hai nghiệm: a) $f(0)$; b) $f(3)$.
+Gợi ý 1: Thay $x = 0$ và $x = 3$ vào công thức $f(x)$, nhớ $-x^2$ nghĩa là bình phương $x$ trước rồi mới giữ dấu trừ phía trước.
+Gợi ý 2: Quan sát dấu kết quả có khớp quy tắc "trong trái, ngoài cùng" với $a = -1 < 0$ không.
+Đáp án: a) $-5$; b) $4$
+Lời giải:
+1. Tính câu a: $f(0) = -(0^2) + 6 \cdot 0 - 5 = -5$ (nằm ngoài hai nghiệm nên âm, cùng dấu $a = -1$).
+2. Tính câu b: $f(3) = -(3^2) + 6 \cdot 3 - 5 = -9 + 18 - 5 = 4$ (nằm trong $(1; 5)$ nên dương, trái dấu $a = -1$).
+Nếu sai: Ở câu b, nếu tính ra $22$ là do bạn viết nhầm $-3^2$ thành $+9$. Xem lại phân biệt $-a^2$ và $(-a)^2$ ở Bài 1.2 và quy tắc tam thức ở Bài 1.8.
+
+Câu 7. [Dễ] Tìm tập nghiệm của bất phương trình $-x^2 + 9 > 0$ (viết dưới dạng khoảng).
+Gợi ý 1: Giải $-x^2 + 9 = 0$ để tìm hai nghiệm đối nhau.
+Gợi ý 2: Chú ý hệ số $a = -1 < 0$ mang dấu **âm**, nên áp dụng "trong trái, ngoài cùng" thì khoảng trong hai nghiệm lại mang dấu $+$.
+Đáp án: $(-3; 3)$
+Lời giải:
+1. Giải $-x^2 + 9 = 0 \Leftrightarrow x^2 = 9 \Leftrightarrow x = -3$ hoặc $x = 3$.
+2. Xác định hệ số $a = -1 < 0$. Theo quy tắc "trong trái, ngoài cùng", khoảng bên trong $(-3; 3)$ trái dấu với $a$ nên mang dấu $+$; hai khoảng ngoài mang dấu $-$.
+3. Ta cần $-x^2 + 9 > 0$ (dấu $+$), nên tập nghiệm là $(-3; 3)$.
+Nếu sai: Hay nhầm chọn hai khoảng ngoài vì quên để ý dấu âm của $a = -1$. Thử $x = 0$: $0 + 9 = 9 > 0$, xác nhận $0$ nằm trong tập nghiệm! Xem lại bảng xét dấu bậc hai ở Bài 1.8.
+
+Câu 8. [Dễ] Cho tam thức bậc hai $f(x) = x^2 - 6x + 9$. Khẳng định nào sau đây **đúng**?
+A. $f(x) < 0$ với mọi $x \in \mathbb{R}$
+B. $f(x) > 0$ với mọi $x \in \mathbb{R}$
+C. $f(x) < 0$ khi $x < 3$ và $f(x) > 0$ khi $x > 3$
+D. $f(x) > 0$ với mọi $x \ne 3$ và $f(3) = 0$
+Gợi ý 1: Tính biệt thức $\Delta$ của $x^2 - 6x + 9$ (hoặc viết gọn thành hằng đẳng thức $(x - 3)^2$).
+Gợi ý 2: Xét riêng giá trị tại $x = 3$ xem $f(3)$ bằng $0$ hay lớn hơn $0$.
+Đáp án: D
+Lời giải:
+1. Ta có $a = 1 > 0, b = -6, c = 9$, suy ra $\Delta = (-6)^2 - 4 \cdot 1 \cdot 9 = 36 - 36 = 0$.
+2. Nghiệm kép là $x_0 = -\frac{-6}{2} = 3$, tức $f(3) = 0$.
+3. Khi $\Delta = 0$, với mọi $x \ne 3$, $f(x)$ luôn cùng dấu với $a = 1 > 0$ (tức $f(x) = (x - 3)^2 > 0$). Chọn D.
+Nếu sai: Chọn B là quên mất tại $x = 3$ thì $f(3) = 0$ (không lớn hơn hẳn $0$); chọn C là nhầm với quy tắc nhị thức bậc nhất. Xem lại trường hợp $\Delta = 0$ ở Bài 1.8.
+
+Câu 9. [Vừa] Tìm tập nghiệm của bất phương trình $(x - 1)(x + 2) \le 0$ (viết dưới dạng đoạn).
+Gợi ý 1: Tìm hai nghiệm $x = 1$ và $x = -2$, xếp theo thứ tự tăng dần ($-2$ trước, $1$ sau).
+Gợi ý 2: Lập bảng xét dấu 2 dòng nhân tử hoặc nhân phá ngoặc thành $x^2 + x - 2 \le 0$ rồi dùng "trong trái, ngoài cùng".
+Đáp án: $[-2; 1]$
+Lời giải:
+1. Nghiệm của hai nhân tử: $x - 1 = 0 \Leftrightarrow x = 1$ và $x + 2 = 0 \Leftrightarrow x = -2$. Xếp $-2 < 1$.
+2. Xét dấu tích trên 3 khoảng: trên $(-\infty; -2)$ là $(-)\cdot(-) = +$; trên $(-2; 1)$ là $(-)\cdot(+) = -$; trên $(1; +\infty)$ là $(+)\cdot(+) = +$.
+3. Vì đề yêu cầu $\le 0$ và biểu thức không có mẫu số, ta lấy khoảng âm cùng cả hai đầu mút. Tập nghiệm là $[-2; 1]$.
+Nếu sai: Viết $(-2; 1)$ là quên dấu bằng; viết $[1; -2]$ là xếp sai thứ tự hai đầu mút. Xem lại quy trình lập bảng xét dấu ở Bài 1.8.
+
+Câu 10. [Vừa] Tập nghiệm của bất phương trình $\frac{x - 3}{x + 1} \le 0$ là:
+A. $[-1; 3]$
+B. $(-1; 3]$
+C. $(-\infty; -1) \cup [3; +\infty)$
+D. $(-1; 3)$
+Gợi ý 1: Tìm nghiệm tử ($x = 3$) và nghiệm mẫu ($x = -1$), lập bảng xét dấu thương.
+Gợi ý 2: Nhớ phân biệt đầu mút nào làm tử bằng $0$ (được lấy, ngoặc vuông) và đầu mút nào làm mẫu bằng $0$ (phải loại, ngoặc tròn).
+Đáp án: B
+Lời giải:
+1. Tử $x - 3 = 0 \Leftrightarrow x = 3$; mẫu $x + 1 = 0 \Leftrightarrow x = -1$. Xếp thứ tự $-1 < 3$.
+2. Trên $(-\infty; -1)$, tử âm và mẫu âm nên thương dương ($+$). Trên $(-1; 3)$, tử âm và mẫu dương nên thương âm ($-$). Trên $(3; +\infty)$, cả hai dương nên thương dương ($+$).
+3. Cần $\frac{x - 3}{x + 1} \le 0$: lấy khoảng $(-1; 3)$, lấy thêm $x = 3$ (vì tử bằng $0$), nhưng **bỏ $x = -1$** (vì mẫu bằng $0$). Vậy tập nghiệm là $(-1; 3]$. Chọn B.
+Nếu sai: Chọn A là vô tình nhận nghiệm mẫu $x = -1$; chọn D là bỏ quên nghiệm tử $x = 3$. Xem lại Ví dụ 3 của Bài 1.8.
+
+**Từ khóa tìm video**
+
+- Xét dấu nhị thức bậc nhất tam thức bậc hai toán 10
+- Lập bảng xét dấu tích thương bất phương trình dễ hiểu
+
+### Bài 1.9. Hệ trục tọa độ Oxy và cách đọc thông tin từ một đồ thị hàm số
+
+**Cần nhớ**
+
+Ở bài này, ta dùng lại trục số (Bài 1.1), quy tắc tính lũy thừa số âm có ngoặc (Bài 1.2), giải phương trình bậc nhất và bậc hai (Bài 1.5, Bài 1.6), và khái niệm hàm số $y = f(x)$ (Bài 1.7). Từ đây tới hết Chương I, bạn sẽ liên tục đọc đồ thị hàm số — bài học này giúp bạn đọc thông tin từ đồ thị chỉ bằng các quy tắc rất rõ ràng.
+
+**1. Hệ trục tọa độ $Oxy$ và tọa độ một điểm**
+
+**Hệ trục tọa độ $Oxy$** (còn gọi là mặt phẳng tọa độ) gồm hai trục số đặt vuông góc với nhau và cắt nhau tại điểm gốc $O(0; 0)$:
+
+- Trục nằm ngang $Ox$ gọi là **trục hoành**: chiều dương hướng sang phải, chiều âm hướng sang trái.
+- Trục thẳng đứng $Oy$ gọi là **trục tung**: chiều dương hướng lên trên, chiều âm hướng xuống dưới.
+
+Mỗi điểm $M$ trên mặt phẳng được xác định duy nhất bởi một cặp số theo **đúng thứ tự** $M(x_0; y_0)$: số đứng **trước** là **hoành độ** ($x_0$, gióng thẳng xuống trục $Ox$), số đứng **sau** là **tung độ** ($y_0$, gióng ngang sang trục $Oy$). Vì thứ tự rất quan trọng nên điểm $(2; 5)$ và điểm $(5; 2)$ là hai vị trí hoàn toàn khác nhau.
+
+Hai trục $Ox$ và $Oy$ chia mặt phẳng thành **4 góc phần tư** (đánh số ngược chiều kim đồng hồ bắt đầu từ góc trên bên phải):
+
+| Vị trí trên mặt phẳng $Oxy$ | Dấu của hoành độ $x$ | Dấu của tung độ $y$ | Ví dụ |
+|---|---|---|---|
+| **Góc phần tư I** (trên, bên phải) | $x > 0$ ($+$) | $y > 0$ ($+$) | $(3; 2)$ |
+| **Góc phần tư II** (trên, bên trái) | $x < 0$ ($-$) | $y > 0$ ($+$) | $(-3; 2)$ |
+| **Góc phần tư III** (dưới, bên trái) | $x < 0$ ($-$) | $y < 0$ ($-$) | $(-3; -2)$ |
+| **Góc phần tư IV** (dưới, bên phải) | $x > 0$ ($+$) | $y < 0$ ($-$) | $(3; -2)$ |
+| **Nằm trên trục hoành $Ox$** | $x$ tùy ý | **$y = 0$** | $(-5; 0)$, $(2; 0)$ |
+| **Nằm trên trục tung $Oy$** | **$x = 0$** | $y$ tùy ý | $(0; 4)$, $(0; -1)$ |
+
+**2. Đồ thị hàm số và 4 thông tin cần đọc được**
+
+**Đồ thị của hàm số** $y = f(x)$ là tập hợp tất cả các điểm $M(x; y)$ thỏa mãn $y = f(x)$. Bạn dùng bảng quy tắc dưới đây để đọc đủ thông tin của một đồ thị:
+
+| Câu hỏi thường gặp | Cách làm trên đồ thị hoặc bảng điểm | Cách làm bằng công thức |
+|---|---|---|
+| Điểm $M(x_0; y_0)$ có thuộc đồ thị không? | Kiểm tra điểm $(x_0; y_0)$ có nằm trên đường đồ thị không | Thay $x = x_0$ vào $f(x)$; nếu ra đúng $y_0$ thì thuộc |
+| Tính giá trị $f(x_0)$ khi biết $x_0$ | Từ mốc $x_0$ trên trục $Ox$, gióng dọc lên/xuống gặp đồ thị, rồi gióng ngang sang $Oy$ đọc $y$ | Thay $x = x_0$ vào công thức $f(x)$ |
+| Tìm $x$ (hoặc số nghiệm) để $f(x) = m$ | Kẻ đường nằm ngang đi qua mốc $m$ trên trục $Oy$; đếm số giao điểm với đồ thị rồi gióng dọc xuống $Ox$ | Giải phương trình $f(x) = m$ |
+| Giao điểm với trục tung $Oy$ | Nhìn chỗ đồ thị cắt trục dọc $Oy$ (luôn có tối đa $1$ điểm) | Cho $x = 0$, tính $y = f(0)$, được $(0; f(0))$ |
+| Giao điểm với trục hoành $Ox$ | Nhìn các chỗ đồ thị cắt trục ngang $Ox$ | Cho $y = 0$, giải $f(x) = 0$, được các điểm $(x_i; 0)$ |
+
+Ngoài ra, khi nhìn **từ trái sang phải** (tức $x$ tăng dần): nếu giá trị $y$ càng lúc càng lớn thì đồ thị đang **đi lên**; nếu giá trị $y$ càng lúc càng nhỏ thì đồ thị đang **đi xuống**.
+
+**Vì sao**
+
+Hãy tưởng tượng mặt phẳng tọa độ giống như sơ đồ ghế ngồi trong rạp chiếu phim hoặc bản đồ khu phố có các đường ngang và đường dọc đánh số. Nếu bạn chỉ nói "tôi ngồi ở dãy 3" thì không ai tìm ra chính xác; bạn phải nói rõ cả cặp số: đi dọc theo đường ngang $Ox$ tới mốc $x$, rồi đi thẳng đứng theo hướng trục $Oy$ tới độ cao $y$. Giữ cố định quy ước "ngang trước, dọc sau" đảm bảo hai người đọc cùng một cặp $(2; -3)$ luôn chỉ đúng một điểm duy nhất.
+
+Tại sao giao điểm với trục tung $Oy$ lại luôn có $x = 0$? Vì đứng trên vạch trục dọc $Oy$, bạn chưa hề bước sang phải hay sang trái gốc $O$ chút nào, nên khoảng cách theo chiều ngang bằng $0$. Ngược lại, khi đứng trên mặt đất nằm ngang $Ox$, độ cao theo chiều dọc bằng $0$, nên mọi điểm thuộc trục hoành đều có $y = 0$.
+
+Còn tại sao đếm số nghiệm của $f(x) = m$ lại chính là đếm giao điểm với đường nằm ngang $y = m$? Mọi điểm nằm trên đường ngang đó đều có cùng độ cao bằng $m$. Vì vậy, mỗi chỗ đường cong đồ thị chạm vào đường ngang ấy chính là một vị trí $x$ mà hàm số đạt đúng độ cao $m$.
+
+**Ví dụ mẫu**
+
+**Ví dụ 1 [Rất dễ].** Cho ba điểm $A(3; -2)$, $B(0; 4)$ và $C(-5; 0)$. Hãy đọc hoành độ, tung độ và cho biết mỗi điểm nằm ở góc phần tư nào hoặc trên trục tọa độ nào.
+
+**Lời giải:**
+
+1. Với $A(3; -2)$: hoành độ $x = 3 > 0$, tung độ $y = -2 < 0$. Theo bảng dấu 4 góc phần tư, điểm $A$ nằm ở **góc phần tư IV** (bên phải trục $Oy$ và phía dưới trục $Ox$).
+2. Với $B(0; 4)$: hoành độ $x = 0$, tung độ $y = 4 > 0$. Vì $x = 0$, điểm $B$ nằm trên **trục tung $Oy$** (phía trên gốc $O$).
+3. Với $C(-5; 0)$: hoành độ $x = -5 < 0$, tung độ $y = 0$. Vì $y = 0$, điểm $C$ nằm trên **trục hoành $Ox$** (bên trái gốc $O$).
+
+**Ví dụ 2 [Dễ].** Cho hàm số $y = f(x) = x^2 - 2x - 3$. Lập bảng giá trị với $x \in \{-2; -1; 0; 1; 2; 3; 4\}$, sau đó:
+
+a) Tìm giao điểm của đồ thị với trục tung $Oy$ và trục hoành $Ox$.
+
+b) Kiểm tra hai điểm $P(2; -3)$ và $Q(-1; 4)$ có thuộc đồ thị hàm số không.
+
+**Lời giải:**
+
+1. Lần lượt thay từng giá trị $x$ vào công thức $f(x) = x^2 - 2x - 3$ (nhớ bọc ngoặc khi thay số âm, theo Bài 1.2):
+   - $x = -2$: $y = (-2)^2 - 2 \cdot (-2) - 3 = 4 + 4 - 3 = 5$.
+   - $x = -1$: $y = (-1)^2 - 2 \cdot (-1) - 3 = 1 + 2 - 3 = 0$.
+   - $x = 0$: $y = 0^2 - 2 \cdot 0 - 3 = -3$.
+   - $x = 1$: $y = 1^2 - 2 \cdot 1 - 3 = 1 - 2 - 3 = -4$.
+   - $x = 2$: $y = 2^2 - 2 \cdot 2 - 3 = 4 - 4 - 3 = -3$.
+   - $x = 3$: $y = 3^2 - 2 \cdot 3 - 3 = 9 - 6 - 3 = 0$.
+   - $x = 4$: $y = 4^2 - 2 \cdot 4 - 3 = 16 - 8 - 3 = 5$.
+
+| $x$ | $-2$ | $-1$ | $0$ | $1$ | $2$ | $3$ | $4$ |
+|---|---|---|---|---|---|---|---|
+| $y = f(x)$ | $5$ | $0$ | $-3$ | $-4$ | $-3$ | $0$ | $5$ |
+
+2. Trả lời câu a:
+   - Giao điểm với trục tung $Oy$ ứng với $x = 0$: đọc cột $x = 0$ thấy $y = -3$, vậy điểm cắt $Oy$ là $(0; -3)$.
+   - Giao điểm với trục hoành $Ox$ ứng với $y = 0$: đọc các cột có $y = 0$ thấy $x = -1$ và $x = 3$, vậy hai điểm cắt $Ox$ là $(-1; 0)$ và $(3; 0)$. (Kiểm tra lại: giải $x^2 - 2x - 3 = 0$ cũng cho đúng hai nghiệm $-1$ và $3$.)
+3. Trả lời câu b:
+   - Với $P(2; -3)$: tính $f(2) = -3$, trùng khớp đúng tung độ $-3$ của $P$, nên **$P$ thuộc đồ thị**.
+   - Với $Q(-1; 4)$: tính $f(-1) = 0$, khác với tung độ $4$ của $Q$, nên **$Q$ không thuộc đồ thị**.
+
+**Ví dụ 3 [Vừa].** Trên đoạn $[-2; 4]$, đồ thị của hàm số $y = g(x)$ đi qua $7$ điểm theo bảng dưới đây. Giữa hai điểm liên tiếp, đồ thị luôn đi lên đều hoặc đi xuống đều (không tự đổi hướng ở khoảng giữa):
+
+| $x$ | $-2$ | $-1$ | $0$ | $1$ | $2$ | $3$ | $4$ |
+|---|---|---|---|---|---|---|---|
+| $y = g(x)$ | $-3$ | $1$ | $3$ | $1$ | $-1$ | $1$ | $5$ |
+
+Dựa vào bảng mô tả đồ thị này, hãy đọc: a) giá trị $g(0)$; b) khoảng mà đồ thị đi lên và khoảng đi xuống; c) số giao điểm của đồ thị với đường nằm ngang $y = 2$.
+
+**Lời giải:**
+
+1. Trả lời câu a: tìm cột $x = 0$ trên bảng, đọc ngay xuống dòng dưới thấy $y = 3$. Vậy $g(0) = 3$.
+2. Trả lời câu b (đọc theo chiều $x$ tăng dần từ trái sang phải):
+   - Từ $x = -2$ đến $x = 0$: $y$ tăng từ $-3$ lên $1$ rồi lên $3$ → đồ thị **đi lên** trên $(-2; 0)$.
+   - Từ $x = 0$ đến $x = 2$: $y$ giảm từ $3$ xuống $1$ rồi xuống $-1$ → đồ thị **đi xuống** trên $(0; 2)$.
+   - Từ $x = 2$ đến $x = 4$: $y$ tăng từ $-1$ lên $1$ rồi lên $5$ → đồ thị **đi lên** trên $(2; 4)$.
+3. Trả lời câu c (đếm số đoạn mà độ cao $y$ đi băng qua mốc $y = 2$):
+   - Đoạn $[-2; -1]$: $y$ đi từ $-3$ lên $1$ (luôn thấp hơn $2$) → $0$ giao điểm.
+   - Đoạn $[-1; 0]$: $y$ đi lên từ $1$ đến $3$ (băng qua $2$) → $1$ giao điểm.
+   - Đoạn $[0; 1]$: $y$ đi xuống từ $3$ đến $1$ (băng qua $2$) → $1$ giao điểm.
+   - Đoạn $[1; 2]$: $y$ đi từ $1$ xuống $-1$ (luôn thấp hơn $2$) → $0$ giao điểm.
+   - Đoạn $[2; 3]$: $y$ đi từ $-1$ lên $1$ (luôn thấp hơn $2$) → $0$ giao điểm.
+   - Đoạn $[3; 4]$: $y$ đi lên từ $1$ đến $5$ (băng qua $2$) → $1$ giao điểm.
+   Cộng lại: đường nằm ngang $y = 2$ cắt đồ thị tại đúng **$3$ điểm**.
+
+**Tự làm lại**
+
+Trên đoạn $[-3; 3]$, đồ thị hàm số $y = h(x)$ đi qua các điểm trong bảng sau (giữa hai điểm liên tiếp, đồ thị luôn đi lên đều hoặc đi xuống đều):
+
+| $x$ | $-3$ | $-1$ | $0$ | $1$ | $2$ | $3$ |
+|---|---|---|---|---|---|---|
+| $y = h(x)$ | $4$ | $0$ | $-1$ | $0$ | $2$ | $0$ |
+
+Hãy điền vào chỗ trống [......] để đọc đủ thông tin giống Ví dụ 3:
+
+1. Giá trị $h(2)$ (nhìn cột $x = 2$) bằng [......].
+2. Giao điểm với trục tung $Oy$ là điểm có $x = 0$: tọa độ là [......].
+3. Giao điểm với trục hoành $Ox$ là các cột có $y = 0$: gồm $3$ điểm là [......], [......] và [......].
+4. Từ $x = -3$ đến $x = 0$, $y$ giảm từ $4$ xuống $-1$ nên đồ thị đang [......]; từ $x = 0$ đến $x = 2$, $y$ tăng từ $-1$ lên $2$ nên đồ thị đang [......].
+5. Trên toàn đoạn $[-3; 3]$, giá trị cao nhất (lớn nhất) của $h(x)$ là [......], đạt được tại $x =$ [......].
+
+Lời giải:
+
+**Bước 1:** Nhìn cột $x = 2$ trên bảng, thấy ngay $y = 2$, vậy $h(2) = 2$.
+
+**Bước 2:** Điểm cắt trục tung $Oy$ có hoành độ $x = 0$; nhìn cột $x = 0$ thấy $y = -1$, nên tọa độ giao điểm là $(0; -1)$.
+
+**Bước 3:** Điểm cắt trục hoành $Ox$ có tung độ $y = 0$; có đúng $3$ cột thỏa mãn là $(-1; 0)$, $(1; 0)$ và $(3; 0)$.
+
+**Bước 4:** Từ $x = -3$ đến $x = 0$, giá trị $y$ giảm dần ($4 \to 0 \to -1$) nên đồ thị **đi xuống**. Từ $x = 0$ đến $x = 2$, giá trị $y$ tăng dần ($-1 \to 0 \to 2$) nên đồ thị **đi lên**.
+
+**Bước 5:** So sánh tất cả các giá trị $y$ trên bảng: $4, 0, -1, 0, 2, 0$. Số lớn nhất là $4$, đạt được tại $x = -3$.
+
+**Luyện tập**
+
+Câu 1. [Rất dễ] Điểm $M(-4; 7)$ có: a) hoành độ bằng bao nhiêu? b) tung độ bằng bao nhiêu?
+Gợi ý 1: Trong cặp tọa độ $(x_0; y_0)$, số đứng trước là hoành độ, số đứng sau là tung độ.
+Gợi ý 2: Giữ nguyên dấu âm của số $-4$ khi đọc hoành độ.
+Đáp án: a) $-4$; b) $7$
+Lời giải:
+1. Số viết trước trong $M(-4; 7)$ là $-4$, nên hoành độ của $M$ là $-4$.
+2. Số viết sau là $7$, nên tung độ của $M$ là $7$.
+Nếu sai: Nếu trả lời ngược thành $7$ trước, $-4$ sau là bạn đã đảo thứ tự hoành độ và tung độ. Xem lại Mục 1 của Bài 1.9.
+
+Câu 2. [Rất dễ] Đồ thị hàm số $y = 3x - 5$ cắt trục tung $Oy$ tại điểm nào? (Ghi theo dạng tọa độ $(x; y)$.)
+Gợi ý 1: Mọi điểm nằm trên trục tung $Oy$ đều có hoành độ $x = 0$.
+Gợi ý 2: Thay $x = 0$ vào $y = 3x - 5$ để tìm tung độ $y$, rồi viết thành cặp $(0; y)$.
+Đáp án: $(0; -5)$
+Lời giải:
+1. Giao điểm với trục tung $Oy$ luôn có $x = 0$.
+2. Thay $x = 0$ vào công thức: $y = 3 \cdot 0 - 5 = -5$.
+3. Vậy tọa độ giao điểm với $Oy$ là $(0; -5)$.
+Nếu sai: Hay viết ngược thành $(-5; 0)$ (đó là điểm trên trục hoành $Ox$). Xem lại bảng quy tắc đọc đồ thị ở Bài 1.9.
+
+Câu 3. [Rất dễ] Khẳng định sau Đúng hay Sai: "Điểm $A(2; 1)$ nằm trên đồ thị hàm số $y = x^2 - 3$."
+Gợi ý 1: Thay hoành độ $x = 2$ của điểm $A$ vào vế phải $x^2 - 3$.
+Gợi ý 2: So sánh kết quả vừa tính với tung độ $y = 1$ của điểm $A$.
+Đáp án: Đúng
+Lời giải:
+1. Thay $x = 2$ vào công thức hàm số: $y = 2^2 - 3 = 4 - 3 = 1$.
+2. Kết quả $y = 1$ trùng khớp với tung độ của điểm $A(2; 1)$. Vậy khẳng định Đúng.
+Nếu sai: Có thể bạn thay nhầm $x = 1$ (tung độ) vào công thức nên ra $-2 \ne 2$. Luôn thay số **đứng trước** ($x$) vào công thức. Xem lại Ví dụ 2b của Bài 1.9.
+
+Câu 4. [Rất dễ] Điểm $K(-3; -5)$ nằm ở góc phần tư nào trong hệ trục tọa độ $Oxy$?
+A. Góc phần tư I
+B. Góc phần tư II
+C. Góc phần tư III
+D. Góc phần tư IV
+Gợi ý 1: Xác định dấu của hoành độ $x = -3$ (bên trái hay phải $Oy$) và tung độ $y = -5$ (phía trên hay dưới $Ox$).
+Gợi ý 2: Tra bảng 4 góc phần tư cho trường hợp cả $x$ và $y$ đều âm.
+Đáp án: C
+Lời giải:
+1. Điểm $K$ có $x = -3 < 0$ (nằm bên trái trục tung $Oy$) và $y = -5 < 0$ (nằm phía dưới trục hoành $Ox$).
+2. Vùng phía dưới bên trái là góc phần tư III. Chọn C.
+Nếu sai: Đếm góc phần tư theo chiều kim đồng hồ sẽ chọn nhầm góc khác. Nhớ thứ tự ngược chiều kim đồng hồ: I $(+;+)$, II $(-;+)$, III $(-;-)$, IV $(+;-)$. Xem lại bảng ở Mục 1 của Bài 1.9.
+
+Câu 5. [Dễ] Đồ thị hàm số $y = 2x - 6$ cắt trục hoành $Ox$ tại điểm nào? (Ghi theo dạng tọa độ $(x; y)$.)
+Gợi ý 1: Mọi điểm nằm trên trục hoành $Ox$ đều có tung độ $y = 0$.
+Gợi ý 2: Cho $2x - 6 = 0$ để tìm $x$, rồi viết tọa độ theo thứ tự $(x; 0)$.
+Đáp án: $(3; 0)$
+Lời giải:
+1. Giao điểm với trục hoành $Ox$ luôn có tung độ $y = 0$.
+2. Cho $y = 0$: $2x - 6 = 0 \Leftrightarrow 2x = 6 \Leftrightarrow x = 3$.
+3. Vậy tọa độ giao điểm là $(3; 0)$.
+Nếu sai: Hay nhầm ghi $(0; 3)$ (đảo ngược $x$ và $y$) hoặc nhầm sang giao điểm trục tung $(0; -6)$. Xem lại bảng quy tắc đọc đồ thị ở Bài 1.9.
+
+Câu 6. [Dễ] Cho hàm số $y = f(x) = x^2 - 4x + 1$. Tính giá trị $f(-2)$.
+Gợi ý 1: Thay $x = -2$ vào công thức, nhớ bọc ngoặc $(-2)^2$ khi bình phương số âm.
+Gợi ý 2: Cẩn thận dấu của tích $-4 \cdot (-2)$ (hai số âm nhân nhau ra dương).
+Đáp án: $13$
+Lời giải:
+1. Thay $x = -2$: $f(-2) = (-2)^2 - 4 \cdot (-2) + 1$.
+2. Tính từng hạng tử: $(-2)^2 = 4$; $-4 \cdot (-2) = +8$.
+3. Cộng lại: $f(-2) = 4 + 8 + 1 = 13$.
+Nếu sai: Nếu ra $-11$ là quên ngoặc $(-2)^2$ thành $-4$; nếu ra $-3$ là tính nhầm $-4 \cdot (-2) = -8$. Xem lại Bài 1.2 và Ví dụ 2 của Bài 1.9.
+
+Câu 7. [Dễ] Cho bảng giá trị của hàm số $y = f(x)$ gồm $5$ điểm: $(-2; 5)$, $(-1; 2)$, $(0; 1)$, $(1; 2)$ và $(2; 5)$. Tìm tất cả các giá trị $x$ trong bảng sao cho $f(x) = 5$.
+Gợi ý 1: Tìm tất cả các cặp $(x; y)$ có tung độ (số viết sau) bằng $5$.
+Gợi ý 2: Đọc phần hoành độ (số viết trước) của tất cả những cặp đó, ngăn nhau bằng dấu chấm phẩy.
+Đáp án: $x = -2; x = 2$
+Lời giải:
+1. Kiểm tra tung độ $y$ của từng điểm: $(-2; 5)$ có $y = 5$; $(-1; 2)$ có $y = 2$; $(0; 1)$ có $y = 1$; $(1; 2)$ có $y = 2$; $(2; 5)$ có $y = 5$.
+2. Có hai điểm đạt $y = 5$, ứng với hoành độ $x = -2$ và $x = 2$.
+Nếu sai: Rất hay chỉ ghi $x = 2$ mà bỏ sót giá trị âm $x = -2$. Xem lại cách tìm $x$ khi biết $f(x)$ ở Bài 1.9.
+
+Câu 8. [Dễ] Điểm nào dưới đây nằm trên trục tung $Oy$?
+A. $(4; 0)$
+B. $(0; -3)$
+C. $(1; -3)$
+D. $(-3; -3)$
+Gợi ý 1: Điểm nằm trên trục tung $Oy$ phải có hoành độ $x$ (số đứng trước) bằng mấy?
+Gợi ý 2: Chỉ chọn điểm có số viết **đầu tiên** bằng $0$.
+Đáp án: B
+Lời giải:
+1. Mọi điểm nằm trên trục tung $Oy$ đều có hoành độ $x = 0$, tức có dạng $(0; y)$.
+2. Trong bốn đáp án, chỉ điểm B là $(0; -3)$ có số viết trước bằng $0$. Chọn B.
+Nếu sai: Chọn A là lẫn giữa trục hoành $Ox$ ($y = 0$) và trục tung $Oy$ ($x = 0$). Xem lại bảng tọa độ ở Mục 1 của Bài 1.9.
+
+Câu 9. [Vừa] Đồ thị hàm số $y = x^2 - 2x - 3$ cắt trục hoành $Ox$ tại hai điểm phân biệt. Viết tọa độ hai giao điểm đó theo thứ tự hoành độ tăng dần: a) Điểm bên trái; b) Điểm bên phải.
+Gợi ý 1: Giao điểm với trục hoành $Ox$ có $y = 0$, nên hãy giải phương trình bậc hai $x^2 - 2x - 3 = 0$.
+Gợi ý 2: Nhớ viết kết quả thành cặp tọa độ $(x; 0)$ và xếp số $x$ nhỏ hơn ở câu a.
+Đáp án: a) $(-1; 0)$; b) $(3; 0)$
+Lời giải:
+1. Cho $y = 0$: giải $x^2 - 2x - 3 = 0$ với $a = 1, b = -2, c = -3$.
+2. Tính $\Delta = (-2)^2 - 4 \cdot 1 \cdot (-3) = 4 + 12 = 16 > 0$ ($\sqrt{\Delta} = 4$).
+3. Hai nghiệm: $x_1 = \frac{2 - 4}{2} = -1$ và $x_2 = \frac{2 + 4}{2} = 3$.
+4. Vì $-1 < 3$ và mọi giao điểm với $Ox$ có $y = 0$, điểm bên trái là $(-1; 0)$ và điểm bên phải là $(3; 0)$.
+Nếu sai: Thường viết thiếu tung độ $0$ (chỉ ghi $-1$ và $3$), hoặc tính sai dấu $-4ac$ nên sai nghiệm. Xem lại Bài 1.6 và Ví dụ 2a của Bài 1.9.
+
+Câu 10. [Vừa] Đồ thị hàm số $y = g(x)$ trên đoạn $[-2; 4]$ đi qua $7$ điểm $(-2; -3)$, $(-1; 1)$, $(0; 3)$, $(1; 1)$, $(2; -1)$, $(3; 1)$, $(4; 5)$; giữa hai điểm liên tiếp, đồ thị luôn đi lên đều hoặc đi xuống đều. Đường thẳng nằm ngang $y = 2$ cắt đồ thị đó tại bao nhiêu điểm?
+Gợi ý 1: Lần lượt xét từng khoảng giữa hai điểm kề nhau xem giá trị $y$ có băng qua mốc $2$ không.
+Gợi ý 2: Nhớ có cả đoạn đi lên qua $2$ lẫn đoạn đi xuống qua $2$; đếm tổng số đoạn đó.
+Đáp án: $3$
+Lời giải:
+1. Xét $6$ đoạn liên tiếp:
+   - $[-2; -1]$: $y$ từ $-3$ lên $1$ (chưa tới $2$) → $0$ điểm.
+   - $[-1; 0]$: $y$ từ $1$ lên $3$ (băng qua $2$) → $1$ điểm.
+   - $[0; 1]$: $y$ từ $3$ xuống $1$ (băng qua $2$) → $1$ điểm.
+   - $[1; 2]$: $y$ từ $1$ xuống $-1$ (thấp hơn $2$) → $0$ điểm.
+   - $[2; 3]$: $y$ từ $-1$ lên $1$ (thấp hơn $2$) → $0$ điểm.
+   - $[3; 4]$: $y$ từ $1$ lên $5$ (băng qua $2$) → $1$ điểm.
+2. Cộng lại có tất cả $1 + 1 + 1 = 3$ giao điểm.
+Nếu sai: Có thể bạn chỉ nhìn các đỉnh/đáy hoặc bỏ sót đoạn đi xuống $[0; 1]$. Hãy dò lần lượt từng cặp liên tiếp như Ví dụ 3 của Bài 1.9.
+
+**Từ khóa tìm video**
+
+- Hệ trục tọa độ Oxy vẽ và đọc đồ thị hàm số toán 8
+- Cách kiểm tra điểm thuộc đồ thị hàm số dễ hiểu
+
+### Bài 1.10. Giới hạn cơ bản tại vô cực và tại một điểm
+
+**Cần nhớ**
+
+Ở bài này, ta dùng lại quy tắc dấu khi nhân chia (Bài 1.2), rút gọn phân số (Bài 1.3), hằng đẳng thức hiệu hai bình phương $A^2 - B^2 = (A - B)(A + B)$ (Bài 1.4), và kí hiệu $-\infty, +\infty$ (Bài 1.7). Đây là công cụ trực tiếp giúp bạn tìm các đường tiệm cận ở nửa sau Chương I Toán 12.
+
+Hãy làm quen với các kí hiệu mới về **giới hạn** trong bảng dưới đây:
+
+| Kí hiệu | Cách đọc | Ý nghĩa dễ hiểu |
+|---|---|---|
+| $\to$ | "tiến tới" (hoặc "tiến dần về") | Giá trị di chuyển ngày càng sát một mốc hoặc kéo ra xa vô tận. |
+| $\lim_{x \to x_0} f(x) = L$ | "giới hạn của $f(x)$ khi $x$ tiến tới $x_0$ bằng $L$" | Khi $x$ lại rất sát số $x_0$, giá trị $f(x)$ tiến sát về số $L$. |
+| $\lim_{x \to +\infty} f(x)$ | "giới hạn của $f(x)$ khi $x$ tiến ra dương vô cực" | Xem $f(x)$ tiến về đâu khi $x$ tăng cực lớn ($100, 1000, \dots$). |
+| $\lim_{x \to -\infty} f(x)$ | "giới hạn của $f(x)$ khi $x$ tiến ra âm vô cực" | Xem $f(x)$ tiến về đâu khi $x$ giảm cực bé ($-100, -1000, \dots$). |
+| $x \to x_0^+$ | "$x$ tiến tới $x_0$ từ bên phải" | $x$ rất sát $x_0$ nhưng luôn **lớn hơn** $x_0$ (ví dụ $2{,}001$ khi $x \to 2^+$). |
+| $x \to x_0^-$ | "$x$ tiến tới $x_0$ từ bên trái" | $x$ rất sát $x_0$ nhưng luôn **nhỏ hơn** $x_0$ (ví dụ $1{,}999$ khi $x \to 2^-$). |
+| Dạng $\frac{0}{0}$ | "dạng vô định không trên không" | Khi thay $x = x_0$, cả tử và mẫu đều bằng $0$; chưa được kết luận ngay mà phải rút gọn trước. |
+
+**1. Bốn nhóm công thức giới hạn nền tảng**
+
+**Nhóm A – Giới hạn tại một điểm xác định (thay số trực tiếp):** với đa thức, hoặc phân thức $\frac{P(x)}{Q(x)}$ mà mẫu $Q(x_0) \ne 0$, ta thay thẳng $x = x_0$:
+
+$$\lim_{x \to x_0} f(x) = f(x_0)$$
+
+**Nhóm B – Giới hạn dạng vô định $\frac{0}{0}$:** khi thay $x = x_0$ làm cả tử lẫn mẫu bằng $0$, ta phân tích tử và mẫu thành nhân tử để **rút gọn nhân tử chung $(x - x_0)$**, sau đó thay $x = x_0$ vào biểu thức đã rút gọn.
+
+**Nhóm C – Giới hạn một bên ra vô cực:** khi thay $x = x_0$ làm **tử ra số $L \ne 0$** còn **mẫu tiến về $0$**, kết quả luôn là $+\infty$ hoặc $-\infty$. Ta xét dấu của tử ($L$) và dấu của mẫu (dương $0^+$ hay âm $0^-$) theo quy tắc nhân chia dấu ở Bài 1.2: cùng dấu ra $+\infty$, khác dấu ra $-\infty$.
+
+**Nhóm D – Giới hạn cơ bản tại vô cực ($\pm\infty$):** với $c$ là hằng số và $k$ là số nguyên dương ($k = 1, 2, 3, \dots$):
+
+$$\lim_{x \to \pm\infty} c = c \qquad \text{và} \qquad \lim_{x \to \pm\infty} \frac{c}{x^k} = 0$$
+
+Từ đó suy ra hai quy tắc làm nhanh cực kì hữu ích cho đa thức và phân thức hữu tỉ:
+
+| Dạng hàm số khi $x \to \pm\infty$ | Quy tắc tìm giới hạn | Ví dụ nhanh |
+|---|---|---|
+| Đa thức $a_n x^n + \dots + a_0$ ($n \ge 1, a_n \ne 0$) | Chỉ giữ số hạng **bậc cao nhất** $a_n x^n$ để xét dấu vô cực (chú ý mũ chẵn/lẻ khi $x \to -\infty$). | $\lim_{x \to -\infty} (x^3 + 2x) = -\infty$ |
+| Phân thức, **bậc tử $<$ bậc mẫu** | Giới hạn luôn bằng **$0$** | $\lim_{x \to +\infty} \frac{x + 1}{x^2 + 3} = 0$ |
+| Phân thức, **bậc tử $=$ bậc mẫu** | Bằng **tỉ số hai hệ số bậc cao nhất** $\frac{a_m}{b_n}$ | $\lim_{x \to +\infty} \frac{4x - 1}{2x + 3} = \frac{4}{2} = 2$ |
+| Phân thức, **bậc tử $>$ bậc mẫu** | Tiến ra $+\infty$ hoặc $-\infty$ (tùy dấu $\frac{a_m}{b_n} \cdot x^{m - n}$) | $\lim_{x \to +\infty} \frac{x^2 + 1}{x - 2} = +\infty$ |
+
+(Cách làm bản chất cho phân thức tại vô cực là **chia cả tử và mẫu cho lũy thừa cao nhất của $x$ ở mẫu** rồi thay mọi cụm $\frac{c}{x^k}$ bằng $0$.)
+
+**Vì sao**
+
+**Tại sao $\lim_{x \to +\infty} \frac{1}{x} = 0$?** Hãy tưởng tượng bạn có đúng $1$ chiếc bánh và đem chia đều cho ngày càng nhiều người ($x$ người). Ta lập bảng giá trị phần bánh mỗi người nhận được:
+
+| Số người $x$ | $10$ | $100$ | $1\,000$ | $10\,000$ |
+|---|---|---|---|---|
+| Phần bánh $\frac{1}{x}$ | $0{,}1$ | $0{,}01$ | $0{,}001$ | $0{,}0001$ |
+
+Số người càng khổng lồ thì miếng bánh càng teo nhỏ sát gần về $0$. Vì thế trong Toán học, giới hạn của $\frac{1}{x}$ (và mọi $\frac{c}{x^k}$) khi $x \to \pm\infty$ bằng đúng $0$.
+
+**Tại sao giới hạn một bên lại ra $+\infty$ hoặc $-\infty$?** Hãy thử tính trực tiếp biểu thức $\frac{1}{x - 2}$ khi $x$ đi sát về số $2$ từ bên phải ($x > 2$) và từ bên trái ($x < 2$):
+
+| Phía bên trái ($x \to 2^-$) | $1{,}9$ | $1{,}99$ | $1{,}999$ | Phía bên phải ($x \to 2^+$) | $2{,}001$ | $2{,}01$ | $2{,}1$ |
+|---|---|---|---|---|---|---|---|
+| Mẫu $x - 2$ | $-0{,}1$ | $-0{,}01$ | $-0{,}001$ | Mẫu $x - 2$ | $+0{,}001$ | $+0{,}01$ | $+0{,}1$ |
+| Giá trị $\frac{1}{x - 2}$ | $-10$ | $-100$ | $-1\,000$ | Giá trị $\frac{1}{x - 2}$ | $+1\,000$ | $+100$ | $+10$ |
+
+Chia số $1$ cho một số dương cực nhỏ làm kết quả vọt tăng mãi lên $+\infty$. Ngược lại, chia số $1$ cho một số âm cực nhỏ làm kết quả tụt sâu xuống $-\infty$.
+
+**Tại sao dạng $\frac{0}{0}$ lại rút gọn được $(x - 2)$?** Trong giới hạn $\lim_{x \to 2} \frac{x^2 - 4}{x - 2}$, ta xét $x$ tiến **rất sát** số $2$ nhưng **không bằng đúng** $2$, nên $x - 2 \ne 0$ và việc rút gọn nhân tử $(x - 2)$ hoàn toàn hợp lệ. Nhìn bảng giá trị sau: tại $x = 1{,}9; 1{,}99; 2{,}01; 2{,}1$, giá trị lần lượt là $3{,}9; 3{,}99; 4{,}01; 4{,}1$ — rõ rệt đang tiến sát về $4$. Còn ở vô cực, với đa thức $x^2 + 5x$, khi $x = 1\,000$ thì $x^2 = 1\,000\,000$ lớn gấp $200$ lần so với $5x = 5\,000$, nên số hạng bậc cao nhất luôn lấn át hoàn toàn các số hạng còn lại.
+
+**Ví dụ mẫu**
+
+**Ví dụ 1 [Rất dễ].** Tính hai giới hạn tại điểm sau:
+
+a) $\lim_{x \to 3} (2x^2 - 5x + 1)$
+
+b) $\lim_{x \to 1} \frac{3x + 1}{x + 1}$
+
+**Lời giải câu a):**
+
+1. Biểu thức là đa thức, không có mẫu số gây chia cho $0$. Ta thay thẳng $x = 3$:
+   $$2 \cdot 3^2 - 5 \cdot 3 + 1$$
+2. Tính lũy thừa trước rồi nhân, cộng trừ (Bài 1.2): $2 \cdot 9 - 15 + 1 = 18 - 15 + 1 = 4$. Vậy giới hạn bằng $4$.
+
+**Lời giải câu b):**
+
+1. Kiểm tra mẫu số tại $x = 1$: $1 + 1 = 2 \ne 0$ (an toàn, không phải dạng $\frac{0}{0}$ hay chia $0$).
+2. Thay trực tiếp $x = 1$ vào cả tử và mẫu:
+   $$\lim_{x \to 1} \frac{3x + 1}{x + 1} = \frac{3 \cdot 1 + 1}{1 + 1} = \frac{4}{2} = 2$$
+
+**Ví dụ 2 [Dễ].** Tính hai giới hạn tại vô cực sau:
+
+a) $\lim_{x \to +\infty} \frac{4x - 1}{2x + 3}$
+
+b) $\lim_{x \to -\infty} (-2x^3 + 5x)$
+
+**Lời giải câu a):**
+
+1. Lũy thừa cao nhất của $x$ ở mẫu là $x$ (bậc $1$). Chia cả tử và mẫu cho $x$:
+   $$\frac{4x - 1}{2x + 3} = \frac{4 - \frac{1}{x}}{2 + \frac{3}{x}}$$
+2. Khi $x \to +\infty$, ta có $\frac{1}{x} \to 0$ và $\frac{3}{x} \to 0$.
+3. Thay các phần tiến về $0$: $\frac{4 - 0}{2 + 0} = \frac{4}{2} = 2$. (Khớp quy tắc nhanh: bậc tử bằng bậc mẫu, lấy tỉ số hệ số $\frac{4}{2} = 2$.)
+
+**Lời giải câu b):**
+
+1. Đặt lũy thừa bậc cao nhất $x^3$ làm nhân tử chung:
+   $$-2x^3 + 5x = x^3 \left(-2 + \frac{5}{x^2}\right)$$
+2. Xét từng nhân tử khi $x \to -\infty$: vì số mũ $3$ là **số lẻ**, số âm lũy thừa lẻ vẫn ra âm, nên $x^3 \to -\infty$. Còn trong ngoặc, $\frac{5}{x^2} \to 0$ nên $-2 + \frac{5}{x^2} \to -2$ (số âm).
+3. Áp dụng quy tắc dấu phép nhân (âm nhân âm ra dương): $(-\infty) \cdot (-2) = +\infty$. Vậy giới hạn bằng $+\infty$.
+
+**Ví dụ 3 [Vừa].** Tính hai giới hạn sau:
+
+a) $A = \lim_{x \to 2} \frac{x^2 - 4}{x - 2}$
+
+b) $B = \lim_{x \to 3^+} \frac{2x + 1}{x - 3}$
+
+**Lời giải câu a):**
+
+1. Thử thay $x = 2$ vào tử và mẫu: tử là $2^2 - 4 = 0$, mẫu là $2 - 2 = 0$. Đây là dạng vô định $\frac{0}{0}$ nên chưa kết luận được, phải rút gọn trước.
+2. Phân tích tử số bằng hiệu hai bình phương (Bài 1.4): $x^2 - 4 = x^2 - 2^2 = (x - 2)(x + 2)$.
+3. Vì $x \to 2$ nghĩa là $x \ne 2$, ta rút gọn nhân tử chung $(x - 2)$ ở tử và mẫu:
+   $$A = \lim_{x \to 2} \frac{(x - 2)(x + 2)}{x - 2} = \lim_{x \to 2} (x + 2)$$
+4. Thay trực tiếp $x = 2$ vào biểu thức đã rút gọn: $A = 2 + 2 = 4$.
+
+**Lời giải câu b):**
+
+1. Thử thay $x = 3$ vào tử và mẫu: tử bằng $2 \cdot 3 + 1 = 7 > 0$ (khác $0$); mẫu bằng $3 - 3 = 0$. Đây là giới hạn một bên ra vô cực.
+2. Xét dấu mẫu khi $x \to 3^+$: dấu $+$ ở trên số $3$ nghĩa là $x$ tiến về $3$ từ bên phải, tức **$x > 3$**, suy ra $x - 3 > 0$ (mẫu tiến về $0^+$).
+3. Áp dụng quy tắc dấu phép chia: tử dương ($7 > 0$) chia mẫu dương ($0^+$) cho kết quả dương, nên $B = +\infty$.
+
+**Tự làm lại**
+
+Bạn hãy tự điền vào các chỗ trống [......] để tính hai giới hạn cùng dạng với Ví dụ 3:
+
+a) $I = \lim_{x \to 3} \frac{x^2 - 9}{x - 3}$
+
+b) $J = \lim_{x \to 1^-} \frac{x + 2}{x - 1}$
+
+Khung các bước:
+
+1. Ở câu a, thay $x = 3$ được tử bằng [......] và mẫu bằng [......], đây là dạng vô định [......].
+2. Phân tích tử bằng hiệu hai bình phương: $x^2 - 9 = ($ [......] $)($ [......] $)$. Rút gọn nhân tử $(x - 3)$ rồi thay $x = 3$: $I =$ [......].
+3. Ở câu b, khi $x \to 1^-$, tử $x + 2$ tiến về [......] (mang dấu [......]).
+4. Vì $x \to 1^-$ (bên trái số $1$) nên $x$ [......] $1$, suy ra mẫu $x - 1$ tiến về $0$ và mang dấu [......].
+5. Tử mang dấu dương chia mẫu mang dấu âm cho kết quả: $J =$ [......].
+
+Lời giải:
+
+**Bước 1:** Thay $x = 3$ vào câu a: tử $3^2 - 9 = 0$, mẫu $3 - 3 = 0$. Đây là dạng vô định $\frac{0}{0}$.
+
+**Bước 2:** Phân tích $x^2 - 9 = (x - 3)(x + 3)$. Rút gọn $(x - 3)$ (do $x \ne 3$): $I = \lim_{x \to 3} (x + 3) = 3 + 3 = 6$.
+
+**Bước 3:** Ở câu b, thay $x = 1$ vào tử: $x + 2 \to 1 + 2 = 3 > 0$ (mang dấu dương).
+
+**Bước 4:** Vì $x \to 1^-$ nghĩa là $x < 1$, ta có $x - 1 < 0$ (mẫu tiến về $0^-$ mang dấu âm).
+
+**Bước 5:** Dương chia âm ra âm (Bài 1.2), nên $J = -\infty$.
+
+**Luyện tập**
+
+Câu 1. [Rất dễ] Tính giới hạn: $\lim_{x \to 2} (x^2 + 3x - 1)$
+Gợi ý 1: Biểu thức là đa thức nên chỉ cần thay trực tiếp $x = 2$.
+Gợi ý 2: Tính lũy thừa $2^2$ trước, rồi tính $3 \cdot 2$, sau đó cộng trừ từ trái sang phải.
+Đáp án: $9$
+Lời giải:
+1. Thay trực tiếp $x = 2$ vào đa thức: $2^2 + 3 \cdot 2 - 1$.
+2. Tính lần lượt: $4 + 6 - 1 = 10 - 1 = 9$.
+Nếu sai: Nhầm $2^2$ hoặc cộng nhầm dấu sẽ lệch đáp số. Xem lại Ví dụ 1a của Bài 1.10.
+
+Câu 2. [Rất dễ] Khẳng định sau Đúng hay Sai: "$\lim_{x \to +\infty} \frac{x + 2}{x^2 + 1} = 1$ vì hai hệ số cao nhất của tử và mẫu đều là $1$."
+Gợi ý 1: So sánh **bậc** (số mũ cao nhất của $x$) ở tử và ở mẫu trước khi lấy tỉ số hệ số.
+Gợi ý 2: Bậc tử là $1$, bậc mẫu là $2$; trường hợp bậc tử $<$ bậc mẫu cho kết quả bằng mấy?
+Đáp án: Sai
+Lời giải:
+1. Ta chỉ lấy tỉ số hai hệ số bậc cao nhất khi **bậc tử bằng bậc mẫu**.
+2. Ở đây tử có bậc $1$ còn mẫu có bậc $2$ (bậc tử $<$ bậc mẫu). Chia cả tử và mẫu cho $x^2$ được $\frac{\frac{1}{x} + \frac{2}{x^2}}{1 + \frac{1}{x^2}} \to \frac{0}{1} = 0$. Vậy khẳng định Sai.
+Nếu sai: Rất nhiều bạn quên bước so sánh bậc trước khi chia hai hệ số đứng đầu. Xem lại bảng quy tắc Nhóm D ở Bài 1.10.
+
+Câu 3. [Rất dễ] Tính giới hạn: $\lim_{x \to +\infty} \frac{5}{x}$
+Gợi ý 1: Nhớ lại giới hạn cơ bản $\lim_{x \to \pm\infty} \frac{c}{x^k}$ với hằng số $c$ và $k$ nguyên dương.
+Gợi ý 2: Khi $x$ tăng mãi mãi lên hàng triệu, $\frac{5}{x}$ tiến sát về số nào?
+Đáp án: $0$
+Lời giải:
+1. Áp dụng công thức cơ bản $\lim_{x \to +\infty} \frac{c}{x} = 0$ (với $c = 5$).
+2. Chia $5$ cho số càng lớn thì kết quả càng gần $0$. Vậy giới hạn bằng $0$.
+Nếu sai: Hay nhầm trả lời bằng $5$ hoặc $+\infty$. Xem lại bảng chia bánh ở phần Vì sao của Bài 1.10.
+
+Câu 4. [Rất dễ] Tính giới hạn: $\lim_{x \to -1} \frac{x + 5}{x + 3}$
+Gợi ý 1: Thử thay $x = -1$ vào mẫu trước để kiểm tra xem mẫu có khác $0$ không.
+Gợi ý 2: Khi mẫu khác $0$, thay thẳng $x = -1$ vào cả tử lẫn mẫu rồi rút gọn.
+Đáp án: $2$
+Lời giải:
+1. Tại $x = -1$, mẫu là $-1 + 3 = 2 \ne 0$.
+2. Thay trực tiếp: $\frac{-1 + 5}{-1 + 3} = \frac{4}{2} = 2$.
+Nếu sai: Nếu quên dấu âm của $-1$ sẽ tính nhầm thành $\frac{6}{4}$. Xem lại Bài 1.1 và Ví dụ 1b của Bài 1.10.
+
+Câu 5. [Dễ] Tính giới hạn: $\lim_{x \to +\infty} \frac{6x - 5}{2x + 1}$
+Gợi ý 1: Chia cả tử và mẫu cho $x$ (lũy thừa cao nhất ở mẫu), hoặc so sánh bậc tử và bậc mẫu.
+Gợi ý 2: Bậc tử bằng bậc mẫu (cùng bậc $1$), hãy lấy tỉ số hai hệ số đứng trước $x$.
+Đáp án: $3$
+Lời giải:
+1. Chia cả tử và mẫu cho $x$: $\frac{6 - \frac{5}{x}}{2 + \frac{1}{x}}$.
+2. Khi $x \to +\infty$, cả $\frac{5}{x}$ và $\frac{1}{x}$ đều tiến về $0$.
+3. Kết quả là $\frac{6 - 0}{2 + 0} = \frac{6}{2} = 3$.
+Nếu sai: Hay lấy nhầm hai số tự do $\frac{-5}{1} = -5$ thay vì hai hệ số đứng trước $x$. Xem lại Ví dụ 2a của Bài 1.10.
+
+Câu 6. [Dễ] Tính giới hạn: $\lim_{x \to -\infty} \frac{-3x + 2}{2x - 7}$
+Gợi ý 1: Bậc tử và bậc mẫu đều là $1$, nên quy tắc lấy tỉ số hệ số áp dụng giống hệt khi $x \to -\infty$.
+Gợi ý 2: Giữ nguyên dấu âm của hệ số $-3$ trên tử số.
+Đáp án: $-\frac{3}{2}$
+Lời giải:
+1. Chia cả tử và mẫu cho $x$: $\frac{-3 + \frac{2}{x}}{2 - \frac{7}{x}}$.
+2. Khi $x \to -\infty$, $\frac{2}{x} \to 0$ và $\frac{7}{x} \to 0$.
+3. Kết quả là $\frac{-3}{2} = -\frac{3}{2}$.
+Nếu sai: Thấy $x \to -\infty$ nên nhiều bạn tự đổi dấu thêm một lần nữa thành $+\frac{3}{2}$, nhưng chữ $x$ ở tử và mẫu đã triệt tiêu nhau. Xem lại Nhóm D ở Bài 1.10.
+
+Câu 7. [Dễ] Tính giới hạn: $\lim_{x \to +\infty} \frac{4x^2 + x - 1}{2x^2 + 3}$
+Gợi ý 1: Lũy thừa cao nhất của $x$ ở mẫu là $x^2$; hãy chia cả tử và mẫu cho $x^2$.
+Gợi ý 2: Các số hạng $\frac{1}{x}$, $\frac{1}{x^2}$, $\frac{3}{x^2}$ đều tiến về $0$.
+Đáp án: $2$
+Lời giải:
+1. Chia cả tử và mẫu cho $x^2$: $\frac{4 + \frac{1}{x} - \frac{1}{x^2}}{2 + \frac{3}{x^2}}$.
+2. Khi $x \to +\infty$, các phân thức có $x$ ở mẫu đều tiến về $0$.
+3. Giới hạn bằng $\frac{4}{2} = 2$.
+Nếu sai: Chỉ chia tử cho $x$ hoặc cộng lẫn hệ số $4$ với $1$ sẽ ra sai. Xem lại bảng quy tắc Nhóm D ở Bài 1.10.
+
+Câu 8. [Dễ] Giá trị của $\lim_{x \to -\infty} (x^3 - 4x)$ là:
+A. $-\infty$
+B. $+\infty$
+C. $0$
+D. $-4$
+Gợi ý 1: Với đa thức khi $x \to -\infty$, chỉ cần giữ lại số hạng có **bậc cao nhất** là $x^3$.
+Gợi ý 2: Số mũ $3$ là số lẻ: một số âm lũy thừa lẻ cho kết quả mang dấu gì?
+Đáp án: A
+Lời giải:
+1. Đặt $x^3$ làm nhân tử chung: $x^3 - 4x = x^3 \left(1 - \frac{4}{x^2}\right)$.
+2. Khi $x \to -\infty$, ta có $x^3 \to -\infty$ (số âm mũ lẻ vẫn âm) và $1 - \frac{4}{x^2} \to 1 > 0$.
+3. Nhân âm với dương ra âm: $(-\infty) \cdot 1 = -\infty$. Chọn A.
+Nếu sai: Chọn B là nhầm số mũ lẻ $3$ với số mũ chẵn $2$; chọn D là nhầm với hệ số bậc thấp. Xem lại Ví dụ 2b của Bài 1.10.
+
+Câu 9. [Vừa] Tính hai giới hạn dạng vô định $\frac{0}{0}$ sau: a) $\lim_{x \to 4} \frac{x^2 - 16}{x - 4}$; b) $\lim_{x \to 0} \frac{x^2 + 5x}{x}$.
+Gợi ý 1: Ở câu a, phân tích $x^2 - 16 = (x - 4)(x + 4)$ rồi rút gọn $(x - 4)$.
+Gợi ý 2: Ở câu b, đặt $x$ làm nhân tử chung ở tử thành $x(x + 5)$ rồi rút gọn $x$ với mẫu.
+Đáp án: a) $8$; b) $5$
+Lời giải:
+1. Câu a: thay $x = 4$ được $\frac{0}{0}$. Rút gọn: $\frac{(x - 4)(x + 4)}{x - 4} = x + 4$ (vì $x \ne 4$). Thay $x = 4$ được $4 + 4 = 8$.
+2. Câu b: thay $x = 0$ được $\frac{0}{0}$. Đặt $x$ chung và rút gọn: $\frac{x(x + 5)}{x} = x + 5$ (vì $x \ne 0$). Thay $x = 0$ được $0 + 5 = 5$.
+Nếu sai: Nhiều bạn dừng lại và nói "không xác định" khi gặp $\frac{0}{0}$. Dạng $\frac{0}{0}$ luôn cần rút gọn nhân tử chung trước rồi mới thay số. Xem lại Ví dụ 3a của Bài 1.10.
+
+Câu 10. [Vừa] Giá trị của $\lim_{x \to 2^-} \frac{3}{x - 2}$ là:
+A. $+\infty$
+B. $0$
+C. $\frac{3}{2}$
+D. $-\infty$
+Gợi ý 1: Tử số là hằng số $3 > 0$, mẫu tiến về $0$ khi $x \to 2^-$; kết quả phải là $+\infty$ hoặc $-\infty$.
+Gợi ý 2: Chú ý dấu trừ ở $2^-$: $x$ nhỏ hơn $2$, vậy $x - 2$ mang dấu dương hay âm?
+Đáp án: D
+Lời giải:
+1. Tử số luôn bằng $3 > 0$ (dương).
+2. Khi $x \to 2^-$ (tức $x$ tiến tới $2$ từ bên trái, $x < 2$), mẫu $x - 2 < 0$ và tiến sát về $0$ (mẫu là $0^-$).
+3. Dương chia âm ra âm (Bài 1.2), nên $\lim_{x \to 2^-} \frac{3}{x - 2} = -\infty$. Chọn D.
+Nếu sai: Chọn A là quên để ý hướng tiến bên trái $2^-$; chọn B là nhầm với giới hạn khi $x \to \infty$. Xem lại Ví dụ 3b của Bài 1.10.
+
+**Từ khóa tìm video**
+
+- Giới hạn tại vô cực dạng phân thức đa thức mất gốc toán 11
+- Giới hạn dạng 0/0 và giới hạn một bên ra vô cực dễ hiểu

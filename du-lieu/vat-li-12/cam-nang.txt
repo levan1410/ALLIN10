@@ -16,7 +16,6 @@ Tiêu đề: Đề thi 50 phút (10 điểm)
 Nhãn: MỞ ĐẦU
 Tiêu đề: Bản đồ chiến lược mục tiêu 10 điểm và nền tảng thực nghiệm bắt buộc
 
-
 [BÀI HỌC]
 Nhãn: CÁCH DÙNG
 Tiêu đề: Giáo trình này có gì, đối chiếu ba bộ sách
@@ -83,10 +82,45 @@ Một kĩ năng phân hóa đặc biệt quan trọng nữa là **phương pháp
 
 Tư duy này xuất hiện lặp lại xuyên suốt cả ba chương đầu của Vật lí 12: đồ thị nhiệt độ theo thời gian $t(\tau)$ khi đo nhiệt dung riêng, đồ thị $p(1/V)$ hoặc $V(T)$ của chất khí, và đồ thị $F(I)$ của cân dòng điện khi xác định cảm ứng từ $B$.
 
+[CÂU HỎI NHANH]
+Câu 1. Một học sinh đo chiều dài thanh kim loại 3 lần liên tiếp được 20,1 cm; 20,3 cm và 20,2 cm. Giá trị trung bình và sai số ngẫu nhiên trung bình của phép đo lần lượt là
+*A. 20,2 cm và 0,07 cm.
+B. 20,2 cm và 0,10 cm.
+C. 20,2 cm và 0,20 cm.
+D. 20,3 cm và 0,07 cm.
+Lời giải: Giá trị trung bình là $\bar{l} = (20,1 + 20,3 + 20,2)/3$ $= 20,2$ cm. Độ lệch từng lần là $0,1$; $0,1$ và $0$ cm, nên sai số ngẫu nhiên trung bình là $(0,1 + 0,1 + 0)/3$ $\approx 0,07$ cm. Vậy chọn A.
+
+Câu 2. Khi dùng đồng hồ bấm giờ điện tử đo thời gian 5 lần đều cho cùng một số chỉ $12,4$ s (độ chia nhỏ nhất $0,1$ s, lấy sai số dụng cụ bằng một nửa độ chia nhỏ nhất). Kết luận nào đúng?
+A. Sai số tuyệt đối của phép đo bằng $0$ s.
+*B. Sai số tuyệt đối của phép đo bằng $0,05$ s.
+C. Sai số tuyệt đối của phép đo bằng $0,10$ s.
+D. Sai số tỉ đối của phép đo bằng $0\%$.
+Lời giải: Vì 5 lần đo giống nhau nên sai số ngẫu nhiên bằng $0$, nhưng phép đo vẫn còn sai số dụng cụ $\Delta t_{\text{dc}} = 0,1/2 = 0,05$ s. Do đó $\Delta t = 0 + 0,05 = 0,05$ s. Vậy chọn B.
+
+Câu 3. Cho hiệu hai đại lượng đo độc lập $H = X - Y$, với $X = 50,0 \pm 0,2$ và $Y = 30,0 \pm 0,3$ (cùng đơn vị). Giá trị trung bình và sai số tuyệt đối của $H$ là
+A. $20,0 \pm 0,1$.
+B. $20,0 \pm 0,3$.
+*C. $20,0 \pm 0,5$.
+D. $80,0 \pm 0,5$.
+Lời giải: Giá trị trung bình của hiệu là $50,0 - 30,0 = 20,0$. Với cả phép cộng lẫn phép trừ, sai số tuyệt đối đều phải cộng lại: $\Delta H = \Delta X + \Delta Y = 0,2 + 0,3 = 0,5$. Vậy chọn C.
+
+Câu 4. Đại lượng $F$ xác định bởi $F = X \cdot Y^2 / Z$. Biết sai số tỉ đối của $X$, $Y$, $Z$ lần lượt là $1\%$, $2\%$ và $1,5\%$. Sai số tỉ đối của $F$ là
+A. $4,5\%$.
+B. $5,0\%$.
+C. $3,5\%$.
+*D. $6,5\%$.
+Lời giải: Với công thức tích và thương, sai số tỉ đối bằng tổng các sai số tỉ đối nhân với độ lớn số mũ: $\delta F = \delta X + 2\delta Y + \delta Z$ $= 1\% + 2 \cdot 2\% + 1,5\% = 6,5\%$. Vậy chọn D.
+
+Câu 5. Trong thí nghiệm khảo sát mối liên hệ tuyến tính $y = kx + b$, vì sao người ta tính hệ số góc $k$ từ đường thẳng khớp thực nghiệm thay vì lấy một cặp số liệu $y/x$?
+A. Để tự động đổi đơn vị về hệ SI.
+*B. Để giảm sai số ngẫu nhiên và loại bỏ sai số hệ thống không đổi ở điểm gốc $b$.
+C. Để biến mối liên hệ cong thành đường thẳng.
+D. Vì phép chia $y/x$ luôn cho giá trị âm.
+Lời giải: Khi có sai số hệ thống không đổi $b$, tỉ số $y/x = k + b/x$ sẽ bị lệch khỏi $k$. Ngược lại, hệ số góc $k = (y_2 - y_1)/(x_2 - x_1)$ triệt tiêu hằng số $b$ và lấy trung bình qua nhiều điểm nên giảm sai số ngẫu nhiên. Vậy chọn B.
+
 [CHƯƠNG]
 Nhãn: CHƯƠNG 1
 Tiêu đề: Vật lí nhiệt: bản chất chuyển thể, Định luật I và thực nghiệm nhiệt lượng
-
 
 [BÀI HỌC]
 Nhãn: 1.1
@@ -122,6 +156,42 @@ Tốc độ bay hơi tăng khi nhiệt độ tăng, diện tích mặt thoáng l
 
 Trái lại, **sự sôi** xảy ra đồng thời cả //trong lòng// và trên mặt thoáng chất lỏng ở một **nhiệt độ sôi xác định** phụ thuộc vào bản chất chất lỏng và **áp suất khí trên mặt thoáng**: áp suất giảm thì nhiệt độ sôi giảm (trên núi cao áp suất khí quyển thấp, nước sôi dưới 100 °C nên không thể luộc chín trứng bằng nồi thường); áp suất tăng thì nhiệt độ sôi tăng (nguyên lí của nồi áp suất và nồi hấp khử trùng dụng cụ y tế).
 
+[CÂU HỎI NHANH]
+Câu 1. Khi ép một khối chất rắn bằng lực vừa phải, thể tích của nó gần như không giảm thêm. Giải thích nào sau đây đúng ở cấp độ vi mô?
+A. Các phân tử chất rắn đứng yên hoàn toàn nên không dịch chuyển được.
+*B. Khoảng cách giữa các phân tử nhỏ hơn vị trí cân bằng khiến lực đẩy phân tử thắng thế mạnh.
+C. Chất rắn không có lực hút giữa các phân tử.
+D. Thế năng phân tử của chất rắn luôn bằng không.
+Lời giải: Khi nén làm khoảng cách phân tử nhỏ hơn vị trí cân bằng, lực đẩy tăng rất nhanh và thắng thế lực hút, chống lại sự nén. Các phân tử rắn vẫn dao động quanh vị trí cân bằng chứ không đứng yên. Vậy chọn B.
+
+Câu 2. Đặc điểm nào giúp phân biệt nhanh chất rắn vô định hình (như thủy tinh, nhựa đường) với chất rắn kết tinh (như đồng, muối ăn)?
+A. Chất rắn vô định hình có khối lượng riêng lớn hơn mọi chất kết tinh.
+B. Chất rắn vô định hình dẫn điện tốt hơn kim loại.
+*C. Chất rắn vô định hình không có nhiệt độ nóng chảy xác định mà mềm dần khi đun.
+D. Chất rắn vô định hình có các hạt xếp theo mạng tinh thể tuần hoàn.
+Lời giải: Chất rắn kết tinh có mạng tinh thể trật tự nên có nhiệt độ nóng chảy xác định. Chất rắn vô định hình không có cấu trúc tinh thể tuần hoàn nên mềm dần rồi hóa lỏng trên một khoảng nhiệt độ rộng. Vậy chọn C.
+
+Câu 3. Trong suốt quá trình một cục nước đá tinh khiết đang tan ở $0^\circ\text{C}$ (nhận nhiệt liên tục), các đại lượng của khối nước đá thay đổi thế nào?
+A. Nhiệt độ giữ nguyên, động năng trung bình phân tử tăng.
+B. Nhiệt độ tăng dần, thế năng tương tác phân tử giữ nguyên.
+C. Nhiệt độ giữ nguyên, nội năng giảm dần.
+*D. Nhiệt độ giữ nguyên, thế năng tương tác phân tử tăng nên nội năng tăng.
+Lời giải: Nhiệt lượng nhận vào khi đang nóng chảy dùng để phá vỡ liên kết mạng tinh thể, làm tăng thế năng tương tác giữa các phân tử. Nhiệt độ không đổi nên động năng trung bình không đổi, nhưng tổng nội năng vẫn tăng. Vậy chọn D.
+
+Câu 4. Vì sao sau khi lau người bằng cồn y tế hoặc khi ra mồ hôi trước quạt gió, da ta lại có cảm giác mát lạnh?
+*A. Các phân tử lỏng giàu động năng nhất thoát khỏi mặt thoáng khi bay hơi, làm động năng trung bình phần lỏng còn lại giảm.
+B. Không khí quanh da bị đông đặc tỏa ra hơi lạnh.
+C. Sự bay hơi chỉ xảy ra ở $100^\circ\text{C}$ nên hút hết nhiệt lượng của da.
+D. Gió làm tăng độ ẩm sát da để chặn phân tử lỏng thoát ra.
+Lời giải: Bay hơi xảy ra ở mọi nhiệt độ ngay trên mặt thoáng: những phân tử có động năng lớn nhất thắng lực hút thoát ra ngoài, kéo theo động năng trung bình (và nhiệt độ) của phần chất lỏng còn lại giảm xuống. Vậy chọn A.
+
+Câu 5. Khi leo lên đỉnh núi cao (áp suất khí quyển thấp hơn mực nước biển), nước trong nồi mở nắp sôi ở khoảng $90^\circ\text{C}$. Giải thích nào đúng?
+A. Nhiệt độ sôi của chất lỏng tỉ lệ nghịch với nhiệt độ không khí xung quanh.
+B. Khối lượng riêng của nước giảm nên nhiệt dung riêng tăng gấp đôi.
+C. Trên núi cao nước chỉ bay hơi chứ không bao giờ sôi.
+*D. Áp suất khí trên mặt thoáng giảm làm nhiệt độ sôi của chất lỏng giảm theo.
+Lời giải: Nhiệt độ sôi của chất lỏng phụ thuộc vào bản chất chất và áp suất khí trên mặt thoáng. Áp suất giảm thì nước sôi ở nhiệt độ thấp hơn $100^\circ\text{C}$, còn trong nồi áp suất (áp suất cao) nước sôi trên $100^\circ\text{C}$. Vậy chọn D.
+
 [BÀI HỌC]
 Nhãn: 1.2
 Tiêu đề: Nhiệt độ và các thang đo nhiệt độ
@@ -132,6 +202,42 @@ Nhiệt độ là đại lượng vật lí đặc trưng cho trạng thái cân
 | **Celsius (°C)** | Nước đá đang tan: 0 °C; Nước đang sôi: 100 °C | Chuẩn trung gian | Chia 100 khoảng đều nhau; có thể nhận giá trị âm. |
 | **Kelvin (K)** — Hệ SI | Không độ tuyệt đối: 0 K (−273,15 °C); Điểm ba của nước: 273,16 K (0,01 °C) | Chính xác: $T(\text{K}) = t(^\circ\text{C}) + 273,15$ <br> Thực hành đề thi: $T(\text{K}) = t(^\circ\text{C}) + 273$ | Nhiệt độ tuyệt đối không bao giờ âm (tại 0 K, động năng chuyển động nhiệt phân tử đạt cực tiểu). 1 K bằng 1/273,16 nhiệt độ điểm ba của nước. **Độ biến thiên $\Delta T$ (K) đúng bằng $\Delta t$ (°C)**. |
 | **Fahrenheit (°F)** | Nước đá đang tan: 32 °F; Nước đang sôi: 212 °F | $t(^\circ\text{F}) = 1,8 \cdot t(^\circ\text{C}) + 32$ | Chia 180 khoảng giữa hai điểm chuẩn, nên mỗi độ biến thiên thỏa mãn $\Delta t(^\circ\text{F}) = 1,8 \cdot \Delta t(^\circ\text{C})$. |
+
+[CÂU HỎI NHANH]
+Câu 1. Nhiệt kế phòng thí nghiệm báo nhiệt độ một mẫu dung dịch là $35^\circ\text{C}$. Lấy $T(\text{K}) = t(^\circ\text{C}) + 273$, nhiệt độ tuyệt đối của mẫu dung dịch là
+A. $238$ K.
+B. $300$ K.
+*C. $308$ K.
+D. $318$ K.
+Lời giải: Áp dụng công thức quy đổi $T(\text{K}) = t(^\circ\text{C}) + 273$, thay số được $35 + 273 = 308$ K. Vậy chọn C.
+
+Câu 2. Một cốc nước nóng nguội đi từ $82^\circ\text{C}$ xuống còn $37^\circ\text{C}$. Độ giảm nhiệt độ tính theo thang Kelvin là bao nhiêu?
+*A. $45$ K.
+B. $318$ K.
+C. $228$ K.
+D. $81$ K.
+Lời giải: Vì mỗi độ chia trong thang Kelvin đúng bằng mỗi độ chia trong thang Celsius nên $\Delta T(\text{K}) = \Delta t(^\circ\text{C})$, bằng $82 - 37 = 45$ K. Không cộng thêm $273$ khi tính độ chênh nhiệt độ. Vậy chọn A.
+
+Câu 3. Tài liệu nước ngoài ghi nhiệt độ vận hành an toàn của một tủ lạnh công nghiệp là $50^\circ\text{F}$. Giá trị này tương ứng với bao nhiêu độ Celsius?
+A. $18^\circ\text{C}$.
+*B. $10^\circ\text{C}$.
+C. $15^\circ\text{C}$.
+D. $22^\circ\text{C}$.
+Lời giải: Từ $t(^\circ\text{F}) = 1,8 \cdot t(^\circ\text{C}) + 32$, suy ra $t(^\circ\text{C}) = (50 - 32)/1,8$ $= 18/1,8 = 10^\circ\text{C}$. Vậy chọn B.
+
+Câu 4. Khi đun một chảo dầu, nhiệt độ dầu tăng thêm $25^\circ\text{C}$. Theo thang Fahrenheit, nhiệt độ dầu đã tăng thêm một lượng là
+A. $25^\circ\text{F}$.
+B. $57^\circ\text{F}$.
+C. $77^\circ\text{F}$.
+*D. $45^\circ\text{F}$.
+Lời giải: Giữa hai điểm chuẩn có $180$ khoảng Fahrenheit và $100$ khoảng Celsius, nên $\Delta t(^\circ\text{F}) = 1,8 \cdot \Delta t(^\circ\text{C})$ $= 1,8 \times 25 = 45^\circ\text{F}$ (không cộng $32$). Vậy chọn D.
+
+Câu 5. Tại nhiệt độ nào dưới đây, các vật được coi là đang ở trạng thái **cân bằng nhiệt** với nhau khi cho tiếp xúc?
+A. Khi chúng có cùng khối lượng và cùng thể tích.
+B. Khi tổng nội năng của hai vật bằng nhau.
+C. Khi chúng có cùng nhiệt dung riêng.
+*D. Khi chúng có cùng nhiệt độ nên không còn sự truyền nhiệt lượng ròng giữa chúng.
+Lời giải: Hai vật cân bằng nhiệt khi có cùng nhiệt độ; lúc đó năng lượng nhiệt truyền qua lại giữa chúng triệt tiêu nhau (nhiệt lượng ròng bằng $0$), dù khối lượng hay nội năng có thể khác nhau. Vậy chọn D.
 
 [BÀI HỌC]
 Nhãn: 1.3
@@ -157,6 +263,42 @@ Nếu ngoại lực đẩy pit-tông nén khí ở ngăn 1: cả hai ngăn đề
 Ngược lại, trong tình huống Mã đề 0233 khi đun nóng ngăn 1 làm pit-tông đẩy sang nén ngăn 2: ngăn 1 nhận nhiệt $Q_1 > 0$ và đẩy pit-tông (sinh công $A_1 < 0$), nên theo $\Delta U_1 = Q_1 + A_1 = Q_1 - |A_1|$, độ tăng nội năng của ngăn 1 **nhỏ hơn** nhiệt lượng nó nhận được (phát biểu "$Q_1 < \Delta U_1$" là **SAI**), còn ngăn 2 cách nhiệt ($Q_2 = 0$) bị nén nên nhận công ($A_2 > 0 \implies \Delta U_2 > 0$, nhiệt độ ngăn 2 **tăng**).
 
 Xác định chắc dấu của $A$ và $Q$ là chìa khóa mở trọn 1,0 điểm những câu hỏi loại này.
+
+[CÂU HỎI NHANH]
+Câu 1. Một ấm nước bằng nhôm đặt trên bếp hồng ngoại đang nóng dần lên nhờ năng lượng truyền từ mặt bếp qua đáy ấm. Quá trình làm tăng nội năng của nước này thuộc cách nào?
+A. Thực hiện công do bức xạ nhiệt.
+B. Biến đổi trực tiếp từ cơ năng thành nội năng.
+*C. Truyền nhiệt vì không có công cơ học vĩ mô.
+D. Thực hiện công do đáy ấm dịch chuyển lên.
+Lời giải: Nước nóng lên nhờ nhận năng lượng nhiệt trực tiếp từ bếp do chênh lệch nhiệt độ, không có lực vĩ mô sinh công dịch chuyển vật. Do đó đây là quá trình truyền nhiệt. Vậy chọn C.
+
+Câu 2. Theo quy ước dấu trong Định luật I nhiệt động lực học $\Delta U = A + Q$ của chương trình GDPT 2018, một lượng khí được đun nóng nhận $120$ J nhiệt lượng đồng thời dãn nở đẩy pit-tông sinh công $75$ J thì
+A. $Q = +120$ J và $A = +75$ J.
+B. $Q = -120$ J và $A = -75$ J.
+*C. $Q = +120$ J và $A = -75$ J.
+D. $Q = -120$ J và $A = +75$ J.
+Lời giải: Quy ước lấy khối khí làm trung tâm: khí nhận nhiệt nên $Q = +120$ J; khí tự dãn nở đẩy pit-tông (sinh công lên ngoài) nên $A = -75$ J. Khi đó $\Delta U = -75 + 120 = +45$ J. Vậy chọn C.
+
+Câu 3. Một khối khí đựng trong xilanh cách nhiệt hoàn toàn ($Q = 0$) bị ngoại lực nén chậm và nhận công $180$ J. Độ biến thiên nội năng $\Delta U$ của khí là
+A. $0$ J.
+*B. $+180$ J.
+C. $-180$ J.
+D. $+90$ J.
+Lời giải: Bình cách nhiệt nên $Q = 0$. Khí bị nén nghĩa là nhận công từ bên ngoài nên $A = +180$ J. Áp dụng $\Delta U = A + Q = 180 + 0 = +180$ J, nội năng và nhiệt độ khí đều tăng. Vậy chọn B.
+
+Câu 4. Trong một chu trình làm lạnh, chất khí truyền ra ngoài môi trường $250$ J nhiệt lượng và bị máy nén thực hiện công $90$ J lên nó. Nội năng của khối khí đã biến thiên thế nào?
+*A. Giảm $160$ J.
+B. Tăng $160$ J.
+C. Giảm $340$ J.
+D. Tăng $340$ J.
+Lời giải: Khí tỏa nhiệt ra ngoài nên $Q = -250$ J; khí bị máy nén thực hiện công lên nên nhận công $A = +90$ J. Do đó $\Delta U = A + Q = 90 - 250 = -160$ J, tức nội năng giảm $160$ J. Vậy chọn A.
+
+Câu 5. Một xilanh cách nhiệt nằm ngang có pit-tông cách nhiệt chia đôi hai ngăn khí A và B. Khi đun nóng riêng ngăn A để pit-tông trượt sang nén ngăn B thì nhận định nào đúng?
+A. Ngăn A không tăng nhiệt độ vì nhiệt lượng đều chuyển sang ngăn B.
+B. Nhiệt độ ngăn B không đổi vì vách pit-tông cách nhiệt.
+C. Nội năng ngăn B giảm vì bị dãn ép.
+*D. Ngăn B nhận công nén nên nội năng và nhiệt độ ngăn B đều tăng.
+Lời giải: Do ngăn B cách nhiệt ($Q_B = 0$) nhưng bị pit-tông nén vào ($A_B > 0$), nên $\Delta U_B = A_B > 0$, làm nội năng và nhiệt độ khí ngăn B tăng lên. Vậy chọn D.
 
 [BÀI HỌC]
 Nhãn: 1.4
@@ -185,6 +327,42 @@ Bảng dưới đây tổng hợp các giá trị tiêu chuẩn xuất hiện ph
 | Rượu etylic | 2400 – 2500 | — | — | — |
 | Thủy ngân | 140 | — | — | — |
 
+[CÂU HỎI NHANH]
+Câu 1. Cần cung cấp nhiệt lượng bao nhiêu kJ để đun nóng $2,0$ kg nhôm từ $25^\circ\text{C}$ lên $75^\circ\text{C}$? Biết $c_{\text{Al}} = 880$ J/(kg·K).
+*A. $88$ kJ.
+B. $44$ kJ.
+C. $132$ kJ.
+D. $176$ kJ.
+Lời giải: Áp dụng $Q = m c \Delta T$, thay số $2,0 \times 880 \times (75 - 25)$ $= 2,0 \times 880 \times 50$ $= 88\,000$ J, đổi sang kilôjun được $88$ kJ. Vậy chọn A.
+
+Câu 2. Phát biểu nào sau đây đúng về nhiệt dung riêng $c$, nhiệt nóng chảy riêng $\lambda$ và nhiệt hóa hơi riêng $L$ của một chất?
+A. Cả ba đại lượng đều tỉ lệ thuận với khối lượng mẫu vật đem đo.
+*B. Cả ba đại lượng phụ thuộc bản chất của chất (và điều kiện áp suất, nhiệt độ với $\lambda, L$), không phụ thuộc khối lượng $m$.
+C. Đun vật càng lâu thì nhiệt dung riêng của vật càng tăng.
+D. Chỉ có nước mới có nhiệt hóa hơi riêng xác định.
+Lời giải: Ba đại lượng $c$, $\lambda$, $L$ là hằng số vật lí đặc trưng cho bản chất từng chất (riêng $\lambda, L$ còn phụ thuộc áp suất/nhiệt độ chuyển thể), hoàn toàn không phụ thuộc khối lượng mẫu hay thời gian đun. Vậy chọn B.
+
+Câu 3. Tính nhiệt lượng cần cung cấp để hóa hơi hoàn toàn $0,40$ kg nước đang sôi ở $100^\circ\text{C}$. Lấy $L = 2,3 \times 10^6$ J/kg.
+A. $92$ kJ.
+B. $575$ kJ.
+*C. $920$ kJ.
+D. $2300$ kJ.
+Lời giải: Nước đã ở nhiệt độ sôi nên chỉ cần tính nhiệt hóa hơi: $Q = L m = 2,3 \times 10^6 \times 0,40 = 920\,000$ J $= 920$ kJ. Chú ý đổi đúng $10^3$ J $= 1$ kJ. Vậy chọn C.
+
+Câu 4. Một ấm điện công suất $1500$ W có hiệu suất $80\%$ hoạt động trong $140$ s. Nhiệt lượng có ích mà nước trong ấm nhận được là
+A. $210$ kJ.
+B. $120$ kJ.
+C. $180$ kJ.
+*D. $168$ kJ.
+Lời giải: Nhiệt lượng điện tổng cộng là $P t = 1500 \times 140 = 210\,000$ J. Nhân với hiệu suất $H = 0,80$ thu được nhiệt lượng có ích $Q_{\text{ích}} = 0,80 \times 210\,000 = 168\,000$ J $= 168$ kJ. Vậy chọn D.
+
+Câu 5. Cung cấp cùng một nhiệt lượng $Q$ cho $1$ kg đồng ($c = 380$ J/(kg·K)) và $1$ kg nước ($c = 4200$ J/(kg·K)), không có chuyển thể. Nhận xét nào đúng?
+*A. Nhiệt độ của đồng tăng nhiều hơn nước vì $c$ của đồng nhỏ hơn nhiều.
+B. Nhiệt độ của nước tăng nhiều hơn đồng.
+C. Hai vật tăng nhiệt độ bằng nhau vì có cùng khối lượng.
+D. Chưa thể so sánh vì chưa biết nhiệt độ ban đầu.
+Lời giải: Từ $\Delta T = Q/(mc)$, khi cùng $Q$ và cùng $m$ thì độ tăng nhiệt độ tỉ lệ nghịch với nhiệt dung riêng $c$. Vì $380 < 4200$ nên đồng nóng lên nhanh gấp hơn $11$ lần nước. Vậy chọn A.
+
 [BÀI HỌC]
 Nhãn: THỰC HÀNH 1 · 1.5
 Tiêu đề: Đo nhiệt dung riêng của nước
@@ -211,6 +389,42 @@ Bảng dưới đây minh họa trực tiếp hiệu ứng này trên bộ số 
 
 Chi tiết đắt giá ngay trên bảng số liệu nằm ở xu hướng tăng dần giữa ba lần đo: ở lần đo 1 ($\Delta T = 1\ \text{K}$), $c_1 = 4560$ J/(kg·K), nhưng đến lần đo 3 ($\Delta T = 3\ \text{K}$), $c_3$ tăng lên 4693 J/(kg·K). Nguyên nhân chính xác là khi nhiệt độ nước càng chênh cao so với nhiệt độ phòng, công suất tỏa nhiệt hao phí ra môi trường càng lớn — ăn khớp trực tiếp với ý c) Câu 3 Phần II của Đề thi chính thức năm 2026.
 
+[CÂU HỎI NHANH]
+Câu 1. Trong thí nghiệm đo nhiệt dung riêng của nước bằng nhiệt lượng kế điện, vì sao phải khuấy nhẹ nhàng và liên tục nước trong suốt quá trình đun?
+A. Để tăng nhanh nhiệt độ nước nhờ ma sát của que khuấy.
+*B. Để nhiệt độ phân bố đồng đều khắp khối nước mà không sinh công cơ học đáng kể.
+C. Để làm nước sôi sớm hơn dưới $100^\circ\text{C}$.
+D. Để loại bỏ toàn bộ sai số dụng cụ của nhiệt kế.
+Lời giải: Khuấy nhẹ và đều giúp nước nóng lan đều tới đầu đo nhiệt kế để số chỉ phản ánh đúng nhiệt độ trung bình cả khối nước; khuấy quá mạnh sẽ truyền thêm công cơ học làm sai kết quả. Vậy chọn B.
+
+Câu 2. Khi sử dụng oát kế và vẽ đồ thị đường thẳng $t(\tau)$ (nhiệt độ theo thời gian) trong thí nghiệm KNTT/CD, nhiệt dung riêng của nước được tính bằng biểu thức nào?
+A. $c = m_0 \cdot k / \bar{P}$ (với $k = \Delta t / \Delta \tau$).
+B. $c = \bar{P} \cdot k / m_0$.
+*C. $c = \bar{P} / (m_0 \cdot k)$.
+D. $c = m_0 \cdot \bar{P} \cdot k$.
+Lời giải: Ta có $\bar{P} \Delta \tau = m_0 c \Delta t$, suy ra $c = \bar{P}/(m_0 \cdot \frac{\Delta t}{\Delta \tau}) = \bar{P}/(m_0 k)$ với $k$ là hệ số góc của đường thẳng $t(\tau)$. Vậy chọn C.
+
+Câu 3. Trong thí nghiệm đo $c$ của nước với $m_0 = 0,20$ kg, công suất trung bình $P = 20$ W, nước tăng từ $25^\circ\text{C}$ lên $35^\circ\text{C}$ trong $450$ s. Giá trị $c$ tính từ công thức gần đúng $Pt/(m_0 \Delta T)$ là
+A. $4200$ J/(kg·K).
+B. $2250$ J/(kg·K).
+C. $4000$ J/(kg·K).
+*D. $4500$ J/(kg·K).
+Lời giải: Độ tăng nhiệt độ là $\Delta T = 35 - 25 = 10$ K. Thay số: $c = (20 \times 450)/(0,20 \times 10) = 9000/2,0 = 4500$ J/(kg·K). Kết quả lớn hơn $4200$ vì có hao phí nhiệt. Vậy chọn D.
+
+Câu 4. Vì sao khi bỏ qua phần nhiệt truyền cho bình nhiệt lượng kế và môi trường, giá trị nhiệt dung riêng đo được của nước thường **lớn hơn** $4200$ J/(kg·K)?
+*A. Hao phí nhiệt làm độ tăng nhiệt độ thực tế $\Delta T$ nhỏ hơn lí thuyết, mà $\Delta T$ nằm ở mẫu số của $c = Q/(m_0 \Delta T)$.
+B. Hao phí nhiệt làm công suất trên oát kế giảm xuống bằng không.
+C. Nước càng nóng thì tốc độ tỏa nhiệt ra môi trường càng giảm.
+D. Dây nung luôn tạo ra nhiệt lượng lớn hơn $Pt$.
+Lời giải: Nhiệt lượng thực nước nhận được nhỏ hơn $Pt$, nên $\Delta T$ đo được bị hụt nhỏ đi. Vì $c_{\text{đo}} = Pt/(m_0 \Delta T)$, mẫu số nhỏ đi kéo theo $c_{\text{đo}}$ lớn hơn giá trị thực. Vậy chọn A.
+
+Câu 5. Một nhóm học sinh đo $c$ của nước hai lần trên cùng dụng cụ: lần 1 đun từ $25^\circ\text{C}$ lên $28^\circ\text{C}$, lần 2 đun từ $45^\circ\text{C}$ lên $48^\circ\text{C}$ (nhiệt độ phòng $25^\circ\text{C}$). So sánh nào hợp lí nhất?
+A. Hai lần cho giá trị $c$ đo được hoàn toàn bằng nhau.
+*B. Lần 2 cho $c$ đo được lớn hơn lần 1 vì chênh lệch nhiệt độ so với phòng cao hơn nên hao phí nhiệt lớn hơn.
+C. Lần 2 cho $c$ đo được nhỏ hơn lần 1 vì nước nóng sẵn rồi.
+D. Lần 1 luôn sai số lớn gấp ba lần lần 2.
+Lời giải: Tốc độ mất nhiệt ra môi trường tăng khi nhiệt độ nước càng cao hơn nhiệt độ phòng. Ở lần 2 nước mất nhiệt nhiều hơn, $\Delta T$ tăng chậm hơn nên $c_{\text{đo}}$ lớn hơn lần 1. Vậy chọn B.
+
 [BÀI HỌC]
 Nhãn: THỰC HÀNH 2 · 1.6
 Tiêu đề: Đo nhiệt nóng chảy riêng của nước đá
@@ -221,12 +435,84 @@ Do đề thi tốt nghiệp THPT dùng chung cho mọi bộ sách, người họ
 
 $$\lambda = \frac{P \cdot t}{M - 2m}$$
 
+[CÂU HỎI NHANH]
+Câu 1. Trong thí nghiệm đo nhiệt nóng chảy riêng của nước đá theo SGK KNTT (dùng nhiệt lượng kế và oát kế), ta xác định khoảng thời gian nước đá tan hoàn toàn trên đồ thị $t(\tau)$ bằng đoạn nào?
+A. Đoạn đường dốc lên từ $0^\circ\text{C}$ đến $25^\circ\text{C}$.
+B. Đoạn đường đi xuống từ nhiệt độ phòng về $0^\circ\text{C}$.
+*C. Đoạn nằm ngang ở nhiệt độ $0^\circ\text{C}$.
+D. Điểm cắt trục tung tại $\tau = 0$.
+Lời giải: Trong suốt thời gian nước đá kết tinh tan chảy ở áp suất thường, nhiệt độ giữ không đổi ở $0^\circ\text{C}$ nên đồ thị $t(\tau)$ là một đoạn nằm ngang; độ dài đoạn đó chính là thời gian tan $\tau_M$. Vậy chọn C.
+
+Câu 2. Theo phương án Cánh Diều (hứng nước đá tan vào cốc trên cân điện tử), ở Giai đoạn 1 chưa bật nguồn điện người ta vẫn hứng nước trong thời gian $t$ để làm gì?
+*A. Để xác định khối lượng nước đá đã tan riêng do nhiệt từ môi trường trong thời gian $t$, nhằm khử sai số này ở Giai đoạn 2.
+B. Để kiểm tra xem dây điện trở có bị đứt hay không.
+C. Để làm nóng nước đá từ $-10^\circ\text{C}$ lên $0^\circ\text{C}$.
+D. Để hiệu chỉnh nhiệt độ sôi của nước về $100^\circ\text{C}$.
+Lời giải: Trong thí nghiệm nhiệt độ $0^\circ\text{C}$, môi trường phòng luôn truyền nhiệt làm tan một lượng đá $m$ mỗi khoảng $t$. Đo riêng $m$ ở Giai đoạn 1 giúp trừ đi đúng lượng tan do môi trường khi bật nguồn. Vậy chọn A.
+
+Câu 3. Ở thí nghiệm Cánh Diều, sau thời gian $t$ chưa bật nguồn thu được $m = 3,0$ g nước; giữ nguyên nước trong cốc, bật nguồn công suất $P = 20$ W thêm đúng thời gian $t = 200$ s thì tổng khối lượng nước trong cốc là $M = 18,0$ g. Giá trị $\lambda$ tính được là
+A. $2,22 \times 10^5$ J/kg.
+B. $2,67 \times 10^5$ J/kg.
+*C. $3,33 \times 10^5$ J/kg.
+D. $3,50 \times 10^5$ J/kg.
+Lời giải: Tổng khối lượng gồm $m$ (giai đoạn 1) cộng thêm $m$ (môi trường ở giai đoạn 2) cộng $m_{\text{điện}}$, nên $m_{\text{điện}} = M - 2m = 18,0 - 2 \times 3,0 = 12,0$ g $= 0,012$ kg. Từ đó $\lambda = Pt/m_{\text{điện}} = (20 \times 200)/0,012 \approx 3,33 \times 10^5$ J/kg. Vậy chọn C.
+
+Câu 4. Nếu ở thí nghiệm Cánh Diều, học sinh vô tình tính bằng công thức sai $\lambda = Pt/(M - m)$ thay vì $Pt/(M - 2m)$ (do quên trừ lượng đá tan do môi trường ở Giai đoạn 2) thì kết quả sẽ
+A. Bằng đúng giá trị thực.
+B. Lớn hơn giá trị thực.
+C. Luôn bằng hai lần giá trị thực.
+*D. Nhỏ hơn giá trị thực vì mẫu số bị phóng đại.
+Lời giải: Ta có $M - m = m_{\text{điện}} + m > m_{\text{điện}}$. Khi mẫu số lớn hơn thực tế trong khi tử số $Pt$ không đổi, giá trị $\lambda$ tính ra bị nhỏ hơn thực tế. Vậy chọn D.
+
+Câu 5. Áp dụng phương án đồ thị KNTT, khối nước đá $m = 0,15$ kg ở $0^\circ\text{C}$ nhận công suất trung bình $\bar{P} = 40$ W và tan hoàn toàn sau $21$ phút ($1260$ s). Giá trị $\lambda$ thu được là
+*A. $3,36 \times 10^5$ J/kg.
+B. $5,60 \times 10^3$ J/kg.
+C. $3,02 \times 10^5$ J/kg.
+D. $4,20 \times 10^5$ J/kg.
+Lời giải: Áp dụng $\lambda = \bar{P} \tau_M / m = (40 \times 1260)/0,15 = 50\,400/0,15 = 336\,000$ J/kg $= 3,36 \times 10^5$ J/kg. Chú ý đổi $21$ phút ra $1260$ s trước khi nhân. Vậy chọn A.
+
 [BÀI HỌC]
 Nhãn: THỰC HÀNH 3 · 1.7
 Tiêu đề: Đo nhiệt hóa hơi riêng của nước
 Đổ nước vào ấm đun siêu tốc (hoặc bình nhiệt lượng kế) đặt trực tiếp trên cân điện tử và nối qua oát kế. Bật nguồn đun cho đến khi nước **sôi mạnh và ổn định** (100 °C), lúc này **mở nắp ấm** để hơi nước thoát tự do ra ngoài mà không ngưng tụ rơi ngược lại vào ấm. Đọc số chỉ khối lượng trên cân $m_P$ ở thời điểm $\tau_P$ và $m_Q$ ở thời điểm $\tau_Q$, cùng công suất $P$ trên oát kế. Độ hụt khối lượng nước đã hóa hơi là $\Delta m = m_P - m_Q$, từ đó suy ra:
 
 $$L = \frac{P \cdot (\tau_Q - \tau_P)}{m_P - m_Q}$$
+
+[CÂU HỎI NHANH]
+Câu 1. Trong thí nghiệm đo nhiệt hóa hơi riêng của nước bằng ấm đun đặt trên cân điện tử, vì sao khi nước đã sôi mạnh ổn định người ta phải **mở nắp ấm**?
+A. Để nước trong ấm sôi ở nhiệt độ cao hơn $100^\circ\text{C}$.
+*B. Để hơi nước thoát tự do ra ngoài, không ngưng tụ rơi ngược lại vào ấm làm sai lệch độ hụt khối lượng.
+C. Để tránh cho oát kế bị nóng quá mức.
+D. Để giảm công suất tỏa nhiệt của ấm xuống một nửa.
+Lời giải: Nếu đậy nắp, hơi nước ngưng tụ trên nắp rồi nhỏ ngược vào ấm khiến số chỉ cân giảm ít hơn lượng nước thực đã hóa hơi, làm $L$ tính ra lớn bất thường. Mở nắp đảm bảo $\Delta m$ đúng bằng lượng nước hóa hơi thoát đi. Vậy chọn B.
+
+Câu 2. Khi đun sôi nước trên cân điện tử, số chỉ cân tại thời điểm $100$ s là $m_P = 320$ g, tại thời điểm $300$ s là $m_Q = 290$ g, công suất oát kế ổn định ở $345$ W. Nhiệt hóa hơi riêng $L$ đo được là
+A. $1,15 \times 10^6$ J/kg.
+B. $2,00 \times 10^6$ J/kg.
+*C. $2,30 \times 10^6$ J/kg.
+D. $3,45 \times 10^6$ J/kg.
+Lời giải: Thời gian hóa hơi $\Delta \tau = 300 - 100 = 200$ s; khối lượng nước đã hóa hơi $\Delta m = 320 - 290 = 30$ g $= 0,030$ kg. Thay số: $L = (345 \times 200)/0,030 = 69\,000/0,030 = 2,30 \times 10^6$ J/kg. Vậy chọn C.
+
+Câu 3. Một nhóm học sinh bắt đầu bấm giờ và ghi số chỉ cân $m_P$ ngay từ lúc nước mới ở $70^\circ\text{C}$ (chưa sôi) rồi dừng ở khi nước đang sôi mạnh. Sai sót này ảnh hưởng thế nào đến $L$ đo được?
+A. $L$ đo được nhỏ hơn thực tế nhiều lần.
+B. $L$ đo được không bị ảnh hưởng.
+C. $L$ đo được bằng đúng $c$ của nước.
+*D. $L$ đo được lớn hơn thực tế vì một phần điện năng đã dùng để đun nước nóng lên $100^\circ\text{C}$ thay vì hóa hơi.
+Lời giải: Một phần nhiệt lượng $P \Delta \tau$ bị tiêu tốn để nâng nhiệt độ nước từ $70^\circ\text{C}$ lên $100^\circ\text{C}$ chưa làm giảm khối lượng trên cân, nên $P \Delta \tau / \Delta m$ phóng đại lớn hơn $L$ thực. Vậy chọn D.
+
+Câu 4. Nếu trong quá trình đo nhiệt hóa hơi riêng ở $100^\circ\text{C}$, các giọt nước lỏng bắn tung tóe ra khỏi miệng ấm khi mở nắp thì đại lượng $L$ tính từ $P\Delta \tau / \Delta m$ sẽ thay đổi ra sao?
+*A. $L$ đo được nhỏ hơn thực tế vì $\Delta m$ trên cân lớn hơn lượng nước thực sự hóa hơi.
+B. $L$ đo được lớn hơn thực tế vì nhiệt năng thoát ra ngoài.
+C. $L$ không đổi vì công suất $P$ giữ nguyên.
+D. $L$ luôn bằng không.
+Lời giải: Các giọt nước bắn ra chưa cần nhận nhiệt hóa hơi nhưng vẫn làm số chỉ cân giảm nhanh, tức $\Delta m$ đo được bị tăng giả tạo. Mẫu số tăng kéo theo $L$ tính ra nhỏ hơn giá trị thực. Vậy chọn A.
+
+Câu 5. Biết nhiệt hóa hơi riêng của nước ở $100^\circ\text{C}$ là $L = 2,26 \times 10^6$ J/kg. Dùng bếp điện công suất có ích $565$ W đun nước đang sôi ổn định ở $100^\circ\text{C}$ thì trong $4$ phút ($240$ s) khối lượng nước hóa hơi là
+A. $50$ g.
+*B. $60$ g.
+C. $120$ g.
+D. $40$ g.
+Lời giải: Nhiệt lượng có ích cung cấp trong $240$ s là $Q = 565 \times 240 = 135\,600$ J. Khối lượng nước hóa hơi là $m = Q/L = 135\,600 / (2,26 \times 10^6) = 0,060$ kg $= 60$ g. Vậy chọn B.
 
 [BÀI HỌC]
 Nhãn: DẠNG 1 · 1.8
@@ -250,6 +536,42 @@ Tiêu đề: Nước đá chỉ tan một phần
 Thả 0,40 kg nước đá ở −10 °C vào 0,50 kg nước ở 40 °C (bỏ qua bình chứa), các hằng số như bài mẫu 1A. Tìm nhiệt độ cân bằng và khối lượng nước đá chưa tan.
 Lời giải:
 Nếu thả 0,40 kg nước đá ở −10 °C vào 0,50 kg nước ở 40 °C (bỏ qua bình chứa), nhiệt lượng tối đa nước nóng tỏa ra khi hạ về 0 °C là 84.000 J — đủ làm nóng đá lên 0 °C (8400 J) nhưng nhỏ hơn tổng nhiệt cần để tan hết (8400 + 133.600 = 142.000 J). Do đó hệ dừng cân bằng tại đúng 0 °C, khối lượng nước đá đã tan là $m_{\text{tan}} = \frac{84.000 - 8400}{3,34 \times 10^5} \approx 0,2263$ kg, và trong cốc vẫn còn nổi 0,40 − 0,2263 = 0,1737 kg (tức 173,7 g) nước đá chưa tan.
+
+[CÂU HỎI NHANH]
+Câu 1. Khi trộn một cục nước đá ở nhiệt độ âm với nước nóng trong bình cách nhiệt, bước bắt buộc phải làm trước khi viết phương trình cân bằng nhiệt cuối cùng là gì?
+A. Giả sử ngay nhiệt độ cân bằng bằng trung bình cộng hai nhiệt độ ban đầu.
+B. Bỏ qua nhiệt nóng chảy của nước đá để phương trình gọn hơn.
+*C. So sánh nhiệt lượng tối đa bên lạnh cần để thành nước $0^\circ\text{C}$ với nhiệt lượng tối đa bên nóng tỏa ra khi hạ về $0^\circ\text{C}$.
+D. Đổi toàn bộ khối lượng sang đơn vị gam rồi mới nhân $c$ theo kg.
+Lời giải: Chưa kiểm tra mốc $0^\circ\text{C}$ sẽ không biết đá tan hết, tan một phần hay nước nóng bị đông đặc. So sánh hai mốc nhiệt lượng tại $0^\circ\text{C}$ giúp xác định đúng trạng thái cân bằng. Vậy chọn C.
+
+Câu 2. Thả $0,30$ kg nước đá ở $0^\circ\text{C}$ vào $0,50$ kg nước ở $30^\circ\text{C}$ (bỏ qua bình chứa). Lấy $c = 4200$ J/(kg·K), $\lambda = 3,34 \times 10^5$ J/kg. Khi cân bằng, nhiệt độ của hỗn hợp và khối lượng nước đá đã tan là
+*A. $0^\circ\text{C}$ và khoảng $0,189$ kg.
+B. $0^\circ\text{C}$ và khoảng $0,111$ kg.
+C. $5^\circ\text{C}$ và tan hết $0,30$ kg.
+D. $0^\circ\text{C}$ và tan hết $0,30$ kg.
+Lời giải: Nhiệt lượng tối đa nước nóng tỏa về $0^\circ\text{C}$ là $Q_{\text{tỏa}} = 0,50 \times 4200 \times 30 = 63\,000$ J. Để tan hết đá cần $0,30 \times 3,34 \times 10^5 = 100\,200$ J $> 63\,000$ J. Vậy đá tan một phần, nhiệt độ dừng ở $0^\circ\text{C}$ và khối lượng đá tan là $63\,000 / 334\,000 \approx 0,189$ kg. Vậy chọn A.
+
+Câu 3. Đổ $0,20$ kg nước đá ở $0^\circ\text{C}$ vào $1,00$ kg nước nóng ở $50^\circ\text{C}$ trong bình cách nhiệt lí tưởng. Lấy $c = 4200$ J/(kg·K), $\lambda = 3,36 \times 10^5$ J/kg. Nhiệt độ cân bằng của hệ xấp xỉ
+A. $25,0^\circ\text{C}$.
+*B. $28,3^\circ\text{C}$.
+C. $32,5^\circ\text{C}$.
+D. $20,0^\circ\text{C}$.
+Lời giải: Để tan hết đá cần $0,20 \times 336\,000 = 67\,200$ J. Nước nóng hạ về $0^\circ\text{C}$ tỏa $1,00 \times 4200 \times 50 = 210\,000$ J $> 67\,200$ J nên đá tan hết. Cân bằng: $67\,200 + 0,20 \cdot 4200 t = 1,00 \cdot 4200(50 - t)$, suy ra $5040 t = 142\,800$, được $t \approx 28,3^\circ\text{C}$. Vậy chọn B.
+
+Câu 4. Cũng với bài thả $0,20$ kg nước đá ở $0^\circ\text{C}$ vào $1,00$ kg nước ở $50^\circ\text{C}$ ($c = 4200$, $\lambda = 3,36 \times 10^5$), nhưng giả sử $10\%$ nhiệt lượng nước nóng tỏa ra bị mất mát ra môi trường ($Q_{\text{thu}} = 0,90 Q_{\text{tỏa}}$). Nhiệt độ cân bằng gần đúng là
+A. $28,3^\circ\text{C}$.
+B. $30,1^\circ\text{C}$.
+*C. $26,4^\circ\text{C}$.
+D. $23,5^\circ\text{C}$.
+Lời giải: Kiểm tra mốc $0^\circ\text{C}$: $0,90 \times 210\,000 = 189\,000$ J $> 67\,200$ J nên đá vẫn tan hết. Phương trình: $67\,200 + 840 t = 0,90 \times 4200(50 - t) = 189\,000 - 3780 t$. Giải ra $4620 t = 121\,800 \Rightarrow t \approx 26,4^\circ\text{C}$. Vậy chọn C.
+
+Câu 5. Thả $0,50$ kg nước đá ở $-20^\circ\text{C}$ vào $0,40$ kg nước ở $10^\circ\text{C}$ (bỏ qua bình chứa). Biết $c_{\text{đá}} = 2100$, $c_{\text{nước}} = 4200$ J/(kg·K), $\lambda = 3,34 \times 10^5$ J/kg. Kết luận nào đúng?
+A. Hỗn hợp cân bằng ở $5^\circ\text{C}$.
+B. Đá tan một phần, còn lại ở $0^\circ\text{C}$.
+C. Nước đá chỉ tăng lên $-10^\circ\text{C}$.
+*D. Hỗn hợp cân bằng ở $0^\circ\text{C}$, trong đó có một phần nước lỏng bị đông đặc.
+Lời giải: Để $0,50$ kg đá lên $0^\circ\text{C}$ cần $0,50 \times 2100 \times 20 = 21\,000$ J. Trong khi $0,40$ kg nước hạ về $0^\circ\text{C}$ chỉ tỏa $0,40 \times 4200 \times 10 = 16\,800$ J $< 21\,000$ J. Do đó nước hạ về $0^\circ\text{C}$ rồi đông đặc một phần tỏa thêm nhiệt (một phần nhỏ trong tối đa $133\,600$ J) để đưa đá lên $0^\circ\text{C}$, cân bằng tại $0^\circ\text{C}$. Vậy chọn D.
 
 [BÀI HỌC]
 Nhãn: DẠNG 2 · 1.9
@@ -275,10 +597,45 @@ Trong thí nghiệm đo $\lambda$ của nước đá theo SGK Cánh Diều với
 
 Giá trị trung bình $\bar{c} = \frac{15,0 \times 300,0}{0,150 \times 7,2} \approx 4166,7$ J/(kg·K); sai số tỉ đối $\delta c = \frac{0,2}{15,0} + \frac{1,0}{300,0} + \frac{0,001}{0,150} + \frac{0,2}{7,2} \approx 5,11\%$; sai số tuyệt đối $\Delta c = 4166,7 \times 0,0511 \approx 213$ J/(kg·K) (nếu làm tròn sai số tới 2 chữ số có nghĩa sẽ ghi là 4170 ± 210 J/(kg·K)).
 
+[CÂU HỎI NHANH]
+Câu 1. Một vòi nước nóng lạnh trực tiếp công suất $3500$ W, hiệu suất $90\%$, làm nóng nước từ $20^\circ\text{C}$ lên $45^\circ\text{C}$ ($c = 4200$ J/(kg·K), khối lượng riêng $1$ kg/lít). Lưu lượng nước chảy ra xấp xỉ
+*A. $1,80$ lít/phút.
+B. $0,030$ lít/phút.
+C. $2,00$ lít/phút.
+D. $3,15$ lít/phút.
+Lời giải: Tốc độ dòng khối lượng là $\Delta m / \Delta t = HP/(c \Delta T)$, thay số $(0,90 \times 3500)/(4200 \times 25)$ $= 3150/105\,000 = 0,030$ kg/s. Nhân với $60$ được $0,030 \times 60 = 1,80$ lít/phút. Vậy chọn A.
+
+Câu 2. Để giữ nguyên nhiệt độ nước ra $45^\circ\text{C}$ trên một bình nóng lạnh trực tiếp đang hoạt động ổn định, nếu nguồn nước đầu vào mùa đông lạnh hơn bình thường (từ $25^\circ\text{C}$ xuống $5^\circ\text{C}$) thì cần điều chỉnh lưu lượng nước thế nào?
+A. Tăng lưu lượng nước lên gấp đôi.
+*B. Giảm lưu lượng nước xuống còn một nửa.
+C. Giữ nguyên lưu lượng nước vì công suất điện không đổi.
+D. Giảm lưu lượng nước xuống còn một phần tư.
+Lời giải: Vì $HP = (\Delta m/\Delta t) c \Delta T$ không đổi, khi độ tăng nhiệt độ $\Delta T$ tăng từ $45 - 25 = 20$ K lên $45 - 5 = 40$ K (gấp $2$ lần), lưu lượng $\Delta m/\Delta t$ phải giảm xuống còn một nửa ($1/2$). Vậy chọn B.
+
+Câu 3. Khi đo độ tăng nhiệt độ $\Delta T = T_2 - T_1$ với $T_1 = 22,0 \pm 0,1^\circ\text{C}$ và $T_2 = 30,0 \pm 0,1^\circ\text{C}$, sai số tỉ đối $\delta(\Delta T)$ bằng bao nhiêu?
+A. $0\%$.
+B. $1,25\%$.
+*C. $2,50\%$.
+D. $0,20\%$.
+Lời giải: Độ tăng nhiệt độ trung bình là $30,0 - 22,0 = 8,0$ K. Sai số tuyệt đối của phép trừ vẫn phải cộng: $\Delta(\Delta T) = 0,1 + 0,1 = 0,2$ K. Do đó $\delta(\Delta T) = (0,2/8,0) \times 100\% = 2,50\%$. Vậy chọn C.
+
+Câu 4. Đo nhiệt dung riêng bằng công thức $c = Pt/(m \Delta T)$ cho $\delta P = 1,0\%$, $\delta t = 0,5\%$, $\delta m = 0,5\%$ và $\delta(\Delta T) = 2,5\%$. Nếu giá trị trung bình là $\bar{c} = 4200$ J/(kg·K) thì sai số tuyệt đối $\Delta c$ là
+A. $105$ J/(kg·K).
+B. $147$ J/(kg·K).
+C. $210$ J/(kg·K).
+*D. $189$ J/(kg·K).
+Lời giải: Tổng sai số tỉ đối là $\delta c = 1,0\% + 0,5\% + 0,5\% + 2,5\% = 4,5\%$. Sai số tuyệt đối là $\Delta c = 4200 \times 0,045 = 189$ J/(kg·K). Vậy chọn D.
+
+Câu 5. Trong bài toán đo $c = Pt/(m \Delta T)$, muốn giảm mạnh sai số tỉ đối $\delta(\Delta T)$ khi vẫn dùng cùng loại nhiệt kế có sai số dụng cụ $\pm 0,1^\circ\text{C}$, biện pháp hợp lí nhất là
+*A. Chọn thời gian đun vừa phải để $\Delta T$ lớn hơn (nhưng chưa quá nóng gây hao phí mạnh).
+B. Dừng thí nghiệm ngay khi nước mới tăng thêm $0,5^\circ\text{C}$.
+C. Đổi nhiệt độ từ Celsius sang Kelvin để số lớn hơn.
+D. Giảm khối lượng nước xuống còn $1$ gam để bốc hơi ngay.
+Lời giải: Vì $\delta(\Delta T) = (\Delta T_1 + \Delta T_2)/\overline{\Delta T}$, khi $\overline{\Delta T}$ quá nhỏ thì sai số tỉ đối rất lớn. Tăng hợp lí $\overline{\Delta T}$ giúp giảm $\delta(\Delta T)$ (chú ý không đun quá nóng gây tỏa nhiệt mạnh). Đổi sang Kelvin không đổi $\Delta T$. Vậy chọn A.
+
 [CHƯƠNG]
 Nhãn: CHƯƠNG 2
 Tiêu đề: Khí lí tưởng: thuyết động học phân tử và nhiệt động lực học chất khí
-
 
 [BÀI HỌC]
 Nhãn: 2.1
@@ -288,6 +645,42 @@ Chất khí khác căn bản với chất rắn và chất lỏng ở chỗ các
 Để xây dựng các định luật định lượng chính xác, Vật lí học đưa ra mô hình **khí lí tưởng** dựa trên ba giả thuyết nền tảng: các phân tử khí được xem như chất điểm (tổng thể tích riêng của chúng không đáng kể so với thể tích bình chứa); các phân tử chỉ tương tác với nhau khi va chạm (bỏ qua lực hút – đẩy ở xa, suy ra **thế năng tương tác phân tử bằng 0**); và mọi va chạm giữa các phân tử với nhau cũng như với thành bình đều hoàn toàn đàn hồi (bảo toàn động năng).
 
 Các khí thực trong tự nhiên (không khí, O₂, N₂, He) tuân theo rất sát mô hình khí lí tưởng trong điều kiện **áp suất thấp và nhiệt độ cao** (xa điều kiện hóa lỏng), khi khoảng cách trung bình giữa các phân tử đủ lớn.
+
+[CÂU HỎI NHANH]
+Câu 1. Bằng chứng thực nghiệm nào sau đây minh họa trực tiếp cho việc các phân tử chất lỏng hoặc chất khí chuyển động hỗn loạn không ngừng?
+A. Sự dẫn điện của dây đồng khi nối nguồn pin.
+*B. Chuyển động Brown hỗn loạn của hạt phấn hoa trong nước dưới kính hiển vi.
+C. Sự phản xạ của tia sáng trên gương phẳng.
+D. Sự nhiễm từ của thanh thép đặt gần nam châm.
+Lời giải: Chuyển động zíc zắc không ngừng của hạt phấn hoa (hay hạt khói) là do các phân tử nước (hay không khí) chuyển động hỗn loạn va chạm không cân bằng từ mọi phía lên hạt. Vậy chọn B.
+
+Câu 2. Áp suất của chất khí tác dụng lên thành bình chứa phát sinh trực tiếp từ nguyên nhân nào?
+A. Lực hấp dẫn giữa các phân tử khí với Trái Đất.
+B. Lực đẩy tĩnh điện giữa các phân tử khí trung hòa.
+*C. Sự va chạm liên tục của vô số phân tử khí lên thành bình, truyền xung lượng cho thành bình.
+D. Sự dãn nở của vỏ bình kim loại.
+Lời giải: Khi chuyển động hỗn loạn, các phân tử khí va chạm đàn hồi liên tiếp vào thành bình, mỗi va chạm truyền một xung lượng và tạo ra lực đẩy tổng hợp trên mỗi đơn vị diện tích, tức áp suất khí. Vậy chọn C.
+
+Câu 3. Trong mô hình **khí lí tưởng**, phát biểu nào sau đây đúng về thế năng tương tác giữa các phân tử khí?
+A. Thế năng tương tác rất lớn vì các phân tử luôn hút chặt nhau.
+B. Thế năng tương tác tỉ lệ thuận với thể tích bình chứa.
+C. Thế năng tương tác tăng gấp đôi khi nén khí đẳng nhiệt.
+*D. Thế năng tương tác được coi bằng $0$ vì bỏ qua lực hút và lực đẩy ở xa.
+Lời giải: Mô hình khí lí tưởng xem các phân tử như chất điểm và chỉ tương tác khi va chạm đàn hồi. Bỏ qua lực tương tác từ xa đồng nghĩa thế năng tương tác phân tử bằng $0$. Vậy chọn D.
+
+Câu 4. Một chất khí thực (như O₂ hoặc N₂) tuân theo sát nhất các định luật khí lí tưởng trong điều kiện nào?
+*A. Áp suất thấp và nhiệt độ cao (xa điều kiện hóa lỏng).
+B. Áp suất rất cao và nhiệt độ rất thấp.
+C. Ngay sát nhiệt độ hóa lỏng của khí.
+D. Trong mọi điều kiện áp suất và nhiệt độ.
+Lời giải: Ở áp suất thấp và nhiệt độ cao, các phân tử khí ở rất xa nhau nên kích thước riêng và lực tương tác phân tử đều không đáng kể, gần sát mô hình khí lí tưởng. Vậy chọn A.
+
+Câu 5. Trong mô hình khí lí tưởng, khi hai phân tử khí va chạm vào nhau hoặc va chạm với thành bình thì va chạm được coi là
+A. Va chạm mềm, toàn bộ động năng biến thành nhiệt.
+*B. Va chạm hoàn toàn đàn hồi, bảo toàn động năng.
+C. Va chạm làm các phân tử dính chặt vào thành bình.
+D. Va chạm chỉ xảy ra khi khí được làm lạnh.
+Lời giải: Một trong ba giả thuyết của khí lí tưởng là mọi va chạm giữa các phân tử và với thành bình đều hoàn toàn đàn hồi, nên không bị mất mát động năng sau va chạm. Vậy chọn B.
 
 [BÀI HỌC]
 Nhãn: 2.2
@@ -308,6 +701,42 @@ Trạng thái của một khối lượng khí xác định được mô tả tr
 - **Thể tích:** 1 m³ = 10³ lít (dm³) = 10⁶ cm³ (mL).
 - **Bẫy giao thoa với môn Hóa học:** Trong điều kiện thường, phần lớn chất khí tồn tại ở dạng phân tử hai nguyên tử (H₂: 2 g/mol; N₂: 28 g/mol; O₂: 32 g/mol; Cl₂: 71 g/mol); chỉ các khí trơ (He: 4 g/mol; Ne: 20 g/mol; Ar: 40 g/mol) mới tồn tại dạng **đơn nguyên tử**. Không khí khô có khối lượng mol trung bình khoảng 29 g/mol (0,029 kg/mol).
 
+[CÂU HỎI NHANH]
+Câu 1. Một lượng khí xác định trong ống tiêm được nén đẳng nhiệt từ thể tích $24$ cm³ xuống còn $8$ cm³. Biết áp suất ban đầu là $1,0$ bar. Áp suất sau khi nén là
+A. $0,33$ bar.
+B. $2,0$ bar.
+*C. $3,0$ bar.
+D. $4,0$ bar.
+Lời giải: Quá trình đẳng nhiệt áp dụng định luật Boyle: $p_1 V_1 = p_2 V_2 \Rightarrow p_2 = p_1 V_1 / V_2 = 1,0 \times 24 / 8 = 3,0$ bar. Thể tích giảm $3$ lần thì áp suất tăng $3$ lần. Vậy chọn C.
+
+Câu 2. Một bình khí kín có thể tích không đổi chứa khí lí tưởng ở $27^\circ\text{C}$ ($300$ K) và áp suất $1,2 \times 10^5$ Pa. Đun nóng bình lên đến $127^\circ\text{C}$ ($400$ K), áp suất khí trong bình bằng
+A. $5,6 \times 10^5$ Pa.
+B. $1,8 \times 10^5$ Pa.
+C. $0,9 \times 10^5$ Pa.
+*D. $1,6 \times 10^5$ Pa.
+Lời giải: Quá trình đẳng tích dùng thang Kelvin: $p_2 = p_1 T_2 / T_1 = 1,2 \times 10^5 \times (400/300) = 1,6 \times 10^5$ Pa. Nếu quên đổi Kelvin sẽ ra số sai hoàn toàn. Vậy chọn D.
+
+Câu 3. Trong hệ tọa độ $(V, T)$ với $T$ tính bằng Kelvin, hai đường đẳng áp của cùng một lượng khí lí tưởng là hai đường thẳng đi qua gốc tọa độ. Đường có **độ dốc lớn hơn** tương ứng với
+*A. Áp suất nhỏ hơn.
+B. Áp suất lớn hơn.
+C. Cùng một áp suất.
+D. Nhiệt độ không đổi.
+Lời giải: Từ Clapeyron $V = (nR/p)T$, hệ số góc (độ dốc) của đường thẳng trên đồ thị $(V, T)$ là $nR/p$. Độ dốc càng lớn thì mẫu số $p$ càng nhỏ. Vậy chọn A.
+
+Câu 4. Một khối khí lí tưởng đang ở $27^\circ\text{C}$ ($300$ K), thể tích $6,0$ lít được đun nóng đẳng áp lên $77^\circ\text{C}$ ($350$ K). Thể tích mới của khối khí là
+A. $5,14$ lít.
+*B. $7,0$ lít.
+C. $17,1$ lít.
+D. $8,0$ lít.
+Lời giải: Quá trình đẳng áp tuân theo định luật Charles: $V_2 = V_1 T_2 / T_1 = 6,0 \times (350/300) = 7,0$ lít. Lưu ý bắt buộc dùng Kelvin ($300$ K và $350$ K). Vậy chọn B.
+
+Câu 5. Một bình khí nitơ thể tích cố định $8,31$ lít ở nhiệt độ $300$ K chứa đúng $2,00$ mol khí N₂ ($R = 8,31$ J/(mol·K)). Áp suất khí trong bình bằng
+A. $6,0 \times 10^4$ Pa.
+B. $3,0 \times 10^5$ Pa.
+*C. $6,0 \times 10^5$ Pa.
+D. $6,0 \times 10^3$ Pa.
+Lời giải: Đổi $V = 8,31$ lít $= 8,31 \times 10^{-3}$ m³. Từ $pV = nRT$, suy ra $p = nRT/V$. Thay số $(2,00 \times 8,31 \times 300)$ chia $8,31 \times 10^{-3}$ được $6,0 \times 10^5$ Pa. Vậy chọn C.
+
 [BÀI HỌC]
 Nhãn: 2.3
 Tiêu đề: Áp suất động học phân tử và động năng phân tử
@@ -325,6 +754,42 @@ Hai hệ quả thường xuyên xuất hiện làm bẫy lí thuyết: thứ nh�
 
 Đặc biệt tránh lỗi chí mạng: trong công thức $v_{\text{rms}} = \sqrt{\frac{3RT}{M}}$, khối lượng mol $M$ **bắt buộc quy đổi sang kg/mol** (ví dụ O₂ thay 0,032 kg/mol, không thay 32).
 
+[CÂU HỎI NHANH]
+Câu 1. So sánh khí hiđrô (H₂, $M = 2$ g/mol) và khí ôxi (O₂, $M = 32$ g/mol) cùng được giữ trong hai bình ở nhiệt độ $300$ K. Nhận xét nào đúng?
+A. Động năng tịnh tiến trung bình của phân tử O₂ lớn gấp $16$ lần H₂.
+B. Tốc độ căn quân phương của phân tử H₂ gấp $16$ lần O₂.
+*C. Động năng tịnh tiến trung bình của phân tử hai khí bằng nhau, nhưng $v_{\text{rms}}$ của H₂ gấp $4$ lần O₂.
+D. Cả động năng trung bình lẫn $v_{\text{rms}}$ của hai khí đều bằng nhau.
+Lời giải: Động năng trung bình $\overline{W_{\text{đ}}} = \frac{3}{2} kT$ chỉ phụ thuộc $T$ nên hai khí bằng nhau. Tốc độ $v_{\text{rms}} = \sqrt{3RT/M}$ tỉ lệ nghịch với $\sqrt{M}$, mà $\sqrt{32/2} = \sqrt{16} = 4$ nên H₂ nhanh gấp $4$ lần O₂. Vậy chọn C.
+
+Câu 2. Ở nhiệt độ phòng $27^\circ\text{C}$ ($300$ K), động năng tịnh tiến trung bình của mỗi phân tử khí tính theo đơn vị jun (với $k = 1,38 \times 10^{-23}$ J/K) bằng
+A. $4,14 \times 10^{-21}$ J.
+B. $5,59 \times 10^{-22}$ J.
+C. $6,21 \times 10^{-20}$ J.
+*D. $6,21 \times 10^{-21}$ J.
+Lời giải: Dùng công thức $\overline{W_{\text{đ}}} = \frac{3}{2} kT$. Thay số $1,5 \times 1,38 \times 10^{-23} \times 300$ $= 6,21 \times 10^{-21}$ J. Chú ý đổi $27^\circ\text{C} = 300$ K trước khi tính. Vậy chọn D.
+
+Câu 3. Trong hệ thức $v_{\text{rms}} = \sqrt{3RT/M}$, để thu được tốc độ theo đơn vị m/s khi $R = 8,31$ J/(mol·K) và $T$ theo Kelvin, khối lượng mol $M$ của khí N₂ phải thay là
+*A. $0,028$ kg/mol.
+B. $28$ g/mol.
+C. $14$ g/mol.
+D. $0,014$ kg/mol.
+Lời giải: Khí nitơ trong điều kiện thường là phân tử hai nguyên tử N₂ nên $M = 28$ g/mol. Trong hệ SI, $M$ bắt buộc đổi sang kg/mol tức $0,028$ kg/mol. Vậy chọn A.
+
+Câu 4. Áp suất do các phân tử khí tác dụng lên thành bình khi mật độ $\mu = 2,0 \times 10^{25}$ m⁻³ và động năng tịnh tiến trung bình $6,0 \times 10^{-21}$ J bằng
+A. $1,2 \times 10^5$ Pa.
+*B. $8,0 \times 10^4$ Pa.
+C. $1,8 \times 10^5$ Pa.
+D. $4,0 \times 10^4$ Pa.
+Lời giải: Áp dụng $p = \frac{2}{3} \mu \overline{W_{\text{đ}}}$. Thay số $\frac{2}{3} \times 2,0 \times 10^{25}$ nhân $6,0 \times 10^{-21}$ được $8,0 \times 10^4$ Pa. Vậy chọn B.
+
+Câu 5. Khi nhiệt độ tuyệt đối của một khối khí lí tưởng tăng lên gấp $4$ lần (từ $T$ lên $4T$), tốc độ căn quân phương $v_{\text{rms}}$ của phân tử khí thay đổi thế nào?
+A. Giảm đi $2$ lần.
+B. Tăng lên $4$ lần.
+*C. Tăng lên $2$ lần.
+D. Tăng lên $16$ lần.
+Lời giải: Vì $v_{\text{rms}} = \sqrt{3RT/M}$ tỉ lệ thuận với $\sqrt{T}$, nên khi $T$ tăng $4$ lần thì $v_{\text{rms}}$ tăng $\sqrt{4} = 2$ lần. Đừng nhầm với động năng tăng $4$ lần. Vậy chọn C.
+
 [BÀI HỌC]
 Nhãn: 2.4
 Tiêu đề: Nội năng khí lí tưởng, công và chu trình
@@ -341,6 +806,42 @@ Tổng quát cho một chu trình kín chạy thuận chiều kim đồng hồ t
 Hình: chu-trinh-pv.svg | Chu trình 1-2-3-4 trên hệ (p, V): 1→2 đẳng tích nhận 2250 J, 2→3 đẳng áp nhận 8750 J và sinh công 3500 J, 3→4 đẳng tích, 4→1 đẳng áp nhận công 1400 J, công ròng 2100 J
 
 Trên hình minh họa chu trình vừa nêu, hãy để ý sự khác biệt giữa hai đoạn nhận nhiệt: ở đoạn đẳng tích 1→2, toàn bộ 2250 J nhiệt lượng nhận vào đều chuyển thành nội năng ($\Delta U_{12} = Q_{12}$); nhưng ở đoạn đẳng áp 2→3, khí vừa tăng nhiệt độ vừa đẩy pit-tông dãn nở nên phần lớn nhiệt lượng nhận vào (8750 J) phải chi cho cả nội năng (+5250 J) lẫn công thực hiện (3500 J). Chính phần công mất lại khi nén đẳng áp 4→1 (1400 J) làm công ròng của cả chu trình còn 2100 J, ứng với hiệu suất 19,09%.
+
+[CÂU HỎI NHANH]
+Câu 1. Một khối khí lí tưởng đơn nguyên tử dãn nở đẳng áp ở áp suất $2,0 \times 10^5$ Pa từ thể tích $3,0$ lít lên $5,0$ lít. Theo quy ước $\Delta U = A + Q$, công $A$ khí **nhận được** là
+A. $+400$ J.
+B. $+1600$ J.
+C. $-400000$ J.
+*D. $-400$ J.
+Lời giải: Đổi độ tăng thể tích $\Delta V = 5,0 - 3,0 = 2,0$ lít $= 2,0 \times 10^{-3}$ m³. Công khí thực hiện là $p\Delta V = 2,0 \times 10^5 \times 2,0 \times 10^{-3} = 400$ J. Vì khí dãn nở sinh công nên công khí nhận được là $A = -400$ J. Vậy chọn D.
+
+Câu 2. Nội năng của $2,0$ mol khí heli (đơn nguyên tử) tăng thêm bao nhiêu khi nhiệt độ khí tăng từ $300$ K lên $350$ K? Lấy $R = 8,31$ J/(mol·K).
+*A. $1246,5$ J.
+B. $831$ J.
+C. $1662$ J.
+D. $415,5$ J.
+Lời giải: Với khí lí tưởng đơn nguyên tử: $\Delta U = \frac{3}{2} n R \Delta T$. Thay số $1,5 \times 2,0 \times 8,31 \times 50$ $= 3 \times 8,31 \times 50 = 1246,5$ J. Vậy chọn A.
+
+Câu 3. Khối khí biến đổi đẳng tích trong bình thép cứng làm nhiệt độ tăng từ $300$ K lên $450$ K. Nhận định nào đúng về công $A$ và độ biến thiên nội năng $\Delta U$?
+A. Khí sinh công dương lớn và $\Delta U = 0$.
+*B. Công $A = 0$, nên toàn bộ nhiệt lượng nhận vào làm tăng nội năng ($\Delta U = Q$).
+C. Nhiệt lượng $Q = 0$ vì thể tích không đổi.
+D. Nội năng giảm vì áp suất tăng.
+Lời giải: Trong quá trình đẳng tích, pit-tông không dịch chuyển ($\Delta V = 0$) nên công $A = 0$. Theo Định luật I, $\Delta U = Q$: mọi nhiệt lượng khí nhận vào đều chuyển thành nội năng. Vậy chọn B.
+
+Câu 4. Một động cơ nhiệt hoạt động theo chu trình khép kín, trong mỗi chu trình nhận $800$ J nhiệt lượng từ nguồn nóng và tỏa $560$ J cho nguồn lạnh. Công ròng sinh ra và hiệu suất động cơ là
+A. $240$ J và $70\%$.
+B. $1360$ J và $30\%$.
+*C. $240$ J và $30\%$.
+D. $560$ J và $42\%$.
+Lời giải: Trong một chu trình kín $\Delta U = 0$, công ròng khí thực hiện là $A' = Q_{\text{nhận}} - Q_{\text{tỏa}} = 800 - 560 = 240$ J. Hiệu suất chu trình $H = A'/Q_{\text{nhận}} = 240/800 = 0,30 = 30\%$. Vậy chọn C.
+
+Câu 5. Trong chu trình khí trên đồ thị $(p, V)$ chạy thuận chiều kim đồng hồ, đại lượng nào sau đây đúng bằng diện tích miền kín bao bởi chu trình?
+A. Tổng nhiệt lượng khí nhận vào trong chu trình.
+B. Độ biến thiên nội năng của cả chu trình.
+C. Tổng công suất tức thời của động cơ.
+*D. Công ròng mà khối khí thực hiện trong cả chu trình.
+Lời giải: Phần dãn nở có áp suất cao hơn nên sinh công lớn hơn phần nén lại ở áp suất thấp; hiệu hai diện tích đó chính là diện tích phần miền kín bao bởi chu trình và bằng công ròng khí thực hiện. Vậy chọn D.
 
 [BÀI HỌC]
 Nhãn: DẠNG 1 · 2.5
@@ -365,6 +866,42 @@ Một lốp xe đạp thể tích cố định 2,5 lít ban đầu chứa không
 Lời giải:
 Áp dụng bảo toàn số mol $n_{\text{cuối}} = n_{\text{đầu}} + N \cdot n_{\text{mỗi lần bơm}}$, ta viết $\frac{p_1 V_0}{R T_1} = \frac{p_0 V_0}{R T_0} + N \frac{p_0 \Delta V}{R T_0} \implies p_1 = p_0 \frac{T_1}{T_0} \left(1 + \frac{N \Delta V}{V_0}\right) = 1,0 \times \frac{315}{300} \times \left(1 + \frac{40 \times 0,125}{2,5}\right) = 1,05 \times 3 = 3,15$ atm.
 
+[CÂU HỎI NHANH]
+Câu 1. Khi xả bớt khí ra khỏi bình thép cứng ở nhiệt độ không đổi (áp suất giảm), vì sao không được áp dụng trực tiếp định luật Boyle $p_1 V_1 = p_2 V_2$ cho phần khí còn lại trong bình?
+*A. Vì khối lượng (số mol) khí trong bình đã thay đổi, phải dùng phương trình Clapeyron.
+B. Vì định luật Boyle chỉ đúng cho chất lỏng.
+C. Vì áp suất khí luôn tăng khi xả khí.
+D. Vì nhiệt độ bình không thể đổi sang Kelvin.
+Lời giải: Định luật Boyle và phương trình trạng thái chỉ áp dụng cho một //khối lượng khí xác định//. Khi xả hoặc bơm khí, số mol thay đổi nên phải viết Clapeyron cho từng trạng thái. Vậy chọn A.
+
+Câu 2. Một bình kín cứng chứa khí ở nhiệt độ không đổi $300$ K và áp suất $6,0$ atm. Mở van xả bớt khí cho đến khi áp suất giảm còn $4,5$ atm ở cùng nhiệt độ $300$ K. Phần trăm khối lượng khí đã thoát ra so với ban đầu là
+A. $33,3\%$.
+*B. $25,0\%$.
+C. $75,0\%$.
+D. $20,0\%$.
+Lời giải: Do $V$ và $T$ không đổi, từ $pV = (m/M)RT$ suy ra $m_2/m_1 = p_2/p_1 = 4,5/6,0 = 0,75$. Vậy khối lượng còn lại là $75\%$, phần khí đã thoát ra là $1 - 0,75 = 0,25 = 25,0\%$. Vậy chọn B.
+
+Câu 3. Một bình lốp xe thể tích cố định $4,0$ lít chứa không khí ở $1,0$ atm và $300$ K. Dùng bơm tay mỗi lần hút $0,20$ lít không khí ngoài trời ($1,0$ atm, $300$ K) bơm vào, nhiệt độ giữ nguyên $300$ K. Sau $30$ lần bơm, áp suất trong lốp là
+A. $1,5$ atm.
+B. $2,0$ atm.
+*C. $2,5$ atm.
+D. $3,0$ atm.
+Lời giải: Bảo toàn số mol ở cùng nhiệt độ: $p_1 V_0 = p_0(V_0 + N \Delta V)$. Suy ra $p_1 = 1,0 \times (1 + 30 \times 0,20 / 4,0)$ $= 1 + 1,5 = 2,5$ atm. Vậy chọn C.
+
+Câu 4. Một bình cứng chứa khí ở $27^\circ\text{C}$ ($300$ K) và áp suất $2,0$ atm. Đun nóng bình lên $77^\circ\text{C}$ ($350$ K), sau đó mở van xả bớt khí ở nguyên $350$ K để áp suất quay về $2,0$ atm. Phần trăm khối lượng khí đã xả so với ban đầu xấp xỉ
+A. $16,7\%$.
+B. $85,7\%$.
+C. $20,0\%$.
+*D. $14,3\%$.
+Lời giải: Sau khi đun $T_2 = 350$ K, xả về áp suất ban đầu $p_1$ nên $m_2/m_1 = T_1/T_2 = 300/350 = 6/7$. Khối lượng đã xả là $(1 - 6/7) \times 100\% = 100\%/7 \approx 14,3\%$. Chú ý chia cho $T_2 = 350$ K chứ không chia cho $300$ K. Vậy chọn D.
+
+Câu 5. Một bóng thám không dung tích cứng $2,0$ lít ban đầu chứa khí ở $1,0$ atm, $300$ K. Người ta bơm thêm vào bình một lượng khí bằng đúng khối lượng khí ban đầu, đồng thời nhiệt độ tăng lên $330$ K. Áp suất khí trong bình lúc sau là
+*A. $2,2$ atm.
+B. $2,0$ atm.
+C. $1,1$ atm.
+D. $4,4$ atm.
+Lời giải: Khối lượng (số mol) tăng gấp $2$ lần và nhiệt độ tuyệt đối tăng tỉ số $330/300 = 1,1$. Từ $p = nRT/V$, áp suất lúc sau là $p_2 = 1,0 \times 2 \times 1,1 = 2,2$ atm. Vậy chọn A.
+
 [BÀI HỌC]
 Nhãn: DẠNG 2 · 2.6
 Tiêu đề: Cột thủy ngân bị tràn khi lật ngược ống
@@ -378,6 +915,42 @@ Lời giải:
 Khi đầu hở hướng lên, áp suất khí là $p_1 = 76 + 20 = 96$ cmHg. Ở bước **kiểm tra điều kiện tràn**, giả sử thủy ngân không tràn thì khi úp ngược $p_2 = 76 - 20 = 56$ cmHg, theo định luật Boyle chiều dài cột khí sẽ là $l_2 = 50 \times \frac{96}{56} \approx 85,71$ cm; vì $85,71 + 20 = 105,71$ cm > 100 cm nên **thủy ngân chắc chắn bị tràn ra ngoài**.
 
 Gọi chiều dài cột thủy ngân còn lại trong ống là $x$ (cm, $0 < x < 20$); lúc này cột thủy ngân nằm sát miệng ống nên cột khí dài $100 - x$ và áp suất là $76 - x$. Áp dụng định luật Boyle: $(76 - x)(100 - x) = 96 \times 50 = 4800 \iff x^2 - 176x + 2800 = 0$. Nghiệm thỏa $x < 20$ là $x = \frac{176 - \sqrt{176^2 - 4 \times 2800}}{2} \approx 17,69$ cm, suy ra đoạn thủy ngân tràn ra ngoài dài 20 − 17,69 = 2,31 cm.
+
+[CÂU HỎI NHANH]
+Câu 1. Một ống thủy tinh một đầu kín, đặt thẳng đứng đầu hở hướng lên, chứa cột không khí bị giam bởi cột thủy ngân dài $16$ cm. Biết áp suất khí quyển là $76$ cmHg. Áp suất của cột không khí bị giam là
+A. $60$ cmHg.
+*B. $92$ cmHg.
+C. $76$ cmHg.
+D. $16$ cmHg.
+Lời giải: Khi đầu hở hướng lên, cột thủy ngân đè nặng lên cột khí phía dưới nên áp suất khí bằng tổng áp suất khí quyển và áp suất cột thủy ngân: $p = 76 + 16 = 92$ cmHg. Vậy chọn B.
+
+Câu 2. Trong bài toán lật ngược ống thủy tinh một đầu hở xuống dưới ở nhiệt độ không đổi, bước đầu tiên để biết thủy ngân có bị tràn ra ngoài hay không là
+A. Mặc định thủy ngân luôn chảy hết ra ngoài.
+B. Bỏ qua áp suất khí quyển $p_0$.
+*C. Giả sử thủy ngân không tràn, tính chiều dài mới $l_2$ theo Boyle rồi so $l_2 + h$ với chiều dài ống $L$.
+D. Lấy ngay $l_2 = L - h$ mà không kiểm tra.
+Lời giải: Khi úp ngược, áp suất khí giảm xuống $p_0 - h$ nên cột khí dãn dài ra. Nếu giả sử không tràn mà $l_2 + h > L$ thì chứng tỏ khí đẩy thủy ngân vượt miệng ống, lúc đó mới kết luận có tràn. Vậy chọn C.
+
+Câu 3. Ống thủy tinh thẳng dài $80$ cm có một đầu kín, đầu hở hướng lên. Cột thủy ngân dài $16$ cm giam cột khí dài $30$ cm ở nhiệt độ không đổi ($p_0 = 76$ cmHg). Đặt ống nằm ngang, chiều dài cột khí bằng
+A. $24,8$ cm.
+B. $46,0$ cm.
+C. $30,0$ cm.
+*D. $36,3$ cm.
+Lời giải: Lúc đầu $p_1 = 76 + 16 = 92$ cmHg, $l_1 = 30$ cm. Khi nằm ngang, cột thủy ngân không đè theo phương đứng nên $p_2 = p_0 = 76$ cmHg. Theo Boyle: $l_2 = 30 \times 92 / 76 \approx 36,3$ cm (tổng $36,3 + 16 = 52,3 < 80$ cm nên không tràn). Vậy chọn D.
+
+Câu 4. Cũng ống dài $80$ cm ở trên ($p_0 = 76$ cmHg, $h = 16$ cm, $l_1 = 30$ cm khi đầu hở lên trên), nay lật úp đầu hở hướng xuống dưới. Thủy ngân có tràn không?
+*A. Không tràn, vì chiều dài mới $l_2 = 46$ cm và $46 + 16 = 62$ cm $< 80$ cm.
+B. Có tràn, vì $l_2$ luôn lớn hơn $80$ cm.
+C. Không tràn, vì cột khí co ngắn lại còn $20$ cm.
+D. Toàn bộ thủy ngân rơi ra ngoài.
+Lời giải: Giả sử không tràn: $p_2 = 76 - 16 = 60$ cmHg. Theo Boyle: $l_2 = 30 \times 92 / 60 = 46$ cm. Tổng chiều dài $46 + 16 = 62$ cm $< 80$ cm, nên thủy ngân nằm gọn trong ống và không bị tràn. Vậy chọn A.
+
+Câu 5. Khi thủy ngân chắc chắn bị tràn khỏi một ống dài $L$ úp ngược (đầu hở xuống dưới, áp suất khí quyển $p_0$) và còn lại đoạn thủy ngân dài $x$ sát miệng ống, phương trình Boyle viết đúng là
+A. $p_1 l_1 = (p_0 + x)(L - x)$.
+*B. $p_1 l_1 = (p_0 - x)(L - x)$.
+C. $p_1 l_1 = (p_0 - x) L$.
+D. $p_1 l_1 = p_0 (L - x)$.
+Lời giải: Thủy ngân tràn sát mép dưới nên phần khí chiếm đoạn còn lại $L - x$. Do đầu hở hướng xuống dưới, áp suất khí bên trong nhỏ hơn khí quyển: $p_2 = p_0 - x$. Nhân lại được $p_1 l_1 = (p_0 - x)(L - x)$. Vậy chọn B.
 
 [BÀI HỌC]
 Nhãn: DẠNG 3 · 2.7
@@ -395,10 +968,45 @@ Vì đáy khinh khí cầu để hở, áp suất khí nóng bên trong luôn c�
 
 Vì $\rho$ tỉ lệ nghịch với $T$ khi áp suất không đổi, ta có $T_2 = T_1 \frac{\rho_{\text{ngoài}}}{\rho_{\text{trong}}} = 293 \times \frac{1,2065}{0,9965} \approx 354,74$ K, ứng với nhiệt độ tối thiểu 354,74 − 273 ≈ 81,7 °C.
 
+[CÂU HỎI NHANH]
+Câu 1. Vì sao khi đốt nóng không khí trong một khinh khí cầu **hở đáy**, lực đẩy Archimedes của không khí ngoài lên vỏ khí cầu không đổi nhưng tổng trọng lượng của khí cầu lại giảm?
+A. Vì áp suất khí nóng bên trong tăng lên đẩy mặt đất xuống.
+B. Vì nhiệt nóng chảy của vỏ khí cầu tăng.
+*C. Vì áp suất bên trong bằng áp suất khí quyển nên khí nóng dãn thoát bớt ra ngoài, làm khối lượng riêng $\rho_{\text{trong}}$ giảm.
+D. Vì khí nóng có lực hút ngược hướng trọng lực.
+Lời giải: Do đáy để hở, $p_{\text{trong}} = p_0$. Từ Clapeyron $\rho = p_0 M/(RT)$, khi tăng $T$ thì $\rho_{\text{trong}}$ giảm (một phần khí thoát qua đáy), làm khối lượng khí trong khoang nhẹ đi. Vậy chọn C.
+
+Câu 2. Một khinh khí cầu hở đáy có thể tích khoang $1000$ m³, không khí ngoài ở $300$ K có khối lượng riêng $1,20$ kg/m³. Nếu đun nóng không khí trong khoang lên $400$ K, khối lượng riêng khí bên trong còn
+A. $1,60$ kg/m³.
+B. $1,00$ kg/m³.
+C. $0,80$ kg/m³.
+*D. $0,90$ kg/m³.
+Lời giải: Áp suất không đổi nên $\rho$ tỉ lệ nghịch với $T$: $\rho_{\text{trong}} = \rho_{\text{ngoài}} \cdot (T_1/T_2)$. Thay số $1,20 \times (300/400) = 0,90$ kg/m³. Vậy chọn D.
+
+Câu 3. Với khinh khí cầu thể tích $1000$ m³ vừa xét ($\rho_{\text{ngoài}} = 1,20$ kg/m³, $\rho_{\text{trong}} = 0,90$ kg/m³), khối lượng tối đa của vỏ, giỏ và hành khách để khí cầu bắt đầu nhấc khỏi mặt đất là
+*A. $300$ kg.
+B. $900$ kg.
+C. $1200$ kg.
+D. $210$ kg.
+Lời giải: Điều kiện cất cánh là lực đẩy Archimedes cân bằng tổng trọng lượng: $\rho_{\text{ngoài}} V = m_0 + \rho_{\text{trong}} V$. Suy ra $m_0 = (1,20 - 0,90) \times 1000 = 300$ kg. Vậy chọn A.
+
+Câu 4. Một quả bóng bay nhỏ hở đáy thể tích $100$ m³ nặng $20$ kg (vỏ và tải). Không khí ngoài có $\rho_{\text{ngoài}} = 1,20$ kg/m³ ở $27^\circ\text{C}$ ($300$ K). Nhiệt độ tối thiểu của khí trong bóng để bóng bắt đầu bay lên là
+A. $300$ K.
+*B. $360$ K.
+C. $400$ K.
+D. $330$ K.
+Lời giải: Khối lượng riêng khí trong bóng cần đạt $\rho_{\text{trong}} = \rho_{\text{ngoài}} - m_0/V$, tức $1,20 - 20/100 = 1,00$ kg/m³. Vì $\rho T = \text{const}$, suy ra $T_2 = 300 \times (1,20/1,00) = 360$ K (tức $87^\circ\text{C}$). Vậy chọn B.
+
+Câu 5. So sánh hai ngày bay với cùng một khinh khí cầu hở đáy (tải trọng không đổi): ngày mùa đông lạnh ($10^\circ\text{C}$) và ngày mùa hè nóng ($35^\circ\text{C}$), cùng áp suất khí quyển. Nhận xét nào đúng?
+A. Ngày hè cất cánh dễ hơn vì không khí ngoài nhẹ hơn.
+B. Hai ngày hoàn toàn giống nhau về lực nâng.
+*C. Ngày đông tạo lực nâng lớn hơn ở cùng nhiệt độ khí nóng vì $\rho_{\text{ngoài}}$ lớn hơn.
+D. Ngày đông không thể bay lên vì khí ngoài nặng làm bóng chìm.
+Lời giải: Lực nâng ròng bằng $(\rho_{\text{ngoài}} - \rho_{\text{trong}}) V g$. Ngày đông lạnh hơn nên $\rho_{\text{ngoài}}$ lớn hơn, tạo chênh lệch mật độ lớn hơn và nâng tải tốt hơn (cần đốt ít nhiệt hơn). Vậy chọn C.
+
 [CHƯƠNG]
 Nhãn: CHƯƠNG 3
 Tiêu đề: Từ trường: lực từ, cảm ứng điện từ, dòng điện xoay chiều và sóng điện từ
-
 
 [BÀI HỌC]
 Nhãn: 3.1
@@ -420,6 +1028,42 @@ Chiều đường sức từ của dòng điện xác định theo **quy tắc n
 - **Trong lòng ống dây hình trụ dài** $l$ (m) gồm $N$ vòng (mật độ vòng $n = N/l$): $B = 4\pi \times 10^{-7} \frac{N}{l} I = 4\pi \times 10^{-7} n I$.
 - **Nguyên lí chồng chất từ trường:** $\vec{B} = \vec{B}_1 + \vec{B}_2 + \dots$ (cộng theo quy tắc vectơ).
 
+[CÂU HỎI NHANH]
+Câu 1. Vật nào dưới đây **không** tạo ra từ trường trong không gian xung quanh nó?
+A. Nam châm vĩnh cửu đặt trên bàn.
+B. Dây dẫn thẳng mang dòng điện không đổi.
+C. Chùm hạt prôtôn chuyển động trong chân không.
+*D. Một điện tích điểm đứng yên trong chân không.
+Lời giải: Từ trường chỉ tồn tại quanh nam châm, dòng điện hoặc điện tích chuyển động. Điện tích điểm đứng yên chỉ tạo ra điện trường tĩnh, không sinh ra từ trường. Vậy chọn D.
+
+Câu 2. Đặc điểm nào sau đây **sai** khi nói về đường sức từ?
+*A. Qua mỗi điểm trong từ trường vẽ được hai đường sức cắt nhau.
+B. Mọi đường sức từ đều là đường cong khép kín.
+C. Bên ngoài nam châm, đường sức từ đi ra ở cực Bắc (N) và đi vào ở cực Nam (S).
+D. Nơi từ trường mạnh vẽ các đường sức dày hơn nơi yếu.
+Lời giải: Tại mỗi điểm trong từ trường, kim nam châm cân bằng chỉ có một hướng xác định nên qua mỗi điểm chỉ vẽ được duy nhất một đường sức từ; các đường sức từ không bao giờ cắt nhau. Vậy chọn A.
+
+Câu 3. Dây dẫn thẳng rất dài mang dòng điện cường độ $I = 5,0$ A đặt trong không khí. Độ lớn cảm ứng từ tại điểm cách dây $r = 10$ cm ($0,10$ m) là
+A. $2,0 \times 10^{-5}$ T.
+*B. $1,0 \times 10^{-5}$ T.
+C. $1,0 \times 10^{-6}$ T.
+D. $5,0 \times 10^{-6}$ T.
+Lời giải: Áp dụng $B = 2 \times 10^{-7} I / r$, thay số $2 \times 10^{-7} \times 5,0 / 0,10$ $= 1,0 \times 10^{-5}$ T. Nhớ đổi $10$ cm $= 0,10$ m. Vậy chọn B.
+
+Câu 4. Một ống dây hình trụ dài $l = 0,40$ m gồm $N = 800$ vòng dây quấn đều, có dòng điện $I = 2,0$ A chạy qua trong không khí. Lấy $\pi \approx 3,14$. Độ lớn cảm ứng từ trong lòng ống dây xấp xỉ
+A. $2,51 \times 10^{-3}$ T.
+B. $1,26 \times 10^{-3}$ T.
+*C. $5,02 \times 10^{-3}$ T.
+D. $1,00 \times 10^{-2}$ T.
+Lời giải: Dùng công thức $B = 4\pi \times 10^{-7} (N/l) I$. Thay số $4 \times 3,14 \times 10^{-7}$ nhân $(800/0,40) \times 2,0$ $= 16 \times 3,14 \times 10^{-4}$ $\approx 5,02 \times 10^{-3}$ T. Vậy chọn C.
+
+Câu 5. Hai dây dẫn thẳng song song đặt gần nhau mang hai dòng điện cùng chiều thì chúng tương tác với nhau thế nào?
+A. Đẩy nhau.
+B. Không tương tác lực từ.
+C. Xoay vuông góc với nhau.
+*D. Hút nhau.
+Lời giải: Theo quy tắc nắm tay phải và bàn tay trái, hai dòng điện song song cùng chiều sinh ra lực từ kéo hai dây lại gần nhau (hút nhau); ngược chiều thì đẩy nhau. Vậy chọn D.
+
 [BÀI HỌC]
 Nhãn: 3.2
 Tiêu đề: Lực từ và lực Lorentz
@@ -439,6 +1083,42 @@ Do $\vec{f}_L$ luôn vuông góc với $\vec{v}$, **lực từ không bao giờ 
 
 Khi hạt bay vuông góc với từ trường đều ($\theta = 90^\circ$), nó chuyển động **tròn đều** với bán kính quỹ đạo $R = \frac{m v}{|q| B}$ — kiến thức cốt lõi giải quyết ngay Câu 13 Phần I Đề 2026 về electron chuyển động trong từ trường đều và giải thích hướng lệch của các tia $\alpha, \beta$ ở Chương 4.
 
+[CÂU HỎI NHANH]
+Câu 1. Đoạn dây dẫn thẳng dài $l = 0,50$ m mang dòng điện $I = 4,0$ A đặt vuông góc với đường sức của từ trường đều $B = 0,20$ T. Độ lớn lực từ tác dụng lên đoạn dây là
+*A. $0,40$ N.
+B. $0,20$ N.
+C. $0,80$ N.
+D. $4,0$ N.
+Lời giải: Vì dây vuông góc với $\vec{B}$ nên $\theta = 90^\circ$ ($\sin 90^\circ = 1$). Lực từ $F = B I l \sin\theta = 0,20 \times 4,0 \times 0,50 \times 1 = 0,40$ N. Vậy chọn A.
+
+Câu 2. Nếu đoạn dây mang dòng điện $I = 4,0$ A, dài $0,50$ m đặt trong từ trường đều $B = 0,20$ T sao cho góc hợp bởi dây và $\vec{B}$ là $30^\circ$, độ lớn lực từ khi đó là
+A. $0,40$ N.
+*B. $0,20$ N.
+C. $0,35$ N.
+D. $0$ N.
+Lời giải: Lực từ là $F = B I l \sin 30^\circ = 0,20 \times 4,0 \times 0,50 \times 0,5 = 0,20$ N. Vậy chọn B.
+
+Câu 3. Một đoạn dây dẫn nằm ngang quay chậm trong mặt phẳng nằm ngang chứa các đường sức từ nằm ngang đều để thay đổi góc $\theta$. Nhận xét nào đúng về **phương** và **độ lớn** của lực từ?
+A. Cả phương và độ lớn của lực từ đều giữ nguyên.
+B. Phương lực từ quay theo dây, còn độ lớn không đổi.
+*C. Độ lớn lực từ biến thiên theo $\sin\theta$, còn phương luôn thẳng đứng không đổi.
+D. Lực từ luôn bằng $0$ trong mọi góc quay.
+Lời giải: Lực từ luôn vuông góc với mặt phẳng chứa dây dẫn và $\vec{B}$. Vì mặt phẳng đó là mặt phẳng ngang cố định nên lực từ luôn có phương thẳng đứng; chỉ độ lớn đổi theo $\sin\theta$. Vậy chọn C.
+
+Câu 4. Khi một hạt electron bay vào từ trường đều với vận tốc vuông góc với các đường sức từ (bỏ qua trọng lực), lực Lorentz tác dụng lên hạt có tính chất nào?
+A. Sinh công dương làm tăng động năng của electron.
+B. Sinh công âm làm electron chậm dần đến dừng hẳn.
+C. Kéo electron chuyển động thẳng nhanh dần đều dọc đường sức.
+*D. Luôn vuông góc với vận tốc nên không sinh công, chỉ đổi hướng làm electron chuyển động tròn đều.
+Lời giải: Lực Lorentz luôn vuông góc với vectơ vận tốc $\vec{v}$ nên công suất tức thời bằng $0$: lực không sinh công, giữ nguyên tốc độ và đóng vai trò lực hướng tâm gây chuyển động tròn đều. Vậy chọn D.
+
+Câu 5. Một hạt mang điện $q$ bay vuông góc vào từ trường đều $B$. Với cùng một hạt, nếu tốc độ bay $v$ tăng gấp đôi (giữ nguyên $B$) thì bán kính quỹ đạo tròn $R = mv/(|q|B)$ thay đổi thế nào?
+*A. Tăng gấp $2$ lần.
+B. Giảm một nửa.
+C. Tăng gấp $4$ lần.
+D. Không đổi.
+Lời giải: Từ công thức $R = mv/(|q|B)$, bán kính quỹ đạo tỉ lệ thuận với tốc độ $v$. Do đó $v$ tăng gấp đôi thì $R$ cũng tăng gấp đôi. Vậy chọn A.
+
 [BÀI HỌC]
 Nhãn: THỰC HÀNH · 3.3
 Tiêu đề: Đo độ lớn cảm ứng từ bằng cân dòng điện
@@ -451,6 +1131,42 @@ Quy trình đo chuẩn: trước khi đóng mạch điện khung dây, hiệu ch
 Vì cạnh đáy gồm $N$ đoạn dây song song cùng chịu lực từ theo một chiều, tổng lực từ là $F = N B I l \sin\theta$, suy ra độ lớn cảm ứng từ $B = \frac{F}{N I l \sin\theta}$ (hoặc lấy hệ số góc $k = \frac{\Delta F}{\Delta I}$ của đồ thị tuyến tính $F(I)$ để tính $B = \frac{k}{N l \sin\theta}$). //Biến thể đề thi rất phổ biến:// đặt nam châm chữ U lên **cân điện tử** và cố định một thanh dẫn điện nằm ngang giữa hai cực nam châm.
 
 Theo Định luật III Newton, nếu từ trường nam châm đẩy thanh dây dẫn đi //lên// một lực $F$, thanh dây sẽ đẩy ngược nam châm đi //xuống// một lực cùng độ lớn $F$, làm số chỉ khối lượng trên cân điện tử **tăng thêm** $\Delta m = \frac{F}{g} = \frac{B I l}{g}$ (và giảm đi $\Delta m$ nếu thanh dây bị kéo xuống). Đảo chiều dòng điện hoặc đảo cực nam châm thì lực từ lập tức đổi chiều trong khi độ lớn giữ nguyên.
+
+[CÂU HỎI NHANH]
+Câu 1. Trong thí nghiệm đo độ lớn cảm ứng từ bằng cân dòng điện (treo khung dây $N$ vòng vào lực kế), bước hiệu chỉnh lực kế về $0$ trước khi đóng mạch điện nhằm mục đích gì?
+A. Để khử từ trường Trái Đất ở khu vực đo.
+*B. Để loại trừ trọng lượng của khung dây, giúp số chỉ lực kế sau khi đóng mạch chính là độ lớn lực từ.
+C. Để tăng gấp đôi độ lớn dòng điện chạy qua khung.
+D. Để làm giảm điện trở của dây nối.
+Lời giải: Trước khi có dòng điện, lực kế chỉ trọng lượng của khung dây. Đưa kim về $0$ (trừ bì) giúp khi đóng công tắc, độ chênh lệch số chỉ đọc trực tiếp là lực từ $F$. Vậy chọn B.
+
+Câu 2. Một khung dây $N = 200$ vòng có cạnh đáy dài $l = 0,05$ m nằm vuông góc với từ trường đều giữa hai cực nam châm. Khi dòng điện $I = 0,50$ A, lực từ đo được là $F = 0,10$ N. Độ lớn cảm ứng từ $B$ là
+A. $0,01$ T.
+B. $0,04$ T.
+*C. $0,02$ T.
+D. $0,20$ T.
+Lời giải: Cạnh đáy có $N$ sợi dây song song nên $F = N B I l$. Suy ra $B = F/(N I l) = 0,10 / (200 \times 0,50 \times 0,05) = 0,10 / 5,0 = 0,02$ T. Vậy chọn C.
+
+Câu 3. Trong biến thể thí nghiệm đặt nam châm chữ U lên cân điện tử và cố định thanh dẫn nằm ngang giữa hai cực: nếu từ trường đẩy thanh dây đi **lên** một lực $0,049$ N ($g = 9,8$ m/s²) thì số chỉ cân điện tử thay đổi thế nào?
+A. Giảm đi $5,0$ g.
+B. Không thay đổi.
+C. Tăng thêm $49$ g.
+*D. Tăng thêm $5,0$ g.
+Lời giải: Theo định luật III Newton, nam châm đẩy thanh dây lên $0,049$ N thì thanh dây đẩy ngược nam châm xuống $0,049$ N, làm cân tăng thêm $\Delta m = F/g = 0,049/9,8 = 0,005$ kg $= 5,0$ g. Vậy chọn D.
+
+Câu 4. Cũng trong thí nghiệm đặt nam châm lên cân điện tử, khi giữ nguyên độ lớn dòng điện nhưng **đảo chiều dòng điện** chạy qua thanh dẫn thì hiện tượng nào xảy ra?
+*A. Chiều lực từ đảo ngược nên độ lệch số chỉ cân đổi dấu (tăng thành giảm hoặc ngược lại) nhưng cùng độ lớn.
+B. Cân luôn chỉ $0$ g.
+C. Số chỉ cân tăng gấp đôi.
+D. Từ trường giữa hai cực nam châm biến mất.
+Lời giải: Đảo chiều dòng điện giữ nguyên $B, I, l, \theta$ nên độ lớn lực từ không đổi, nhưng theo quy tắc bàn tay trái chiều lực đổi ngược $180^\circ$, làm phản lực lên nam châm đổi từ đẩy xuống sang kéo lên (hoặc ngược lại). Vậy chọn A.
+
+Câu 5. Từ đồ thị đường thẳng $F(I)$ thu được trong thí nghiệm cân dòng điện ($N = 100$ vòng, $l = 0,04$ m, $\theta = 90^\circ$), hệ số góc là $k = \Delta F / \Delta I = 0,20$ N/A. Giá trị cảm ứng từ $B$ là
+A. $0,02$ T.
+*B. $0,05$ T.
+C. $0,50$ T.
+D. $0,80$ T.
+Lời giải: Vì $F = (N B l) I$, hệ số góc đồ thị là $k = N B l$. Do đó $B = k/(N l) = 0,20 / (100 \times 0,04) = 0,20 / 4,0 = 0,05$ T. Vậy chọn B.
 
 [BÀI HỌC]
 Nhãn: 3.4
@@ -476,6 +1192,42 @@ Nếu thanh trượt trên hai thanh ray nối kín qua điện trở $R$, chi�
 
 Lực từ $\vec{F}_t$ tác dụng lên thanh mang dòng cảm ứng luôn hướng **ngược lại để cản trở chuyển động** của thanh, phù hợp với định luật Lenz và định luật bảo toàn năng lượng (công cơ học thắng lực từ cản chuyển hóa hoàn toàn thành nhiệt năng tỏa ra trên điện trở $R$).
 
+[CÂU HỎI NHANH]
+Câu 1. Một khung dây phẳng gồm $N = 50$ vòng, diện tích mỗi vòng $S = 0,02$ m² đặt trong từ trường đều $B = 0,40$ T sao cho vectơ $\vec{B}$ hợp với **mặt phẳng khung** góc $30^\circ$. Từ thông qua khung dây là
+A. $0,346$ Wb.
+B. $0,40$ Wb.
+*C. $0,20$ Wb.
+D. $0,10$ Wb.
+Lời giải: Chú ý bẫy góc: đề cho góc với //mặt phẳng khung// $\beta = 30^\circ$, nên góc $\alpha$ với pháp tuyến $\vec{n}$ là $90^\circ - 30^\circ = 60^\circ$. Từ thông $\Phi = N B S \cos 60^\circ = 50 \times 0,40 \times 0,02 \times 0,5 = 0,20$ Wb. Vậy chọn C.
+
+Câu 2. Theo định luật Faraday, độ lớn suất điện động cảm ứng xuất hiện trong một mạch kín tỉ lệ thuận với đại lượng nào?
+A. Độ lớn tức thời của từ thông qua mạch.
+B. Điện trở toàn phần của mạch kín.
+C. Chiều dài dây dẫn nối với nguồn điện.
+*D. Tốc độ biến thiên của từ thông qua mạch.
+Lời giải: Công thức Faraday $|e_c| = |\Delta \Phi / \Delta t|$ cho biết suất điện động cảm ứng phụ thuộc vào mức độ biến thiên nhanh hay chậm của từ thông, không phụ thuộc giá trị từ thông lớn hay nhỏ tại một thời điểm. Vậy chọn D.
+
+Câu 3. Từ thông qua một cuộn dây giảm đều từ $0,60$ Wb xuống $0,10$ Wb trong khoảng thời gian $0,25$ s. Độ lớn suất điện động cảm ứng trong cuộn dây là
+*A. $2,0$ V.
+B. $2,4$ V.
+C. $0,4$ V.
+D. $0,125$ V.
+Lời giải: Áp dụng $|e_c| = |\Delta \Phi| / \Delta t = |0,10 - 0,60| / 0,25 = 0,50 / 0,25 = 2,0$ V. Vậy chọn A.
+
+Câu 4. Theo định luật Lenz, khi đưa cực Bắc (N) của một thanh nam châm lại **gần** một vòng dây kín (làm từ thông xuyên qua vòng tăng lên), chiều dòng điện cảm ứng trong vòng dây sinh ra từ trường cảm ứng $\vec{B}_c$ có hướng nào?
+A. Cùng chiều với từ trường $\vec{B}$ của nam châm.
+*B. Ngược chiều với từ trường $\vec{B}$ của nam châm để chống lại sự tăng từ thông.
+C. Vuông góc với mặt phẳng chứa trục nam châm.
+D. Bằng không vì vòng dây không có pin.
+Lời giải: Định luật Lenz phát biểu từ trường cảm ứng chống lại nguyên nhân sinh ra nó: khi từ thông tăng, $\vec{B}_c$ hướng ngược chiều $\vec{B}$ ban đầu để kìm hãm độ tăng đó. Vậy chọn B.
+
+Câu 5. Một thanh kim loại dài $l = 0,50$ m chuyển động tịnh tiến với tốc độ $v = 4,0$ m/s theo phương vuông góc với thanh và vuông góc với từ trường đều $B = 0,30$ T. Độ lớn suất điện động cảm ứng giữa hai đầu thanh là
+A. $0,15$ V.
+B. $1,20$ V.
+*C. $0,60$ V.
+D. $0,30$ V.
+Lời giải: Dùng công thức suất điện động cảm ứng trong thanh chuyển động cắt đường sức: $|e_c| = B l v \sin 90^\circ = 0,30 \times 0,50 \times 4,0 = 0,60$ V. Vậy chọn C.
+
 [BÀI HỌC]
 Nhãn: 3.5
 Tiêu đề: Dòng điện xoay chiều và máy phát điện xoay chiều
@@ -497,6 +1249,42 @@ Trong máy phát công suất lớn, phần cảm có $p$ cặp cực thường 
 
 Các quy tắc an toàn điện bắt buộc nhớ cho phần lí thuyết gồm: lắp thiết bị đóng ngắt đúng vị trí, chọn thiết bị chất lượng phù hợp, không chạm vào dụng cụ điện khi tay ướt hoặc vào dây hở chưa ngắt nguồn, tránh dùng thiết bị khi đang sạc, ngắt nguồn điện khi có giông sét, và kiểm tra bảo trì định kì.
 
+[CÂU HỎI NHANH]
+Câu 1. Một dòng điện xoay chiều có cường độ cực đại $I_0 = 4\sqrt{2}$ A. Cường độ dòng điện hiệu dụng (số chỉ ampe kế xoay chiều) là
+A. $8,0$ A.
+B. $2,83$ A.
+C. $2,0$ A.
+*D. $4,0$ A.
+Lời giải: Liên hệ giữa giá trị hiệu dụng và cực đại là $I = I_0 / \sqrt{2} = 4\sqrt{2} / \sqrt{2} = 4,0$ A. Số chỉ của ampe kế xoay chiều luôn là giá trị hiệu dụng. Vậy chọn D.
+
+Câu 2. Trong máy phát điện xoay chiều, suất điện động cảm ứng tức thời $e(t)$ và từ thông qua khung dây $\Phi(t)$ có quan hệ pha thế nào?
+*A. Cùng tần số và $e(t)$ trễ pha $\pi/2$ so với $\Phi(t)$.
+B. Cùng tần số và cùng pha.
+C. Cùng tần số và ngược pha.
+D. Cùng tần số và $e(t)$ sớm pha $\pi$ so với $\Phi(t)$.
+Lời giải: Vì $\Phi(t) = \Phi_0 \cos(\omega t + \varphi_0)$ nên $e(t) = -\Phi'(t) = \omega \Phi_0 \cos(\omega t + \varphi_0 - \pi/2)$, nghĩa là $e(t)$ trễ pha $\pi/2$ so với $\Phi(t)$. Vậy chọn A.
+
+Câu 3. Một máy phát điện xoay chiều có phần cảm (rôto) gồm $p = 4$ cặp cực quay với tốc độ $n = 750$ vòng/phút. Tần số dòng điện phát ra là
+A. $3000$ Hz.
+*B. $50$ Hz.
+C. $100$ Hz.
+D. $25$ Hz.
+Lời giải: Đổi tốc độ quay sang vòng/giây: $750/60 = 12,5$ vòng/s. Áp dụng $f = n \cdot p = 12,5 \times 4 = 50$ Hz (hoặc dùng trực tiếp $f = np/60 = 750 \times 4 / 60 = 50$ Hz). Vậy chọn B.
+
+Câu 4. Mạng điện dân dụng ở Việt Nam có thông số ghi trên thiết bị là $220$ V – $50$ Hz. Trong $1$ giây, dòng điện xoay chiều này đổi chiều bao nhiêu lần?
+A. $25$ lần.
+B. $50$ lần.
+*C. $100$ lần.
+D. $220$ lần.
+Lời giải: Mỗi chu kì dòng điện xoay chiều đổi chiều $2$ lần. Với tần số $f = 50$ Hz ($50$ chu kì trong $1$ giây), dòng điện đổi chiều $2 \times 50 = 100$ lần mỗi giây. Vậy chọn C.
+
+Câu 5. Thao tác nào sau đây vi phạm quy tắc an toàn điện trong sinh hoạt?
+A. Ngắt cầu dao hoặc aptomat trước khi sửa ổ cắm.
+B. Dùng thiết bị điện có lớp vỏ cách điện nguyên vẹn.
+C. Ngắt nguồn các thiết bị nhạy cảm khi có giông sét lớn.
+*D. Chạm tay còn ướt vào phích cắm hoặc dùng điện thoại khi đang sạc bằng bộ sạc hở dây.
+Lời giải: Nước làm giảm mạnh điện trở da người, khiến dòng điện dễ đi qua cơ thể gây nguy hiểm; dây sạc hở khi vừa sạc vừa dùng tiềm ẩn nguy cơ giật điện. Vậy chọn D.
+
 [BÀI HỌC]
 Nhãn: 3.6
 Tiêu đề: Máy biến áp, truyền tải điện năng và đàn ghi ta điện
@@ -510,6 +1298,42 @@ Khi truyền công suất điện $P$ đi xa trên đường dây có điện tr
 
 Nam châm vĩnh cửu làm đoạn dây đàn bằng thép ngay phía trên nó bị **nhiễm từ**; khi gảy đàn, dây thép dao động làm **từ thông xuyên qua cuộn dây biến thiên** với đúng tần số dao động của dây đàn, tạo ra dòng điện cảm ứng cùng tần số đưa tới bộ khuếch đại và phát ra loa. Nếu thay dây thép bằng dây nylon thì đàn ghi ta điện sẽ không phát ra tiếng vì nylon không bị nhiễm từ.
 
+[CÂU HỎI NHANH]
+Câu 1. Vì sao lõi sắt của máy biến áp không được đúc thành một khối thép đặc mà phải ghép từ nhiều lá sắt hoặc thép pha silicon mỏng cách điện với nhau?
+*A. Để giảm hao phí năng lượng do dòng điện xoáy (dòng Foucault) chạy trong lõi.
+B. Để tăng khối lượng cho máy đứng vững hơn.
+C. Để máy biến áp dùng được cho cả nguồn pin một chiều.
+D. Để làm giảm điện trở của hai cuộn dây đồng.
+Lời giải: Ghép các lá thép silicon mỏng cách điện song song đường sức từ làm tăng điện trở trên đường chạy của dòng Foucault, qua đó giảm mạnh tổn hao tỏa nhiệt trong lõi thép. Vậy chọn A.
+
+Câu 2. Nếu mắc cuộn sơ cấp của một máy biến áp lí tưởng vào nguồn pin một chiều không đổi $12$ V (đóng mạch ổn định), điện áp ở cuộn thứ cấp khi ổn định bằng bao nhiêu?
+A. $24$ V nếu $N_2 = 2N_1$.
+*B. $0$ V.
+C. $12$ V.
+D. $6$ V nếu $N_2 = N_1/2$.
+Lời giải: Dòng điện một chiều không đổi tạo từ thông không biến thiên qua lõi sắt. Theo định luật Faraday $e = -\Delta \Phi / \Delta t = 0$, nên máy biến áp không hoạt động với dòng điện một chiều ổn định. Vậy chọn B.
+
+Câu 3. Một máy biến áp lí tưởng có cuộn sơ cấp $N_1 = 1000$ vòng nối với điện áp hiệu dụng $U_1 = 220$ V ($50$ Hz). Cuộn thứ cấp có $N_2 = 100$ vòng. Điện áp hiệu dụng và tần số ở cuộn thứ cấp là
+A. $2200$ V và $50$ Hz.
+B. $22$ V và $5$ Hz.
+*C. $22$ V và $50$ Hz.
+D. $22$ V và $500$ Hz.
+Lời giải: Dùng công thức $U_2 = U_1 (N_2/N_1) = 220 \times (100/1000) = 22$ V. Máy biến áp chỉ thay đổi điện áp và cường độ dòng điện, giữ nguyên tần số $50$ Hz. Vậy chọn C.
+
+Câu 4. Khi truyền tải cùng một công suất điện $P$ đi xa trên cùng đường dây điện trở $R$ (hệ số $\cos\varphi$ không đổi), nếu tăng điện áp phát $U$ lên gấp $5$ lần bằng máy tăng áp thì công suất hao phí trên dây giảm đi bao nhiêu lần?
+A. $5$ lần.
+B. $10$ lần.
+C. $50$ lần.
+*D. $25$ lần.
+Lời giải: Công suất hao phí tỏa nhiệt là $\Delta P = P^2 R / (U^2 \cos^2\varphi)$, tỉ lệ nghịch với $U^2$. Khi $U$ tăng $5$ lần thì $\Delta P$ giảm $5^2 = 25$ lần. Vậy chọn D.
+
+Câu 5. Vì sao nếu thay toàn bộ dây đàn bằng thép trên một cây **đàn ghi ta điện** bằng dây nylon thì khi gảy đàn sẽ không phát ra âm thanh qua loa?
+*A. Vì nylon không bị nhiễm từ nên khi dao động không làm biến thiên từ thông qua cuộn cảm ứng.
+B. Vì nylon không thể dao động tạo sóng cơ học.
+C. Vì nylon dẫn điện quá mạnh làm chập cháy âm li.
+D. Vì đàn ghi ta điện cần hộp cộng hưởng gỗ rỗng.
+Lời giải: Bộ thu âm (pickup) của đàn ghi ta điện hoạt động dựa vào cảm ứng điện từ: nam châm làm dây thép nhiễm từ, dây rung làm đổi từ thông trong cuộn dây. Dây nylon không nhiễm từ nên không sinh dòng cảm ứng. Vậy chọn A.
+
 [BÀI HỌC]
 Nhãn: 3.7
 Tiêu đề: Điện từ trường và mô hình sóng điện từ
@@ -518,6 +1342,42 @@ Tiêu đề: Điện từ trường và mô hình sóng điện từ
 Hai trường gắn kết thống nhất thành **điện từ trường** và lan truyền trong không gian dưới dạng **sóng điện từ**.
 
 Sóng điện từ có năm đặc trưng cốt lõi: truyền được trong các môi trường vật chất và cả chân không (với tốc độ cực đại $c \approx 3 \times 10^8$ m/s, bước sóng $\lambda = \frac{c}{f} = c T$); là **sóng ngang** trong đó các vectơ $\vec{E}$, $\vec{B}$ và vận tốc truyền sóng $\vec{v}$ đôi một vuông góc ($\vec{E} \perp \vec{B} \perp \vec{v}$) và lập thành một **tam diện thuận**; tại mỗi điểm, $\vec{E}$ và $\vec{B}$ luôn dao động **cùng tần số và cùng pha** ($\frac{E}{E_0} = \frac{B}{B_0}$ — tránh nhầm chúng vuông pha do vuông góc về phương!); mang năng lượng và tuân theo phản xạ, khúc xạ, giao thoa, nhiễu xạ; và trải rộng theo thang sóng điện từ (bước sóng giảm dần, tần số tăng dần): Sóng vô tuyến → Tia hồng ngoại → Ánh sáng nhìn thấy → Tia tử ngoại → Tia X → Tia gamma.
+
+[CÂU HỎI NHANH]
+Câu 1. Theo thuyết điện từ Maxwell, khi trong không gian xuất hiện một **từ trường biến thiên theo thời gian**, nó sẽ sinh ra
+A. Một điện trường tĩnh có đường sức hở.
+*B. Một điện trường xoáy có các đường sức khép kín.
+C. Một dòng điện không đổi trong chân không.
+D. Một trọng trường nhân tạo.
+Lời giải: Từ trường biến thiên sinh ra điện trường xoáy (đường sức là các đường cong kín bao quanh đường sức từ biến thiên). Ngược lại điện trường biến thiên cũng sinh ra từ trường. Vậy chọn B.
+
+Câu 2. Tại một điểm đang có sóng điện từ lan truyền, các vectơ cường độ điện trường $\vec{E}$ và cảm ứng từ $\vec{B}$ có mối quan hệ nào về **phương** và **pha** dao động?
+A. Cùng phương và cùng pha.
+B. Vuông góc về phương và vuông pha dao động.
+*C. Vuông góc về phương và luôn dao động cùng pha.
+D. Ngược chiều nhau và ngược pha.
+Lời giải: Đây là bẫy rất hay gặp: sóng điện từ là sóng ngang nên $\vec{E} \perp \vec{B} \perp \vec{v}$ (vuông góc về phương), nhưng tại mọi điểm $\vec{E}$ và $\vec{B}$ luôn đạt cực đại và qua $0$ cùng lúc, tức cùng pha. Vậy chọn C.
+
+Câu 3. Sắp xếp các bức xạ sau theo đúng thứ tự **bước sóng giảm dần** (tần số tăng dần) trong thang sóng điện từ:
+A. Tia X → Tia tử ngoại → Ánh sáng nhìn thấy → Tia hồng ngoại.
+B. Sóng vô tuyến → Ánh sáng nhìn thấy → Tia hồng ngoại → Tia gamma.
+C. Tia gamma → Tia X → Ánh sáng nhìn thấy → Sóng vô tuyến.
+*D. Sóng vô tuyến → Tia hồng ngoại → Ánh sáng nhìn thấy → Tia tử ngoại.
+Lời giải: Thứ tự bước sóng giảm dần là: Sóng vô tuyến → Hồng ngoại → Ánh sáng nhìn thấy → Tử ngoại → Tia X → Tia gamma. Vậy chọn D.
+
+Câu 4. Một đài phát thanh FM phát sóng điện từ ở tần số $f = 100$ MHz ($10^8$ Hz). Lấy tốc độ ánh sáng trong chân không $c = 3 \times 10^8$ m/s. Bước sóng của sóng vô tuyến này là
+*A. $3,0$ m.
+B. $0,33$ m.
+C. $30$ m.
+D. $300$ m.
+Lời giải: Áp dụng $\lambda = c / f = (3 \times 10^8) / 10^8 = 3,0$ m. Nhớ đổi tiền tố MHz $= 10^6$ Hz. Vậy chọn A.
+
+Câu 5. Tính chất nào sau đây **không** đúng với sóng điện từ?
+A. Truyền được trong cả môi trường vật chất lẫn chân không.
+*B. Là sóng dọc có các vectơ dao động song song với phương truyền sóng.
+C. Mang năng lượng và tuân theo hiện tượng phản xạ, khúc xạ, giao thoa.
+D. Tốc độ truyền cực đại trong chân không khoảng $3 \times 10^8$ m/s.
+Lời giải: Sóng điện từ là sóng ngang (không phải sóng dọc), trong đó $\vec{E}$ và $\vec{B}$ đều vuông góc với vectơ vận tốc truyền sóng $\vec{v}$. Vậy chọn B.
 
 [BÀI HỌC]
 Nhãn: DẠNG 1 · 3.8
@@ -551,6 +1411,42 @@ $$v_{\max} = \frac{m g R \sin\theta}{B^2 l^2 \cos^2\theta} = \frac{0,050 \times 
 
 Khi đó dòng điện cực đại đạt $I_{\max} = \frac{0,80 \times 0,50 \times 0,8167 \times \cos 30^\circ}{0,40} \approx 0,71$ A; công suất tỏa nhiệt $P_{\text{nhiệt}} = I_{\max}^2 R \approx 0,20$ W khớp hoàn toàn với công suất trọng lực $P_{\text{trọng lực}} = m g v_{\max} \sin 30^\circ \approx 0,20$ W.
 
+[CÂU HỎI NHANH]
+Câu 1. Thanh kim loại dài $l = 0,20$ m có điện trở $R = 0,50\ \Omega$ trượt đều với tốc độ $v = 2,5$ m/s trên hai thanh ray ngang không điện trở nối kín một đầu, trong từ trường đều $B = 0,40$ T vuông góc mặt phẳng ray. Suất điện động cảm ứng và cường độ dòng điện trên thanh là
+A. $0,20$ V và $0,10$ A.
+B. $0,50$ V và $1,00$ A.
+*C. $0,20$ V và $0,40$ A.
+D. $0,40$ V và $0,80$ A.
+Lời giải: Suất điện động cảm ứng $|e_c| = B l v = 0,40 \times 0,20 \times 2,5 = 0,20$ V. Cường độ dòng điện chạy qua mạch kín là $I = |e_c| / R = 0,20 / 0,50 = 0,40$ A. Vậy chọn C.
+
+Câu 2. Với thanh trượt trên ray ($B = 0,40$ T, $l = 0,20$ m, $|e_c| = 0,20$ V, $I = 0,40$ A, $R = 0,50\ \Omega$, $v = 2,5$ m/s), công suất tỏa nhiệt trên thanh và độ lớn ngoại lực tối thiểu cần kéo đều thanh là
+A. $0,08$ W và $0,016$ N.
+B. $0,04$ W và $0,032$ N.
+C. $0,20$ W và $0,080$ N.
+*D. $0,08$ W và $0,032$ N.
+Lời giải: Công suất tỏa nhiệt $P = I^2 R = 0,40^2 \times 0,50 = 0,08$ W. Lực từ cản bằng $F = B I l = 0,40 \times 0,40 \times 0,20 = 0,032$ N (kiểm chứng bảo toàn: $F v = 0,032 \times 2,5 = 0,08$ W khớp hoàn toàn). Vậy chọn D.
+
+Câu 3. Một thanh dẫn khối lượng $m$, chiều dài $l$, mang dòng không đổi $I$ nằm ngang cân bằng trên hai thanh ray nhẵn nghiêng góc $\theta$ so với mặt ngang, đặt trong từ trường đều $\vec{B}$ hướng **thẳng đứng lên trên**. Biểu thức điều kiện cân bằng đúng là
+*A. $I l B = m g \tan\theta$.
+B. $I l B \cos\theta = m g \cos\theta$.
+C. $I l B = m g \sin\theta$.
+D. $I l B = m g \cos\theta$.
+Lời giải: Vì thanh nằm ngang còn $\vec{B}$ thẳng đứng nên góc giữa $\vec{I}$ và $\vec{B}$ là $90^\circ$, lực từ $F_t = I l B$ hướng nằm ngang vào dốc. Chiếu song song mặt ray: $F_t \cos\theta = m g \sin\theta \Rightarrow I l B = m g \tan\theta$. Vậy chọn A.
+
+Câu 4. Một thanh dẫn nằm ngang mang dòng không đổi $I$ đang cân bằng trên hai thanh ray không ma sát nghiêng góc $\theta$ ($\vec{B}$ hướng thẳng đứng lên trên). Nếu tăng cường độ dòng điện $I$ lên lớn hơn giá trị cân bằng (giữ nguyên chiều) thì thanh sẽ
+A. Trượt nhanh hơn xuống chân dốc.
+*B. Trượt đi lên trên dốc vì hình chiếu lực từ thắng thành phần trọng lực.
+C. Đứng yên bất động vì trọng lượng không đổi.
+D. Rơi tự do xuyên qua hai thanh ray.
+Lời giải: Tăng $I$ làm lực từ nằm ngang $F_t = I l B$ tăng lên, nên thành phần $F_t \cos\theta$ đẩy lên dốc lớn hơn $m g \sin\theta$, kéo thanh trượt đi lên dốc. Vậy chọn B.
+
+Câu 5. Theo định luật bảo toàn năng lượng, khi thanh kim loại trượt đạt vận tốc đều cực đại $v_{\max}$ trên hai thanh ray nghiêng có điện trở $R$ (bỏ qua ma sát), công suất của trọng lực chuyển hóa thành gì?
+A. Động năng của thanh tăng vô hạn.
+B. Nội năng của từ trường Trái Đất.
+*C. Hoàn toàn thành công suất tỏa nhiệt $I^2 R$ trong mạch.
+D. Thế năng đàn hồi của thanh ray.
+Lời giải: Khi đã trượt đều ($v = v_{\max}$ không đổi), động năng thanh không tăng thêm nữa. Công của trọng lực thắng công cản lực từ và chuyển hóa hoàn toàn thành nhiệt năng trên điện trở $R$. Vậy chọn C.
+
 [BÀI HỌC]
 Nhãn: DẠNG 2 · 3.9
 Tiêu đề: Khung dây quay đo từ trường Trái Đất
@@ -567,6 +1463,42 @@ Suất điện động cực đại $E_0 = E\sqrt{2} = 12\sqrt{2} \approx 16,970
 
 $$B = \frac{\Phi_0}{N S \cos 60^\circ} = \frac{0,141421 \times 10^{-3}}{102 \times 0,025 \times 0,5} \approx 110,919 \times 10^{-6}\ \text{T} \implies \mathbf{110,9\ \mu\text{T}}$$
 
+[CÂU HỎI NHANH]
+Câu 1. Một khung dây phẳng quay đều quanh **trục thẳng đứng** nằm trong mặt phẳng khung trong từ trường Trái Đất (đường sức hướng chếch xuống hợp phương ngang góc nghiêng $\beta$). Thành phần nào của $\vec{B}$ sinh ra từ thông biến thiên?
+A. Chỉ thành phần thẳng đứng $B_v = B \sin\beta$.
+B. Tổng độ lớn $B$ của Trái Đất.
+C. Hiệu $B_v - B_h$.
+*D. Chỉ thành phần nằm ngang $B_h = B \cos\beta$.
+Lời giải: Vì trục quay thẳng đứng nằm trong mặt phẳng khung, thành phần thẳng đứng $B_v$ luôn song song mặt phẳng khung nên không xuyên qua diện tích khung. Chỉ thành phần nằm ngang $B_h = B \cos\beta$ vuông góc trục quay mới sinh từ thông biến thiên. Vậy chọn D.
+
+Câu 2. Nếu giữ nguyên tốc độ quay $\omega$, số vòng $N$ và diện tích $S$ của khung dây đo từ trường Trái Đất, khi góc hợp bởi $\vec{B}$ với phương ngang là $60^\circ$ thì từ thông cực đại $\Phi_0$ bằng bao nhiêu so với trường hợp $\vec{B}$ nằm ngang hoàn toàn?
+*A. Bằng một nửa ($0,5$).
+B. Bằng $\sqrt{3}/2 \approx 0,866$.
+C. Bằng nhau.
+D. Bằng $0$.
+Lời giải: Khi $\vec{B}$ hợp phương ngang góc $60^\circ$, thành phần ngang $B_h = B \cos 60^\circ = 0,5 B$. Do $\Phi_0 = N B_h S$, từ thông cực đại bằng đúng một nửa khi $\vec{B}$ nằm ngang. Vậy chọn A.
+
+Câu 3. Một khung dây quay đều quanh trục thẳng đứng với tốc độ góc $\omega = 100$ rad/s tạo ra suất điện động hiệu dụng $E = 7,07$ mV (lấy $E_0 = E\sqrt{2} = 10,0$ mV). Từ thông cực đại $\Phi_0$ qua khung là
+A. $0,071$ mWb.
+*B. $0,100$ mWb.
+C. $1,000$ mWb.
+D. $0,200$ mWb.
+Lời giải: Từ hệ thức $E_0 = \omega \Phi_0$, suy ra $\Phi_0 = E_0 / \omega = 10,0 \text{ mV} / 100 \text{ rad/s} = 0,100$ mWb. Chú ý đổi từ hiệu dụng $E$ sang cực đại $E_0$ trước khi chia $\omega$. Vậy chọn B.
+
+Câu 4. Khung dây gồm $N = 100$ vòng, mỗi vòng diện tích $S = 0,020$ m², đo được từ thông cực đại $\Phi_0 = 0,050$ mWb ($5,0 \times 10^{-5}$ Wb) khi quay quanh trục thẳng đứng. Độ lớn thành phần nằm ngang $B_h$ của từ trường Trái Đất là
+A. $2,5$ µT.
+B. $50$ µT.
+*C. $25$ µT.
+D. $250$ µT.
+Lời giải: Áp dụng $B_h = \Phi_0 / (N S)$. Thay số $(5,0 \times 10^{-5}) / (100 \times 0,020)$ $= (5,0 \times 10^{-5}) / 2,0$ $= 2,5 \times 10^{-5}$ T $= 25$ µT. Vậy chọn C.
+
+Câu 5. Trong bài toán tính liên hoàn từ $E \to \Phi_0 \to B$, vì sao đề thi yêu cầu **không làm tròn $\Phi_0$ ở bước trung gian** khi thay vào tính $B$?
+A. Để biến đổi đơn vị từ T sang µT nhanh hơn.
+B. Để giá trị $B$ luôn nhỏ hơn giá trị thực.
+C. Vì công thức tính $B$ chỉ nhận số nguyên.
+*D. Để tránh sai số tích lũy làm lệch chữ số cuối của kết quả $B$.
+Lời giải: Nếu cắt bớt chữ số thập phân ở $\Phi_0$ rồi lại chia tiếp cho $N S \cos\beta$, sai số sẽ bị khuếch đại và dễ làm lệch chữ số hàng phần mười của đáp số 4 kí tự ở Phần III. Luôn giữ biến nhớ đầy đủ rồi chỉ làm tròn cuối cùng. Vậy chọn D.
+
 [BÀI HỌC]
 Nhãn: DẠNG 3 · 3.10
 Tiêu đề: Máy phát điện xoay chiều và hiệu quả truyền tải điện năng
@@ -582,10 +1514,45 @@ Xét máy phát điện có khung vuông 100 vòng, cạnh 20 cm ($S = 0,04$ m²
 
 Đối với bài toán truyền tải công suất 100 MW đi xa trên đường dây tổng điện trở 20 Ω ($\cos\varphi = 1$): tại điện áp phát 110 kV, công suất hao phí lên tới $\Delta P_1 = \frac{(10^8)^2 \times 20}{(1,1 \times 10^5)^2} \approx 16,53$ MW (hiệu suất chỉ đạt 83,47%); khi dùng máy tăng áp nâng điện áp lên 500 kV, công suất hao phí giảm vọt xuống còn $\Delta P_2 = \frac{(10^8)^2 \times 20}{(5 \times 10^5)^2} = 0,80$ MW, đưa hiệu suất truyền tải lên mức 99,20%.
 
+[CÂU HỎI NHANH]
+Câu 1. Một khung dây $N = 200$ vòng, diện tích mỗi vòng $S = 0,010$ m², quay đều với tốc độ $n = 1200$ vòng/phút trong từ trường đều $B = 0,20$ T. Tốc độ góc $\omega$ và suất điện động cực đại $E_0$ (lấy $\pi \approx 3,14$) xấp xỉ
+*A. $40\pi$ rad/s và $50,2$ V.
+B. $20\pi$ rad/s và $25,1$ V.
+C. $40\pi$ rad/s và $25,1$ V.
+D. $1200$ rad/s và $480$ V.
+Lời giải: Tần số $f = 1200/60 = 20$ Hz nên $\omega = 2\pi f = 40\pi$ rad/s. Từ thông cực đại $\Phi_0 = NBS = 200 \times 0,20 \times 0,010 = 0,40$ Wb. Do đó $E_0 = \omega \Phi_0 = 40\pi \times 0,40 = 16\pi \approx 50,2$ V. Vậy chọn A.
+
+Câu 2. Một máy phát điện xoay chiều tạo ra suất điện động cực đại $E_0 = 200$ V. Nếu giữ nguyên số vòng, diện tích khung và từ trường nhưng tăng tốc độ quay rôto lên $1,5$ lần thì $E_0$ và tần số $f$ thay đổi thế nào?
+A. $E_0$ giữ nguyên $200$ V, $f$ tăng $1,5$ lần.
+*B. $E_0$ tăng lên $300$ V và $f$ cũng tăng $1,5$ lần.
+C. $E_0$ tăng lên $450$ V, $f$ tăng $1,5$ lần.
+D. $E_0$ giảm còn $133$ V, $f$ tăng $1,5$ lần.
+Lời giải: Cả tần số $f = np$ lẫn tốc độ góc $\omega = 2\pi f$ và suất điện động cực đại $E_0 = \omega N B S$ đều tỉ lệ thuận với tốc độ quay $n$. Tăng $n$ lên $1,5$ lần thì $E_0 = 200 \times 1,5 = 300$ V. Vậy chọn B.
+
+Câu 3. Truyền tải công suất điện $P = 20$ MW đi xa trên đường dây có tổng điện trở $R = 10\ \Omega$ ($\cos\varphi = 1$) ở điện áp hiệu dụng $U = 200$ kV. Công suất hao phí tỏa nhiệt trên đường dây là
+A. $1,0$ MW.
+B. $0,01$ MW.
+*C. $0,10$ MW.
+D. $10$ MW.
+Lời giải: Chú ý đổi đơn vị chuẩn SI: $P = 2 \times 10^7$ W, $U = 2 \times 10^5$ V. Áp dụng $\Delta P = P^2 R / U^2$. Thay số $(4 \times 10^{14} \times 10)/(4 \times 10^{10})$ $= 10^5$ W $= 0,10$ MW. Vậy chọn C.
+
+Câu 4. Với hệ thống truyền tải vừa nêu ($P = 20$ MW, hao phí $\Delta P = 0,10$ MW), hiệu suất truyền tải điện năng đạt
+A. $90,0\%$.
+B. $95,0\%$.
+C. $99,0\%$.
+*D. $99,5\%$.
+Lời giải: Hiệu suất truyền tải là $H = (P - \Delta P)/P = (20 - 0,10)/20 = 19,9/20 = 0,995 = 99,5\%$. Vậy chọn D.
+
+Câu 5. Trong truyền tải điện năng đi xa, vì sao biện pháp dùng máy tăng áp ở đầu phát lại hiệu quả hơn nhiều so với chỉ thay dây dẫn to hơn để giảm điện trở $R$?
+*A. Vì tăng áp $U$ lên $k$ lần làm giảm hao phí $k^2$ lần mà không cần tốn lượng lớn kim loại làm dây quá nặng và đắt.
+B. Vì máy tăng áp làm biến mất hoàn toàn điện trở $R$ của dây đồng.
+C. Vì tăng áp làm tăng tần số dòng điện lên $1000$ Hz.
+D. Vì dây càng to thì điện trở suất của đồng càng tăng.
+Lời giải: Theo $\Delta P = P^2 R / U^2$, giảm $R$ chỉ làm giảm hao phí bậc nhất và đòi hỏi dây siêu to, tốn kém kim loại. Nâng $U$ lên $k$ lần giảm hao phí theo bậc hai $k^2$ nên kinh tế và hiệu quả vượt trội. Vậy chọn A.
+
 [CHƯƠNG]
 Nhãn: CHƯƠNG 4
 Tiêu đề: Vật lí hạt nhân: cấu trúc, năng lượng liên kết, phóng xạ và công nghiệp hạt nhân
-
 
 [BÀI HỌC]
 Nhãn: 4.1
@@ -604,6 +1571,42 @@ $$1\ \text{u} = 1\ \text{amu} \approx 1,66054 \times 10^{-27}\ \text{kg} \approx
 
 Bán kính hạt nhân gần đúng được ước lượng bởi $R \approx 1,2 \times 10^{-15} \cdot A^{1/3}$ (m). Vì thể tích hạt nhân $V = \frac{4}{3}\pi R^3 \propto A$ tỉ lệ thuận với số khối $A$, **khối lượng riêng của mọi hạt nhân gần như giống nhau** và đặc cực độ (cỡ 2 × 10¹⁷ kg/m³).
 
+[CÂU HỎI NHANH]
+Câu 1. Trong thí nghiệm tán xạ hạt alpha của Rutherford bắn vào lá vàng mỏng, hiện tượng **phần lớn** hạt alpha đi thẳng gần như không lệch hướng chứng tỏ điều gì?
+A. Nguyên tử là một khối cầu đặc tích điện dương phân bố đều.
+*B. Phần lớn không gian bên trong nguyên tử là trống rỗng.
+C. Electron có khối lượng lớn gấp nhiều lần hạt alpha.
+D. Hạt nhân chiếm trọn thể tích của nguyên tử.
+Lời giải: Nếu nguyên tử đặc như mô hình Thomson thì hạt alpha sẽ bị cản mạnh. Phần lớn hạt đi thẳng chứng tỏ khoảng không gian bên trong nguyên tử phần lớn là trống rỗng. Vậy chọn B.
+
+Câu 2. Vì sao một tỉ lệ rất nhỏ hạt alpha lại bị tán xạ với góc lệch rất lớn (thậm chí bật ngược) trong thí nghiệm Rutherford?
+A. Do va chạm trực diện với electron nhẹ ở lớp vỏ.
+B. Do lực hấp dẫn giữa hạt alpha và vỏ vàng.
+*C. Do lực đẩy tĩnh điện Coulomb mạnh với hạt nhân vàng nhỏ bé tích điện dương ở tâm.
+D. Do thí nghiệm chứng minh electron chuyển động trên quỹ đạo dừng Bohr.
+Lời giải: Khối lượng hạt alpha lớn hơn $7000$ lần electron nên electron không làm lệch mạnh được. Góc lệch lớn chỉ có thể do lực đẩy tĩnh điện từ hạt nhân mang gần như toàn bộ khối lượng và điện tích dương ở tâm. Vậy chọn C.
+
+Câu 3. Hạt nhân đồng vị $^{235}_{92}\text{U}$ có số prôtôn và số nơtron lần lượt là
+A. $235$ và $92$.
+B. $143$ và $92$.
+C. $92$ và $235$.
+*D. $92$ và $143$.
+Lời giải: Kí hiệu $_Z^A\text{X}$ có $Z = 92$ prôtôn và số khối $A = 235$ nuclôn. Số nơtron là $N = A - Z = 235 - 92 = 143$. Vậy chọn D.
+
+Câu 4. Hai hạt nhân là **đồng vị** của nhau khi chúng có
+*A. Cùng số prôtôn $Z$ nhưng khác số nơtron $N$ (khác số khối $A$).
+B. Cùng số khối $A$ nhưng khác số prôtôn $Z$.
+C. Cùng số nơtron $N$ nhưng khác số prôtôn $Z$.
+D. Khác nhau hoàn toàn về tính chất hóa học.
+Lời giải: Đồng vị nghĩa là cùng vị trí trong bảng tuần hoàn, tức cùng số $Z$ (cùng tính chất hóa học) nhưng khác số nơtron $N$ nên khác số khối $A$ (và khác tính chất hạt nhân). Vậy chọn A.
+
+Câu 5. Ước lượng bán kính hạt nhân theo công thức $R \approx 1,2 \times 10^{-15} \cdot A^{1/3}$ (m). Bán kính của hạt nhân $^{64}_{29}\text{Cu}$ gấp mấy lần bán kính hạt nhân $^8_4\text{Be}$?
+A. $8$ lần.
+*B. $2$ lần.
+C. $4$ lần.
+D. $1,5$ lần.
+Lời giải: Tỉ số bán kính là $R_{\text{Cu}} / R_{\text{Be}} = (64/8)^{1/3} = 8^{1/3} = 2$ lần. Nhờ $R \propto A^{1/3}$ nên thể tích tỉ lệ thuận $A$ và khối lượng riêng mọi hạt nhân gần như giống nhau. Vậy chọn B.
+
 [BÀI HỌC]
 Nhãn: 4.2
 Tiêu đề: Lực hạt nhân, độ hụt khối và năng lượng liên kết
@@ -618,6 +1621,42 @@ $$\Delta m = Z m_p + (A - Z) m_n - m_X, \qquad W_{\text{lk}} = \Delta m \cdot c^
 Các hạt nhân bền vững nhất trong tự nhiên đạt mức 7–9 MeV/nuclôn, đứng đỉnh ở nhóm hạt nhân có số khối trung bình (khoảng 50 < $A$ < 80, tiêu biểu là sắt $^{56}_{26}\text{Fe}$ xấp xỉ 8,8 MeV/nuclôn), còn các hạt nhân rất nhẹ và rất nặng đều có $W_{\text{lkr}}$ nhỏ hơn.
 
 Đây chính là lí do cốt lõi khiến **cả phản ứng tổng hợp hạt nhân nhẹ lẫn phản ứng phân hạch hạt nhân nặng đều tỏa năng lượng khổng lồ** — vì cả hai đều đưa hệ về trạng thái hạt nhân bền vững hơn có $W_{\text{lkr}}$ lớn hơn.
+
+[CÂU HỎI NHANH]
+Câu 1. Phát biểu nào sau đây đúng về **lực hạt nhân** giữ các nuclôn liên kết trong hạt nhân?
+A. Chỉ tác dụng giữa hai prôtôn mang điện dương.
+B. Có tầm tác dụng vô hạn giống lực hấp dẫn và lực tĩnh điện.
+*C. Là lực hút rất mạnh, không phụ thuộc điện tích và chỉ tác dụng trong phạm vi cực ngắn cỡ $10^{-15}$ m.
+D. Là lực đẩy tĩnh điện ngăn hạt nhân bị sụp đổ.
+Lời giải: Lực hạt nhân thuộc tương tác mạnh, hút như nhau giữa $p\text{–}p$, $n\text{–}n$ và $p\text{–}n$ (độc lập điện tích), nhưng tắt nhanh ngoài khoảng cách kích thước hạt nhân ($\sim 10^{-15}$ m). Vậy chọn C.
+
+Câu 2. Cho hạt nhân $^4_2\text{He}$ có $m_{\text{He}} = 4,0015$ u, $m_p = 1,0073$ u, $m_n = 1,0087$ u. Độ hụt khối $\Delta m$ của hạt nhân heli là
+A. $0,0015$ u.
+B. $0,0152$ u.
+C. $0,0290$ u.
+*D. $0,0305$ u.
+Lời giải: Hạt nhân $^4_2\text{He}$ có $Z = 2$ prôtôn và $N = 2$ nơtron. Độ hụt khối $\Delta m = 2 m_p + 2 m_n - m_{\text{He}}$, thay số $2(1,0073 + 1,0087) - 4,0015$ $= 4,0320 - 4,0015 = 0,0305$ u. Vậy chọn D.
+
+Câu 3. Nếu một hạt nhân có độ hụt khối $\Delta m = 0,0305$ u và số khối $A = 4$ ($1$ u $= 931,5$ MeV/$c^2$), năng lượng liên kết $W_{\text{lk}}$ và năng lượng liên kết riêng $W_{\text{lkr}}$ xấp xỉ
+*A. $28,4$ MeV và $7,10$ MeV/nuclôn.
+B. $28,4$ MeV và $14,2$ MeV/nuclôn.
+C. $7,10$ MeV và $28,4$ MeV/nuclôn.
+D. $14,2$ MeV và $3,55$ MeV/nuclôn.
+Lời giải: Năng lượng liên kết $W_{\text{lk}} = 0,0305 \times 931,5 \approx 28,41$ MeV. Chia cho số nuclôn $A = 4$ được năng lượng liên kết riêng $W_{\text{lkr}} = 28,41 / 4 \approx 7,10$ MeV/nuclôn. Vậy chọn A.
+
+Câu 4. Hai hạt nhân X và Y có **cùng** năng lượng liên kết $W_{\text{lk}}$, nhưng số khối của X là $A_X = 12$ còn của Y là $A_Y = 24$. Kết luận nào đúng?
+A. Hạt nhân Y bền vững hơn X vì có nhiều nuclôn hơn.
+*B. Hạt nhân X bền vững hơn Y vì có năng lượng liên kết riêng lớn gấp đôi.
+C. Hai hạt nhân bền vững ngang nhau vì cùng $W_{\text{lk}}$.
+D. Không thể so sánh vì chưa biết số nơtron.
+Lời giải: Độ bền vững đặc trưng bởi năng lượng liên kết riêng $W_{\text{lkr}} = W_{\text{lk}}/A$, không phải $W_{\text{lk}}$. Vì $A_X = A_Y/2$ nên $W_{\text{lkr}}(X) = 2 W_{\text{lkr}}(Y)$, hạt nhân X bền vững hơn. Vậy chọn B.
+
+Câu 5. Nhóm hạt nhân nào trong tự nhiên có năng lượng liên kết riêng lớn nhất (khoảng $7\text{–}9$ MeV/nuclôn), tức bền vững nhất?
+A. Các hạt nhân rất nhẹ ($A < 10$) như hiđrô, đơteri.
+B. Các hạt nhân rất nặng ($A > 200$) như urani, rađi.
+C. Chỉ riêng hạt nhân $^{235}_{92}\text{U}$.
+*D. Các hạt nhân có số khối trung bình (khoảng $50 < A < 80$, tiêu biểu là $^{56}_{26}\text{Fe}$).
+Lời giải: Nhờ năng lượng liên kết riêng đạt đỉnh ở nhóm hạt nhân trung bình (như $^{56}\text{Fe} \approx 8,8$ MeV/nuclôn), cả phân hạch hạt rất nặng lẫn tổng hợp hạt rất nhẹ đều đưa hệ về trạng thái bền hơn và tỏa năng lượng. Vậy chọn D.
 
 [BÀI HỌC]
 Nhãn: 4.3
@@ -643,6 +1682,42 @@ $$\Delta E = (m_{\text{trước}} - m_{\text{sau}}) c^2 = (\Delta m_{\text{sau}}
 - **Phóng xạ $\beta^-$** ($^A_Z\text{X} \to ^A_{Z+1}\text{Y} + ^0_{-1}e + \bar{\nu}$): $m_X - m_Y - m_e = [M(X) - Z m_e] - [M(Y) - (Z + 1) m_e] - m_e = M(X) - M(Y) \implies \Delta E = [M(X) - M(Y)] c^2$ (vẫn tự triệt tiêu $m_e$).
 - **Phóng xạ $\beta^+$** ($^A_Z\text{X} \to ^A_{Z-1}\text{Y} + ^0_{+1}e + \nu$): $m_X - m_Y - m_e = [M(X) - Z m_e] - [M(Y) - (Z - 1) m_e] - m_e = M(X) - M(Y) - 2 m_e$. Do đó **bắt buộc phải trừ thêm $2 m_e$** khi dùng bảng khối lượng nguyên tử cho phân rã $\beta^+$: $\Delta E = [M(X) - M(Y) - 2 m_e] c^2$. Quên số hạng $2 m_e c^2 \approx 1,022$ MeV sẽ làm sai hoàn toàn kết quả.
 
+[CÂU HỎI NHANH]
+Câu 1. Đại lượng nào dưới đây **không** được bảo toàn trong một phản ứng hạt nhân?
+A. Tổng số nuclôn (số khối $A$).
+B. Tổng điện tích (số hiệu nguyên tử $Z$).
+C. Tổng vectơ động lượng.
+*D. Tổng khối lượng nghỉ của các hạt.
+Lời giải: Trong phản ứng hạt nhân, một phần khối lượng nghỉ có thể chuyển hóa thành động năng (hoặc ngược lại) theo $\Delta E = (m_{\text{trước}} - m_{\text{sau}}) c^2$, nên khối lượng nghỉ không bảo toàn. Vậy chọn D.
+
+Câu 2. Tìm số khối $A$ và số hiệu nguyên tử $Z$ của hạt nhân X trong phản ứng $^4_2\text{He} + ^{14}_7\text{N} \to ^{17}_8\text{O} + ^A_Z\text{X}$:
+*A. $A = 1, Z = 1$ (hạt prôtôn).
+B. $A = 1, Z = 0$ (hạt nơtron).
+C. $A = 2, Z = 1$ (đơteri).
+D. $A = 0, Z = -1$ (electron).
+Lời giải: Bảo toàn số khối: $4 + 14 = 17 + A \Rightarrow A = 1$. Bảo toàn điện tích: $2 + 7 = 8 + Z \Rightarrow Z = 1$. Vậy X là $^1_1\text{p}$ (prôtôn). Vậy chọn A.
+
+Câu 3. Cho phản ứng hạt nhân có tổng năng lượng liên kết của các hạt trước phản ứng là $W_1 = 150,0$ MeV và sau phản ứng là $W_2 = 167,6$ MeV. Phản ứng này
+A. Thu năng lượng $17,6$ MeV.
+*B. Tỏa năng lượng $17,6$ MeV.
+C. Tỏa năng lượng $317,6$ MeV.
+D. Không tỏa không thu năng lượng.
+Lời giải: Nhớ mẹo: chỉ khối lượng $m$ lấy Trước trừ Sau; còn năng lượng liên kết $W_{\text{lk}}$ lấy Sau trừ Trước: $\Delta E = W_2 - W_1 = 167,6 - 150,0 = +17,6$ MeV $> 0$, phản ứng tỏa $17,6$ MeV. Vậy chọn B.
+
+Câu 4. Một phản ứng hạt nhân có tổng khối lượng các hạt trước phản ứng lớn hơn sau phản ứng một lượng $0,0040$ u (lấy $1$ u $= 931,5$ MeV/$c^2$). Năng lượng phản ứng tỏa ra là
+A. $1,86$ MeV.
+B. $7,45$ MeV.
+*C. $3,73$ MeV.
+D. $0,373$ MeV.
+Lời giải: Dùng $\Delta E = (m_{\text{trước}} - m_{\text{sau}}) c^2 = 0,0040 \times 931,5 = 3,726$ MeV $\approx 3,73$ MeV. Vì dương nên phản ứng tỏa năng lượng. Vậy chọn C.
+
+Câu 5. Khi sử dụng bảng **khối lượng nguyên tử trung hòa** $M(X)$ để tính năng lượng tỏa ra của phân rã nào sau đây, ta bắt buộc phải **trừ thêm $2 m_e c^2$**?
+A. Phóng xạ $\alpha$.
+B. Phóng xạ $\beta^-$.
+C. Phóng xạ $\gamma$.
+*D. Phóng xạ $\beta^+$.
+Lời giải: Trong $\beta^+$, hạt nhân mẹ mất $1$ prôtôn ($Z \to Z-1$) và sinh thêm $1$ pôzitron khối lượng $m_e$. Đổi sang khối lượng nguyên tử cho $m_X - m_Y - m_e = M(X) - M(Y) - 2 m_e$. Vậy chọn D.
+
 [BÀI HỌC]
 Nhãn: 4.4
 Tiêu đề: Phân hạch và tổng hợp hạt nhân (nhiệt hạch)
@@ -654,6 +1729,42 @@ Cả hai loại phản ứng đều **tỏa năng lượng** vì đưa hệ về
 | **Điều kiện xảy ra** | Nơtron chậm; duy trì dây chuyền cần khối lượng tới hạn và hệ số nhân nơtron $k \ge 1$ (trong lò điện hạt nhân giữ ổn định $k = 1$). | Nhiệt độ cực kì cao (hàng chục đến hàng trăm triệu K) và mật độ đủ lớn để hạt nhân thắng lực đẩy tĩnh điện Coulomb. |
 | **Năng lượng tỏa ra** | Khoảng 200 MeV mỗi phân hạch (xấp xỉ 0,85 MeV/nuclôn). | Khoảng 17,6 MeV mỗi phản ứng D–T (xấp xỉ 3,5 MeV/nuclôn — cao gấp nhiều lần phân hạch trên cùng một khối lượng nhiên liệu). |
 | **Ứng dụng thực tiễn** | **Đã thương mại hóa** trong lò phản ứng của các nhà máy điện hạt nhân hiện nay (dùng chất làm chậm nơtron và thanh điều khiển bằng Bo/Cadmi hấp thụ bớt nơtron). | Là **nguồn năng lượng của Mặt Trời và các ngôi sao**. Trên Trái Đất đang nghiên cứu phát triển, **chưa được sử dụng trong lò phản ứng nhà máy điện hạt nhân thương mại** (Bẫy ý b Câu 4 Mã đề 0233 năm 2026). |
+
+[CÂU HỎI NHANH]
+Câu 1. Để duy trì phản ứng phân hạch dây chuyền ổn định phát điện trong lò phản ứng hạt nhân thương mại, hệ số nhân nơtron $k$ phải được giữ ở giá trị nào?
+*A. $k = 1$.
+B. $k > 1$.
+C. $k < 1$.
+D. $k = 0$.
+Lời giải: Trong lò điện hạt nhân, các thanh điều khiển bằng Bo hoặc Cadmi hấp thụ bớt nơtron để duy trì chính xác $k = 1$ (phản ứng ổn định, không bùng nổ và không tắt). Nếu $k > 1$ sẽ mất kiểm soát. Vậy chọn A.
+
+Câu 2. Trong lò phản ứng phân hạch, vì sao phải dùng **chất làm chậm** (như nước nặng, graphit)?
+A. Để ngăn nhiệt độ trong lò tăng lên.
+*B. Để hãm nơtron sinh ra thành nơtron chậm, vì $^{235}\text{U}$ hấp thụ nơtron chậm dễ phân hạch hơn nhiều.
+C. Để kích thích phản ứng nhiệt hạch xảy ra đồng thời.
+D. Để biến tia $\gamma$ thành electron.
+Lời giải: Nơtron sinh ra sau mỗi phân hạch chuyển động rất nhanh, khó gây phân hạch tiếp cho $^{235}\text{U}$. Chất làm chậm giảm động năng nơtron xuống mức chậm phù hợp để duy trì dây chuyền. Vậy chọn B.
+
+Câu 3. Phát biểu nào sau đây **đúng** về ứng dụng hiện nay của phản ứng phân hạch và phản ứng tổng hợp hạt nhân (nhiệt hạch)?
+A. Các nhà máy điện hạt nhân thương mại hiện nay vận hành bằng phản ứng nhiệt hạch D–T.
+B. Phản ứng phân hạch là nguồn năng lượng chính của Mặt Trời.
+*C. Phân hạch đã được thương mại hóa trong nhà máy điện hạt nhân; nhiệt hạch là nguồn năng lượng của Mặt Trời và các sao.
+D. Cả hai phản ứng đều là phản ứng thu năng lượng.
+Lời giải: Điện hạt nhân thương mại hiện nay đều dùng lò phân hạch ($^{235}\text{U}$, $^{239}\text{Pu}$). Phản ứng nhiệt hạch nuôi sống Mặt Trời và các sao, còn trên Trái Đất vẫn đang nghiên cứu phát triển. Vậy chọn C.
+
+Câu 4. Mỗi phản ứng nhiệt hạch D–T ($^2_1\text{H} + ^3_1\text{H} \to ^4_2\text{He} + ^1_0\text{n}$) tỏa ra $17,6$ MeV, còn mỗi phân hạch $^{235}\text{U}$ tỏa khoảng $200$ MeV. So sánh năng lượng tỏa ra **tính trên cùng một đơn vị khối lượng nhiên liệu** (hoặc mỗi nuclôn):
+A. Phân hạch lớn gấp $11$ lần nhiệt hạch.
+B. Hai phản ứng tỏa năng lượng trên mỗi nuclôn hoàn toàn bằng nhau.
+C. Nhiệt hạch không thể tỏa năng lượng vì tổng số khối nhỏ.
+*D. Nhiệt hạch tỏa năng lượng trên mỗi nuclôn (~$3,5$ MeV) cao gấp khoảng $4$ lần phân hạch (~$0,85$ MeV).
+Lời giải: Tuy $17,6 < 200$ MeV mỗi phản ứng, nhưng D–T chỉ có $5$ nuclôn ($17,6/5 \approx 3,52$ MeV/nuclôn), còn $^{235}\text{U} + n$ có $236$ nuclôn ($200/236 \approx 0,85$ MeV/nuclôn). Cùng $1$ kg nhiên liệu thì nhiệt hạch mạnh gấp khoảng $4$ lần. Vậy chọn D.
+
+Câu 5. Vì sao để kích hoạt phản ứng tổng hợp hạt nhân (nhiệt hạch) lại đòi hỏi nhiệt độ cực kì cao (hàng chục đến hàng trăm triệu K)?
+*A. Để các hạt nhân nhẹ có động năng đủ lớn thắng lực đẩy tĩnh điện Coulomb và tiến đủ gần cho lực hạt nhân hút vào nhau.
+B. Để làm bốc hơi hoàn toàn các thanh điều khiển bằng Bo.
+C. Để tạo ra chùm nơtron chậm bắn vào $^{235}\text{U}$.
+D. Để giảm khối lượng nghỉ của các prôtôn.
+Lời giải: Hai hạt nhân đều mang điện dương nên đẩy nhau rất mạnh khi lại gần. Nhiệt độ cực cao cung cấp động năng đủ lớn giúp chúng vượt rào cản Coulomb đi vào vùng lực hạt nhân ($\sim 10^{-15}$ m). Vậy chọn A.
 
 [BÀI HỌC]
 Nhãn: 4.5
@@ -668,6 +1779,42 @@ Tiêu đề: Hiện tượng phóng xạ và các loại tia
 | **Tia $\gamma$** | Sóng điện từ bước sóng cực ngắn (< 10⁻¹¹ m), không mang điện | $^A_Z\text{X}^* \to ^A_Z\text{X} + \gamma$ ($A, Z$ không đổi) | Ion hóa yếu nhất; đâm xuyên **mạnh nhất** (cần tường bê tông dày hoặc cửa chì) | **Đi thẳng**, không bị lệch trong điện trường và từ trường | Gây tổn hại nghiêm trọng cho mọi mô cơ thể ngay cả ở khoảng cách tương đối xa nguồn. |
 
 (Ghi chú nâng cao: Hạt neutrino $\nu$ và phản neutrino $\bar{\nu}$ không mang điện, có khối lượng nghỉ cực kì nhỏ gần như bằng 0 và khả năng xuyên thấu rất mạnh; do chúng mang đi một phần động năng nên phổ năng lượng của hạt $\beta$ là phổ liên tục).
+
+[CÂU HỎI NHANH]
+Câu 1. Sắp xếp các tia phóng xạ $\alpha$, $\beta$ và $\gamma$ theo thứ tự **khả năng đâm xuyên tăng dần**:
+A. Tia $\gamma <$ Tia $\beta <$ Tia $\alpha$.
+*B. Tia $\alpha <$ Tia $\beta <$ Tia $\gamma$.
+C. Tia $\beta <$ Tia $\alpha <$ Tia $\gamma$.
+D. Tia $\alpha <$ Tia $\gamma <$ Tia $\beta$.
+Lời giải: Tia $\alpha$ bị chặn bởi tờ giấy hoặc lớp da ngoài (yếu nhất), tia $\beta$ xuyên qua nhôm dày vài mm, còn tia $\gamma$ cần tường bê tông dày hoặc chì (đâm xuyên mạnh nhất). Ngược lại, khả năng ion hóa thì $\alpha$ mạnh nhất. Vậy chọn B.
+
+Câu 2. Khi chiếu chùm tia phóng xạ gồm $\alpha$, $\beta^-$, $\beta^+$ và $\gamma$ đi vào vùng điện trường đều (vuông góc với đường sức điện), tia nào **đi thẳng** không bị lệch?
+A. Tia $\alpha$.
+B. Tia $\beta^-$.
+*C. Tia $\gamma$.
+D. Tia $\beta^+$.
+Lời giải: Tia $\gamma$ là sóng điện từ bước sóng cực ngắn, không mang điện tích nên không chịu lực điện hay lực từ và truyền thẳng. Các tia $\alpha$ ($+2e$), $\beta^-$ ($-e$), $\beta^+$ ($+e$) đều bị lệch. Vậy chọn C.
+
+Câu 3. Trong phóng xạ $\beta^-$ theo phương trình $^A_Z\text{X} \to ^A_{Z+1}\text{Y} + ^0_{-1}e + \bar{\nu}$, biến đổi nào đã xảy ra bên trong hạt nhân mẹ?
+A. Một prôtôn biến thành một nơtron kèm pôzitron.
+B. Hai nơtron kết hợp thành hạt nhân heli.
+C. Hạt nhân phát ra một electron từ lớp vỏ ngoài cùng.
+*D. Một nơtron biến thành một prôtôn kèm electron và phản neutrino.
+Lời giải: Ở cấp độ nuclôn, phân rã $\beta^-$ là quá trình $n \to p + e^- + \bar{\nu}$, nên số khối $A$ không đổi còn số prôtôn $Z$ tăng thêm $1$ đơn vị. Electron phóng ra sinh từ hạt nhân chứ không từ lớp vỏ. Vậy chọn D.
+
+Câu 4. Đặc tính nào dưới đây đúng với mọi quá trình phóng xạ tự nhiên?
+*A. Tự phát, ngẫu nhiên và không phụ thuộc nhiệt độ, áp suất hay liên kết hóa học.
+B. Đun nóng mẫu chất lên $1000^\circ\text{C}$ thì chu kì bán rã giảm một nửa.
+C. Tăng áp suất lên gấp đôi làm ngưng hoàn toàn quá trình phóng xạ.
+D. Có thể dự đoán chính xác thời điểm phân rã của từng hạt nhân đơn lẻ.
+Lời giải: Phóng xạ diễn ra bên trong hạt nhân nên miễn nhiễm với mọi điều kiện ngoại cảnh (nhiệt độ, áp suất, điện từ trường, phản ứng hóa học) và tuân theo quy luật thống kê ngẫu nhiên. Vậy chọn A.
+
+Câu 5. Tia phóng xạ nào **ít nguy hiểm nhất khi nằm ở ngoài da**, nhưng lại **cực kì nguy hiểm nếu xâm nhập vào bên trong cơ thể** qua đường hô hấp hay ăn uống?
+A. Tia $\gamma$.
+*B. Tia $\alpha$.
+C. Tia X.
+D. Tia $\beta^-$.
+Lời giải: Tia $\alpha$ bị lớp da ngoài hoặc tờ giấy chặn lại nên ít gây hại từ bên ngoài, nhưng có khả năng ion hóa mạnh nhất nên khi lọt vào mô trong cơ thể sẽ phá hủy tế bào rất nghiêm trọng. Vậy chọn B.
 
 [BÀI HỌC]
 Nhãn: 4.6
@@ -688,6 +1835,42 @@ $$\frac{m_{\text{con}}}{m_{\text{mẹ}}} = \frac{A_{\text{con}}}{A_{\text{mẹ}}
 
 Hình: phong-xa.svg | Số hạt nhân mẹ giảm còn 1/2, 1/4, 1/8 sau 1, 2, 3 chu kì bán rã, số hạt nhân con tăng tương ứng, hai đường cắt nhau tại t = T
 
+[CÂU HỎI NHANH]
+Câu 1. Một mẫu chất phóng xạ có chu kì bán rã $T = 10$ ngày, ban đầu chứa $N_0 = 8,0 \times 10^{20}$ hạt nhân. Sau $30$ ngày, số hạt nhân phóng xạ **còn lại** trong mẫu là
+A. $4,0 \times 10^{20}$.
+B. $2,0 \times 10^{20}$.
+*C. $1,0 \times 10^{20}$.
+D. $7,0 \times 10^{20}$.
+Lời giải: Số chu kì bán rã đã trôi qua là $t/T = 30/10 = 3$. Số hạt nhân mẹ còn lại là $N = N_0 \cdot 2^{-3} = 8,0 \times 10^{20} / 8 = 1,0 \times 10^{20}$ hạt. (Chú ý $7,0 \times 10^{20}$ là số hạt đã phân rã). Vậy chọn C.
+
+Câu 2. Cũng với mẫu chất ban đầu $N_0 = 8,0 \times 10^{20}$ hạt nhân ($T = 10$ ngày), hỏi sau $20$ ngày số hạt nhân **đã bị phân rã** là bao nhiêu?
+A. $2,0 \times 10^{20}$.
+B. $4,0 \times 10^{20}$.
+C. $1,0 \times 10^{20}$.
+*D. $6,0 \times 10^{20}$.
+Lời giải: Sau $t/T = 20/10 = 2$ chu kì, số hạt còn lại là $N = N_0 / 4 = 2,0 \times 10^{20}$. Do đó số hạt đã phân rã là $\Delta N = N_0 - N = 8,0 \times 10^{20} - 2,0 \times 10^{20} = 6,0 \times 10^{20}$ hạt. Vậy chọn D.
+
+Câu 3. Để tính độ phóng xạ $H = \lambda N$ theo đơn vị Becquerel (Bq), chu kì bán rã $T$ trong công thức $\lambda = \ln 2 / T$ bắt buộc phải đổi sang đơn vị nào?
+*A. Giây (s).
+B. Phút (phút).
+C. Ngày.
+D. Năm.
+Lời giải: Vì $1$ Bq $= 1$ phân rã/giây (đơn vị s⁻¹), hằng số phóng xạ $\lambda$ phải có đơn vị s⁻¹, tức chu kì bán rã $T$ bắt buộc đổi sang giây ($1$ ngày $= 86\,400$ s). Vậy chọn A.
+
+Câu 4. Một đồng vị phóng xạ có chu kì bán rã $T = 100$ s và hiện có $N = 1,0 \times 10^{15}$ hạt nhân. Lấy $\ln 2 \approx 0,693$. Độ phóng xạ của mẫu chất lúc này xấp xỉ
+A. $6,93 \times 10^{17}$ Bq.
+*B. $6,93 \times 10^{12}$ Bq.
+C. $1,00 \times 10^{13}$ Bq.
+D. $3,47 \times 10^{12}$ Bq.
+Lời giải: Hằng số phóng xạ $\lambda = 0,693 / 100 = 6,93 \times 10^{-3}$ s⁻¹. Độ phóng xạ là $H = \lambda N = 6,93 \times 10^{-3} \times 1,0 \times 10^{15} = 6,93 \times 10^{12}$ Bq. Vậy chọn B.
+
+Câu 5. Hạt nhân mẹ $^{210}\text{Po}$ phân rã $\alpha$ tạo hạt nhân con bền $^{206}\text{Pb}$ (không thoát khỏi mẫu). Sau đúng $1$ chu kì bán rã ($t = T$), tỉ số **khối lượng** chì tạo thành trên khối lượng pôlôni còn lại $m_{\text{Pb}}/m_{\text{Po}}$ xấp xỉ
+A. $1,000$.
+B. $1,019$.
+*C. $0,981$.
+D. $2,000$.
+Lời giải: Sau $1$ chu kì, tỉ số số hạt là $N_{\text{Pb}} / N_{\text{Po}} = 2^1 - 1 = 1$. Nhưng tính theo khối lượng phải nhân thêm tỉ số số khối: $m_{\text{Pb}} / m_{\text{Po}} = (206/210) \times 1 \approx 0,981$. Vậy chọn C.
+
 [BÀI HỌC]
 Nhãn: 4.7
 Tiêu đề: Công nghiệp hạt nhân và quy tắc an toàn phóng xạ
@@ -700,6 +1883,42 @@ Trong **y học hạt nhân**, chẩn đoán hình ảnh cắt lớp phóng xạ
 Trong **nông nghiệp, công nghệ sinh học và bảo quản thực phẩm**, tia phóng xạ được dùng để khử khuẩn kéo dài thời hạn bảo quản nông sản mà không làm thực phẩm bị nhiễm phóng xạ, gây đột biến chọn giống và dùng phương pháp đánh dấu phóng xạ nghiên cứu sinh lí thực vật.
 
 Để bảo vệ con người trước bức xạ ion hóa, SGK CTST (Bài 18) nhấn mạnh **ba quy tắc vàng về an toàn phóng xạ**: giảm tối đa **thời gian phơi nhiễm** qua việc bố trí thời lượng thao tác hợp lí; tăng **khoảng cách** tới nguồn phóng xạ bằng kẹp dài, dụng cụ điều khiển từ xa hay cánh tay robot; và **che chắn phóng xạ** bằng tường bê tông, cửa chì có độ dày phù hợp cùng trang phục bảo hộ pha chì (kính, găng tay, áo chì).
+
+[CÂU HỎI NHANH]
+Câu 1. Trong nhà máy điện hạt nhân, vì sao người ta thiết kế hai vòng tuần hoàn chất tải nhiệt kín tách biệt (sơ cấp qua tâm lò và thứ cấp chạy tua-bin)?
+A. Để tăng gấp đôi khối lượng nhiên liệu urani.
+B. Để không cần dùng nước làm mát.
+C. Để phản ứng nhiệt hạch xảy ra ở vòng thứ cấp.
+*D. Để ngăn nước/chất lỏng mang phóng xạ từ tâm lò rò rỉ ra tua-bin và môi trường ngoài.
+Lời giải: Chất tải nhiệt sơ cấp đi trực tiếp qua vùng tâm lò nên có thể bị nhiễm xạ; bộ trao đổi nhiệt chỉ truyền nhiệt sang mạch thứ cấp mà không trộn lẫn chất lỏng, đảm bảo an toàn phóng xạ. Vậy chọn D.
+
+Câu 2. Trong chẩn đoán hình ảnh y học hạt nhân (đưa dược chất phóng xạ vào cơ thể bệnh nhân), người ta ưu tiên chọn đồng vị phóng xạ có đặc điểm nào?
+*A. Chu kì bán rã ngắn (vài giờ đến vài ngày) và ưu tiên phát tia $\gamma$.
+B. Chu kì bán rã rất dài (hàng nghìn năm) và phát tia $\alpha$.
+C. Chu kì bán rã ngắn và chỉ phát tia $\alpha$ để phá hủy mô xung quanh.
+D. Phát nhiệt độ cao trên $100^\circ\text{C}$ trong mạch máu.
+Lời giải: Chu kì bán rã ngắn giúp đồng vị nhanh phân rã và đào thải khỏi cơ thể, giảm liều xạ lâu dài; tia $\gamma$ đâm xuyên tốt nên cảm biến bên ngoài thu được tín hiệu rõ nét. Vậy chọn A.
+
+Câu 3. Thực phẩm nông sản được chiếu xạ bằng tia phóng xạ (như tia $\gamma$) đúng quy chuẩn để khử khuẩn kéo dài thời gian bảo quản sẽ
+A. Trở thành nguồn phát phóng xạ nguy hiểm cho người ăn.
+*B. Không bị nhiễm phóng xạ, chỉ bị tiêu diệt vi sinh vật và ức chế nảy mầm.
+C. Có chu kì bán rã bằng chu kì bán rã của $^{60}\text{Co}$.
+D. Tự phát sáng trong bóng tối.
+Lời giải: Chiếu xạ bảo quản dùng năng lượng tia bức xạ diệt vi khuẩn gây hỏng, không đưa chất phóng xạ vào thực phẩm và không biến hạt nhân trong thực phẩm thành đồng vị phóng xạ. Vậy chọn B.
+
+Câu 4. Ba quy tắc vàng về an toàn phóng xạ khi làm việc gần nguồn bức xạ ion hóa gồm
+A. Tăng thời gian tiếp xúc, giảm khoảng cách, bỏ đồ che chắn.
+B. Tăng nhiệt độ phòng, đóng kín cửa kính, mặc áo vải mỏng.
+*C. Giảm thời gian phơi nhiễm, tăng khoảng cách tới nguồn và che chắn bằng vật liệu thích hợp (chì, bê tông).
+D. Chỉ cần đeo khẩu trang y tế thông thường và đứng gần nguồn.
+Lời giải: Để giảm tối đa liều chiếu, nguyên tắc an toàn cốt lõi là rút ngắn thời gian thao tác, giữ khoảng cách xa (kẹp dài, robot) và dùng tấm che chắn bằng chì hoặc bê tông dày. Vậy chọn C.
+
+Câu 5. Vì sao kỹ thuật viên chụp X-quang hoặc xử lí đồng vị phóng xạ lại sử dụng kẹp dài và đứng sau vách chắn chì/bê tông dày?
+A. Để tránh làm hỏng nguồn phóng xạ bởi hơi thở người.
+B. Để giữ mẫu phóng xạ luôn nóng.
+C. Vì vách bê tông làm giảm chu kì bán rã của nguồn.
+*D. Để đồng thời tăng khoảng cách (cường độ giảm nhanh) và che chắn bức xạ ion hóa.
+Lời giải: Kẹp dài tăng khoảng cách $r$ giúp cường độ bức xạ giảm mạnh (theo $1/r^2$ với nguồn điểm), còn vách chì/bê tông hấp thụ phần lớn tia $\gamma$ và tia X nguy hiểm. Vậy chọn D.
 
 [BÀI HỌC]
 Nhãn: DẠNG 1 · 4.8
@@ -716,6 +1935,42 @@ Một pin hạt nhân sử dụng đồng vị $^{238}\text{Pu}$ có hằng số
 Lời giải:
 1. **Năng lượng điện cung cấp trong giây đầu tiên:** Độ phóng xạ ban đầu là $H_0 = \lambda N_0 = 2,50 \times 10^{-10} \times 1,28 \times 10^{23} = 3,20 \times 10^{13}$ Bq, tức trong 1 giây đầu có $\Delta N \approx 3,20 \times 10^{13}$ hạt phân rã. Năng lượng điện phát ra trong giây đầu tiên là $E_{\text{điện}} = \Delta N \cdot E_{\text{phân rã}} \cdot \eta = 3,20 \times 10^{13} \times 8,80 \times 10^{-13} \times 0,0620 \approx 1,7459$ J (làm tròn thành **1,75 J**, tức 0,00175 kJ). (Cảnh báo thực chiến: tương tự câu công suất ở Chương 3, một số bản chép lại đề trên mạng ghi đơn vị kJ thay vì J dù giữ nguyên số mũ của $N_0$; khi vào phòng thi, cần đọc kĩ từng đơn vị J hay kJ và mốc thời gian 1 giây, 1 phút hay 1 giờ để chuyển đổi chính xác.)
 2. **Tìm $k$ biết ở thời điểm 10,0 năm số hạt còn lại là $N_t = k \times 10^{22}$:** Đổi $t = 10,0 \times 365 \times 86.400 = 3,1536 \times 10^8$ s, tích $\lambda t = 2,50 \times 10^{-10} \times 3,1536 \times 10^8 = 0,07884$. Theo định luật phóng xạ: $N_t = N_0 e^{-\lambda t} = 1,28 \times 10^{23} \times e^{-0,07884} \approx 1,18296 \times 10^{23} = 11,83 \times 10^{22} \implies k = \mathbf{11,83}$.
+
+[CÂU HỎI NHANH]
+Câu 1. Một pin hạt nhân chứa ban đầu $N_0 = 2,0 \times 10^{22}$ hạt nhân đồng vị phóng xạ có hằng số phóng xạ $\lambda = 5,0 \times 10^{-10}$ s⁻¹. Độ phóng xạ ban đầu $H_0$ của nguồn là
+*A. $1,0 \times 10^{13}$ Bq.
+B. $2,5 \times 10^{12}$ Bq.
+C. $4,0 \times 10^{31}$ Bq.
+D. $1,0 \times 10^{12}$ Bq.
+Lời giải: Độ phóng xạ ban đầu là $H_0 = \lambda N_0 = 5,0 \times 10^{-10} \times 2,0 \times 10^{22} = 1,0 \times 10^{13}$ Bq (tức có $1,0 \times 10^{13}$ phân rã trong mỗi giây đầu). Vậy chọn A.
+
+Câu 2. Nếu pin hạt nhân ở câu trên ($H_0 = 1,0 \times 10^{13}$ Bq) có mỗi phân rã tỏa năng lượng $8,0 \times 10^{-13}$ J và hiệu suất chuyển hóa nhiệt sang điện là $5,0\%$, thì năng lượng điện cung cấp trong **giây đầu tiên** là
+A. $8,00$ J.
+*B. $0,40$ J.
+C. $4,00$ J.
+D. $0,80$ J.
+Lời giải: Năng lượng phân rã trong $1$ s đầu là $H_0 \cdot E_f = 1,0 \times 10^{13} \times 8,0 \times 10^{-13} = 8,0$ J. Nhân hiệu suất $0,050$ thu được năng lượng điện $E_{\text{điện}} = 8,0 \times 0,050 = 0,40$ J. Vậy chọn B.
+
+Câu 3. Trong bài toán pin hạt nhân có thời gian sử dụng ngắn hơn nhiều so với chu kì bán rã ($\Delta t \ll T$), công thức gần đúng tính số hạt nhân phân rã trong thời gian $\Delta t$ đầu tiên là
+A. $\Delta N \approx N_0 \cdot \Delta t$.
+B. $\Delta N \approx N_0 / (\lambda \Delta t)$.
+*C. $\Delta N \approx \lambda N_0 \Delta t = H_0 \Delta t$.
+D. $\Delta N \approx H_0 / \Delta t$.
+Lời giải: Khi $\lambda \Delta t \ll 1$, ta có $1 - e^{-\lambda \Delta t} \approx \lambda \Delta t$. Do đó $\Delta N = N_0(1 - e^{-\lambda \Delta t}) \approx \lambda N_0 \Delta t = H_0 \Delta t$. Vậy chọn C.
+
+Câu 4. Một pin hạt nhân tỏa $0,80$ J năng lượng điện trong mỗi giây ($1$ s). Nếu không để ý đổi mốc thời gian và đề bài hỏi năng lượng điện pin cung cấp trong **$1$ phút**, giá trị đúng phải là
+A. $0,80$ J.
+B. $8,00$ J.
+C. $0,013$ J.
+*D. $48,0$ J.
+Lời giải: Vì $1$ phút $= 60$ s và thời gian rất ngắn so với chu kì bán rã nên năng lượng điện gần như tỉ lệ thuận thời gian: $E = 0,80 \times 60 = 48,0$ J. Đọc kĩ mốc thời gian giây/phút/giờ là bước sống còn. Vậy chọn D.
+
+Câu 5. Một đồng vị dùng trong pin hạt nhân có hằng số phóng xạ $\lambda = 2,0 \times 10^{-9}$ s⁻¹. Sau thời gian $t = 5,0 \times 10^7$ s (tích $\lambda t = 0,10$), tỉ lệ phần trăm số hạt nhân **còn lại** xấp xỉ ($e^{-0,10} \approx 0,905$)
+*A. $90,5\%$.
+B. $9,5\%$.
+C. $10,0\%$.
+D. $81,9\%$.
+Lời giải: Theo định luật phóng xạ $N(t)/N_0 = e^{-\lambda t} = e^{-0,10} \approx 0,905 = 90,5\%$. Nếu đề hỏi phần trăm //đã phân rã// thì mới là $100\% - 90,5\% = 9,5\%$. Vậy chọn A.
 
 [BÀI HỌC]
 Nhãn: DẠNG 2 · 4.9
@@ -739,6 +1994,42 @@ Lời giải:
 Năng lượng phản ứng là $\Delta E = (4,0015 + 13,9992 - 16,9947 - 1,0073) \times 931,5 = -1,2109$ MeV (phản ứng **thu năng lượng**). Bảo toàn năng lượng cho $K_p + K_{\text{O}} = K_\alpha + \Delta E = 2,7891$ MeV. Bảo toàn động lượng $\vec{p}_\alpha = \vec{p}_p + \vec{p}_{\text{O}}$ kết hợp $\vec{p}_p \perp \vec{p}_\alpha$ cho $p_{\text{O}}^2 = p_\alpha^2 + p_p^2 \iff m_{\text{O}} K_{\text{O}} = m_\alpha K_\alpha + m_p K_p$.
 
 Thế $K_{\text{O}} = 2,7891 - K_p$ với khối lượng chính xác theo u thu được $K_p \approx 1,74$ MeV và $K_{\text{O}} \approx 1,05$ MeV (nếu đề quy ước lấy gần đúng khối lượng bằng số khối $A$, kết quả là $K_p \approx 1,75$ MeV và $K_{\text{O}} \approx 1,04$ MeV — luôn đọc kĩ quy ước của đề).
+
+[CÂU HỎI NHANH]
+Câu 1. Một hạt nhân mẹ M đứng yên phân rã thành hạt nhân con B và hạt $\alpha$ tỏa năng lượng $\Delta E$. So sánh động lượng và động năng của hai hạt sinh ra (tính gần đúng theo số khối):
+A. Hai hạt bay cùng chiều; hạt nặng mang hầu hết động năng.
+*B. Hai hạt bay ngược chiều cùng độ lớn động lượng; hạt nhẹ ($\alpha$) mang phần lớn động năng.
+C. Hai hạt có cùng tốc độ và cùng động năng.
+D. Hai hạt bay vuông góc với nhau.
+Lời giải: Vì hạt mẹ đứng yên ($\vec{p}_M = \vec{0}$), bảo toàn động lượng cho $\vec{p}_\alpha = -\vec{p}_B$ (ngược chiều, cùng độ lớn). Từ $K = p^2/(2m)$, hạt nhẹ hơn ($\alpha$) có động năng lớn hơn nhiều. Vậy chọn B.
+
+Câu 2. Áp dụng tỉ số động năng từ $p_1 = p_2$: nếu hạt nhân đứng yên khối lượng $226$ phân rã $\alpha$ ($A_\alpha = 4$, hạt con $A_Y = 222$) tỏa năng lượng $\Delta E = 4,87$ MeV thì động năng của hạt $\alpha$ xấp xỉ
+A. $0,086$ MeV.
+B. $2,44$ MeV.
+*C. $4,78$ MeV.
+D. $4,87$ MeV.
+Lời giải: Ta có $K_\alpha / K_Y = A_Y / A_\alpha = 222/4$ và $K_\alpha + K_Y = 4,87$ MeV. Do đó $K_\alpha = \frac{222}{226} \times 4,87 \approx 4,78$ MeV. Vậy chọn C.
+
+Câu 3. Trong phản ứng hạt nhân thu năng lượng $\Delta E = -1,5$ MeV, hạt đạn có động năng ban đầu $K_1 = 4,5$ MeV bắn vào hạt bia đứng yên. Tổng động năng của hai hạt sản phẩm sau phản ứng là
+A. $6,0$ MeV.
+B. $4,5$ MeV.
+C. $1,5$ MeV.
+*D. $3,0$ MeV.
+Lời giải: Bảo toàn năng lượng toàn phần cho $K_{\text{sau}} - K_{\text{trước}} = \Delta E$. Do đó $K_{\text{sau}} = K_{\text{trước}} + \Delta E = 4,5 + (-1,5) = 3,0$ MeV. Phản ứng thu năng lượng lấy bớt động năng để tăng khối lượng nghỉ. Vậy chọn D.
+
+Câu 4. Một hạt đạn A bay tới đập vào hạt bia B đứng yên tạo ra hai hạt C và D, trong đó hạt C bay ra **vuông góc** với phương tới của hạt A. Hệ thức liên hệ đúng theo bảo toàn động lượng là
+*A. $m_D K_D = m_A K_A + m_C K_C$.
+B. $m_D K_D = m_A K_A - m_C K_C$.
+C. $p_D = p_A + p_C$.
+D. $K_D = K_A + K_C$.
+Lời giải: Từ $\vec{p}_A = \vec{p}_C + \vec{p}_D$ với $\vec{p}_C \perp \vec{p}_A$, ba vectơ lập thành tam giác vuông có cạnh huyền là $p_D$. Định lí Pythagore cho $p_D^2 = p_A^2 + p_C^2$, mà $p^2 = 2mK$ nên $m_D K_D = m_A K_A + m_C K_C$. Vậy chọn A.
+
+Câu 5. Trong động học hạt nhân, liên hệ giữa độ lớn động lượng $p$, khối lượng $m$ và động năng phi tương đối tính $K$ của một hạt là
+A. $p = 2 m K$.
+*B. $p^2 = 2 m K$.
+C. $p^2 = m K / 2$.
+D. $p = m K^2$.
+Lời giải: Vì $p = mv$ và $K = \frac{1}{2} mv^2 = (mv)^2/(2m) = p^2/(2m)$, suy ra $p^2 = 2 m K$. Hệ thức này dùng để chuyển thẳng từ tam giác động lượng sang phương trình động năng. Vậy chọn B.
 
 [BÀI HỌC]
 Nhãn: DẠNG 3 · 4.10
@@ -776,6 +2067,42 @@ Tiêu đề: Liều lượng y học hạt nhân với iôt 131
 Lời giải:
 Độ phóng xạ tại thời điểm tiêm còn $H = 370 \times 2^{-2,0/8,02} \approx \mathbf{311,27}$ MBq; đổi $\lambda = \frac{\ln 2}{8,02 \times 86.400}$ s⁻¹, số hạt nhân $^{131}\text{I}$ đưa vào cơ thể là $N = \frac{H}{\lambda} \approx 3,11 \times 10^{14}$, tương ứng (lấy $N_A = 6,022 \times 10^{23}$ mol⁻¹) khối lượng vật chất siêu nhỏ $m = \frac{N}{N_A} \cdot 131 \approx \mathbf{67,69}$ nanôgam.
 
+[CÂU HỎI NHANH]
+Câu 1. Xét phân rã $\beta^+$: $^{18}_9\text{F} \to ^{18}_8\text{O} + ^0_{+1}e + \nu$. Cho khối lượng nguyên tử $M(^{18}\text{F}) = 18,000938$ u, $M(^{18}\text{O}) = 17,999160$ u, $m_e = 0,0005486$ u, $1$ u $= 931,5$ MeV/$c^2$. Năng lượng tỏa ra xấp xỉ
+A. $1,66$ MeV.
+B. $1,15$ MeV.
+*C. $0,63$ MeV.
+D. $2,68$ MeV.
+Lời giải: Dùng bảng khối lượng nguyên tử cho phân rã $\beta^+$ phải trừ $2 m_e$: $\Delta m = 18,000938 - 17,999160 - 2 \times 0,0005486 = 0,0006808$ u. Nhân $931,5$ được $\Delta E \approx 0,634$ MeV $\approx 0,63$ MeV. Vậy chọn C.
+
+Câu 2. Một nhà máy điện hạt nhân có công suất điện $P_{\text{đ}} = 700$ MW, hiệu suất biến đổi nhiệt sang điện $H = 35\%$. Công suất **nhiệt** tối thiểu mà lò phản ứng phải sinh ra là
+A. $245$ MW.
+B. $700$ MW.
+C. $1400$ MW.
+*D. $2000$ MW.
+Lời giải: Công suất điện chỉ là phần có ích: $P_{\text{đ}} = H \cdot P_{\text{nhiệt}}$. Suy ra $P_{\text{nhiệt}} = P_{\text{đ}} / H = 700 / 0,35 = 2000$ MW. Đừng nhầm nhân $0,35$! Vậy chọn D.
+
+Câu 3. Một cổ vật gỗ có độ phóng xạ riêng của $^{14}\text{C}$ bằng **một phần tư ($1/4$)** độ phóng xạ riêng của mẫu gỗ tươi cùng loại. Biết chu kì bán rã $^{14}\text{C}$ là $T = 5730$ năm. Tuổi cổ vật là
+*A. $11\,460$ năm.
+B. $5730$ năm.
+C. $2865$ năm.
+D. $22\,920$ năm.
+Lời giải: Ta có $H / H_0 = 1/4 = 2^{-2} = 2^{-t/T} \Rightarrow t/T = 2$. Do đó tuổi cổ vật là $t = 2 \times 5730 = 11\,460$ năm. Vậy chọn A.
+
+Câu 4. Một liều dược chất phóng xạ $^{131}\text{I}$ ($T = 8,0$ ngày) được điều chế với độ phóng xạ $H_0 = 400$ MBq. Nếu tiêm cho bệnh nhân sau đúng $4,0$ ngày, độ phóng xạ lúc tiêm xấp xỉ
+A. $200$ MBq.
+*B. $283$ MBq.
+C. $100$ MBq.
+D. $300$ MBq.
+Lời giải: Thời gian trôi qua là $t/T = 4,0/8,0 = 0,5$. Độ phóng xạ còn lại là $H = H_0 \cdot 2^{-0,5} = 400 / \sqrt{2} \approx 282,8$ MBq $\approx 283$ MBq. (Đừng giảm tuyến tính thành $300$ MBq!). Vậy chọn B.
+
+Câu 5. Trong bài toán định tuổi đá bằng cặp $^{238}\text{U} \to {}^{206}\text{Pb}$ (mẫu đá ban đầu không có chì), khi đề cho **tỉ số khối lượng** $m_{\text{Pb}}/m_{\text{U}}$, bước bắt buộc phải làm trước khi cho bằng $2^{t/T} - 1$ là
+A. Giữ nguyên $m_{\text{Pb}}/m_{\text{U}} = 2^{t/T} - 1$.
+B. Đổi sang tỉ số số hiệu nguyên tử $Z_{\text{Pb}}/Z_{\text{U}}$.
+*C. Đổi sang tỉ số số hạt: $N_{\text{Pb}}/N_{\text{U}}$ $= (m_{\text{Pb}}/m_{\text{U}}) \cdot (238/206)$.
+D. Nhân với hằng số Boltzmann $k$.
+Lời giải: Công thức $2^{t/T} - 1$ là tỉ số số hạt $N_{\text{con}} / N_{\text{mẹ}}$. Vì $N = (m/A) N_A$, nên $N_{\text{Pb}}/N_{\text{U}}$ $= (m_{\text{Pb}}/m_{\text{U}}) \cdot (A_{\text{U}}/A_{\text{Pb}})$ $= (m_{\text{Pb}}/m_{\text{U}}) \cdot (238/206)$. Vậy chọn C.
+
 [CHƯƠNG]
 Nhãn: MỞ RỘNG
 Tiêu đề: Ba chuyên đề học tập Vật lí 12: học bạ, đánh giá năng lực và tư duy hệ thống
@@ -792,6 +2119,42 @@ Tổng trở mạch là $Z = \sqrt{R^2 + (Z_L - Z_C)^2}$, định luật Ohm hi�
 
 Bên cạnh đó, chuyên đề trình bày nguyên lí **chỉnh lưu dòng điện xoay chiều** thành một chiều bằng điốt bán dẫn (chỉnh lưu nửa chu kì dùng 1 điốt; chỉnh lưu cả chu kì kiểu cầu dùng 4 điốt), kết hợp **tụ điện mắc song song với tải** để phóng nạp làm phẳng điện áp một chiều đầu ra.
 
+[CÂU HỎI NHANH]
+Câu 1. Một đoạn mạch RLC mắc nối tiếp có điện trở $R = 30\ \Omega$, cảm kháng $Z_L = 70\ \Omega$ và dung kháng $Z_C = 30\ \Omega$. Tổng trở $Z$ của đoạn mạch là
+A. $130\ \Omega$.
+B. $70\ \Omega$.
+C. $40\ \Omega$.
+*D. $50\ \Omega$.
+Lời giải: Áp dụng $Z = \sqrt{R^2 + (Z_L - Z_C)^2}$. Thay số $\sqrt{30^2 + (70 - 30)^2}$ $= \sqrt{900 + 1600} = 50\ \Omega$. Vậy chọn D.
+
+Câu 2. Đặt điện áp xoay chiều hiệu dụng $U = 100$ V vào mạch RLC nối tiếp ở câu trên ($R = 30\ \Omega$, $Z = 50\ \Omega$). Hệ số công suất $\cos\varphi$ và công suất tiêu thụ $P$ của mạch là
+*A. $0,60$ và $120$ W.
+B. $0,60$ và $200$ W.
+C. $0,80$ và $160$ W.
+D. $1,00$ và $200$ W.
+Lời giải: Hệ số công suất $\cos\varphi = R/Z = 30/50 = 0,60$. Cường độ dòng điện hiệu dụng $I = U/Z = 100/50 = 2,0$ A. Công suất tiêu thụ $P = I^2 R = 2,0^2 \times 30 = 120$ W (hoặc $U I \cos\varphi = 100 \times 2,0 \times 0,60 = 120$ W). Vậy chọn A.
+
+Câu 3. Khi đoạn mạch RLC nối tiếp xảy ra hiện tượng **cộng hưởng điện** ($Z_L = Z_C$), điều nào sau đây **không** xảy ra?
+A. Tổng trở đạt cực tiểu $Z_{\min} = R$.
+*B. Điện áp $u$ vuông pha với cường độ dòng điện $i$.
+C. Cường độ dòng điện đạt cực đại $I_{\max} = U/R$.
+D. Hệ số công suất $\cos\varphi = 1$ và $P_{\max} = U^2/R$.
+Lời giải: Khi cộng hưởng ($Z_L = Z_C$), $\tan\varphi = (Z_L - Z_C)/R = 0$ nên $\varphi = 0$: điện áp $u$ **cùng pha** với dòng điện $i$, không phải vuông pha. Vậy chọn B.
+
+Câu 4. Một mạch RLC có cuộn dây $L = 0,10$ H và tụ điện $C = 10\ \mu\text{F}$ ($10^{-5}$ F). Tần số góc cộng hưởng $\omega = 1/\sqrt{LC}$ của mạch là
+A. $100$ rad/s.
+B. $316$ rad/s.
+*C. $1000$ rad/s.
+D. $10\,000$ rad/s.
+Lời giải: Tích $LC = 0,10 \times 10^{-5} = 10^{-6}$ s². Lấy căn bậc hai $\sqrt{LC} = 10^{-3}$ s, suy ra $\omega = 1/10^{-3} = 1000$ rad/s. Chú ý đổi $\mu$F $= 10^{-6}$ F. Vậy chọn C.
+
+Câu 5. Trong mạch chỉnh lưu cả chu kì kiểu cầu dùng điốt bán dẫn để biến điện xoay chiều thành một chiều, người ta thường mắc thêm **một tụ điện song song với tải** để làm gì?
+A. Để biến dòng điện một chiều ngược lại thành xoay chiều.
+B. Để chặn hoàn toàn không cho dòng điện đi qua tải.
+C. Để làm giảm tần số lưới điện từ $50$ Hz xuống $5$ Hz.
+*D. Để phóng và nạp điện, giúp làm phẳng điện áp một chiều nhấp nhô ở đầu ra.
+Lời giải: Tụ điện nạp điện khi điện áp chỉnh lưu đạt đỉnh và xả điện nuôi tải khi điện áp xuống thấp, giúp điện áp một chiều ra tải phẳng và ổn định hơn. Vậy chọn D.
+
 [BÀI HỌC]
 Nhãn: CHUYÊN ĐỀ 2
 Tiêu đề: Một số ứng dụng vật lí trong chẩn đoán y học
@@ -804,6 +2167,42 @@ Với **Tia X, Chụp X-quang và Chụp cắt lớp (CT)**, tia X sinh ra khi c
 Xương hấp thụ tia X mạnh hơn nhiều so với mô mềm nên ít tia X tới phim hơn tạo hình sáng (trắng), còn mô mềm cho nhiều tia đi qua tạo vùng tối (đậm); chụp cắt lớp CT quay đồng thời nguồn tia X và cảm biến để máy tính dựng lát cắt không gian 3D sắc nét.
 
 Với **chụp ảnh cộng hưởng từ (MRI)**, cơ thể đặt trong từ trường tĩnh rất mạnh (1,5–3 T) để định hướng mômen từ spin của các prôtôn (hạt nhân $^1\text{H}$ giàu trong nước và mỡ), sau đó kích thích bằng xung sóng vô tuyến cộng hưởng và thu tín hiệu hồi phục để tạo ảnh mô mềm có độ tương phản cao mà không dùng tia X.
+
+[CÂU HỎI NHANH]
+Câu 1. Trong chẩn đoán y học bằng **siêu âm**, vì sao bác sĩ luôn bôi một lớp gel trong suốt lên da bệnh nhân trước khi áp đầu dò?
+*A. Để đẩy sạch lớp không khí ở khe hở, giảm chênh lệch âm trở và hạn chế sóng siêu âm bị phản xạ hết ngay ngoài da.
+B. Để truyền tia X vào sâu bên trong xương.
+C. Để hạ thân nhiệt bệnh nhân xuống dưới $20^\circ\text{C}$.
+D. Để tạo ra từ trường tĩnh $1,5$ T ngay dưới da.
+Lời giải: Không khí có âm trở rất nhỏ so với mô mềm nên nếu còn khe khí giữa đầu dò và da, gần như toàn bộ sóng siêu âm sẽ phản xạ trở lại. Gel siêu âm lấp khe khí giúp sóng truyền thuận lợi vào mô. Vậy chọn A.
+
+Câu 2. Trong chụp **X-quang** thường quy, vì sao xương lại hiện màu sáng (trắng) trên phim còn vùng mô mềm và phổi lại tối (đậm) hơn?
+A. Vì xương tự phát ra ánh sáng nhìn thấy khi gặp tia X.
+*B. Vì xương hấp thụ tia X mạnh hơn mô mềm nên ít tia X xuyên qua tới phim hơn.
+C. Vì mô mềm phản xạ hoàn toàn tia X giống gương phẳng.
+D. Vì tia X không thể đi qua phổi.
+Lời giải: Tia X suy giảm theo $I = I_0 e^{-\mu x}$. Xương giàu canxi có hệ số suy giảm $\mu$ lớn hơn mô mềm nên hấp thụ mạnh hơn, ít tia tới phim/cảm biến nên hiện trắng sáng. Vậy chọn B.
+
+Câu 3. Trong chụp X-quang, một chùm tia X song song đi qua lớp mô dày $x = 2,0$ cm có hệ số suy giảm $\mu = 0,35$ cm⁻¹. Lấy $e^{-0,70} \approx 0,50$. Tỉ lệ cường độ tia X **lọt qua** so với ban đầu là
+A. $35\%$.
+B. $70\%$.
+*C. $50\%$.
+D. $15\%$.
+Lời giải: Áp dụng quy luật suy giảm $I / I_0 = e^{-\mu x} = e^{-0,35 \times 2,0} = e^{-0,70} \approx 0,50 = 50\%$. Vậy chọn C.
+
+Câu 4. Phương pháp chẩn đoán hình ảnh nào sau đây **không** sử dụng bức xạ ion hóa (tia X) nhưng cho độ tương phản ảnh mô mềm rất cao nhờ định hướng spin prôtôn ($^1\text{H}$) trong từ trường mạnh?
+A. Chụp cắt lớp vi tính (CT).
+B. Chụp X-quang ngực thẳng.
+C. Xạ hình bằng đồng vị phát tia $\gamma$.
+*D. Chụp cộng hưởng từ (MRI).
+Lời giải: Chụp MRI đặt cơ thể trong từ trường tĩnh mạnh ($1,5\text{–}3$ T) rồi dùng xung sóng vô tuyến cộng hưởng kích thích prôtôn $^1\text{H}$ trong nước và mỡ, không dùng tia X hay bức xạ ion hóa. Vậy chọn D.
+
+Câu 5. Phạm vi tần số của sóng siêu âm thường được sử dụng trong chẩn đoán hình ảnh y học là
+*A. Dải khoảng $1\text{–}20$ MHz (cao hơn nhiều ngưỡng nghe $20$ kHz).
+B. Dải âm thanh nghe được $20\text{–}20\,000$ Hz.
+C. Hạ âm dưới $16$ Hz.
+D. Tần số của tia X khoảng $10^{18}$ Hz.
+Lời giải: Siêu âm có tần số trên $20$ kHz; trong y học chẩn đoán thường dùng dải $1\text{–}20$ MHz để vừa tạo bước sóng ngắn (độ phân giải hình ảnh cao) vừa xuyên tới mô cần khảo sát. Vậy chọn A.
 
 [BÀI HỌC]
 Nhãn: CHUYÊN ĐỀ 3
@@ -818,10 +2217,45 @@ Thứ ba, **quang phổ vạch nguyên tử** bắt nguồn từ việc nguyên 
 
 Thứ tư, **lí thuyết vùng năng lượng chất rắn** mô tả các mức năng lượng mở rộng thành **vùng hóa trị** (chứa electron liên kết) và **vùng dẫn** (chứa electron tự do dẫn điện), ngăn cách bởi **vùng cấm** có độ rộng $E_g$: kim loại có vùng dẫn và vùng hóa trị chồng lấp (hoặc vùng dẫn điền một phần) nên dẫn điện mạnh; chất điện môi có vùng cấm rất rộng; còn chất bán dẫn có vùng cấm hẹp nên khi tăng nhiệt độ hoặc chiếu sáng thích hợp, electron dễ nhảy lên vùng dẫn làm độ dẫn điện tăng mạnh.
 
+[CÂU HỎI NHANH]
+Câu 1. Một kim loại có công thoát $A = 3,313 \times 10^{-19}$ J. Lấy $h = 6,626 \times 10^{-34}$ J·s và $c = 3 \times 10^8$ m/s. Giới hạn quang điện $\lambda_0 = hc/A$ của kim loại này là
+A. $0,30\ \mu\text{m}$.
+*B. $0,60\ \mu\text{m}$.
+C. $0,45\ \mu\text{m}$.
+D. $1,20\ \mu\text{m}$.
+Lời giải: Thay số $\lambda_0 = hc/A$: tử số $(6,626 \times 10^{-34}) \times (3 \times 10^8)$, chia mẫu $3,313 \times 10^{-19}$ được $6,0 \times 10^{-7}$ m $= 0,60\ \mu$m. Chiếu ánh sáng có $\lambda \le 0,60\ \mu$m mới bứt được quang electron. Vậy chọn B.
+
+Câu 2. Chiếu photon có năng lượng $\varepsilon = 3,20$ eV vào kim loại có công thoát $A = 2,10$ eV. Theo phương trình Einstein về quang điện, động năng ban đầu cực đại của quang electron là
+A. $5,30$ eV.
+B. $2,10$ eV.
+*C. $1,10$ eV.
+D. $0,55$ eV.
+Lời giải: Phương trình Einstein $\varepsilon = A + W_{\text{đ}0\max}$ cho $W_{\text{đ}0\max} = \varepsilon - A = 3,20 - 2,10 = 1,10$ eV. Hai đại lượng đã cùng đơn vị eV nên trừ trực tiếp. Vậy chọn C.
+
+Câu 3. Theo giả thuyết lưỡng tính sóng – hạt của de Broglie, một vi hạt khối lượng $m$ chuyển động với tốc độ $v$ có bước sóng de Broglie xác định bởi
+A. $\lambda = h m v$.
+B. $\lambda = m v / h$.
+C. $\lambda = h c / (m v)$.
+*D. $\lambda = h / (m v)$.
+Lời giải: Bước sóng de Broglie tỉ lệ nghịch với động lượng $p = m v$: $\lambda = h/p = h/(mv)$. Tính chất sóng của electron được kiểm chứng bằng thí nghiệm nhiễu xạ Davisson – Germer. Vậy chọn D.
+
+Câu 4. Một nguyên tử hiđrô chuyển từ mức năng lượng cao $E_n = -1,51$ eV về mức năng lượng thấp $E_m = -3,40$ eV. Photon phát ra có năng lượng bằng
+*A. $1,89$ eV.
+B. $4,91$ eV.
+C. $1,51$ eV.
+D. $3,40$ eV.
+Lời giải: Khi chuyển xuống mức thấp hơn, nguyên tử phát photon có năng lượng bằng hiệu hai mức năng lượng: $\varepsilon = E_n - E_m = -1,51 - (-3,40) = 1,89$ eV. Vậy chọn A.
+
+Câu 5. Theo lí thuyết vùng năng lượng của chất rắn, vì sao độ dẫn điện của **chất bán dẫn** tinh khiết lại tăng mạnh khi tăng nhiệt độ hoặc chiếu sáng thích hợp?
+A. Vì vùng dẫn và vùng hóa trị luôn chồng lấp nhau hoàn toàn.
+*B. Vì vùng cấm có độ rộng hẹp nên electron dễ nhận năng lượng nhảy lên vùng dẫn tạo hạt tải điện tự do.
+C. Vì tăng nhiệt độ biến bán dẫn thành chất điện môi có vùng cấm rất rộng.
+D. Vì mạng tinh thể tan chảy ngay ở nhiệt độ phòng.
+Lời giải: Chất bán dẫn có vùng cấm hẹp ($E_g$ nhỏ hơn nhiều so với điện môi). Cung cấp thêm nhiệt hoặc photon thích hợp giúp nhiều electron vượt vùng cấm lên vùng dẫn, làm điện trở giảm và độ dẫn điện tăng mạnh. Vậy chọn B.
+
 [CHƯƠNG]
 Nhãn: VỀ ĐÍCH
 Tiêu đề: Cẩm nang thực chiến phòng thi và lộ trình tự học đạt 10 tuyệt đối
-
 
 [BÀI HỌC]
 Nhãn: 5.1

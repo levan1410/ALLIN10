@@ -1,0 +1,1063 @@
+## Chương I. Ứng dụng đạo hàm để khảo sát và vẽ đồ thị hàm số
+
+### Bài 1.3. Phân số từ đầu: rút gọn, quy đồng, cộng trừ nhân chia phân số
+
+**Cần nhớ**
+
+Ở bài này, ta dùng lại quy tắc cộng, trừ số nguyên (Bài 1.1), quy tắc dấu khi nhân, chia số nguyên (Bài 1.2) và bảng nhân chia số tự nhiên. Bạn cũng cần nhớ cách nhận biết số chia hết đơn giản như chia hết cho $2$ (tận cùng là $0, 2, 4, 6, 8$), cho $3$ (tổng các chữ số chia hết cho $3$) và cho $5$ (tận cùng là $0$ hoặc $5$).
+
+Trước khi tính toán, bạn làm quen với các từ và kí hiệu sau:
+
+| Khái niệm / Kí hiệu | Cách đọc | Ý nghĩa và ví dụ |
+|---|---|---|
+| $\frac{a}{b}$ ($b \ne 0$) | "a phần b" | Là **phân số**, thay cho phép chia $a : b$. Số $a$ ở trên gọi là **tử số**, số $b$ ở dưới gọi là **mẫu số**. |
+| $\ne$ | "khác" | Nghĩa là hai bên không bằng nhau. Ví dụ $b \ne 0$ nghĩa là mẫu số không được bằng $0$. |
+| $n = \frac{n}{1}$ | "n phần một" | Mọi số nguyên $n$ đều viết được thành phân số có mẫu là $1$. Ví dụ $5 = \frac{5}{1}$, $-2 = \frac{-2}{1}$. |
+| **Phân số tối giản** | (đọc thẳng tên) | Là phân số mà tử và mẫu không cùng chia hết cho số tự nhiên nào lớn hơn $1$. Ví dụ $\frac{2}{3}$ tối giản; $\frac{4}{6}$ chưa tối giản. |
+| **$\text{ƯCLN}$** | "ước chung lớn nhất" | Là số nguyên dương lớn nhất mà hai hay nhiều số cùng chia hết. Ví dụ $\text{ƯCLN}(12, 18) = 6$. |
+| **$\text{BCNN}$** | "bội chung nhỏ nhất" | Là số nguyên dương nhỏ nhất chia hết cho tất cả các số đang xét. Ví dụ $\text{BCNN}(4, 6) = 12$. |
+| **Mẫu số chung** | (đọc thẳng tên) | Là mẫu số giống nhau mà ta đưa các phân số về khi quy đồng; thường chọn $\text{BCNN}$ của các mẫu dương. |
+| **Nghịch đảo** của $\frac{c}{d}$ | "nghịch đảo" | Là phân số $\frac{d}{c}$ thu được khi đổi chỗ tử số và mẫu số ($c, d \ne 0$). Ví dụ nghịch đảo của $\frac{2}{5}$ là $\frac{5}{2}$. |
+
+Khi gặp dấu trừ ở phân số, ta luôn đưa dấu trừ lên tử hoặc ra ngay trước gạch phân số để mẫu số là số dương:
+
+$$\frac{a}{-b} = \frac{-a}{b} = -\frac{a}{b} \qquad \text{và} \qquad \frac{-a}{-b} = \frac{a}{b} \quad (b \ne 0)$$
+
+Dưới đây là 5 quy tắc cốt lõi bạn cần nắm chắc:
+
+**1. Tính chất cơ bản:** Nếu nhân hoặc chia cả tử và mẫu với cùng một số khác $0$, giá trị phân số không đổi:
+
+$$\frac{a}{b} = \frac{a \cdot m}{b \cdot m} \quad (m \ne 0); \qquad \frac{a}{b} = \frac{a : k}{b : k} \quad (k \ne 0)$$
+
+**2. Rút gọn phân số:** Đưa mẫu về dương trước, sau đó chia cả tử và mẫu cho $\text{ƯCLN}$ của hai phần số tự nhiên (hoặc chia dần cho các ước chung $2, 3, 5, \dots$ cho đến khi được phân số tối giản).
+
+**3. Quy đồng mẫu số:** Đưa các phân số về mẫu dương. Tìm $\text{BCNN}$ của các mẫu làm mẫu số chung. Với từng phân số, lấy mẫu chung chia cho mẫu riêng để được thừa số phụ, rồi nhân cả tử và mẫu của phân số đó với thừa số phụ.
+
+**4. Cộng và trừ phân số:**
+
+- Cùng mẫu: cộng hoặc trừ hai tử số, giữ nguyên mẫu số:
+
+$$\frac{a}{m} + \frac{b}{m} = \frac{a + b}{m}; \qquad \frac{a}{m} - \frac{b}{m} = \frac{a - b}{m} \quad (m \ne 0)$$
+
+- Khác mẫu: quy đồng mẫu số trước, sau đó mới cộng hoặc trừ tử, giữ nguyên mẫu chung, rồi rút gọn kết quả về tối giản.
+
+**5. Nhân và chia phân số:**
+
+- Phép nhân: nhân tử với tử, nhân mẫu với mẫu:
+
+$$\frac{a}{b} \cdot \frac{c}{d} = \frac{a \cdot c}{b \cdot d} \quad (b, d \ne 0)$$
+
+- Phép chia: giữ nguyên phân số thứ nhất, đổi dấu chia thành dấu nhân, rồi đảo ngược phân số thứ hai:
+
+$$\frac{a}{b} : \frac{c}{d} = \frac{a}{b} \cdot \frac{d}{c} \quad (b, c, d \ne 0)$$
+
+**Vì sao**
+
+Hãy hình dung phân số qua một chiếc bánh hình tròn được cắt thành các phần bằng nhau. Mẫu số cho biết chiếc bánh bị cắt thành bao nhiêu phần; tử số cho biết bạn đang cầm mấy phần.
+
+- **Tại sao mẫu số phải khác $0$?** Ta không thể cắt một chiếc bánh thành $0$ phần rồi đếm được. Vì vậy, trong Toán học phép chia cho $0$ luôn không có nghĩa.
+- **Tại sao rút gọn lại giữ nguyên giá trị?** Nếu cắt chiếc bánh làm $4$ miếng và lấy $2$ miếng ($\frac{2}{4}$), bạn vẫn cầm đúng nửa chiếc bánh, y hệt khi cắt làm $2$ miếng và lấy $1$ miếng ($\frac{1}{2}$). Nhân hay chia cả tử và mẫu cho cùng một số chỉ làm thay đổi cách cắt nhỏ hay gộp to, không làm lượng bánh đổi đi.
+- **Tại sao cộng trừ phải quy đồng mà không cộng mẫu với mẫu?** Một miếng của bánh cắt đôi ($\frac{1}{2}$) to gấp đôi một miếng của bánh cắt tư ($\frac{1}{4}$). Hai miếng khác cỡ thì chưa thể đếm gộp là "2 miếng". Nếu lấy tử cộng tử, mẫu cộng mẫu thì $\frac{1}{2} + \frac{1}{4}$ ra $\frac{2}{6} = \frac{1}{3}$, còn bé hơn cả $\frac{1}{2}$ ban đầu, hoàn toàn vô lí. Quy đồng là cắt lại hai phần bánh thành những miếng bằng nhau để đếm chung.
+- **Tại sao nhân phân số lại lấy tử nhân tử, mẫu nhân mẫu?** Tính $\frac{1}{2} \cdot \frac{1}{3}$ nghĩa là lấy một nửa của $\frac{1}{3}$ chiếc bánh. Ta chẻ đôi từng miếng $\frac{1}{3}$ đó; cả chiếc bánh nay thành $3 \cdot 2 = 6$ miếng nhỏ, và ta lấy $1 \cdot 1 = 1$ miếng, tức là $\frac{1}{6}$.
+- **Tại sao chia phân số lại nhân với nghịch đảo?** Phép tính $3 : \frac{1}{2}$ có nghĩa là: "Trong $3$ chiếc bánh có tất cả bao nhiêu nửa chiếc bánh?" Mỗi chiếc bánh chứa $2$ nửa, nên $3$ chiếc chứa $3 \cdot 2 = 6$ nửa chiếc bánh. Vì thế chia cho $\frac{1}{2}$ chính là nhân với $\frac{2}{1}$.
+
+**Ví dụ mẫu**
+
+**Ví dụ 1 [Rất dễ].** Đưa về mẫu dương và rút gọn đến tối giản:
+
+a) $\frac{-18}{24}$
+
+b) $\frac{15}{-25}$
+
+**Lời giải câu a):**
+
+1. Kiểm tra dấu mẫu số: mẫu là $24 > 0$, đã là mẫu dương nên ta giữ nguyên dấu âm ở tử.
+2. Tìm ước chung lớn nhất của $18$ và $24$: các ước của $18$ là $1, 2, 3, 6, 9, 18$; các ước của $24$ là $1, 2, 3, 4, 6, 8, 12, 24$. Số chung lớn nhất là $6$.
+3. Chia cả tử và mẫu cho $6$ (tử khác dấu với $6$ nên kết quả âm, theo Bài 1.2):
+
+$$\frac{-18}{24} = \frac{(-18) : 6}{24 : 6} = \frac{-3}{4} = -\frac{3}{4}$$
+
+Kiểm tra lại: $3$ và $4$ không cùng chia hết cho số nào lớn hơn $1$, nên $-\frac{3}{4}$ đã tối giản.
+
+**Lời giải câu b):**
+
+1. Đưa mẫu về dương: mẫu là $-25 < 0$, ta chuyển dấu trừ từ mẫu lên tử (dùng quy tắc $\frac{a}{-b} = \frac{-a}{b}$): $\frac{15}{-25} = \frac{-15}{25}$.
+2. Tìm ước chung lớn nhất của $15$ và $25$: cả hai đều tận cùng là $5$ nên chia hết cho $5$; $\text{ƯCLN}(15, 25) = 5$.
+3. Chia cả tử và mẫu cho $5$:
+
+$$\frac{-15}{25} = \frac{(-15) : 5}{25 : 5} = -\frac{3}{5}$$
+
+**Ví dụ 2 [Dễ].** Thực hiện các phép tính cộng, trừ sau:
+
+a) $\frac{1}{4} + \frac{5}{6}$
+
+b) $\frac{2}{3} - \frac{3}{5}$
+
+**Lời giải câu a):**
+
+1. Hai mẫu $4$ và $6$ khác nhau, nên cần quy đồng. Các bội dương của $4$ là $4, 8, 12, 16, \dots$; của $6$ là $6, 12, 18, \dots$. Bội chung nhỏ nhất là $12$, ta chọn mẫu chung là $12$.
+2. Tìm thừa số phụ và quy đồng từng phân số: với $\frac{1}{4}$, lấy $12 : 4 = 3$ nên $\frac{1}{4} = \frac{1 \cdot 3}{4 \cdot 3} = \frac{3}{12}$. Với $\frac{5}{6}$, lấy $12 : 6 = 2$ nên $\frac{5}{6} = \frac{5 \cdot 2}{6 \cdot 2} = \frac{10}{12}$.
+3. Cộng hai phân số cùng mẫu (cộng hai tử, giữ nguyên mẫu $12$):
+
+$$\frac{1}{4} + \frac{5}{6} = \frac{3}{12} + \frac{10}{12} = \frac{3 + 10}{12} = \frac{13}{12}$$
+
+Số $13$ và $12$ không cùng chia hết cho số nào lớn hơn $1$, nên $\frac{13}{12}$ đã tối giản.
+
+**Lời giải câu b):**
+
+1. Hai mẫu $3$ và $5$ khác nhau; $\text{BCNN}(3, 5) = 15$ nên chọn mẫu chung là $15$.
+2. Quy đồng từng phân số: $\frac{2}{3} = \frac{2 \cdot 5}{3 \cdot 5} = \frac{10}{15}$ (thừa số phụ $15 : 3 = 5$) và $\frac{3}{5} = \frac{3 \cdot 3}{5 \cdot 3} = \frac{9}{15}$ (thừa số phụ $15 : 5 = 3$).
+3. Trừ hai tử và giữ nguyên mẫu $15$:
+
+$$\frac{2}{3} - \frac{3}{5} = \frac{10}{15} - \frac{9}{15} = \frac{10 - 9}{15} = \frac{1}{15}$$
+
+**Ví dụ 3 [Vừa].** Tính giá trị biểu thức:
+
+$$A = \left(\frac{1}{2} - \frac{2}{3}\right) : \frac{5}{6}$$
+
+**Lời giải:**
+
+1. Theo thứ tự thực hiện phép tính (Bài 1.2), ta tính bên trong dấu ngoặc trước: $\frac{1}{2} - \frac{2}{3}$.
+2. Quy đồng hai phân số trong ngoặc với mẫu chung là $\text{BCNN}(2, 3) = 6$: $\frac{1}{2} = \frac{3}{6}$ và $\frac{2}{3} = \frac{4}{6}$.
+3. Trừ hai tử, giữ mẫu (lưu ý $3 - 4 = -1$ theo Bài 1.1): $\frac{3}{6} - \frac{4}{6} = \frac{3 - 4}{6} = -\frac{1}{6}$.
+4. Thay vào biểu thức, ta đổi phép chia cho $\frac{5}{6}$ thành phép nhân với phân số nghịch đảo $\frac{6}{5}$:
+
+$$A = \left(-\frac{1}{6}\right) : \frac{5}{6} = \left(-\frac{1}{6}\right) \cdot \frac{6}{5}$$
+
+5. Nhân tử với tử, mẫu với mẫu (khác dấu nên kết quả âm):
+
+$$A = \frac{(-1) \cdot 6}{6 \cdot 5} = \frac{-6}{30}$$
+
+6. Rút gọn bằng cách chia cả tử và mẫu cho $\text{ƯCLN}(6, 30) = 6$: $A = -\frac{1}{5}$.
+
+**Tự làm lại**
+
+Hãy tự điền vào chỗ trống [......] để tính biểu thức cùng dạng với Ví dụ 3:
+
+$$B = \left(\frac{5}{6} - \frac{1}{4}\right) : \frac{7}{8}$$
+
+1. Ưu tiên tính trong ngoặc trước. Mẫu chung nhỏ nhất của $6$ và $4$ là [......].
+2. Quy đồng: $\frac{5}{6} =$ [......] và $\frac{1}{4} =$ [......]. Trừ hai tử được $\frac{5}{6} - \frac{1}{4} =$ [......].
+3. Đổi phép chia cho $\frac{7}{8}$ thành phép nhân với phân số nghịch đảo [......]: $B =$ [......] $\cdot$ [......].
+4. Nhân tử với tử, mẫu với mẫu rồi rút gọn đến tối giản: $B =$ [......] $=$ [......].
+
+Lời giải:
+
+**Bước 1:** Tính trong ngoặc trước. Bội của $6$ là $6, 12, 18, \dots$; bội của $4$ là $4, 8, 12, \dots$. Mẫu chung nhỏ nhất là $12$.
+
+**Bước 2:** Quy đồng: $\frac{5}{6} = \frac{5 \cdot 2}{6 \cdot 2} = \frac{10}{12}$ và $\frac{1}{4} = \frac{1 \cdot 3}{4 \cdot 3} = \frac{3}{12}$. Trừ tử giữ mẫu được $\frac{10 - 3}{12} = \frac{7}{12}$.
+
+**Bước 3:** Nghịch đảo của $\frac{7}{8}$ là $\frac{8}{7}$. Ta viết $B = \frac{7}{12} \cdot \frac{8}{7}$.
+
+**Bước 4:** Nhân tử với tử, mẫu với mẫu: $B = \frac{7 \cdot 8}{12 \cdot 7} = \frac{56}{84}$. Chia cả tử và mẫu cho $\text{ƯCLN}(56, 84) = 28$ (hoặc rút gọn $7$ với $7$ trước rồi rút gọn $\frac{8}{12}$ bằng cách chia $4$), ta được $B = \frac{2}{3}$.
+
+**Luyện tập**
+
+Câu 1. [Rất dễ] Rút gọn phân số $\frac{-12}{18}$ đến tối giản.
+Gợi ý 1: Mẫu $18$ đã dương, hãy tìm số nguyên dương lớn nhất mà cả $12$ và $18$ đều chia hết.
+Gợi ý 2: Chia cả tử số và mẫu số cho $6$, giữ nguyên dấu âm.
+Đáp án: $-\frac{2}{3}$
+Lời giải:
+1. Ta tìm $\text{ƯCLN}(12, 18) = 6$.
+2. Chia cả tử và mẫu cho $6$: $\frac{(-12) : 6}{18 : 6} = -\frac{2}{3}$.
+3. Hai số $2$ và $3$ không còn ước chung nào lớn hơn $1$, nên phân số đã tối giản.
+Nếu sai: Nếu chỉ chia cho $2$ được $-\frac{6}{9}$ hoặc chia cho $3$ được $-\frac{4}{6}$ thì phân số chưa tối giản. Hãy kiểm tra lại xem còn chia tiếp được không và xem lại Ví dụ 1a của Bài 1.3.
+
+Câu 2. [Rất dễ] Tính và rút gọn kết quả: $\frac{5}{9} + \frac{1}{9}$
+Gợi ý 1: Hai phân số đã cùng mẫu là $9$, nên giữ nguyên mẫu số và cộng hai tử số.
+Gợi ý 2: Sau khi ra $\frac{6}{9}$, nhớ rút gọn đến tối giản.
+Đáp án: $\frac{2}{3}$
+Lời giải:
+1. Hai phân số cùng mẫu $9$, ta cộng tử và giữ mẫu: $\frac{5 + 1}{9} = \frac{6}{9}$.
+2. Rút gọn bằng cách chia cả tử và mẫu cho $\text{ƯCLN}(6, 9) = 3$: $\frac{6 : 3}{9 : 3} = \frac{2}{3}$.
+Nếu sai: Thường nhầm lấy $9 + 9 = 18$ thành $\frac{6}{18}$, hoặc quên rút gọn $\frac{6}{9}$. Xem lại Quy tắc 4 của Bài 1.3.
+
+Câu 3. [Rất dễ] Nhận định sau Đúng hay Sai: "$\frac{1}{2} + \frac{1}{3} = \frac{1 + 1}{2 + 3} = \frac{2}{5}$."
+Gợi ý 1: Nhớ lại hai phân số khác mẫu có được phép cộng thẳng mẫu với mẫu không.
+Gợi ý 2: Thử quy đồng hai phân số với mẫu chung $6$ để so sánh với $\frac{2}{5}$.
+Đáp án: Sai
+Lời giải:
+1. Khi cộng phân số khác mẫu, ta bắt buộc phải quy đồng, không được lấy mẫu cộng mẫu.
+2. Cách tính đúng với mẫu chung $6$: $\frac{1}{2} + \frac{1}{3} = \frac{3}{6} + \frac{2}{6} = \frac{5}{6}$, khác với $\frac{2}{5}$. Vậy nhận định trên là Sai.
+Nếu sai: Nhầm quy tắc cộng phân số với quy tắc nhân phân số. Hãy đọc lại hình ảnh chiếc bánh ở phần Vì sao của Bài 1.3.
+
+Câu 4. [Rất dễ] Tìm số nguyên $x$ sao cho $\frac{3}{4} = \frac{x}{20}$.
+Gợi ý 1: So sánh mẫu số cũ ($4$) và mẫu số mới ($20$) xem đã nhân với số nào.
+Gợi ý 2: Lấy tử số $3$ nhân với đúng số vừa tìm được.
+Đáp án: $15$
+Lời giải:
+1. Để mẫu $4$ trở thành $20$, ta đã nhân mẫu với $20 : 4 = 5$.
+2. Theo tính chất cơ bản của phân số, ta cũng nhân tử số $3$ với $5$: $x = 3 \cdot 5 = 15$.
+3. Thử lại: $\frac{15}{20} = \frac{15 : 5}{20 : 5} = \frac{3}{4}$, khớp đề bài.
+Nếu sai: Hay nhầm cộng thêm $16$ vào tử (lấy $20 - 4 = 16$ rồi $3 + 16 = 19$). Quy tắc phân số bằng nhau chỉ dùng phép nhân hoặc chia, không dùng cộng trừ. Xem lại Quy tắc 1 của Bài 1.3.
+
+Câu 5. [Dễ] Tính: $\frac{3}{4} - \frac{5}{6}$
+Gợi ý 1: Tìm $\text{BCNN}(4, 6)$ để làm mẫu số chung nhỏ nhất.
+Gợi ý 2: Quy đồng cả hai phân số về mẫu $12$, rồi lấy tử trừ tử (cẩn thận dấu số âm).
+Đáp án: $-\frac{1}{12}$
+Lời giải:
+1. Chọn mẫu chung là $\text{BCNN}(4, 6) = 12$.
+2. Quy đồng: $\frac{3}{4} = \frac{3 \cdot 3}{4 \cdot 3} = \frac{9}{12}$ và $\frac{5}{6} = \frac{5 \cdot 2}{6 \cdot 2} = \frac{10}{12}$.
+3. Trừ tử, giữ nguyên mẫu: $\frac{9}{12} - \frac{10}{12} = \frac{9 - 10}{12} = -\frac{1}{12}$.
+Nếu sai: Thường tính ra $\frac{1}{12}$ (lấy $10 - 9$ mà quên dấu âm) hoặc quên nhân thừa số phụ cho tử. Xem lại Bài 1.1 và Ví dụ 2b của Bài 1.3.
+
+Câu 6. [Dễ] Tính: $\left(-\frac{4}{9}\right) \cdot \frac{3}{8}$
+Gợi ý 1: Áp dụng quy tắc dấu phép nhân (khác dấu ra âm) rồi lấy tử nhân tử, mẫu nhân mẫu.
+Gợi ý 2: Sau khi nhân được $-\frac{12}{72}$, chia cả tử và mẫu cho $12$ để tối giản.
+Đáp án: $-\frac{1}{6}$
+Lời giải:
+1. Hai phân số trái dấu nên tích mang dấu âm. Nhân tử với tử, mẫu với mẫu: $\frac{(-4) \cdot 3}{9 \cdot 8} = \frac{-12}{72}$.
+2. Rút gọn bằng cách chia cả tử và mẫu cho $\text{ƯCLN}(12, 72) = 12$: $-\frac{12 : 12}{72 : 12} = -\frac{1}{6}$.
+Nếu sai: Có thể bị mất dấu âm hoặc quên rút gọn kết quả $-\frac{12}{72}$. Bạn xem lại Quy tắc 5 của Bài 1.3 và quy tắc dấu nhân ở Bài 1.2.
+
+Câu 7. [Dễ] Tính: $\frac{5}{6} : \left(-\frac{10}{9}\right)$
+Gợi ý 1: Đổi phép chia thành phép nhân với phân số nghịch đảo của $-\frac{10}{9}$ (giữ nguyên dấu âm).
+Gợi ý 2: Nhân tử với tử, mẫu với mẫu, sau đó rút gọn phân số đến tối giản.
+Đáp án: $-\frac{3}{4}$
+Lời giải:
+1. Phân số nghịch đảo của $-\frac{10}{9}$ là $-\frac{9}{10}$. Đổi chia thành nhân: $\frac{5}{6} \cdot \left(-\frac{9}{10}\right)$.
+2. Xét dấu khác nhau nên kết quả âm; nhân tử với tử, mẫu với mẫu: $\frac{5 \cdot (-9)}{6 \cdot 10} = \frac{-45}{60}$.
+3. Chia cả tử và mẫu cho $\text{ƯCLN}(45, 60) = 15$: $-\frac{45 : 15}{60 : 15} = -\frac{3}{4}$.
+Nếu sai: Hay quên nghịch đảo phân số thứ hai (nhân thẳng thành $-\frac{50}{54}$) hoặc bỏ mất dấu âm. Xem lại Quy tắc 5 và Ví dụ 3 của Bài 1.3.
+
+Câu 8. [Dễ] Mẫu số chung nhỏ nhất (dương) của ba phân số $\frac{1}{4}$, $\frac{5}{6}$ và $\frac{-7}{12}$ là số nào?
+A. $12$
+B. $24$
+C. $48$
+D. $6$
+Gợi ý 1: Tìm số nguyên dương nhỏ nhất chia hết cùng lúc cho cả $4$, $6$ và $12$.
+Gợi ý 2: Kiểm tra xem mẫu lớn nhất là $12$ có chia hết cho $4$ và $6$ không.
+Đáp án: A
+Lời giải:
+1. Ta cần tìm $\text{BCNN}(4, 6, 12)$.
+2. Thử ngay số lớn nhất trong ba mẫu là $12$: thấy $12 : 4 = 3$ (chia hết), $12 : 6 = 2$ (chia hết) và $12 : 12 = 1$ (chia hết).
+3. Vì $6$ không chia hết cho $4$, còn $24$ và $48$ đều lớn hơn $12$, nên $\text{BCNN}(4, 6, 12) = 12$. Chọn A.
+Nếu sai: Chọn B ($24$) hay C ($48$) là chọn bội chung nhưng chưa phải nhỏ nhất; chọn D ($6$) không chia hết cho $4$. Xem lại cách tìm mẫu chung ở Quy tắc 3 của Bài 1.3.
+
+Câu 9. [Vừa] Tính: $2 - \left(\frac{1}{3} + \frac{3}{4}\right)$
+Gợi ý 1: Tính tổng trong ngoặc trước bằng cách quy đồng hai phân số về mẫu chung $12$.
+Gợi ý 2: Viết số nguyên $2$ dưới dạng phân số có mẫu là $12$ ($2 = \frac{24}{12}$), rồi thực hiện phép trừ.
+Đáp án: $\frac{11}{12}$
+Lời giải:
+1. Tính trong ngoặc trước: mẫu chung của $3$ và $4$ là $12$. Quy đồng được $\frac{1}{3} = \frac{4}{12}$ và $\frac{3}{4} = \frac{9}{12}$.
+2. Cộng hai phân số trong ngoặc: $\frac{4}{12} + \frac{9}{12} = \frac{13}{12}$.
+3. Thay vào biểu thức và đổi $2 = \frac{2}{1} = \frac{2 \cdot 12}{1 \cdot 12} = \frac{24}{12}$.
+4. Thực hiện phép trừ: $\frac{24}{12} - \frac{13}{12} = \frac{24 - 13}{12} = \frac{11}{12}$ (đã tối giản vì $11$ và $12$ không có ước chung lớn hơn $1$).
+Nếu sai: Nếu phá ngoặc quên đổi dấu thành $2 - \frac{1}{3} + \frac{3}{4}$ sẽ ra kết quả sai $\frac{29}{12}$. Xem lại quy tắc dấu ngoặc (Bài 1.1) và Ví dụ 3 của Bài 1.3.
+
+Câu 10. [Vừa] Kết quả tối giản của phép tính $\frac{2}{3} + \frac{4}{5} : \left(-\frac{2}{5}\right)$ là:
+A. $-\frac{11}{3}$
+B. $-\frac{4}{3}$
+C. $\frac{4}{3}$
+D. $\frac{11}{3}$
+Gợi ý 1: Nhớ thứ tự phép tính ở Bài 1.2: có phép cộng và phép chia thì phải làm phép chia trước.
+Gợi ý 2: Tính $\frac{4}{5} : \left(-\frac{2}{5}\right)$ trước, sau đó lấy $\frac{2}{3}$ cộng với kết quả vừa tìm.
+Đáp án: B
+Lời giải:
+1. Thực hiện phép chia trước: đổi chia cho $-\frac{2}{5}$ thành nhân với nghịch đảo $-\frac{5}{2}$: $\frac{4}{5} \cdot \left(-\frac{5}{2}\right) = \frac{-20}{10} = -2$.
+2. Thay kết quả vào biểu thức: $\frac{2}{3} + (-2) = \frac{2}{3} - 2$.
+3. Viết $2 = \frac{6}{3}$ để cùng mẫu với $\frac{2}{3}$: $\frac{2}{3} - \frac{6}{3} = \frac{2 - 6}{3} = -\frac{4}{3}$. Chọn B.
+Nếu sai: Chọn A ($-\frac{11}{3}$) là do làm phép cộng trước phép chia; chọn C ($\frac{4}{3}$) là do đánh mất dấu âm khi chia cho $-\frac{2}{5}$. Xem lại thứ tự phép tính (Bài 1.2) và Quy tắc 4, 5 của Bài 1.3.
+
+**Từ khóa tìm video**
+
+- Quy đồng cộng trừ nhân chia phân số mất gốc toán 6
+- Rút gọn phân số về tối giản nhanh dễ hiểu
+
+### Bài 1.4. Biến đổi biểu thức có chữ: nhân đa thức, ba hằng đẳng thức quen gặp và rút gọn
+
+**Cần nhớ**
+
+Ở bài này, ta dùng lại quy tắc dấu ngoặc (Bài 1.1), quy tắc nhân số âm và lũy thừa (Bài 1.2). Ở Toán 12, mọi hàm số đều viết bằng chữ $x$ (ví dụ $y = x^2 - 4x + 3$), nên bạn cần biến đổi trôi chảy biểu thức có chữ.
+
+Trước hết, hãy đọc bảng giải thích các khái niệm và quy ước mới:
+
+| Khái niệm / Kí hiệu | Ý nghĩa và ví dụ |
+|---|---|
+| **Biểu thức đại số** | Biểu thức chứa cả số và chữ cái (như $x, y$). Chữ cái dùng để đại diện cho một số chưa biết, gọi là **biến** (hoặc **ẩn**). |
+| **Đơn thức** (hạng tử) | Gồm một số, một chữ, hoặc tích của số với lũy thừa của chữ. Ví dụ: $3x^2$, $-5x$, $7$. |
+| **Hệ số** và **phần biến** | Trong đơn thức $-5x^2$, số $-5$ là **hệ số** (luôn mang kèm dấu phía trước), còn $x^2$ là **phần biến**. |
+| **Đơn thức đồng dạng** | Hai đơn thức có phần biến **giống hệt nhau** (cùng chữ, cùng số mũ). Ví dụ $4x^2$ và $-7x^2$ đồng dạng; $3x$ và $3x^2$ **không** đồng dạng vì số mũ khác nhau ($1$ khác $2$). |
+| **Đa thức** | Tổng (hoặc hiệu) của nhiều đơn thức. Ví dụ: $2x^2 - 5x + 3$. |
+| **Hằng đẳng thức** | Một đẳng thức luôn đúng với mọi giá trị của chữ trong đó. |
+| **Khai triển** | Nhân phá dấu ngoặc để viết biểu thức thành tổng hoặc hiệu các đơn thức. |
+
+Các quy ước viết gọn bắt buộc nhớ: $2 \cdot x$ viết tắt là $2x$; $1 \cdot x$ viết là $x$; $-1 \cdot x$ viết là $-x$; $x \cdot x = x^2$; $x \cdot x \cdot x = x^3$. Khi nhân hai lũy thừa cùng cơ số $x$, ta giữ nguyên cơ số và **cộng hai số mũ**:
+
+$$x^m \cdot x^n = x^{m+n}$$
+
+Chẳng hạn, $x^2 \cdot x = x^2 \cdot x^1 = x^{2+1} = x^3$ (vì $(x \cdot x) \cdot x$ có đúng $3$ thừa số $x$).
+
+Bạn cần nắm vững 3 nhóm công thức sau:
+
+**1. Thu gọn đơn thức đồng dạng:** Cộng hoặc trừ các hệ số, giữ nguyên phần biến:
+
+$$a x^k + b x^k = (a + b)x^k$$
+
+**2. Nhân đơn thức với đa thức và nhân hai đa thức (quy tắc phân phối):** Lấy từng hạng tử của ngoặc này nhân lần lượt với từng hạng tử của ngoặc kia (nhớ mang theo dấu đứng trước mỗi hạng tử!):
+
+$$A \cdot (B + C) = A \cdot B + A \cdot C$$
+
+$$(A + B) \cdot (C + D) = A \cdot C + A \cdot D + B \cdot C + B \cdot D$$
+
+**3. Ba hằng đẳng thức quen gặp nhất:**
+
+| Tên hằng đẳng thức | Công thức | Ví dụ với $A = x, B = 3$ |
+|---|---|---|
+| Bình phương của một tổng | $(A + B)^2 = A^2 + 2AB + B^2$ | $(x + 3)^2 = x^2 + 6x + 9$ |
+| Bình phương của một hiệu | $(A - B)^2 = A^2 - 2AB + B^2$ | $(x - 3)^2 = x^2 - 6x + 9$ |
+| Hiệu hai bình phương | $A^2 - B^2 = (A - B)(A + B)$ | $x^2 - 9 = (x - 3)(x + 3)$ |
+
+Một cảnh báo cực kì quan trọng: **tuyệt đối không** viết $(A + B)^2 = A^2 + B^2$ hay $(A - B)^2 = A^2 - B^2$, vì làm vậy là đánh mất phần $2AB$ ở giữa.
+
+**Vì sao**
+
+**Tại sao $(a + b)^2$ lại có thêm $2ab$?** Xét một hình vuông lớn có cạnh dài bằng $a + b$ (với $a, b$ dương). Diện tích hình vuông lớn là $(a + b)^2$. Ta chia cạnh ngang thành hai đoạn $a$ và $b$, và chia cạnh dọc thành hai đoạn $a$ và $b$. Hình vuông lớn bị cắt thành đúng $4$ mảnh nhỏ như bảng dưới đây:
+
+| Hàng \ Cột | Đoạn dài $a$ | Đoạn dài $b$ |
+|---|---|---|
+| **Đoạn dài $a$** | Hình vuông diện tích $a \cdot a = a^2$ | Hình chữ nhật diện tích $a \cdot b = ab$ |
+| **Đoạn dài $b$** | Hình chữ nhật diện tích $b \cdot a = ab$ | Hình vuông diện tích $b \cdot b = b^2$ |
+
+Cộng diện tích cả $4$ mảnh lại, ta được $a^2 + ab + ab + b^2 = a^2 + 2ab + b^2$. Nếu chỉ viết $a^2 + b^2$, bạn đã bỏ quên hai mảnh hình chữ nhật $ab$ ở hai góc còn lại. Bạn có thể thử số thật để tự kiểm chứng: với $a = 3, b = 2$, vế trái là $(3 + 2)^2 = 5^2 = 25$; còn $3^2 + 2^2 = 9 + 4 = 13$, thiếu đúng $2 \cdot 3 \cdot 2 = 12$.
+
+**Tại sao $(A - B)(A + B) = A^2 - B^2$?** Áp dụng quy tắc nhân hai đa thức từng cặp một:
+
+$$(A - B)(A + B) = A \cdot A + A \cdot B + (-B) \cdot A + (-B) \cdot B = A^2 + AB - AB - B^2$$
+
+Vì $+AB$ và $-AB$ là hai hạng tử đối nhau (cộng lại bằng $0$), hai số giữa triệt tiêu hết, chỉ còn $A^2 - B^2$. Cách nhân này cũng giải thích vì sao $(A - B)^2 = (A - B)(A - B) = A^2 - AB - AB + B^2 = A^2 - 2AB + B^2$.
+
+**Ví dụ mẫu**
+
+**Ví dụ 1 [Rất dễ].** Nhân đơn thức với đa thức rồi thu gọn:
+
+$$P = 3x(x - 4) - 2x^2 + 5x$$
+
+**Lời giải:**
+
+1. Nhân đơn thức $3x$ lần lượt với từng hạng tử trong ngoặc $(x - 4)$:
+   - $3x \cdot x = 3x^2$ (vì $x \cdot x = x^2$).
+   - $3x \cdot (-4) = -12x$ (khác dấu ra âm, $3 \cdot 4 = 12$).
+   Biểu thức viết lại thành $P = 3x^2 - 12x - 2x^2 + 5x$.
+2. Nhóm các đơn thức đồng dạng (đưa $x^2$ về với $x^2$, đưa $x$ về với $x$, giữ nguyên dấu trước mỗi hạng tử):
+
+$$P = (3x^2 - 2x^2) + (-12x + 5x)$$
+
+3. Cộng trừ các hệ số, giữ nguyên phần biến: $3 - 2 = 1$ (được $1x^2 = x^2$) và $-12 + 5 = -7$ (khác dấu, $12 > 5$ lấy dấu âm, được $-7x$). Vậy $P = x^2 - 7x$.
+
+**Ví dụ 2 [Dễ].** Khai triển bằng ba hằng đẳng thức:
+
+a) $(x + 5)^2$
+
+b) $(2x - 3)^2$
+
+c) $(x - 4)(x + 4)$
+
+**Lời giải câu a):**
+
+1. Nhận diện dạng $(A + B)^2$ với $A = x$, $B = 5$.
+2. Thay vào công thức $A^2 + 2AB + B^2$: $x^2 + 2 \cdot x \cdot 5 + 5^2$.
+3. Tính từng hạng tử ($2 \cdot 5 = 10$, $5^2 = 25$): $(x + 5)^2 = x^2 + 10x + 25$.
+
+**Lời giải câu b):**
+
+1. Nhận diện dạng $(A - B)^2$ với $A = 2x$, $B = 3$.
+2. Thay vào công thức $A^2 - 2AB + B^2$, nhớ **bọc cả $2x$ trong ngoặc**: $(2x)^2 - 2 \cdot (2x) \cdot 3 + 3^2$.
+3. Tính từng hạng tử: $(2x)^2 = 2^2 \cdot x^2 = 4x^2$ (không phải $2x^2$!); $2 \cdot 2 \cdot 3 = 12$; $3^2 = 9$. Vậy $(2x - 3)^2 = 4x^2 - 12x + 9$.
+
+**Lời giải câu c):**
+
+1. Nhận diện dạng $(A - B)(A + B)$ với $A = x$, $B = 4$.
+2. Áp dụng công thức hiệu hai bình phương $A^2 - B^2$: $(x - 4)(x + 4) = x^2 - 4^2 = x^2 - 16$.
+
+**Ví dụ 3 [Vừa].** Khai triển và rút gọn biểu thức:
+
+$$Q = (x + 2)^2 - (x - 1)(x + 3)$$
+
+**Lời giải:**
+
+1. Khai triển cụm đầu bằng hằng đẳng thức $(A + B)^2$ với $A = x, B = 2$: $(x + 2)^2 = x^2 + 2 \cdot x \cdot 2 + 2^2 = x^2 + 4x + 4$.
+2. Nhân cụm sau $(x - 1)(x + 3)$ **nhưng vẫn giữ trong ngoặc tròn** vì ngay trước nó có dấu trừ ($-$):
+
+$$(x - 1)(x + 3) = x \cdot x + x \cdot 3 + (-1) \cdot x + (-1) \cdot 3 = x^2 + 3x - x - 3 = x^2 + 2x - 3$$
+
+3. Ghép hai cụm lại và áp dụng quy tắc bỏ ngoặc có dấu trừ đằng trước (Bài 1.1: đổi dấu **mọi** hạng tử bên trong ngoặc):
+
+$$Q = x^2 + 4x + 4 - (x^2 + 2x - 3) = x^2 + 4x + 4 - x^2 - 2x + 3$$
+
+4. Nhóm hạng tử đồng dạng rồi thu gọn:
+
+$$Q = (x^2 - x^2) + (4x - 2x) + (4 + 3) = 0 + 2x + 7 = 2x + 7$$
+
+Mẹo kiểm tra nhanh bằng cách thay $x = 1$ vào đề: $(1 + 2)^2 - (1 - 1)(1 + 3) = 9 - 0 = 9$. Thay $x = 1$ vào đáp số: $2 \cdot 1 + 7 = 9$, trùng khớp.
+
+**Tự làm lại**
+
+Hãy điền vào các chỗ trống [......] để rút gọn biểu thức cùng dạng với Ví dụ 3:
+
+$$R = (x - 3)^2 - (x + 2)(x - 5)$$
+
+1. Khai triển $(x - 3)^2$ theo hằng đẳng thức $(A - B)^2$: $x^2 - 2 \cdot x \cdot 3 + 3^2 =$ [......].
+2. Nhân đa thức $(x + 2)(x - 5)$: $x^2 - 5x + 2x - 10 =$ [......].
+3. Lắp vào $R$ (nhớ bọc ngoặc cho cụm sau) rồi đổi dấu khi bỏ ngoặc: $R = ($ [......] $) - ($ [......] $) =$ [......].
+4. Nhóm hạng tử đồng dạng và thu gọn: $R =$ [......].
+
+Lời giải:
+
+**Bước 1:** Với $A = x, B = 3$, ta có $(x - 3)^2 = x^2 - 2 \cdot x \cdot 3 + 3^2 = x^2 - 6x + 9$.
+
+**Bước 2:** Nhân từng cặp hạng tử: $(x + 2)(x - 5) = x \cdot x + x \cdot (-5) + 2 \cdot x + 2 \cdot (-5) = x^2 - 5x + 2x - 10 = x^2 - 3x - 10$.
+
+**Bước 3:** Lắp vào $R$ và bỏ ngoặc có dấu trừ phía trước (đổi dấu cả ba hạng tử trong ngoặc sau): $R = (x^2 - 6x + 9) - (x^2 - 3x - 10) = x^2 - 6x + 9 - x^2 + 3x + 10$.
+
+**Bước 4:** Nhóm hạng tử đồng dạng: $(x^2 - x^2) + (-6x + 3x) + (9 + 10) = 0 - 3x + 19 = -3x + 19$. (Kiểm tra tại $x = 0$: đề cho $(-3)^2 - 2 \cdot (-5) = 9 + 10 = 19$; đáp số cho $19$, đúng.)
+
+**Luyện tập**
+
+Câu 1. [Rất dễ] Thu gọn biểu thức: $5x^2 - 3x - 2x^2 + 7x$
+Gợi ý 1: Nhóm các đơn thức đồng dạng: nhóm chứa $x^2$ với nhau, nhóm chứa $x$ với nhau (nhớ mang theo dấu đứng trước).
+Gợi ý 2: Cộng trừ các hệ số trong từng nhóm rồi giữ nguyên phần biến.
+Đáp án: $3x^2 + 4x$
+Lời giải:
+1. Nhóm đơn thức đồng dạng: $(5x^2 - 2x^2) + (-3x + 7x)$.
+2. Thu gọn từng nhóm: $5 - 2 = 3$ nên nhóm đầu là $3x^2$; $-3 + 7 = 4$ (khác dấu, $7 > 3$ lấy dấu dương) nên nhóm sau là $+4x$.
+3. Kết quả thu gọn là $3x^2 + 4x$. (Không cộng tiếp được vì $x^2$ và $x$ không đồng dạng.)
+Nếu sai: Nếu cộng dồn thành $7x^3$ là bạn đã gộp nhầm hai hạng tử không đồng dạng. Xem lại bảng khái niệm mục Cần nhớ của Bài 1.4.
+
+Câu 2. [Rất dễ] Nhân phá ngoặc: $-2x(x - 4)$
+Gợi ý 1: Lấy cả đơn thức $-2x$ (có dấu âm) nhân lần lượt với $x$ và với $-4$.
+Gợi ý 2: Nhớ quy tắc hai số cùng âm nhân nhau ra dương cho tích $(-2x) \cdot (-4)$.
+Đáp án: $-2x^2 + 8x$
+Lời giải:
+1. Nhân $-2x$ với hạng tử thứ nhất $x$: $(-2x) \cdot x = -2x^2$.
+2. Nhân $-2x$ với hạng tử thứ hai $-4$: $(-2x) \cdot (-4) = +8x$ (cùng dấu âm ra dương, $2 \cdot 4 = 8$).
+3. Ghép hai kết quả: $-2x^2 + 8x$.
+Nếu sai: Rất hay quên đổi dấu ở hạng tử sau thành $-2x^2 - 8x$. Xem lại quy tắc dấu phép nhân (Bài 1.2) và Ví dụ 1 của Bài 1.4.
+
+Câu 3. [Rất dễ] Khai triển: $(x + 3)^2$
+Gợi ý 1: Áp dụng hằng đẳng thức $(A + B)^2 = A^2 + 2AB + B^2$ với $A = x$ và $B = 3$.
+Gợi ý 2: Đừng bỏ quên số hạng giữa $2 \cdot x \cdot 3$.
+Đáp án: $x^2 + 6x + 9$
+Lời giải:
+1. Với $A = x$ và $B = 3$, ta có $(x + 3)^2 = x^2 + 2 \cdot x \cdot 3 + 3^2$.
+2. Tính gọn từng số hạng: $2 \cdot x \cdot 3 = 6x$ và $3^2 = 9$.
+3. Kết quả là $x^2 + 6x + 9$.
+Nếu sai: Nếu viết $x^2 + 9$ là bạn đã bỏ sót hạng tử $2AB$. Hãy thử thay $x = 1$ vào $(1+3)^2 = 16$ so với $1 + 9 = 10$ và xem lại phần Vì sao của Bài 1.4.
+
+Câu 4. [Rất dễ] Khẳng định sau Đúng hay Sai: "Với mọi số thực $x$, ta có $(x - 4)^2 = x^2 - 16$."
+Gợi ý 1: Nhớ lại hằng đẳng thức bình phương của một hiệu khác với hiệu hai bình phương.
+Gợi ý 2: Thử thay $x = 1$ vào cả hai vế xem có bằng nhau không.
+Đáp án: Sai
+Lời giải:
+1. Thay thử $x = 1$: vế trái là $(1 - 4)^2 = (-3)^2 = 9$; vế phải là $1^2 - 16 = -15$. Hai vế không bằng nhau.
+2. Theo hằng đẳng thức đúng: $(x - 4)^2 = x^2 - 8x + 16$ (còn $x^2 - 16 = (x - 4)(x + 4)$). Vậy khẳng định là Sai.
+Nếu sai: Thường lẫn công thức $(A - B)^2$ với $A^2 - B^2$. Xem lại bảng ba hằng đẳng thức ở mục Cần nhớ của Bài 1.4.
+
+Câu 5. [Dễ] Khai triển: $(2x - 1)^2$
+Gợi ý 1: Đặt $A = 2x$ và $B = 1$, áp dụng $(A - B)^2 = A^2 - 2AB + B^2$.
+Gợi ý 2: Chú ý bình phương cả số $2$ lẫn chữ $x$ trong $(2x)^2$.
+Đáp án: $4x^2 - 4x + 1$
+Lời giải:
+1. Thay vào công thức: $(2x - 1)^2 = (2x)^2 - 2 \cdot (2x) \cdot 1 + 1^2$.
+2. Tính từng hạng tử: $(2x)^2 = 4x^2$; $-2 \cdot 2x \cdot 1 = -4x$; $1^2 = 1$.
+3. Kết quả là $4x^2 - 4x + 1$.
+Nếu sai: Rất dễ viết nhầm $(2x)^2$ thành $2x^2$, hoặc viết dấu cuối thành $-1$. Xem lại Ví dụ 2b của Bài 1.4.
+
+Câu 6. [Dễ] Khai triển: $(3x - 2)(3x + 2)$
+Gợi ý 1: Nhận diện dạng $(A - B)(A + B)$ với $A = 3x$ và $B = 2$.
+Gợi ý 2: Áp dụng hiệu hai bình phương $A^2 - B^2$, nhớ bình phương cả số $3$ trong $(3x)^2$.
+Đáp án: $9x^2 - 4$
+Lời giải:
+1. Đặt $A = 3x$, $B = 2$, ta có $(3x - 2)(3x + 2) = (3x)^2 - 2^2$.
+2. Tính $(3x)^2 = 3^2 \cdot x^2 = 9x^2$ và $2^2 = 4$.
+3. Kết quả là $9x^2 - 4$.
+Nếu sai: Nếu viết $3x^2 - 4$ là quên bình phương số $3$; nếu có thêm số hạng $x$ là bạn đã nhầm dấu khi nhân chéo. Xem lại Ví dụ 2c của Bài 1.4.
+
+Câu 7. [Dễ] Khai triển và thu gọn: $(x + 2)(x - 5)$
+Gợi ý 1: Nhân lần lượt từng hạng tử của ngoặc đầu ($x$, $+2$) với từng hạng tử của ngoặc sau ($x$, $-5$).
+Gợi ý 2: Gộp hai hạng tử chứa $x$ sau khi nhân xong.
+Đáp án: $x^2 - 3x - 10$
+Lời giải:
+1. Nhân từng cặp: $x \cdot x = x^2$; $x \cdot (-5) = -5x$; $2 \cdot x = +2x$; $2 \cdot (-5) = -10$.
+2. Ghép lại: $x^2 - 5x + 2x - 10$.
+3. Thu gọn $-5x + 2x = -3x$ (khác dấu, $5 > 2$ lấy dấu âm). Kết quả: $x^2 - 3x - 10$.
+Nếu sai: Thường viết sai thành $x^2 + 3x - 10$ (cộng sai $-5 + 2$) hoặc bỏ quên nhân chéo thành $x^2 - 10$. Xem lại Quy tắc 2 của Bài 1.4.
+
+Câu 8. [Dễ] Biểu thức $x^2 - 25$ bằng biểu thức nào dưới đây?
+A. $(x - 5)^2$
+B. $(x - 25)(x + 1)$
+C. $(x - 5)(x + 5)$
+D. $(x + 5)^2$
+Gợi ý 1: Viết $25$ thành bình phương của một số tự nhiên ($5^2$).
+Gợi ý 2: Áp dụng công thức hiệu hai bình phương theo chiều ngược lại: $A^2 - B^2 = (A - B)(A + B)$.
+Đáp án: C
+Lời giải:
+1. Ta viết $x^2 - 25 = x^2 - 5^2$.
+2. Áp dụng hiệu hai bình phương với $A = x, B = 5$: $x^2 - 5^2 = (x - 5)(x + 5)$. Chọn C.
+Nếu sai: A khai triển ra $x^2 - 10x + 25$; B ra $x^2 - 24x - 25$; D ra $x^2 + 10x + 25$. Xem lại bảng ba hằng đẳng thức ở mục Cần nhớ của Bài 1.4.
+
+Câu 9. [Vừa] Rút gọn biểu thức: $(x + 1)^2 - (x - 2)(x + 2)$
+Gợi ý 1: Khai triển riêng $(x + 1)^2$ và $(x - 2)(x + 2)$, đặt cụm sau trong dấu ngoặc vì có dấu trừ phía trước.
+Gợi ý 2: Bỏ dấu ngoặc đổi dấu mọi hạng tử của cụm sau, rồi nhóm hạng tử đồng dạng.
+Đáp án: $2x + 5$
+Lời giải:
+1. Khai triển cụm đầu: $(x + 1)^2 = x^2 + 2x + 1$.
+2. Khai triển cụm sau bằng hiệu hai bình phương (giữ trong ngoặc): $(x - 2)(x + 2) = x^2 - 4$.
+3. Ghép lại và bỏ ngoặc đổi dấu: $(x^2 + 2x + 1) - (x^2 - 4) = x^2 + 2x + 1 - x^2 + 4$.
+4. Thu gọn: $(x^2 - x^2) + 2x + (1 + 4) = 2x + 5$.
+Nếu sai: Hay quên đổi dấu $-4$ thành $+4$ nên tính ra $2x - 3$. Bạn hãy xem lại Ví dụ 3 của Bài 1.4 và quy tắc dấu ngoặc (Bài 1.1).
+
+Câu 10. [Vừa] Giá trị của biểu thức $M = (2x + 1)^2 - 4x(x + 1)$ tại $x = 2026$ là bao nhiêu?
+A. $2027$
+B. $-1$
+C. $4053$
+D. $1$
+Gợi ý 1: Đừng thay ngay số $2026$ vào tính! Hãy khai triển và rút gọn biểu thức $M$ trước.
+Gợi ý 2: Khi khai triển $(2x + 1)^2$ và $-4x(x + 1)$, chú ý các hạng tử chứa $x^2$ và $x$ có triệt tiêu nhau không.
+Đáp án: D
+Lời giải:
+1. Khai triển $(2x + 1)^2 = (2x)^2 + 2 \cdot (2x) \cdot 1 + 1^2 = 4x^2 + 4x + 1$.
+2. Nhân phá cụm sau: $-4x(x + 1) = (-4x) \cdot x + (-4x) \cdot 1 = -4x^2 - 4x$.
+3. Ghép lại và thu gọn: $M = (4x^2 - 4x^2) + (4x - 4x) + 1 = 0 + 0 + 1 = 1$.
+4. Kết quả bằng $1$ với mọi $x$, nên tại $x = 2026$ ta vẫn có $M = 1$. Chọn D.
+Nếu sai: Nếu khai triển nhầm $(2x + 1)^2 = 2x^2 + 4x + 1$ hoặc quên nhân $-4x$ với $1$ sẽ không triệt tiêu hết $x$. Xem lại Ví dụ 2b và Ví dụ 3 của Bài 1.4.
+
+**Từ khóa tìm video**
+
+- Nhân đơn thức đa thức mất gốc toán 8
+- 3 hằng đẳng thức đáng nhớ đầu tiên dễ hiểu
+
+### Bài 1.5. Giải phương trình bậc nhất một ẩn và quy tắc chuyển vế đổi dấu
+
+**Cần nhớ**
+
+Ở bài này, ta dùng lại quy tắc dấu ngoặc (Bài 1.1), quy tắc chia hai số nguyên (Bài 1.2), cách quy đồng phân số (Bài 1.3) và nhân đơn thức với đa thức (Bài 1.4). Đây là công cụ bạn sẽ gặp hằng ngày ở Toán 12 khi giải $y' = 0$ hoặc tìm giao điểm đồ thị.
+
+Dưới đây là các khái niệm và kí hiệu mới cần nắm rõ:
+
+| Khái niệm / Kí hiệu | Cách đọc | Ý nghĩa và ví dụ |
+|---|---|---|
+| **Phương trình một ẩn** | (đọc thẳng tên) | Là một đẳng thức có dạng $A(x) = B(x)$ chứa chữ $x$ cần tìm (gọi là **ẩn**). Bên trái dấu $=$ gọi là **vế trái**, bên phải gọi là **vế phải**. |
+| **Nghiệm** | (đọc thẳng tên) | Là giá trị của $x$ khi thay vào phương trình làm vế trái bằng đúng vế phải. Ví dụ $x = 3$ là nghiệm của $2x - 1 = 5$ vì $2 \cdot 3 - 1 = 5$. |
+| **Tập nghiệm** $S$ | "tập nghiệm Ét" | Là tập hợp tất cả các nghiệm của phương trình. Ví dụ $S = \{3\}$. |
+| $\emptyset$ | "tập rỗng" | Tập không chứa phần tử nào; dùng khi phương trình **vô nghiệm**: $S = \emptyset$. |
+| $\mathbb{R}$ | "tập hợp Rờ" | Tập hợp mọi số thực; dùng khi phương trình **vô số nghiệm** (đúng với mọi $x$): $S = \mathbb{R}$. |
+| $\Leftrightarrow$ | "tương đương với" | Nối hai phương trình có **cùng tập nghiệm**. Ví dụ $x + 2 = 5 \Leftrightarrow x = 3$. |
+| **Phương trình bậc nhất một ẩn** | (đọc thẳng tên) | Có dạng $ax + b = 0$, trong đó $a, b$ là các số đã cho và **bắt buộc $a \ne 0$**. Gọi là "bậc nhất" vì số mũ cao nhất của $x$ là $1$. |
+
+Ba quy tắc biến đổi phương trình cốt lõi:
+
+**1. Quy tắc chuyển vế đổi dấu:** Khi chuyển một hạng tử (đang đứng cộng hoặc trừ) từ vế này sang vế kia của dấu $=$, ta phải **đổi dấu** hạng tử đó ($+$ thành $-$, $-$ thành $+$):
+
+$$x + b = c \Leftrightarrow x = c - b; \qquad x - b = c \Leftrightarrow x = c + b$$
+
+**2. Quy tắc chia (hoặc nhân) hai vế cho cùng một số khác $0$:** Khi đã thu gọn về $ax = c$ ($a \ne 0$), ta chia cả hai vế cho $a$ để tìm $x$:
+
+$$ax = c \Leftrightarrow x = \frac{c}{a}$$
+
+Hãy giữ kĩ bảng phân biệt sau để không bao giờ lẫn lộn dấu giữa quy tắc 1 và quy tắc 2:
+
+| Dạng đang có | Ta dùng quy tắc nào? | Dấu của số đi sang vế phải | Ví dụ đúng |
+|---|---|---|---|
+| $x - 5 = 2$ | **Chuyển vế** (từ phép trừ) | **Đổi dấu** ($-5$ thành $+5$) | $x = 2 + 5 = 7$ |
+| $-2x = 6$ | **Chia hai vế** (từ phép nhân) | **Giữ nguyên dấu** (chia cho $-2$) | $x = \frac{6}{-2} = -3$ |
+
+**3. Quy trình 5 bước giải phương trình đưa về bậc nhất:**
+
+1. **Khử mẫu số** (nếu có phân số mẫu là số): quy đồng cả hai vế với mẫu chung dương rồi bỏ mẫu. Nếu tử là tổng/hiệu và trước phân số có dấu $-$, bắt buộc **bọc tử trong ngoặc**.
+2. **Bỏ ngoặc / nhân phá ngoặc:** dùng quy tắc dấu ngoặc (Bài 1.1) và phân phối (Bài 1.4).
+3. **Chuyển vế:** gom hết hạng tử chứa $x$ sang vế trái, hết số tự do sang vế phải (chỉ đổi dấu những hạng tử chuyển vế; hạng tử đứng yên vế cũ giữ nguyên dấu).
+4. **Thu gọn** hai vế về dạng $ax = c$.
+5. **Chia hai vế cho $a$** (giữ nguyên dấu của $a$), rút gọn phân số nếu có, rồi **thử lại** vào phương trình ban đầu.
+
+Hai trường hợp đặc biệt khi thu gọn về $ax = c$ mà $a = 0$:
+
+- $0x = c$ với $c \ne 0$ (như $0x = 3$): phương trình **vô nghiệm** ($S = \emptyset$), vì $0$ nhân số nào cũng bằng $0$, không thể bằng $3$.
+- $0x = 0$: phương trình có **vô số nghiệm** ($S = \mathbb{R}$), vì $0$ nhân với số thực nào cũng bằng $0$.
+
+**Vì sao**
+
+Hãy tưởng tượng một phương trình giống như **chiếc cân đĩa hai bên đang thăng bằng**. Vế trái là đĩa cân bên trái, vế phải là đĩa cân bên phải, dấu $=$ là cây kim cân chỉ thẳng đứng ở giữa. Giải phương trình là tìm xem ẩn $x$ nặng bao nhiêu để giữ cân luôn thăng bằng.
+
+- **Tại sao chuyển vế lại phải đổi dấu?** Xét phương trình $x + 5 = 12$. Muốn đĩa trái chỉ còn lại mỗi $x$, ta phải lấy bớt $5$ đơn vị khỏi đĩa trái. Để chiếc cân không bị nghiêng, ta cũng phải lấy bớt $5$ đơn vị khỏi đĩa phải: $x + 5 - 5 = 12 - 5$, tức là $x = 12 - 5$. Nhìn nhanh quá trình đó, có vẻ như số $+5$ đã "nhảy qua dấu $=$" và đổi thành $-5$. Còn với $x - 3 = 7$, ta cộng thêm $3$ vào cả hai đĩa để xóa $-3$, nên được $x = 7 + 3$.
+- **Tại sao chia cho $-2$ lại không được đổi dấu thành chia cho $2$?** Trong phương trình $-2x = 6$, số $-2$ không phải là số hạng cộng/trừ mà đang **nhân** với $x$. Muốn triệt tiêu hệ số $-2$ đứng trước $x$, ta phải chia cả hai vế cho chính $-2$: $\frac{-2x}{-2} = \frac{6}{-2}$, được $x = -3$. Nếu bạn tự ý đổi thành chia $2$ để ra $x = 3$, thử thay lại sẽ thấy $(-2) \cdot 3 = -6 \ne 6$, chiếc cân lệch hẳn!
+- **Tại sao luôn nên thử lại?** Thử lại là đặt giá trị vừa tìm lên lại cả hai đĩa cân ban đầu. Nếu hai bên bằng nhau, bạn chắc chắn đã giải đúng; nếu lệch nhau, chỉ cần dò lại dấu ở từng bước là bắt được lỗi ngay.
+
+**Ví dụ mẫu**
+
+**Ví dụ 1 [Rất dễ].** Giải các phương trình sau:
+
+a) $3x - 7 = 8$
+
+b) $-2x + 5 = 11$
+
+**Lời giải câu a):**
+
+1. Chuyển số $-7$ từ vế trái sang vế phải, đổi dấu thành $+7$: $3x = 8 + 7$.
+2. Thu gọn vế phải: $3x = 15$.
+3. Chia cả hai vế cho $3$ (hệ số đang nhân với $x$, giữ nguyên dấu dương): $x = \frac{15}{3} = 5$.
+4. Thử lại: vế trái $= 3 \cdot 5 - 7 = 15 - 7 = 8$, bằng vế phải. Vậy nghiệm là $x = 5$.
+
+**Lời giải câu b):**
+
+1. Chuyển $+5$ từ vế trái sang vế phải, đổi dấu thành $-5$: $-2x = 11 - 5$.
+2. Thu gọn vế phải: $-2x = 6$.
+3. Chia cả hai vế cho $-2$ (giữ nguyên dấu âm của hệ số nhân với $x$; khác dấu nên thương âm):
+
+$$x = \frac{6}{-2} = -3$$
+
+4. Thử lại: vế trái $= (-2) \cdot (-3) + 5 = 6 + 5 = 11$, bằng vế phải. Vậy nghiệm là $x = -3$.
+
+**Ví dụ 2 [Dễ].** Giải phương trình: $3(x - 2) = x + 4$
+
+**Lời giải:**
+
+1. Nhân phá ngoặc ở vế trái (quy tắc phân phối Bài 1.4): $3 \cdot x + 3 \cdot (-2) = 3x - 6$. Phương trình thành $3x - 6 = x + 4$.
+2. Chuyển vế: chuyển $x$ từ vế phải sang trái (đổi thành $-x$); chuyển $-6$ từ vế trái sang phải (đổi thành $+6$); giữ nguyên $3x$ và $+4$:
+
+$$3x - x = 4 + 6$$
+
+3. Thu gọn hai vế ($3x - 1x = 2x$ và $4 + 6 = 10$): $2x = 10$.
+4. Chia cả hai vế cho $2$: $x = \frac{10}{2} = 5$.
+5. Thử lại: vế trái $= 3 \cdot (5 - 2) = 3 \cdot 3 = 9$; vế phải $= 5 + 4 = 9$. Hai vế bằng nhau, vậy $x = 5$.
+
+**Ví dụ 3 [Vừa].** Giải phương trình có chứa phân số:
+
+$$\frac{2x - 1}{3} - \frac{x + 2}{2} = 1$$
+
+**Lời giải:**
+
+1. Tìm mẫu số chung dương của $3$ và $2$: $\text{BCNN}(3, 2) = 6$. Quy đồng **cả hai vế** (đừng quên đổi số $1 = \frac{6}{6}$!):
+
+$$\frac{2(2x - 1)}{6} - \frac{3(x + 2)}{6} = \frac{6}{6}$$
+
+2. Nhân cả hai vế với $6$ để khử mẫu (giữ nguyên dấu ngoặc ôm các tử số):
+
+$$2(2x - 1) - 3(x + 2) = 6$$
+
+3. Nhân phá từng ngoặc (đặc biệt cẩn thận dấu của $-3$ nhân vào $+2$ ra $-6$!):
+
+$$4x - 2 - 3x - 6 = 6$$
+
+4. Thu gọn vế trái: $(4x - 3x) + (-2 - 6) = x - 8$. Phương trình thành $x - 8 = 6$.
+5. Chuyển $-8$ sang vế phải, đổi dấu thành $+8$: $x = 6 + 8 = 14$.
+6. Thử lại vào đề ban đầu: vế trái $= \frac{2 \cdot 14 - 1}{3} - \frac{14 + 2}{2} = \frac{27}{3} - \frac{16}{2} = 9 - 8 = 1$, bằng vế phải. Vậy $x = 14$.
+
+**Tự làm lại**
+
+Hãy tự điền vào chỗ trống [......] để giải phương trình cùng dạng với Ví dụ 3:
+
+$$\frac{x + 3}{2} - \frac{x - 1}{5} = 2$$
+
+1. Mẫu chung nhỏ nhất của $2$ và $5$ là [......]. Quy đồng cả hai vế (viết $2 =$ [......]$/10$): $\frac{5(x + 3)}{10} - \frac{2(x - 1)}{10} =$ [......].
+2. Bỏ mẫu (nhớ giữ ngoặc quanh tử số): $5(x + 3) - 2(x - 1) =$ [......].
+3. Nhân phá ngoặc (cẩn thận $(-2) \cdot (-1) =$ [......]): $5x + 15$ [......] $= 20$.
+4. Thu gọn vế trái được [......] $= 20$. Chuyển số hạng tự do sang vế phải được $3x =$ [......].
+5. Chia hai vế cho $3$ được nghiệm $x =$ [......].
+
+Lời giải:
+
+**Bước 1:** Vì $\text{BCNN}(2, 5) = 10$, ta chọn mẫu chung là $10$. Viết $2 = \frac{20}{10}$. Phương trình trở thành $\frac{5(x + 3)}{10} - \frac{2(x - 1)}{10} = \frac{20}{10}$.
+
+**Bước 2:** Nhân hai vế với $10$ để khử mẫu, giữ nguyên dấu ngoặc quanh hai tử số: $5(x + 3) - 2(x - 1) = 20$.
+
+**Bước 3:** Nhân phá ngoặc: $5(x + 3) = 5x + 15$; và $-2(x - 1) = -2x + 2$ (vì $(-2) \cdot (-1) = +2$, hai số âm nhân nhau ra dương). Ta có $5x + 15 - 2x + 2 = 20$.
+
+**Bước 4:** Thu gọn vế trái: $(5x - 2x) + (15 + 2) = 3x + 17$. Phương trình thành $3x + 17 = 20$. Chuyển $+17$ sang phải đổi thành $-17$: $3x = 20 - 17 = 3$.
+
+**Bước 5:** Chia hai vế cho $3$: $x = \frac{3}{3} = 1$. Thử lại vào đề: $\frac{1 + 3}{2} - \frac{1 - 1}{5} = \frac{4}{2} - \frac{0}{5} = 2 - 0 = 2$, đúng vế phải.
+
+**Luyện tập**
+
+Câu 1. [Rất dễ] Giải phương trình: $x + 9 = 4$
+Gợi ý 1: Chuyển số $+9$ từ vế trái sang vế phải để vế trái chỉ còn $x$.
+Gợi ý 2: Nhớ đổi dấu $+9$ thành $-9$, rồi tính $4 - 9$.
+Đáp án: $x = -5$
+Lời giải:
+1. Chuyển $+9$ sang vế phải, đổi dấu thành $-9$: $x = 4 - 9$.
+2. Tính $4 - 9 = 4 + (-9) = -(9 - 4) = -5$.
+3. Thử lại: $(-5) + 9 = 4$, đúng. Vậy $x = -5$.
+Nếu sai: Nếu ra $x = 13$ là bạn quên đổi dấu khi chuyển vế; nếu ra $x = 5$ là trừ nhầm dấu. Xem lại Quy tắc 1 của Bài 1.5 và Bài 1.1.
+
+Câu 2. [Rất dễ] Giải phương trình: $-4x = 12$
+Gợi ý 1: Số $-4$ đang nhân với $x$, không phải đang cộng trừ với $x$.
+Gợi ý 2: Chia cả hai vế cho chính $-4$ (giữ nguyên dấu âm).
+Đáp án: $x = -3$
+Lời giải:
+1. Chia cả hai vế cho $-4$: $x = \frac{12}{-4}$.
+2. Khác dấu chia nhau ra âm và $12 : 4 = 3$, nên $x = -3$.
+3. Thử lại: $(-4) \cdot (-3) = 12$, đúng.
+Nếu sai: Nếu ra $x = 3$ là bạn nhầm sang quy tắc chuyển vế đổi dấu; nếu ra $x = 16$ là nhầm phép nhân thành phép cộng. Xem lại bảng phân biệt ở mục Cần nhớ của Bài 1.5.
+
+Câu 3. [Rất dễ] Giải phương trình: $5x - 3 = 17$
+Gợi ý 1: Chuyển $-3$ sang vế phải (đổi thành $+3$) trước để gom số sang một bên.
+Gợi ý 2: Thu gọn vế phải, rồi chia cả hai vế cho $5$.
+Đáp án: $x = 4$
+Lời giải:
+1. Chuyển $-3$ sang vế phải đổi thành $+3$: $5x = 17 + 3 \Leftrightarrow 5x = 20$.
+2. Chia cả hai vế cho $5$: $x = \frac{20}{5} = 4$.
+3. Thử lại: $5 \cdot 4 - 3 = 20 - 3 = 17$, đúng.
+Nếu sai: Nếu tính ra $x = \frac{14}{5}$ là do quên đổi dấu $-3$ thành $+3$. Xem lại Ví dụ 1a của Bài 1.5.
+
+Câu 4. [Rất dễ] Khẳng định sau Đúng hay Sai: "Số $x = 4$ là nghiệm của phương trình $3x - 1 = 2x + 3$."
+Gợi ý 1: Thay $x = 4$ vào vế trái và vế phải riêng biệt rồi tính giá trị từng vế.
+Gợi ý 2: So sánh hai kết quả vừa tính; nếu bằng nhau thì Đúng, khác nhau thì Sai.
+Đáp án: Đúng
+Lời giải:
+1. Thay $x = 4$ vào vế trái: $3 \cdot 4 - 1 = 12 - 1 = 11$.
+2. Thay $x = 4$ vào vế phải: $2 \cdot 4 + 3 = 8 + 3 = 11$.
+3. Vì hai vế đều bằng $11$ ($11 = 11$), nên $x = 4$ là nghiệm của phương trình. Vậy khẳng định Đúng.
+Nếu sai: Có thể bạn đã tính nhầm $3 \cdot 4 - 1$ hoặc $2 \cdot 4 + 3$, hoặc quên rằng chỉ cần thay $x$ làm hai vế bằng nhau là đủ kết luận nghiệm. Xem lại bảng khái niệm ở mục Cần nhớ của Bài 1.5.
+
+Câu 5. [Dễ] Giải phương trình: $7x - 5 = 3x + 7$
+Gợi ý 1: Chuyển hạng tử chứa $x$ ($3x$) sang vế trái, chuyển số tự do ($-5$) sang vế phải và nhớ đổi dấu.
+Gợi ý 2: Thu gọn hai vế thành dạng $ax = c$ rồi chia hai vế cho $a$.
+Đáp án: $x = 3$
+Lời giải:
+1. Chuyển $3x$ sang trái thành $-3x$, chuyển $-5$ sang phải thành $+5$: $7x - 3x = 7 + 5$.
+2. Thu gọn hai vế: $4x = 12$.
+3. Chia cả hai vế cho $4$: $x = \frac{12}{4} = 3$.
+4. Thử lại: vế trái $= 7 \cdot 3 - 5 = 16$; vế phải $= 3 \cdot 3 + 7 = 16$, đúng.
+Nếu sai: Hay quên đổi dấu $3x$ (cộng thành $10x$) hoặc quên đổi dấu $-5$ (trừ còn $2$). Xem lại Ví dụ 2 của Bài 1.5.
+
+Câu 6. [Dễ] Giải phương trình: $2(x - 3) - (x + 1) = 5$
+Gợi ý 1: Nhân phá ngoặc thứ nhất và bỏ ngoặc thứ hai (chú ý dấu trừ đứng ngay trước $(x + 1)$).
+Gợi ý 2: Thu gọn vế trái, sau đó chuyển số tự do sang vế phải để tìm $x$.
+Đáp án: $x = 12$
+Lời giải:
+1. Phá ngoặc thứ nhất: $2(x - 3) = 2x - 6$. Bỏ ngoặc thứ hai có dấu $-$ phía trước (đổi dấu cả $x$ và $+1$): $-(x + 1) = -x - 1$. Phương trình thành $2x - 6 - x - 1 = 5$.
+2. Thu gọn vế trái: $(2x - x) + (-6 - 1) = x - 7$. Ta có $x - 7 = 5$.
+3. Chuyển $-7$ sang vế phải đổi thành $+7$: $x = 5 + 7 = 12$.
+4. Thử lại: $2 \cdot (12 - 3) - (12 + 1) = 18 - 13 = 5$, đúng.
+Nếu sai: Thường bỏ sót đổi dấu $+1$ thành $-1$ nên ra $x = 10$, hoặc quên nhân $2$ với $-3$ nên ra $x = 9$. Xem lại Quy tắc dấu ngoặc (Bài 1.1) và Ví dụ 2 của Bài 1.5.
+
+Câu 7. [Dễ] Giải phương trình: $4x + 5 = 2x + 2$
+Gợi ý 1: Chuyển $2x$ sang vế trái và $+5$ sang vế phải (đổi dấu cả hai).
+Gợi ý 2: Kết quả có thể là một phân số âm — hãy giữ nguyên dạng phân số tối giản.
+Đáp án: $x = -\frac{3}{2}$
+Lời giải:
+1. Chuyển vế: $4x - 2x = 2 - 5$.
+2. Thu gọn hai vế: $2x = -3$.
+3. Chia cả hai vế cho $2$: $x = -\frac{3}{2}$.
+4. Thử lại: vế trái $= 4 \cdot \left(-\frac{3}{2}\right) + 5 = -6 + 5 = -1$; vế phải $= 2 \cdot \left(-\frac{3}{2}\right) + 2 = -3 + 2 = -1$, đúng.
+Nếu sai: Nhiều bạn tưởng nghiệm phải là số nguyên nên viết nhầm thành $\frac{2}{-3}$ hoặc $\frac{3}{2}$. Xem lại Quy tắc 2 của Bài 1.5.
+
+Câu 8. [Dễ] Khi giải phương trình $-3x + 6 = 0$, một học sinh làm như sau: Bước 1: $-3x = -6$. Bước 2: $x = \frac{-6}{3} = -2$. Cách làm đó đúng hay sai?
+A. Sai ở Bước 2 vì phải chia hai vế cho $-3$, kết quả đúng là $x = 2$.
+B. Đúng hoàn toàn.
+C. Sai ở Bước 1 vì chuyển $+6$ sang vế phải vẫn giữ nguyên là $+6$.
+D. Sai ở Bước 2 vì kết quả đúng phải là $x = -3$.
+Gợi ý 1: Kiểm tra lần lượt từng bước: chuyển $+6$ sang vế phải có đổi dấu chưa?
+Gợi ý 2: Từ $-3x = -6$, muốn còn $x$ thì phải chia cả hai vế cho số nào (để ý dấu âm của $-3$)?
+Đáp án: A
+Lời giải:
+1. Kiểm tra Bước 1: chuyển $+6$ sang vế phải đổi thành $-6$, được $-3x = -6$. Bước 1 đúng.
+2. Kiểm tra Bước 2: hệ số đang nhân với $x$ là $-3$, nên ta phải chia cả hai vế cho $-3$ (giữ nguyên dấu âm): $x = \frac{-6}{-3} = 2$ (cùng dấu âm chia nhau ra dương). Học sinh đã chia nhầm cho $3$.
+3. Thử lại: $(-3) \cdot 2 + 6 = -6 + 6 = 0$, đúng. Chọn A.
+Nếu sai: Nếu chọn B là bạn đang mắc đúng lỗi nhầm giữa chuyển vế và chia hệ số âm. Xem lại bảng phân biệt ở mục Cần nhớ của Bài 1.5.
+
+Câu 9. [Vừa] Giải phương trình: $\frac{x - 1}{2} + \frac{x + 2}{3} = 2$
+Gợi ý 1: Chọn mẫu số chung nhỏ nhất của $2$ và $3$ là $6$; nhớ đổi luôn số $2$ ở vế phải thành $\frac{12}{6}$.
+Gợi ý 2: Bỏ mẫu rồi nhân phá ngoặc, gom $x$ về vế trái và số sang vế phải.
+Đáp án: $x = \frac{11}{5}$
+Lời giải:
+1. Quy đồng cả hai vế với mẫu chung $6$: $\frac{3(x - 1)}{6} + \frac{2(x + 2)}{6} = \frac{12}{6}$.
+2. Nhân cả hai vế với $6$ để bỏ mẫu: $3(x - 1) + 2(x + 2) = 12$.
+3. Nhân phá ngoặc: $3x - 3 + 2x + 4 = 12$.
+4. Thu gọn vế trái: $(3x + 2x) + (-3 + 4) = 5x + 1$. Ta có $5x + 1 = 12$.
+5. Chuyển $+1$ sang phải đổi thành $-1$: $5x = 12 - 1 = 11$.
+6. Chia hai vế cho $5$: $x = \frac{11}{5}$ (đã tối giản).
+7. Thử lại: $\frac{\frac{11}{5} - 1}{2} + \frac{\frac{11}{5} + 2}{3} = \frac{\frac{6}{5}}{2} + \frac{\frac{21}{5}}{3} = \frac{3}{5} + \frac{7}{5} = \frac{10}{5} = 2$, đúng.
+Nếu sai: Lỗi hay gặp nhất là quên quy đồng số $2$ ở vế phải (để nguyên $2$ thay vì $12$). Xem lại Ví dụ 3 của Bài 1.5.
+
+Câu 10. [Vừa] Tập nghiệm của phương trình $2(x + 3) - 5 = 2x + 4$ là:
+A. $S = \{0\}$
+B. $S = \emptyset$ (vô nghiệm)
+C. $S = \mathbb{R}$ (vô số nghiệm)
+D. $S = \{3\}$
+Gợi ý 1: Nhân phá ngoặc vế trái rồi thu gọn, sau đó chuyển hết hạng tử chứa $x$ sang trái và số sang phải.
+Gợi ý 2: Đọc cẩn thận dạng $0x = c$ thu được: số $c$ bằng $0$ hay khác $0$?
+Đáp án: B
+Lời giải:
+1. Nhân phá ngoặc vế trái: $2x + 6 - 5 = 2x + 4$.
+2. Thu gọn vế trái: $2x + 1 = 2x + 4$.
+3. Chuyển $2x$ sang trái và $+1$ sang phải: $2x - 2x = 4 - 1 \Leftrightarrow 0x = 3$.
+4. Vì không có số thực $x$ nào nhân với $0$ mà bằng $3$, nên phương trình vô nghiệm, tức $S = \emptyset$. Chọn B.
+Nếu sai: Chọn A ($S = \{0\}$) là nhầm $0x = 3$ thành $x = 0$; chọn C ($S = \mathbb{R}$) là nhầm với $0x = 0$; chọn D ($S = \{3\}$) là bỏ mất hệ số $0$. Xem lại hai trường hợp đặc biệt ở mục Cần nhớ của Bài 1.5.
+
+**Từ khóa tìm video**
+
+- Giải phương trình bậc nhất một ẩn chuyển vế đổi dấu toán 8
+- Giải phương trình có mẫu số dễ hiểu mất gốc
+
+### Bài 1.6. Giải phương trình bậc hai một ẩn (trường hợp khuyết và công thức nghiệm Δ)
+
+**Cần nhớ**
+
+Ở bài này, ta dùng lại bình phương số âm (Bài 1.2 — nhớ kĩ $(-3)^2 = 9$ khác với $-3^2 = -9$), rút gọn phân số (Bài 1.3), hằng đẳng thức (Bài 1.4) và chuyển vế đổi dấu (Bài 1.5). Trong Chương I Toán 12, bước tìm nghiệm của $y' = 0$ hầu như luôn là giải một phương trình bậc hai.
+
+Trước hết, làm quen với các khái niệm và kí hiệu mới:
+
+| Khái niệm / Kí hiệu | Cách đọc | Ý nghĩa và ví dụ |
+|---|---|---|
+| **Phương trình bậc hai một ẩn** | (đọc thẳng tên) | Có dạng $ax^2 + bx + c = 0$, với $a, b, c$ là các số đã cho (**hệ số**) và **bắt buộc $a \ne 0$**. Gọi là "bậc hai" vì số mũ cao nhất của $x$ là $2$. |
+| **Phương trình tích** | (đọc thẳng tên) | Có dạng $A \cdot B = 0 \Leftrightarrow A = 0$ hoặc $B = 0$ (hai số nhân nhau bằng $0$ thì ít nhất một số bằng $0$). |
+| $\sqrt{k}$ ($k \ge 0$) | "căn bậc hai của k" | Số không âm mà bình phương lên bằng $k$. Ví dụ $\sqrt{9} = 3$ vì $3 \ge 0$ và $3^2 = 9$; $\sqrt{0} = 0$. Số âm không có căn bậc hai thực. |
+| $\Delta$ | "đen-ta" | Là **biệt thức** của phương trình bậc hai, tính bằng công thức $\Delta = b^2 - 4ac$. |
+| $\pm$ | "cộng hoặc trừ" | Viết gọn hai giá trị trái dấu, ví dụ $x = \pm 3$ nghĩa là $x = 3$ hoặc $x = -3$. |
+| $x_1, x_2$ | "x một, x hai" | Kí hiệu dùng để phân biệt hai nghiệm của phương trình. |
+| **Nghiệm kép** | (đọc thẳng tên) | Trường hợp hai nghiệm trùng khít nhau: $x_1 = x_2$. |
+
+Luôn **chuyển hết sang vế trái để vế phải bằng $0$** rồi mới đọc $a, b, c$, và **luôn lấy kèm dấu** đứng trước mỗi số hạng. Ví dụ trong $x^2 - 5x + 6 = 0$, ta có $a = 1$, $b = -5$, $c = 6$ (không phải $b = 5$).
+
+**1. Hai trường hợp khuyết (giải nhanh không cần $\Delta$):**
+
+- **Khuyết $c$ ($c = 0$):** dạng $ax^2 + bx = 0$. Đặt $x$ làm nhân tử chung:
+
+$$x(ax + b) = 0 \Leftrightarrow x = 0 \quad \text{hoặc} \quad ax + b = 0 \Leftrightarrow x = -\frac{b}{a}$$
+
+Tuyệt đối **không chia cả hai vế cho $x$**, vì làm vậy sẽ mất nghiệm $x = 0$.
+
+- **Khuyết $b$ ($b = 0$):** dạng $ax^2 + c = 0$. Chuyển $c$ sang vế phải rồi chia cho $a$ để đưa về $x^2 = k$:
+  - Nếu $k > 0$: phương trình có hai nghiệm đối nhau $x = \sqrt{k}$ và $x = -\sqrt{k}$ (viết gọn $x = \pm\sqrt{k}$).
+  - Nếu $k = 0$: phương trình có nghiệm $x = 0$.
+  - Nếu $k < 0$: phương trình **vô nghiệm** (vì bình phương của số thực không thể âm).
+
+**2. Công thức nghiệm tổng quát (bằng biệt thức $\Delta$):**
+
+Với phương trình $ax^2 + bx + c = 0$ ($a \ne 0$), ta tính biệt thức:
+
+$$\Delta = b^2 - 4ac$$
+
+(Mẹo tránh sai dấu: nếu $b$ âm thì **bọc ngoặc** khi bình phương, và tính cẩn thận dấu của $-4 \cdot a \cdot c$!)
+
+| Giá trị của $\Delta$ | Số nghiệm thực | Công thức nghiệm |
+|---|---|---|
+| $\Delta < 0$ | Vô nghiệm | Không có nghiệm thực ($S = \emptyset$) |
+| $\Delta = 0$ | Nghiệm kép (1 giá trị) | $x_1 = x_2 = -\frac{b}{2a}$ |
+| $\Delta > 0$ | Hai nghiệm phân biệt | $x_1 = \frac{-b + \sqrt{\Delta}}{2a}$ và $x_2 = \frac{-b - \sqrt{\Delta}}{2a}$ |
+
+**Vì sao**
+
+**Tại sao công thức $\Delta$ lại cho biết số nghiệm?** Hãy thử giải $x^2 + 6x + 5 = 0$ bằng cách ghép về hằng đẳng thức $(A + B)^2$ (Bài 1.4), không cần nhớ sẵn công thức nào. Ta thấy $x^2 + 6x = x^2 + 2 \cdot x \cdot 3$ gần giống $(x + 3)^2 = x^2 + 6x + 9$, chỉ khác phần số $5$ so với $9$. Vì $9 - 4 = 5$, ta viết:
+
+$$(x^2 + 6x + 9) - 4 = 0 \Leftrightarrow (x + 3)^2 = 4$$
+
+Đến đây, hỏi "số nào bình phương lên bằng $4$?" Có đúng hai số là $2$ và $-2$ (vì $2^2 = 4$ và $(-2)^2 = 4$), nên $x + 3 = 2$ (cho $x = -1$) hoặc $x + 3 = -2$ (cho $x = -5$). Bây giờ nhìn con số bên vế phải:
+
+- Nếu số bên vế phải **dương** (như $4$): luôn có hai số đối nhau bình phương bằng nó, nên có **hai nghiệm phân biệt**.
+- Nếu số bên vế phải **bằng $0$**: chỉ có duy nhất số $0$ bình phương bằng $0$, nên chỉ có **một nghiệm kép**.
+- Nếu số bên vế phải **âm**: không có số thực nào bình phương lên ra âm (vì $(+) \cdot (+) = (+)$ và $(-) \cdot (-) = (+)$ theo Bài 1.2), nên **vô nghiệm**.
+
+Khi làm y hệt cách ghép bình phương này cho phương trình tổng quát $ax^2 + bx + c = 0$, biểu thức ở tử số vế phải luôn chính là $\Delta = b^2 - 4ac$ (trong ví dụ trên, $\Delta = 6^2 - 4 \cdot 1 \cdot 5 = 16 = 4 \cdot 4 > 0$). Do đó, $\Delta$ không phải con số bí ẩn cần học vẹt mà là "cái cân" đo xem bình phương bằng số dương, bằng $0$ hay bằng số âm.
+
+**Tại sao khuyết $c$ không được chia hai vế cho $x$?** Trong $x^2 - 5x = 0$, số $x = 0$ làm cả hai vế bằng $0$ nên $x = 0$ là một nghiệm. Nếu chia hai vế cho $x$, bạn vô tình chia cho $0$ (điều bị cấm ở Bài 1.3), và chỉ còn $x - 5 = 0 \Rightarrow x = 5$, bị mất toi nghiệm $x = 0$.
+
+**Ví dụ mẫu**
+
+**Ví dụ 1 [Rất dễ].** Giải hai phương trình bậc hai khuyết:
+
+a) $x^2 - 5x = 0$
+
+b) $2x^2 - 18 = 0$
+
+**Lời giải câu a):**
+
+1. Phương trình khuyết $c$ ($c = 0$). Ta đặt $x$ làm nhân tử chung: $x(x - 5) = 0$. (Không chia cho $x$ để tránh mất nghiệm $x = 0$.)
+2. Đưa phương trình tích về hai phương trình đơn giản: $x = 0$ hoặc $x - 5 = 0$.
+3. Giải $x - 5 = 0 \Leftrightarrow x = 5$.
+4. Thử lại: $0^2 - 5 \cdot 0 = 0$ và $5^2 - 5 \cdot 5 = 0$. Vậy $x = 0$ hoặc $x = 5$.
+
+**Lời giải câu b):**
+
+1. Phương trình khuyết $b$ ($b = 0$). Chuyển $-18$ sang vế phải, đổi thành $+18$: $2x^2 = 18$.
+2. Chia cả hai vế cho $2$: $x^2 = 9$.
+3. Vì $9 > 0$ và $\sqrt{9} = 3$, phương trình có **hai** nghiệm đối nhau: $x = 3$ hoặc $x = -3$.
+4. Thử lại: $2 \cdot 3^2 - 18 = 18 - 18 = 0$; $2 \cdot (-3)^2 - 18 = 2 \cdot 9 - 18 = 0$. Đều đúng.
+
+**Ví dụ 2 [Dễ].** Giải phương trình bằng công thức nghiệm $\Delta$:
+
+$$x^2 - 5x + 6 = 0$$
+
+**Lời giải:**
+
+1. Vế phải đã bằng $0$. Xác định ba hệ số (kèm dấu): $a = 1$, $b = -5$, $c = 6$.
+2. Tính biệt thức $\Delta$ (bọc ngoặc số âm $-5$ khi bình phương!):
+
+$$\Delta = b^2 - 4ac = (-5)^2 - 4 \cdot 1 \cdot 6 = 25 - 24 = 1$$
+
+3. Vì $\Delta = 1 > 0$, phương trình có hai nghiệm phân biệt. Tính $\sqrt{\Delta} = \sqrt{1} = 1$.
+4. Chú ý $-b = -(-5) = 5$ và $2a = 2 \cdot 1 = 2$. Thay vào công thức nghiệm:
+
+$$x_1 = \frac{5 + 1}{2} = \frac{6}{2} = 3; \qquad x_2 = \frac{5 - 1}{2} = \frac{4}{2} = 2$$
+
+5. Thử lại: tại $x = 3$: $3^2 - 5 \cdot 3 + 6 = 9 - 15 + 6 = 0$; tại $x = 2$: $2^2 - 5 \cdot 2 + 6 = 4 - 10 + 6 = 0$. Đều đúng.
+
+**Ví dụ 3 [Vừa].** Giải phương trình:
+
+$$2x^2 - 3x = 2$$
+
+**Lời giải:**
+
+1. Chuyển $2$ từ vế phải sang vế trái (đổi thành $-2$) để đưa về đúng dạng $ax^2 + bx + c = 0$:
+
+$$2x^2 - 3x - 2 = 0$$
+
+2. Xác định chính xác dấu các hệ số: $a = 2$, $b = -3$, $c = -2$.
+3. Tính $\Delta$ (chú ý $(-4) \cdot 2 \cdot (-2) = (-8) \cdot (-2) = +16$, hai số âm nhân nhau ra dương!):
+
+$$\Delta = (-3)^2 - 4 \cdot 2 \cdot (-2) = 9 + 16 = 25$$
+
+4. Vì $\Delta = 25 > 0$, phương trình có hai nghiệm phân biệt với $\sqrt{\Delta} = \sqrt{25} = 5$. Lưu ý $-b = -(-3) = 3$ và $2a = 2 \cdot 2 = 4$:
+
+$$x_1 = \frac{3 + 5}{4} = \frac{8}{4} = 2; \qquad x_2 = \frac{3 - 5}{4} = \frac{-2}{4} = -\frac{1}{2}$$
+
+5. Thử lại vào đề ban đầu: tại $x = 2$, vế trái $= 2 \cdot 2^2 - 3 \cdot 2 = 8 - 6 = 2$ (bằng vế phải). Tại $x = -\frac{1}{2}$, vế trái $= 2 \cdot \left(-\frac{1}{2}\right)^2 - 3 \cdot \left(-\frac{1}{2}\right) = 2 \cdot \frac{1}{4} + \frac{3}{2} = \frac{1}{2} + \frac{3}{2} = 2$ (bằng vế phải). Vậy $x = 2$ hoặc $x = -\frac{1}{2}$.
+
+**Tự làm lại**
+
+Hãy tự điền vào chỗ trống [......] để giải phương trình cùng dạng với Ví dụ 3:
+
+$$3x^2 - 5x = 2$$
+
+1. Chuyển $2$ sang vế trái để vế phải bằng $0$: [......] $= 0$.
+2. Đọc đúng dấu ba hệ số: $a =$ [......], $b =$ [......], $c =$ [......].
+3. Tính biệt thức: $\Delta = ($ [......] $)^2 - 4 \cdot$ [......] $\cdot ($ [......] $) = 25 +$ [......] $=$ [......].
+4. Vì $\Delta > 0$ và $\sqrt{\Delta} =$ [......], tính $-b =$ [......] và $2a =$ [......].
+5. Thay vào công thức: $x_1 = \frac{5 + 7}{6} =$ [......] và $x_2 = \frac{5 - 7}{6} =$ [......].
+
+Lời giải:
+
+**Bước 1:** Chuyển $+2$ sang vế trái đổi dấu thành $-2$: $3x^2 - 5x - 2 = 0$.
+
+**Bước 2:** Đọc đúng hệ số kèm dấu: $a = 3$, $b = -5$, $c = -2$.
+
+**Bước 3:** Tính $\Delta = (-5)^2 - 4 \cdot 3 \cdot (-2) = 25 + 24 = 49$ (vì $(-4) \cdot 3 \cdot (-2) = (-12) \cdot (-2) = +24$).
+
+**Bước 4:** Vì $\Delta = 49 > 0$, phương trình có hai nghiệm phân biệt. Ta có $\sqrt{\Delta} = \sqrt{49} = 7$, $-b = -(-5) = 5$ và $2a = 2 \cdot 3 = 6$.
+
+**Bước 5:** Thay vào công thức nghiệm:
+
+$$x_1 = \frac{5 + 7}{6} = \frac{12}{6} = 2; \qquad x_2 = \frac{5 - 7}{6} = \frac{-2}{6} = -\frac{1}{3}$$
+
+Thử lại vào đề: tại $x = 2$: $3 \cdot 4 - 5 \cdot 2 = 12 - 10 = 2$; tại $x = -\frac{1}{3}$: $3 \cdot \frac{1}{9} - 5 \cdot \left(-\frac{1}{3}\right) = \frac{1}{3} + \frac{5}{3} = \frac{6}{3} = 2$. Cả hai nghiệm đều đúng.
+
+**Luyện tập**
+
+Câu 1. [Rất dễ] Giải phương trình: $x^2 + 4x = 0$
+Gợi ý 1: Đây là phương trình bậc hai khuyết $c$; hãy đặt $x$ làm nhân tử chung (không chia hai vế cho $x$).
+Gợi ý 2: Đưa về phương trình tích $x(x + 4) = 0$ rồi cho từng nhân tử bằng $0$.
+Đáp án: $x = 0; x = -4$
+Lời giải:
+1. Đặt $x$ làm nhân tử chung: $x(x + 4) = 0$.
+2. Cho từng nhân tử bằng $0$: $x = 0$ hoặc $x + 4 = 0$.
+3. Giải $x + 4 = 0 \Leftrightarrow x = -4$. Thử lại cả hai đều thỏa mãn. Vậy $x = 0; x = -4$.
+Nếu sai: Rất hay chia hai vế cho $x$ nên mất nghiệm $x = 0$, hoặc quên đổi dấu $+4$ thành $-4$. Xem lại Ví dụ 1a của Bài 1.6.
+
+Câu 2. [Rất dễ] Giải phương trình: $x^2 - 16 = 0$
+Gợi ý 1: Chuyển $-16$ sang vế phải để có dạng $x^2 = k$.
+Gợi ý 2: Nhớ rằng cả số dương lẫn số âm đối nhau bình phương lên đều ra $16$.
+Đáp án: $x = 4; x = -4$
+Lời giải:
+1. Chuyển $-16$ sang vế phải đổi thành $+16$: $x^2 = 16$.
+2. Vì $16 > 0$ và $\sqrt{16} = 4$, ta có hai nghiệm đối nhau: $x = 4$ hoặc $x = -4$.
+3. Thử lại: $4^2 - 16 = 0$ và $(-4)^2 - 16 = 16 - 16 = 0$.
+Nếu sai: Rất nhiều bạn chỉ ghi $x = 4$ mà bỏ quên nghiệm âm $x = -4$. Xem lại trường hợp khuyết $b$ và Ví dụ 1b của Bài 1.6.
+
+Câu 3. [Rất dễ] Tính biệt thức $\Delta$ của phương trình $x^2 - 4x + 3 = 0$.
+Gợi ý 1: Xác định đúng dấu của ba hệ số $a, b, c$ (nhớ $b$ mang dấu âm).
+Gợi ý 2: Áp dụng $\Delta = b^2 - 4ac$ và bọc ngoặc số âm $(-4)^2$.
+Đáp án: $\Delta = 4$
+Lời giải:
+1. Đọc đúng các hệ số: $a = 1$, $b = -4$, $c = 3$.
+2. Thay vào công thức: $\Delta = (-4)^2 - 4 \cdot 1 \cdot 3 = 16 - 12 = 4$.
+Nếu sai: Nếu tính ra $-28$ là bạn viết nhầm $(-4)^2 = -16$ thay vì $+16$. Xem lại lũy thừa số âm (Bài 1.2) và Ví dụ 2 của Bài 1.6.
+
+Câu 4. [Rất dễ] Khẳng định sau Đúng hay Sai: "Phương trình $x^2 - 9 = 0$ có đúng hai nghiệm là $x = 3$ và $x = -3$."
+Gợi ý 1: Lần lượt thay cả $x = 3$ và $x = -3$ vào phương trình $x^2 - 9 = 0$ để kiểm tra.
+Gợi ý 2: Nhớ rằng $(-3)^2 = (-3) \cdot (-3) = 9$, và phương trình $x^2 = k$ ($k > 0$) có đúng hai nghiệm đối nhau.
+Đáp án: Đúng
+Lời giải:
+1. Thay $x = 3$ vào vế trái: $3^2 - 9 = 9 - 9 = 0$, nên $x = 3$ là nghiệm.
+2. Thay $x = -3$ vào vế trái: $(-3)^2 - 9 = 9 - 9 = 0$, nên $x = -3$ cũng là nghiệm.
+3. Vì $x^2 = 9$ không còn số thực nào khác bình phương bằng $9$, phương trình có đúng hai nghiệm là $x = 3$ và $x = -3$. Vậy khẳng định Đúng.
+Nếu sai: Thường nghi ngờ số âm $-3$ không phải nghiệm vì nhầm $(-3)^2 = -9$, hoặc quên quy tắc khuyết $b$. Xem lại lũy thừa số âm (Bài 1.2) và trường hợp khuyết $b$ của Bài 1.6.
+
+Câu 5. [Dễ] Giải phương trình: $x^2 - 6x + 9 = 0$
+Gợi ý 1: Tính $\Delta = b^2 - 4ac$ với $a = 1, b = -6, c = 9$.
+Gợi ý 2: Khi $\Delta = 0$, phương trình có nghiệm kép $x = -\frac{b}{2a}$.
+Đáp án: $x = 3$
+Lời giải:
+1. Hệ số: $a = 1$, $b = -6$, $c = 9$.
+2. Tính biệt thức: $\Delta = (-6)^2 - 4 \cdot 1 \cdot 9 = 36 - 36 = 0$.
+3. Vì $\Delta = 0$, phương trình có nghiệm kép: $x = -\frac{-6}{2 \cdot 1} = \frac{6}{2} = 3$.
+4. Thử lại: $3^2 - 6 \cdot 3 + 9 = 9 - 18 + 9 = 0$, đúng.
+Nếu sai: Nếu ra $x = -3$ là quên dấu trừ phía trước $-\frac{b}{2a}$ (viết thành $\frac{-6}{2}$). Xem lại bảng ba trường hợp của $\Delta$ ở Bài 1.6.
+
+Câu 6. [Dễ] Giải phương trình: $x^2 + 2x + 5 = 0$
+Gợi ý 1: Xác định $a = 1, b = 2, c = 5$ rồi tính $\Delta = b^2 - 4ac$.
+Gợi ý 2: Nếu $\Delta < 0$, hãy kết luận ngay về số nghiệm thực của phương trình.
+Đáp án: Vô nghiệm
+Lời giải:
+1. Hệ số: $a = 1$, $b = 2$, $c = 5$.
+2. Tính biệt thức: $\Delta = 2^2 - 4 \cdot 1 \cdot 5 = 4 - 20 = -16$.
+3. Vì $\Delta = -16 < 0$, ta không lấy được căn bậc hai thực của số âm, nên phương trình vô nghiệm.
+Nếu sai: Cố tính $\sqrt{-16} = -4$ là sai vì $(-4)^2 = +16$ chứ không phải $-16$. Xem lại phần Vì sao và bảng ba trường hợp của $\Delta$ ở Bài 1.6.
+
+Câu 7. [Dễ] Giải phương trình: $x^2 - x - 6 = 0$
+Gợi ý 1: Cẩn thận hệ số $b$ của $-x$ là $-1$ và hệ số $c$ là $-6$.
+Gợi ý 2: Tính $\Delta = (-1)^2 - 4 \cdot 1 \cdot (-6)$ (nhớ $(-4) \cdot (-6) = +24$), rồi thay vào công thức nghiệm.
+Đáp án: $x = -2; x = 3$
+Lời giải:
+1. Hệ số: $a = 1$, $b = -1$, $c = -6$.
+2. Tính biệt thức: $\Delta = (-1)^2 - 4 \cdot 1 \cdot (-6) = 1 + 24 = 25 > 0$. Do đó $\sqrt{\Delta} = 5$.
+3. Với $-b = -(-1) = 1$ và $2a = 2$: $x_1 = \frac{1 + 5}{2} = 3$ và $x_2 = \frac{1 - 5}{2} = -2$.
+4. Thử lại: $3^2 - 3 - 6 = 0$ và $(-2)^2 - (-2) - 6 = 4 + 2 - 6 = 0$, đều đúng.
+Nếu sai: Rất hay quên dấu âm của $c$ (tính $\Delta = 1 - 24 = -23$ rồi kết luận vô nghiệm), hoặc nhầm $b = 0$ thay vì $b = -1$. Xem lại Ví dụ 2 và Ví dụ 3 của Bài 1.6.
+
+Câu 8. [Dễ] Với phương trình $2x^2 - 5x - 3 = 0$, giá trị đúng của biệt thức $\Delta$ là:
+A. $-49$
+B. $1$
+C. $49$
+D. $-1$
+Gợi ý 1: Xác định đúng dấu của cả ba hệ số $a = 2$, $b = -5$, $c = -3$.
+Gợi ý 2: Nhớ $(-5)^2 = +25$ và $(-4) \cdot 2 \cdot (-3)$ là tích có hai dấu âm nên ra dương.
+Đáp án: C
+Lời giải:
+1. Xác định $a = 2$, $b = -5$, $c = -3$.
+2. Tính từng phần: $b^2 = (-5)^2 = 25$; $-4ac = (-4) \cdot 2 \cdot (-3) = (-8) \cdot (-3) = +24$.
+3. Cộng lại: $\Delta = 25 + 24 = 49$. Chọn C.
+Nếu sai: A ($-49$) là tính sai $(-5)^2 = -25$; B ($1$) là quên dấu âm của $c$ thành $25 - 24$; D ($-1$) là tính sai cả hai thành $-25 + 24$. Xem lại Bài 1.2 và Ví dụ 3 của Bài 1.6.
+
+Câu 9. [Vừa] Giải phương trình: $2x^2 + 3x = 2$
+Gợi ý 1: Trước tiên phải chuyển $2$ sang vế trái để vế phải bằng $0$ rồi mới đọc $a, b, c$.
+Gợi ý 2: Sau khi tìm $\Delta = 25$, nhớ mẫu số trong công thức nghiệm là $2a = 4$ (không phải $2$).
+Đáp án: $x = -2; x = \frac{1}{2}$
+Lời giải:
+1. Chuyển $2$ sang vế trái đổi dấu thành $-2$: $2x^2 + 3x - 2 = 0$.
+2. Hệ số: $a = 2$, $b = 3$, $c = -2$.
+3. Tính $\Delta = 3^2 - 4 \cdot 2 \cdot (-2) = 9 + 16 = 25 > 0$, nên $\sqrt{\Delta} = 5$.
+4. Thay vào công thức với $-b = -3$ và $2a = 2 \cdot 2 = 4$: $x_1 = \frac{-3 + 5}{4} = \frac{2}{4} = \frac{1}{2}$; $x_2 = \frac{-3 - 5}{4} = \frac{-8}{4} = -2$.
+5. Thử lại vào đề: tại $x = -2$, $2 \cdot 4 + 3 \cdot (-2) = 8 - 6 = 2$; tại $x = \frac{1}{2}$, $2 \cdot \frac{1}{4} + 3 \cdot \frac{1}{2} = \frac{1}{2} + \frac{3}{2} = 2$. Đều đúng.
+Nếu sai: Lỗi hay gặp là để quên $c = +2$, hoặc chia cho $2$ thay vì $2a = 4$. Xem lại Ví dụ 3 của Bài 1.6.
+
+Câu 10. [Vừa] Tập nghiệm của phương trình $x(x - 2) = 3x - 4$ là:
+A. $S = \{1; -4\}$
+B. $S = \{-1; 4\}$
+C. $S = \{-1; -4\}$
+D. $S = \{1; 4\}$
+Gợi ý 1: Nhân phá ngoặc vế trái rồi chuyển hết mọi hạng tử sang vế trái để đưa về $ax^2 + bx + c = 0$.
+Gợi ý 2: Thu gọn các hạng tử đồng dạng rồi giải bằng $\Delta$ (và thử lại từng nghiệm vào phương trình gốc).
+Đáp án: D
+Lời giải:
+1. Nhân phá ngoặc vế trái: $x^2 - 2x = 3x - 4$.
+2. Chuyển $3x$ sang trái thành $-3x$, chuyển $-4$ sang trái thành $+4$: $x^2 - 2x - 3x + 4 = 0$.
+3. Thu gọn thành phương trình bậc hai chuẩn: $x^2 - 5x + 4 = 0$ ($a = 1, b = -5, c = 4$).
+4. Tính $\Delta = (-5)^2 - 4 \cdot 1 \cdot 4 = 25 - 16 = 9 > 0$, nên $\sqrt{\Delta} = 3$.
+5. Hai nghiệm: $x_1 = \frac{5 + 3}{2} = 4$; $x_2 = \frac{5 - 3}{2} = 1$. Thử lại: tại $x = 1$, $1 \cdot (-1) = -1$ và $3 - 4 = -1$; tại $x = 4$, $4 \cdot 2 = 8$ và $12 - 4 = 8$. Vậy $S = \{1; 4\}$, chọn D.
+Nếu sai: Nhầm dấu $-b = -(-5)$ thành $-5$ sẽ ra nghiệm âm ở B hoặc C; quên đổi dấu $3x$ khi chuyển vế sẽ ra phương trình sai. Xem lại Bài 1.4, Bài 1.5 và Ví dụ 3 của Bài 1.6.
+
+**Từ khóa tìm video**
+
+- Giải phương trình bậc hai bằng công thức nghiệm đen ta toán 9
+- Phương trình bậc hai khuyết b khuyết c dễ hiểu

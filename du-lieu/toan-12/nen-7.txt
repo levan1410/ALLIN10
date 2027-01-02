@@ -1,0 +1,790 @@
+## Chương I. Ứng dụng đạo hàm để khảo sát và vẽ đồ thị hàm số
+
+### Bài 1.23. Đường tiệm cận xiên: hình dung và cách tìm bằng phép chia đa thức
+
+**Cần nhớ**
+
+Ở Bài 1.21 và Bài 1.22, ta đã gặp đường tiệm cận ngang (nằm ngang) và đường tiệm cận đứng (thẳng đứng). Sang bài này, **đường tiệm cận xiên** (viết tắt: TCX) là một **đường thẳng nghiêng** $y = ax + b$ (với $a \ne 0$) mà đồ thị hàm số áp sát dần khi $x$ chạy ra rất xa về $+\infty$ hoặc $-\infty$.
+
+**Định nghĩa chính xác:** đường thẳng $y = ax + b$ ($a \ne 0$) là đường tiệm cận xiên của đồ thị hàm số $y = f(x)$ nếu ít nhất một trong hai giới hạn sau bằng $0$:
+
+$$\lim_{x \to +\infty} [f(x) - (ax + b)] = 0 \quad \text{hoặc} \quad \lim_{x \to -\infty} [f(x) - (ax + b)] = 0$$
+
+**Dấu hiệu nhận biết nhanh cho hàm phân thức $y = \frac{P(x)}{Q(x)}$:**
+
+- Đồ thị có TCX khi **bậc của tử số lớn hơn bậc của mẫu số đúng $1$ bậc** (thường gặp nhất là bậc hai chia bậc nhất).
+- Khi ta chia đa thức tử $P(x)$ cho mẫu $Q(x)$, ta luôn tách được dạng:
+
+$$y = (ax + b) + \frac{r(x)}{Q(x)}$$
+
+trong đó bậc của phần dư $r(x)$ nhỏ hơn bậc của $Q(x)$. Khi $x \to \pm\infty$, phần phân số $\frac{r(x)}{Q(x)} \to 0$, nên phần thương $y = ax + b$ chính là đường tiệm cận xiên!
+
+| Dạng hàm phân thức | So sánh bậc | Tiệm cận ngang / xiên |
+|---|---|---|
+| $y = \frac{2x + 1}{x - 3}$ | Bậc $1$ / bậc $1$ | Có TCN $y = 2$, không có TCX |
+| $y = \frac{x^2 - 3x + 3}{x - 1}$ | Bậc $2$ / bậc $1$ (hơn $1$ bậc) | Không có TCN, có TCX |
+| $y = \frac{x^3 + 1}{x - 1}$ | Bậc $3$ / bậc $1$ (hơn $2$ bậc) | Không có cả TCN lẫn TCX |
+
+**Vì sao**
+
+Hãy nhìn hàm số $y = x + 2 + \frac{1}{x - 1}$. Khi bạn lấy hiệu giữa giá trị đồ thị và đường thẳng $y = x + 2$, bạn còn lại đúng $\frac{1}{x - 1}$.
+
+Nếu thay $x = 1001$, khoảng cách theo phương thẳng đứng giữa đồ thị và đường thẳng chỉ là $\frac{1}{1000} = 0{,}001$. Khi $x$ càng lớn (hoặc càng âm), phần dư $\frac{1}{x - 1}$ càng bé sát về $0$, nên đồ thị ôm sát lấy đường thẳng nghiêng $y = x + 2$.
+
+**Ví dụ mẫu**
+
+**Ví dụ 1 [Rất dễ].** Tìm đường tiệm cận xiên của đồ thị hàm số $y = x + 2 + \frac{1}{x - 1}$.
+
+**Lời giải:**
+
+1. Hàm số đã được tách sẵn thành phần tuyến tính $x + 2$ và phần dư $\frac{1}{x - 1}$.
+2. Xét hiệu $f(x) - (x + 2) = \frac{1}{x - 1}$.
+3. Tính giới hạn: $\lim_{x \to +\infty} \frac{1}{x - 1} = 0$ (và khi $x \to -\infty$ cũng bằng $0$).
+4. **Kết luận:** đồ thị có đường tiệm cận xiên là $y = x + 2$.
+
+**Ví dụ 2 [Dễ].** Tìm đường tiệm cận xiên của đồ thị hàm số $y = \frac{x^2 - 3x + 3}{x - 1}$.
+
+**Lời giải:**
+
+1. **Bước 1 (Kiểm tra bậc):** bậc tử là $2$, bậc mẫu là $1$ (hơn nhau đúng $1$ bậc) nên đồ thị có TCX.
+2. **Bước 2 (Tách tử theo mẫu $x - 1$):** nhóm các số hạng để xuất hiện nhân tử $(x - 1)$:
+   $$x^2 - 3x + 3 = x(x - 1) - 2x + 3 = x(x - 1) - 2(x - 1) + 1$$
+3. **Bước 3 (Chia cho $x - 1$):**
+   $$y = x - 2 + \frac{1}{x - 1}$$
+4. **Bước 4 (Kết luận):** vì $\lim_{x \to \pm\infty} [y - (x - 2)] = \lim_{x \to \pm\infty} \frac{1}{x - 1} = 0$, đường tiệm cận xiên là $y = x - 2$.
+
+**Ví dụ 3 [Vừa].** Tìm đường tiệm cận xiên của đồ thị hàm số $y = \frac{2x^2 + x + 1}{x + 1}$.
+
+**Lời giải:**
+
+1. **Bước 1:** bậc tử là $2$, bậc mẫu là $1$, nên hàm số có TCX.
+2. **Bước 2 (Tách tử theo mẫu $x + 1$):**
+   $$2x^2 + x + 1 = 2x(x + 1) - x + 1 = 2x(x + 1) - 1(x + 1) + 2$$
+3. **Bước 3 (Chia cho $x + 1$):**
+   $$y = 2x - 1 + \frac{2}{x + 1}$$
+4. **Bước 4:** tính giới hạn $\lim_{x \to \pm\infty} [y - (2x - 1)] = \lim_{x \to \pm\infty} \frac{2}{x + 1} = 0$.
+5. **Kết luận:** đường tiệm cận xiên của đồ thị là $y = 2x - 1$.
+
+**Tự làm lại**
+
+Bạn hãy điền vào chỗ trống [......] để tìm đường tiệm cận xiên của đồ thị hàm số $y = \frac{x^2 + x + 2}{x + 1}$:
+
+1. Tách tử số theo mẫu $x + 1$: $x^2 + x + 2 = x(x + 1) +$ [......].
+2. Chia cả tử cho $x + 1$: $y =$ [......] $+ \frac{2}{x + 1}$.
+3. Tính giới hạn: $\lim_{x \to +\infty} [y - x] = \lim_{x \to +\infty} \frac{2}{x + 1} =$ [......].
+4. Kết luận: đường tiệm cận xiên là $y =$ [......].
+
+Lời giải:
+
+**Bước 1:** $x^2 + x + 2 = x(x + 1) + 2$.
+
+**Bước 2:** $y = x + \frac{2}{x + 1}$.
+
+**Bước 3:** $\lim_{x \to +\infty} [y - x] = \lim_{x \to +\infty} \frac{2}{x + 1} = 0$.
+
+**Bước 4:** Đường tiệm cận xiên là $y = x$ (hệ số $a = 1, b = 0$).
+
+**Luyện tập**
+
+Câu 1. [Rất dễ] Đồ thị hàm số $y = 2x - 3 + \frac{4}{x + 1}$ có đường tiệm cận xiên $y = ax + b$. Tìm giá trị của $b$.
+Gợi ý 1: Xác định phần đa thức bậc nhất đứng ngoài phân số.
+Gợi ý 2: Chú ý dấu trừ trước số $3$.
+Đáp án: $-3$
+Lời giải:
+1. Hiệu $y - (2x - 3) = \frac{4}{x + 1} \to 0$ khi $x \to \pm\infty$.
+2. Vậy TCX là $y = 2x - 3$, suy ra $a = 2$ và $b = -3$.
+Nếu sai: Đừng quên dấu trừ trước số $3$. Xem lại Ví dụ 1 Bài 1.23.
+
+Câu 2. [Rất dễ] Khẳng định sau Đúng hay Sai: "Đồ thị hàm số $y = \frac{3x - 1}{x + 2}$ có đường tiệm cận xiên."
+Gợi ý 1: So sánh bậc của tử số và mẫu số.
+Gợi ý 2: TCX của hàm phân thức chỉ xuất hiện khi bậc tử lớn hơn bậc mẫu đúng $1$ bậc.
+Đáp án: Sai
+Lời giải:
+1. Tử bậc $1$, mẫu bậc $1$ (bằng nhau) nên đồ thị có TCN $y = 3$.
+2. Đồ thị không có TCX. Khẳng định Sai.
+Nếu sai: Đừng nhầm TCN ($y = 3$) với TCX ($y = ax + b$ có $a \ne 0$). Xem lại bảng trong Cần nhớ Bài 1.23.
+
+Câu 3. [Rất dễ] Đồ thị hàm số $y = -x + 5 + \frac{2}{x - 3}$ có đường tiệm cận xiên $y = ax + b$. Tìm giá trị của $a$.
+Gợi ý 1: Đọc hệ số đứng trước $x$ của phần tuyến tính.
+Gợi ý 2: Hệ số của $-x$ là $-1$.
+Đáp án: $-1$
+Lời giải:
+1. Vì $\lim_{x \to \pm\infty} \frac{2}{x - 3} = 0$, TCX là $y = -x + 5$.
+2. So sánh với $y = ax + b$, ta được $a = -1$.
+Nếu sai: Đừng bỏ sót dấu âm đứng trước $x$. Xem lại Ví dụ 1 Bài 1.23.
+
+Câu 4. [Rất dễ] Khẳng định sau Đúng hay Sai: "Đồ thị hàm số $y = x - 1 + \frac{5}{x^2 + 1}$ có đường tiệm cận xiên $y = x - 1$."
+Gợi ý 1: Lấy $y$ trừ đi $x - 1$ để xem phần dư là gì.
+Gợi ý 2: Tính giới hạn của phần dư khi $x \to +\infty$.
+Đáp án: Đúng
+Lời giải:
+1. Ta có $y - (x - 1) = \frac{5}{x^2 + 1}$.
+2. Khi $x \to \pm\infty$, $\frac{5}{x^2 + 1} \to 0$. Vậy TCX là $y = x - 1$. Khẳng định Đúng.
+Nếu sai: Phần dư chỉ cần bậc tử nhỏ hơn bậc mẫu là sẽ tiến về $0$. Xem lại định nghĩa Bài 1.23.
+
+Câu 5. [Dễ] Cho hàm số $y = \frac{x^2 + 2x + 3}{x}$. Hãy tìm: a) hệ số $a$; b) hệ số $b$ của đường tiệm cận xiên $y = ax + b$.
+Gợi ý 1: Chia từng số hạng trên tử cho $x$.
+Gợi ý 2: So sánh phần tuyến tính nhận được với $ax + b$.
+Đáp án: a) $1$; b) $2$
+Lời giải:
+1. Tách phân thức: $y = \frac{x^2}{x} + \frac{2x}{x} + \frac{3}{x} = x + 2 + \frac{3}{x}$.
+2. Khi $x \to \pm\infty$, $\frac{3}{x} \to 0$ nên TCX là $y = x + 2$. Vậy $a = 1, b = 2$.
+Nếu sai: Đừng quên chia cả số hạng $2x$ cho $x$. Xem lại Ví dụ 2 Bài 1.23.
+
+Câu 6. [Dễ] Đường tiệm cận xiên của đồ thị hàm số $y = \frac{x^2 - 4x + 5}{x - 1}$ là:
+A. $y = x - 3$
+B. $y = x + 3$
+C. $y = x - 4$
+D. $y = x - 1$
+Gợi ý 1: Tách tử $x^2 - 4x + 5$ theo nhân tử $(x - 1)$: bắt đầu bằng $x(x - 1) = x^2 - x$.
+Gợi ý 2: Còn dư $-3x + 5$, tiếp tục tách $-3(x - 1)$.
+Đáp án: A
+Lời giải:
+1. $x^2 - 4x + 5 = x(x - 1) - 3x + 5 = x(x - 1) - 3(x - 1) + 2$.
+2. Chia cho $x - 1$: $y = x - 3 + \frac{2}{x - 1}$.
+3. Vậy TCX là $y = x - 3$. Chọn A.
+Nếu sai: Kiểm tra lại $-4x - (-x) = -3x$, không phải $-4x$. Xem lại Ví dụ 2 Bài 1.23.
+
+Câu 7. [Dễ] Tìm tổng $a + b$ với $y = ax + b$ là đường tiệm cận xiên của đồ thị hàm số $y = \frac{x^2 + 1}{x - 1}$.
+Gợi ý 1: Thêm bớt $-1$ ở tử: $x^2 + 1 = (x^2 - 1) + 2$.
+Gợi ý 2: Áp dụng $x^2 - 1 = (x - 1)(x + 1)$ rồi cộng $a + b$.
+Đáp án: $2$
+Lời giải:
+1. Viết lại: $y = \frac{(x^2 - 1) + 2}{x - 1} = x + 1 + \frac{2}{x - 1}$.
+2. TCX là $y = x + 1$, suy ra $a = 1, b = 1$.
+3. Tổng $a + b = 1 + 1 = 2$.
+Nếu sai: Cẩn thận $x^2 - 1$ chia $x - 1$ ra $x + 1$, không phải $x - 1$. Xem lại Ví dụ 2 Bài 1.23.
+
+Câu 8. [Dễ] Cho hàm số $y = \frac{2x^2 - x + 3}{x}$. Hãy tìm: a) hệ số $a$; b) hệ số $b$ của đường tiệm cận xiên $y = ax + b$.
+Gợi ý 1: Chia từng số hạng của tử cho $x$.
+Gợi ý 2: Chú ý dấu của số hạng $-x$.
+Đáp án: a) $2$; b) $-1$
+Lời giải:
+1. Chia cho $x$: $y = 2x - 1 + \frac{3}{x}$.
+2. Khi $x \to \pm\infty$, $\frac{3}{x} \to 0$ nên TCX là $y = 2x - 1$. Vậy $a = 2, b = -1$.
+Nếu sai: Kiểm tra lại $\frac{-x}{x} = -1$. Xem lại Ví dụ 3 Bài 1.23.
+
+Câu 9. [Vừa] Đường tiệm cận xiên của đồ thị hàm số $y = \frac{2x^2 + 3x - 1}{x + 2}$ là:
+A. $y = 2x + 1$
+B. $y = 2x - 1$
+C. $y = 2x + 3$
+D. $y = x - 1$
+Gợi ý 1: Bước đầu tách $2x(x + 2) = 2x^2 + 4x$.
+Gợi ý 2: Lấy tử trừ đi $2x^2 + 4x$ rồi tách tiếp theo $(x + 2)$.
+Đáp án: B
+Lời giải:
+1. $2x^2 + 3x - 1 = 2x(x + 2) - x - 1 = 2x(x + 2) - 1(x + 2) + 1$.
+2. Chia cho $x + 2$: $y = 2x - 1 + \frac{1}{x + 2}$.
+3. Vậy TCX là $y = 2x - 1$. Chọn B.
+Nếu sai: Chú ý $3x - 4x = -x$, không phải $+x$. Xem lại Ví dụ 3 Bài 1.23.
+
+Câu 10. [Vừa] Đường tiệm cận xiên của đồ thị hàm số $y = \frac{-x^2 + 3x + 2}{x - 2}$ đi qua điểm $M(1; y_0)$. Tìm giá trị của $y_0$.
+Gợi ý 1: Tách tử số theo $(x - 2)$: bắt đầu bằng $-x(x - 2) = -x^2 + 2x$.
+Gợi ý 2: Sau khi tìm được phương trình TCX $y = ax + b$, thay $x = 1$ vào để tính $y_0$.
+Đáp án: $0$
+Lời giải:
+1. $-x^2 + 3x + 2 = -x(x - 2) + x + 2 = -x(x - 2) + 1(x - 2) + 4$.
+2. Chia cho $x - 2$: $y = -x + 1 + \frac{4}{x - 2}$, nên TCX là $y = -x + 1$.
+3. Thay $x = 1$ vào TCX: $y_0 = -1 + 1 = 0$.
+Nếu sai: Cẩn thận dấu của $-x(x - 2) = -x^2 + 2x$. Xem lại Ví dụ 3 Bài 1.23.
+
+**Từ khóa tìm video**
+
+- Đường tiệm cận xiên toán 12 chia đa thức
+- Tìm tiệm cận xiên hàm phân thức bậc hai trên bậc nhất
+
+### Bài 1.24. Khảo sát và vẽ đồ thị hàm số bậc ba
+
+**Cần nhớ**
+
+Hàm số bậc ba có dạng tổng quát $y = ax^3 + bx^2 + cx + d$ (với $a \ne 0$). Khi **khảo sát và vẽ đồ thị** hàm số, ta thực hiện theo đúng **4 bước** chuẩn để không bỏ sót thông tin nào:
+
+1. **Bước 1 (Tập xác định):** $D = \mathbb{R}$ (hàm đa thức luôn xác định và liên tục trên toàn bộ trục số).
+2. **Bước 2 (Sự biến thiên):**
+   - Tính đạo hàm: $y' = 3ax^2 + 2bx + c$.
+   - Tính giới hạn vô cực: $\lim_{x \to +\infty} y$ cùng dấu với $a$; $\lim_{x \to -\infty} y$ trái dấu với $a$.
+   - Giải $y' = 0$ để tìm các điểm tới hạn (nếu có 2 nghiệm phân biệt thì hàm có 1 cực đại và 1 cực tiểu; nếu vô nghiệm hoặc có nghiệm kép thì hàm **không có cực trị**).
+   - Lập bảng biến thiên.
+3. **Bước 3 (Tâm đối xứng và giao điểm với các trục):**
+   - **Điểm uốn / tâm đối xứng $I$:** là điểm mà tại đó đạo hàm cấp hai bằng $0$, tức $y'' = 6ax + 2b = 0 \Leftrightarrow x_I = -\frac{b}{3a}$ và $y_I = y(x_I)$. Đồ thị bậc ba luôn đối xứng qua điểm $I(x_I; y_I)$.
+   - Giao với trục tung $Oy$: cho $x = 0 \Rightarrow y = d$, được điểm $(0; d)$.
+   - Giao với trục hoành $Ox$: giải $y = 0$ (nếu nghiệm đẹp).
+4. **Bước 4 (Vẽ đồ thị):** đánh dấu các điểm cực trị, tâm đối xứng $I$, giao điểm với $Oy$ rồi nối thành đường cong trơn đúng theo chiều mũi tên của bảng biến thiên.
+
+**Bốn dáng đồ thị cơ bản của hàm bậc ba:**
+
+| Dấu hệ số $a$ | $y' = 0$ có $2$ nghiệm phân biệt | $y' = 0$ vô nghiệm hoặc nghiệm kép |
+|---|---|---|
+| $a > 0$ | Dáng chữ **N** (lên – xuống – lên, nhánh phải đi lên $+\infty$) | Luôn đi lên từ $-\infty$ đến $+\infty$ (uốn nhẹ tại $I$) |
+| $a < 0$ | Dáng chữ **N ngược** (xuống – lên – xuống, nhánh phải đi xuống $-\infty$) | Luôn đi xuống từ $+\infty$ đến $-\infty$ (uốn nhẹ tại $I$) |
+
+**Vì sao**
+
+Tại sao tâm đối xứng lại là nghiệm của $y'' = 0$? Với hàm bậc ba có hai cực trị $x_1$ và $x_2$, theo định lí Vi-ét cho $y' = 3ax^2 + 2bx + c = 0$, trung điểm của hai hoành độ cực trị là:
+
+$$\frac{x_1 + x_2}{2} = \frac{-\frac{2b}{3a}}{2} = -\frac{b}{3a}$$
+
+Giá trị đó trùng khít với nghiệm của $y'' = 6ax + 2b = 0$! Nhờ vậy, ngay cả khi hàm bậc ba không có cực trị, ta vẫn tìm được chính xác tâm đối xứng $I$.
+
+**Ví dụ mẫu**
+
+**Ví dụ 1 [Rất dễ].** Khảo sát hàm số $y = x^3 - 3x + 1$ (tìm cực trị, tâm đối xứng và giao với $Oy$).
+
+**Lời giải:**
+
+1. **Tập xác định:** $D = \mathbb{R}$. Hệ số $a = 1 > 0$ nên $\lim_{x \to +\infty} y = +\infty$ và $\lim_{x \to -\infty} y = -\infty$.
+2. **Đạo hàm và cực trị:** $y' = 3x^2 - 3$. Giải $y' = 0 \Leftrightarrow x^2 = 1 \Leftrightarrow x = -1$ hoặc $x = 1$.
+   - Với $x = -1$: $y(-1) = (-1)^3 - 3(-1) + 1 = 3$.
+   - Với $x = 1$: $y(1) = 1^3 - 3(1) + 1 = -1$.
+3. **Bảng biến thiên:** dấu $y'$ là $(+)$ ngoài khoảng $(-1; 1)$ và $(-)$ trong khoảng $(-1; 1)$.
+
+| $x$ | $-\infty$ | | $-1$ | | $1$ | | $+\infty$ |
+|---|---|---|---|---|---|---|---|
+| $y'$ | | $+$ | $0$ | $-$ | $0$ | $+$ | |
+| $y$ | $-\infty$ | $\nearrow$ | $3$ | $\searrow$ | $-1$ | $\nearrow$ | $+\infty$ |
+
+4. **Kết luận:** hàm đạt cực đại tại $(-1; 3)$, cực tiểu tại $(1; -1)$. Giao $Oy$ tại $(0; 1)$. Đạo hàm cấp hai $y'' = 6x = 0 \Leftrightarrow x = 0$, nên tâm đối xứng là $I(0; 1)$.
+
+**Ví dụ 2 [Dễ].** Khảo sát sự biến thiên, cực trị và tâm đối xứng của hàm số $y = -x^3 + 3x^2 - 2$.
+
+**Lời giải:**
+
+1. **Tập xác định:** $D = \mathbb{R}$. Vì $a = -1 < 0$, $\lim_{x \to +\infty} y = -\infty$ và $\lim_{x \to -\infty} y = +\infty$.
+2. **Đạo hàm:** $y' = -3x^2 + 6x = -3x(x - 2)$. Giải $y' = 0 \Leftrightarrow x = 0$ hoặc $x = 2$.
+   - $y(0) = -2$; $y(2) = -8 + 12 - 2 = 2$.
+3. **Bảng biến thiên:** $y'$ âm trên $(-\infty; 0)$ và $(2; +\infty)$; dương trên $(0; 2)$.
+
+| $x$ | $-\infty$ | | $0$ | | $2$ | | $+\infty$ |
+|---|---|---|---|---|---|---|---|
+| $y'$ | | $-$ | $0$ | $+$ | $0$ | $-$ | |
+| $y$ | $+\infty$ | $\searrow$ | $-2$ | $\nearrow$ | $2$ | $\searrow$ | $-\infty$ |
+
+4. **Kết luận:** cực tiểu tại $(0; -2)$, cực đại tại $(2; 2)$. Giao $Oy$ tại $(0; -2)$. Từ $y'' = -6x + 6 = 0 \Leftrightarrow x = 1$, $y(1) = 0$, tâm đối xứng là $I(1; 0)$.
+
+**Ví dụ 3 [Vừa].** Khảo sát hàm số $y = x^3 - 3x^2 + 3x + 1$ (chú ý trường hợp không có cực trị).
+
+**Lời giải:**
+
+1. **Tập xác định:** $D = \mathbb{R}$. Vì $a = 1 > 0$, $\lim_{x \to -\infty} y = -\infty$ và $\lim_{x \to +\infty} y = +\infty$.
+2. **Đạo hàm:** $y' = 3x^2 - 6x + 3 = 3(x - 1)^2 \ge 0$ với mọi $x \in \mathbb{R}$, chỉ bằng $0$ tại nghiệm kép $x = 1$.
+3. **Kết luận sự biến thiên:** vì $y'$ không đổi dấu qua $x = 1$, hàm số **đồng biến trên $\mathbb{R}$** và **không có cực trị**.
+4. **Điểm đặc biệt:** giao $Oy$ tại $(0; 1)$. Tâm đối xứng $I$ là nghiệm của $y'' = 6x - 6 = 0 \Leftrightarrow x = 1$, $y(1) = 1 - 3 + 3 + 1 = 2$, nên $I(1; 2)$.
+
+**Tự làm lại**
+
+Bạn hãy điền vào chỗ trống [......] để khảo sát hàm số $y = x^3 - 3x^2 + 4$:
+
+1. Đạo hàm: $y' = 3x^2 - 6x$. Giải $y' = 0 \Leftrightarrow x =$ [......] hoặc $x =$ [......].
+2. Giá trị cực trị: $y(0) =$ [......] (cực đại); $y(2) =$ [......] (cực tiểu).
+3. Tâm đối xứng $I$: giải $y'' = 6x - 6 = 0 \Leftrightarrow x_I =$ [......], suy ra $y_I =$ [......].
+4. Giới hạn: vì $a = 1 > 0$, $\lim_{x \to +\infty} y =$ [......].
+
+Lời giải:
+
+**Bước 1:** $3x(x - 2) = 0 \Leftrightarrow x = 0$ hoặc $x = 2$.
+
+**Bước 2:** $y(0) = 4$ (cực đại); $y(2) = 8 - 12 + 4 = 0$ (cực tiểu).
+
+**Bước 3:** $y'' = 6x - 6 = 0 \Leftrightarrow x_I = 1$; $y_I = 1 - 3 + 4 = 2$, nên $I(1; 2)$.
+
+**Bước 4:** $\lim_{x \to +\infty} y = +\infty$.
+
+**Luyện tập**
+
+Câu 1. [Rất dễ] Đồ thị hàm số $y = x^3 - 2x^2 + x - 5$ cắt trục tung $Oy$ tại điểm có tung độ bằng bao nhiêu?
+Gợi ý 1: Điểm nằm trên trục tung $Oy$ có hoành độ $x = 0$.
+Gợi ý 2: Thay $x = 0$ vào biểu thức $y$.
+Đáp án: $-5$
+Lời giải:
+1. Cho $x = 0$, ta được $y(0) = 0^3 - 2 \cdot 0^2 + 0 - 5 = -5$.
+2. Vậy tung độ giao điểm với $Oy$ là $-5$.
+Nếu sai: Đừng quên dấu trừ trước số $5$. Xem lại Bước 3 Cần nhớ Bài 1.24.
+
+Câu 2. [Rất dễ] Khẳng định sau Đúng hay Sai: "Hàm số bậc ba $y = ax^3 + bx^2 + cx + d$ ($a \ne 0$) luôn luôn có một tâm đối xứng duy nhất."
+Gợi ý 1: Nhớ lại cách tìm tâm đối xứng $I$ bằng đạo hàm cấp hai $y'' = 0$.
+Gợi ý 2: Phương trình bậc nhất $6ax + 2b = 0$ (với $a \ne 0$) có bao nhiêu nghiệm?
+Đáp án: Đúng
+Lời giải:
+1. Với $a \ne 0$, phương trình $y'' = 6ax + 2b = 0$ luôn có đúng một nghiệm $x_I = -\frac{b}{3a}$.
+2. Do đó mọi đồ thị hàm bậc ba đều có đúng một tâm đối xứng $I(x_I; y(x_I))$. Khẳng định Đúng.
+Nếu sai: Ngay cả khi không có cực trị, hàm bậc ba vẫn có tâm đối xứng. Xem lại Ví dụ 3 Bài 1.24.
+
+Câu 3. [Rất dễ] Tìm giá trị cực tiểu của hàm số $y = x^3 - 3x + 2$.
+Gợi ý 1: Tính $y' = 3x^2 - 3$ và giải $y' = 0$.
+Gợi ý 2: Với $a = 1 > 0$, cực tiểu đạt tại nghiệm lớn hơn ($x = 1$).
+Đáp án: $0$
+Lời giải:
+1. $y' = 3x^2 - 3 = 0 \Leftrightarrow x = -1$ hoặc $x = 1$.
+2. Dấu $y'$ đổi từ $-$ sang $+$ qua $x = 1$, nên cực tiểu đạt tại $x = 1$.
+3. Giá trị cực tiểu: $y(1) = 1 - 3 + 2 = 0$.
+Nếu sai: Đề hỏi **giá trị cực tiểu** ($y$), không phải điểm cực tiểu ($x = 1$). Xem lại Ví dụ 1 Bài 1.24.
+
+Câu 4. [Rất dễ] Khẳng định sau Đúng hay Sai: "Hàm số $y = -x^3 + 3x$ có $\lim_{x \to +\infty} y = +\infty$."
+Gợi ý 1: Xem dấu hệ số $a$ đứng trước $x^3$.
+Gợi ý 2: Khi $x \to +\infty$, dấu của $y$ cùng dấu với $a$.
+Đáp án: Sai
+Lời giải:
+1. Hệ số trước $x^3$ là $a = -1 < 0$.
+2. Khi $x \to +\infty$, $x^3 \to +\infty$ nên $-x^3 \to -\infty$, tức $\lim_{x \to +\infty} y = -\infty$. Khẳng định Sai.
+Nếu sai: Chú ý dấu trừ đứng trước $x^3$. Xem lại bảng trong Cần nhớ Bài 1.24.
+
+Câu 5. [Dễ] Cho hàm số $y = x^3 - 6x^2 + 9x + 1$. Hãy tìm: a) hoành độ cực đại; b) hoành độ cực tiểu.
+Gợi ý 1: Tính $y' = 3x^2 - 12x + 9$ và chia cho $3$ để giải.
+Gợi ý 2: Xét dấu $y'$ để phân biệt cực đại (đổi $+ \to -$) và cực tiểu (đổi $- \to +$).
+Đáp án: a) $1$; b) $3$
+Lời giải:
+1. $y' = 3(x^2 - 4x + 3) = 3(x - 1)(x - 3) = 0 \Leftrightarrow x = 1$ hoặc $x = 3$.
+2. Vì $a = 1 > 0$: trên $(-\infty; 1)$ có $y' > 0$; trên $(1; 3)$ có $y' < 0$; trên $(3; +\infty)$ có $y' > 0$.
+3. Do đó cực đại tại $x = 1$, cực tiểu tại $x = 3$.
+Nếu sai: Nếu trả lời ngược $3; 1$ là chưa xét dấu $y'$. Xem lại Ví dụ 1 Bài 1.24.
+
+Câu 6. [Dễ] Hàm số nào sau đây **không có** cực trị?
+A. $y = x^3 - 3x$
+B. $y = -x^3 + 3x^2$
+C. $y = x^3 + 3x + 2$
+D. $y = x^3 - 3x^2 + 1$
+Gợi ý 1: Tính đạo hàm $y'$ của từng đáp án.
+Gợi ý 2: Hàm bậc ba không có cực trị khi $y' = 0$ vô nghiệm hoặc có nghiệm kép.
+Đáp án: C
+Lời giải:
+1. Xét C: $y' = 3x^2 + 3 > 0$ với mọi $x \in \mathbb{R}$, nên $y' = 0$ vô nghiệm.
+2. Các đáp án A, B, D đều có $y' = 0$ hai nghiệm phân biệt. Chọn C.
+Nếu sai: Đừng đoán mà không tính đạo hàm $y'$. Xem lại Ví dụ 3 Bài 1.24.
+
+Câu 7. [Dễ] Tìm hoành độ tâm đối xứng $I$ của đồ thị hàm số $y = x^3 - 6x^2 + 5x - 1$.
+Gợi ý 1: Tính đạo hàm cấp một $y'$ rồi đạo hàm cấp hai $y''$.
+Gợi ý 2: Giải phương trình $y'' = 0$.
+Đáp án: $2$
+Lời giải:
+1. $y' = 3x^2 - 12x + 5$; $y'' = 6x - 12$.
+2. Giải $y'' = 0 \Leftrightarrow 6x - 12 = 0 \Leftrightarrow x_I = 2$.
+Nếu sai: Cẩn thận công thức $x_I = -\frac{b}{3a} = -\frac{-6}{3 \cdot 1} = 2$. Xem lại Bước 3 Cần nhớ Bài 1.24.
+
+Câu 8. [Dễ] Cho hàm số $y = -x^3 + 3x^2 + 1$. Hãy tìm: a) giá trị cực tiểu; b) giá trị cực đại.
+Gợi ý 1: Tính $y' = -3x^2 + 6x$ và giải $y' = 0$.
+Gợi ý 2: Với $a = -1 < 0$, $y'$ mang dấu $-$ ngoài hai nghiệm và $+$ giữa hai nghiệm.
+Đáp án: a) $1$; b) $5$
+Lời giải:
+1. $y' = -3x(x - 2) = 0 \Leftrightarrow x = 0$ hoặc $x = 2$.
+2. Dấu $y'$: âm trên $(-\infty; 0)$, dương trên $(0; 2)$, âm trên $(2; +\infty)$.
+3. Cực tiểu tại $x = 0 \Rightarrow y(0) = 1$; cực đại tại $x = 2 \Rightarrow y(2) = -8 + 12 + 1 = 5$.
+Nếu sai: Cẩn thận khi tính $(-2)^3$ khác với $-(2^3)$. Ở đây $-(2^3) = -8$. Xem lại Ví dụ 2 Bài 1.24.
+
+Câu 9. [Vừa] Tâm đối xứng của đồ thị hàm số $y = x^3 - 3x^2 + 3x - 2$ là điểm nào sau đây?
+A. $(0; -2)$
+B. $(1; 1)$
+C. $(-1; -9)$
+D. $(1; -1)$
+Gợi ý 1: Giải $y'' = 0$ để tìm hoành độ $x_I$.
+Gợi ý 2: Thay $x_I$ vào phương trình hàm số $y$ để tìm $y_I$.
+Đáp án: D
+Lời giải:
+1. $y' = 3x^2 - 6x + 3$; $y'' = 6x - 6 = 0 \Leftrightarrow x_I = 1$.
+2. Thay $x = 1$ vào $y$: $y_I = 1^3 - 3 \cdot 1^2 + 3 \cdot 1 - 2 = 1 - 3 + 3 - 2 = -1$.
+3. Tâm đối xứng là $I(1; -1)$. Chọn D.
+Nếu sai: Kiểm tra lại dấu của $-2$ khi tính $y(1)$. Xem lại Ví dụ 3 Bài 1.24.
+
+Câu 10. [Vừa] Đồ thị hàm số $y = -x^3 + 3x + 2$ có hai điểm cực trị $A$ và $B$. Tính khoảng cách theo phương thẳng đứng $|y_A - y_B|$ giữa hai điểm cực trị đó.
+Gợi ý 1: Tìm hai nghiệm của $y' = 0$.
+Gợi ý 2: Tính giá trị $y$ tại hai nghiệm đó rồi lấy hiệu giá trị lớn trừ giá trị nhỏ.
+Đáp án: $4$
+Lời giải:
+1. $y' = -3x^2 + 3 = 0 \Leftrightarrow x = -1$ hoặc $x = 1$.
+2. Tính $y(-1) = -(-1)^3 + 3(-1) + 2 = 1 - 3 + 2 = 0$; $y(1) = -1 + 3 + 2 = 4$.
+3. Khoảng cách thẳng đứng: $|y_A - y_B| = |4 - 0| = 4$.
+Nếu sai: Chú ý $-(-1)^3 = -(-1) = +1$. Xem lại Ví dụ 2 Bài 1.24.
+
+**Từ khóa tìm video**
+
+- Khảo sát và vẽ đồ thị hàm số bậc ba toán 12
+- Tâm đối xứng và cực trị hàm bậc ba
+
+### Bài 1.25. Khảo sát hàm phân thức bậc nhất trên bậc nhất
+
+**Cần nhớ**
+
+Hàm phân thức bậc nhất trên bậc nhất (còn gọi là **hàm nhất biến**) có dạng $y = \frac{ax + b}{cx + d}$ (với $c \ne 0$ và $ad - bc \ne 0$). Để khảo sát nhanh và chính xác hàm này, ta nắm chắc **5 đặc điểm cố định**:
+
+1. **Tập xác định:** $D = \mathbb{R} \setminus \left\{-\frac{d}{c}\right\}$.
+2. **Đạo hàm nhanh (quy tắc định thức):**
+   $$y' = \frac{ad - bc}{(cx + d)^2}$$
+   Vì $(cx + d)^2 > 0$ với mọi $x \in D$, dấu của $y'$ **chỉ phụ thuộc vào dấu của $ad - bc$**. Hàm số **không có cực trị** và luôn đơn điệu (hoặc cùng đồng biến, hoặc cùng nghịch biến) trên **từng khoảng** xác định.
+3. **Đường tiệm cận:**
+   - Tiệm cận đứng (TCĐ): $x = -\frac{d}{c}$ (nghiệm của mẫu).
+   - Tiệm cận ngang (TCN): $y = \frac{a}{c}$ (tỉ số hai hệ số trước $x$).
+4. **Tâm đối xứng:** chính là **giao điểm $I$ của hai đường tiệm cận**:
+   $$I\left(-\frac{d}{c}; \frac{a}{c}\right)$$
+5. **Giao điểm với hai trục tọa độ:** cắt $Oy$ tại $\left(0; \frac{b}{d}\right)$ (nếu $d \ne 0$); cắt $Ox$ tại $\left(-\frac{b}{a}; 0\right)$ (nếu $a \ne 0$).
+
+| Dấu của $ad - bc$ | Chiều biến thiên trên từng khoảng | Vị trí hai nhánh đồ thị (hypebol) |
+|---|---|---|
+| $ad - bc > 0$ | Đồng biến ($\nearrow$) trên $(-\infty; x_0)$ và $(x_0; +\infty)$ | Nhánh trái ở góc trên-trái, nhánh phải ở góc dưới-phải so với tâm $I$ |
+| $ad - bc < 0$ | Nghịch biến ($\searrow$) trên $(-\infty; x_0)$ và $(x_0; +\infty)$ | Nhánh trái ở góc dưới-trái, nhánh phải ở góc trên-phải so với tâm $I$ |
+
+**Vì sao**
+
+Tại sao không được viết "hàm $y = \frac{2x - 1}{x - 1}$ nghịch biến trên $\mathbb{R} \setminus \{1\}$" mà phải viết "trên $(-\infty; 1)$ và $(1; +\infty)$"?
+
+Hãy thử chọn $x_1 = 0$ (bên trái $1$) và $x_2 = 2$ (bên phải $1$): $y(0) = 1$, còn $y(2) = 3$. Rõ ràng $0 < 2$ nhưng $y(0) < y(2)$! Vì đồ thị bị bức tường TCĐ $x = 1$ cắt rời thành hai nhánh riêng biệt, quy tắc đơn điệu chỉ đúng khi cả hai điểm nằm **trong cùng một khoảng**.
+
+**Ví dụ mẫu**
+
+**Ví dụ 1 [Rất dễ].** Khảo sát hàm số $y = \frac{2x - 1}{x - 1}$.
+
+**Lời giải:**
+
+1. **Tập xác định:** $D = \mathbb{R} \setminus \{1\}$.
+2. **Đạo hàm:** với $a = 2, b = -1, c = 1, d = -1$:
+   $$y' = \frac{2 \cdot (-1) - (-1) \cdot 1}{(x - 1)^2} = \frac{-1}{(x - 1)^2} < 0 \quad (\forall x \ne 1)$$
+   Hàm nghịch biến trên từng khoảng $(-\infty; 1)$ và $(1; +\infty)$, không có cực trị.
+3. **Tiệm cận và tâm đối xứng:** TCĐ $x = 1$; TCN $y = \frac{2}{1} = 2$. Tâm đối xứng là $I(1; 2)$.
+4. **Bảng biến thiên:**
+
+| $x$ | $-\infty$ | | $1$ | | $+\infty$ |
+|---|---|---|---|---|---|
+| $y'$ | | $-$ | $\|$ | $-$ | |
+| $y$ | $2$ | $\searrow$ | $-\infty \| +\infty$ | $\searrow$ | $2$ |
+
+5. **Giao điểm:** cắt $Oy$ tại $(0; 1)$; cắt $Ox$ tại $\left(\frac{1}{2}; 0\right)$.
+
+**Ví dụ 2 [Dễ].** Tìm hai đường tiệm cận, tâm đối xứng và chiều biến thiên của hàm số $y = \frac{x + 2}{x - 1}$.
+
+**Lời giải:**
+
+1. **Tập xác định:** $D = \mathbb{R} \setminus \{1\}$.
+2. **Đạo hàm:** $y' = \frac{1 \cdot (-1) - 2 \cdot 1}{(x - 1)^2} = \frac{-3}{(x - 1)^2} < 0$ với mọi $x \ne 1$.
+3. **Tiệm cận:** TCĐ $x = 1$; TCN $y = \frac{1}{1} = 1$. Tâm đối xứng $I(1; 1)$.
+4. **Kết luận:** hàm nghịch biến trên $(-\infty; 1)$ và $(1; +\infty)$, không có cực trị.
+
+**Ví dụ 3 [Vừa].** Khảo sát hàm số $y = \frac{3x + 1}{x + 2}$.
+
+**Lời giải:**
+
+1. **Tập xác định:** $D = \mathbb{R} \setminus \{-2\}$.
+2. **Đạo hàm:** với $a = 3, b = 1, c = 1, d = 2$:
+   $$y' = \frac{3 \cdot 2 - 1 \cdot 1}{(x + 2)^2} = \frac{5}{(x + 2)^2} > 0 \quad (\forall x \ne -2)$$
+3. **Tiệm cận và tâm đối xứng:** TCĐ $x = -2$; TCN $y = \frac{3}{1} = 3$. Tâm đối xứng $I(-2; 3)$.
+4. **Giao điểm:** cắt $Oy$ tại $\left(0; \frac{1}{2}\right)$; cắt $Ox$ tại $\left(-\frac{1}{3}; 0\right)$.
+5. **Kết luận:** hàm đồng biến trên $(-\infty; -2)$ và $(-2; +\infty)$.
+
+**Tự làm lại**
+
+Bạn hãy điền vào chỗ trống [......] để khảo sát hàm số $y = \frac{2x + 3}{x + 1}$:
+
+1. Tập xác định: $D = \mathbb{R} \setminus \{$[......]$\}$.
+2. Đạo hàm: $y' = \frac{2 \cdot 1 - 3 \cdot 1}{(x + 1)^2} = \frac{[\dots\dots]}{(x + 1)^2}$. Vậy hàm [......] biến trên từng khoảng xác định.
+3. Tiệm cận đứng: $x =$ [......]; tiệm cận ngang: $y =$ [......]; tâm đối xứng $I($[......]$;$ [......]$)$.
+4. Giao với trục tung $Oy$ tại $(0;$ [......]$)$; giao với trục hoành $Ox$ tại $(-\frac{3}{2}; 0)$.
+
+Lời giải:
+
+**Bước 1:** Mẫu $x + 1 \ne 0 \Leftrightarrow x \ne -1$, nên $D = \mathbb{R} \setminus \{-1\}$.
+
+**Bước 2:** $2 \cdot 1 - 3 \cdot 1 = -1 < 0$, vậy $y' = \frac{-1}{(x + 1)^2} < 0$. Hàm **nghịch** biến trên $(-\infty; -1)$ và $(-1; +\infty)$.
+
+**Bước 3:** TCĐ $x = -1$; TCN $y = 2$; tâm đối xứng $I(-1; 2)$.
+
+**Bước 4:** Thay $x = 0$ được $y = \frac{3}{1} = 3$, giao $Oy$ tại $(0; 3)$.
+
+**Luyện tập**
+
+Câu 1. [Rất dễ] Tâm đối xứng của đồ thị hàm số $y = \frac{3x - 2}{x + 1}$ là điểm $I(x_I; y_I)$. Tìm giá trị của $x_I$.
+Gợi ý 1: Hoành độ tâm đối xứng chính là phương trình đường tiệm cận đứng.
+Gợi ý 2: Giải phương trình mẫu số $x + 1 = 0$.
+Đáp án: $-1$
+Lời giải:
+1. TCĐ là $x = -1$; TCN là $y = 3$.
+2. Tâm đối xứng là giao hai tiệm cận: $I(-1; 3)$, suy ra $x_I = -1$.
+Nếu sai: Đừng quên đổi dấu khi giải $x + 1 = 0$. Xem lại Ví dụ 1 Bài 1.25.
+
+Câu 2. [Rất dễ] Khẳng định sau Đúng hay Sai: "Đồ thị hàm số $y = \frac{x + 3}{x - 2}$ luôn có đúng $1$ điểm cực trị."
+Gợi ý 1: Tính đạo hàm $y' = \frac{ad - bc}{(x - 2)^2}$.
+Gợi ý 2: Đạo hàm $y'$ có bao giờ bằng $0$ hoặc đổi dấu được không?
+Đáp án: Sai
+Lời giải:
+1. $y' = \frac{-5}{(x - 2)^2} < 0$ với mọi $x \ne 2$.
+2. Hàm phân thức bậc nhất trên bậc nhất không bao giờ có cực trị. Khẳng định Sai.
+Nếu sai: Ghi nhớ đạo hàm của hàm nhất biến không có nghiệm. Xem lại Cần nhớ Bài 1.25.
+
+Câu 3. [Rất dễ] Cho hàm số $y = \frac{4x + 5}{x - 3}$ có đạo hàm $y' = \frac{k}{(x - 3)^2}$. Tìm giá trị của $k$.
+Gợi ý 1: Xác định $a = 4, b = 5, c = 1, d = -3$.
+Gợi ý 2: Tính $a \cdot d - b \cdot c$ cẩn thận dấu âm.
+Đáp án: $-17$
+Lời giải:
+1. $a = 4, b = 5, c = 1, d = -3$.
+2. $ad - bc = 4 \cdot (-3) - 5 \cdot 1 = -12 - 5 = -17$.
+Nếu sai: Chú ý $4 \cdot (-3) = -12$, trừ tiếp $5$ được $-17$. Xem lại Ví dụ 1 Bài 1.25.
+
+Câu 4. [Rất dễ] Khẳng định sau Đúng hay Sai: "Đồ thị hàm số $y = \frac{2x + 1}{x - 3}$ có tâm đối xứng là $I(3; 2)$."
+Gợi ý 1: Tìm tiệm cận đứng (nghiệm mẫu) và tiệm cận ngang (tỉ số hệ số trước $x$).
+Gợi ý 2: Viết tọa độ $I(\text{TCĐ}; \text{TCN})$.
+Đáp án: Đúng
+Lời giải:
+1. TCĐ là $x = 3$; TCN là $y = \frac{2}{1} = 2$.
+2. Giao điểm hai tiệm cận là $I(3; 2)$. Khẳng định Đúng.
+Nếu sai: Đừng đảo ngược thứ tự $(x; y)$ thành $(2; 3)$. Xem lại Ví dụ 1 Bài 1.25.
+
+Câu 5. [Dễ] Cho hàm số $y = \frac{x + 4}{x - 2}$. Hãy tìm: a) hoành độ giao điểm với trục hoành $Ox$; b) tung độ giao điểm với trục tung $Oy$.
+Gợi ý 1: Cắt $Ox$ thì $y = 0$ (tử số bằng $0$).
+Gợi ý 2: Cắt $Oy$ thì $x = 0$.
+Đáp án: a) $-4$; b) $-2$
+Lời giải:
+1. Cắt $Ox$: cho $y = 0 \Leftrightarrow x + 4 = 0 \Leftrightarrow x = -4$.
+2. Cắt $Oy$: cho $x = 0 \Rightarrow y = \frac{4}{-2} = -2$.
+Nếu sai: Nhớ kiểm tra dấu khi chia $4$ cho $-2$. Xem lại Ví dụ 3 Bài 1.25.
+
+Câu 6. [Dễ] Hàm số nào sau đây **đồng biến** trên từng khoảng xác định của nó?
+A. $y = \frac{2x - 1}{x - 1}$
+B. $y = \frac{2x + 1}{x + 2}$
+C. $y = \frac{x + 3}{x - 2}$
+D. $y = \frac{-x + 1}{x + 2}$
+Gợi ý 1: Hàm đồng biến khi $ad - bc > 0$.
+Gợi ý 2: Tính nhanh tử số của $y'$ cho từng đáp án.
+Đáp án: B
+Lời giải:
+1. A: $2(-1) - (-1)(1) = -1 < 0$ (nghịch biến).
+2. B: $2(2) - 1(1) = 3 > 0$ (đồng biến).
+3. C: $1(-2) - 3(1) = -5 < 0$. D: $(-1)(2) - 1(1) = -3 < 0$. Chọn B.
+Nếu sai: Luôn kiểm tra dấu trừ ở giữa công thức $ad - bc$. Xem lại Ví dụ 3 Bài 1.25.
+
+Câu 7. [Dễ] Cho hàm số $y = \frac{5x - 2}{2x - 4}$ có tâm đối xứng $I(x_I; y_I)$. Tính tổng $x_I + y_I$.
+Gợi ý 1: Tìm TCĐ từ $2x - 4 = 0$ và TCN từ $\frac{5}{2}$.
+Gợi ý 2: Cộng hai giá trị $x_I$ và $y_I$ (có thể viết dưới dạng số thập phân hoặc phân số).
+Đáp án: $4{,}5$
+Lời giải:
+1. TCĐ: $2x - 4 = 0 \Leftrightarrow x_I = 2$.
+2. TCN: $y_I = \frac{5}{2} = 2{,}5$.
+3. Tổng: $x_I + y_I = 2 + 2{,}5 = 4{,}5$.
+Nếu sai: Đừng quên chia $5$ cho $2$ khi tìm TCN. Xem lại Cần nhớ Bài 1.25.
+
+Câu 8. [Dễ] Cho hàm số $y = \frac{3x - 6}{x + 1}$. Hãy tìm: a) giá trị $x_I$ (TCĐ); b) giá trị $y_I$ (TCN).
+Gợi ý 1: Giải $x + 1 = 0$ để tìm TCĐ.
+Gợi ý 2: Lấy tỉ số hệ số trước $x$ để tìm TCN.
+Đáp án: a) $-1$; b) $3$
+Lời giải:
+1. Mẫu số $x + 1 = 0 \Leftrightarrow x_I = -1$.
+2. Tỉ số hệ số trước $x$: $y_I = \frac{3}{1} = 3$.
+Nếu sai: Đừng nhầm số $-6$ thành hệ số trước $x$. Xem lại Ví dụ 2 Bài 1.25.
+
+Câu 9. [Vừa] Tiếp tuyến của đồ thị hàm số $y = \frac{2x + 1}{x - 1}$ tại giao điểm với trục tung $Oy$ có hệ số góc bằng bao nhiêu?
+A. $-3$
+B. $3$
+C. $-1$
+D. $2$
+Gợi ý 1: Giao điểm với trục tung $Oy$ có hoành độ $x = 0$.
+Gợi ý 2: Hệ số góc tiếp tuyến tại $x = 0$ chính là $y'(0)$.
+Đáp án: A
+Lời giải:
+1. Tính đạo hàm: $y' = \frac{2(-1) - 1(1)}{(x - 1)^2} = \frac{-3}{(x - 1)^2}$.
+2. Thay $x = 0$: $y'(0) = \frac{-3}{(0 - 1)^2} = \frac{-3}{1} = -3$. Chọn A.
+Nếu sai: Nhớ $(-1)^2 = +1$, không phải $-1$. Xem lại Ví dụ 1 Bài 1.25.
+
+Câu 10. [Vừa] Cho hàm số $y = \frac{x + 1}{x - 2}$. Gọi $A$ và $B$ lần lượt là giao điểm của đồ thị với trục $Ox$ và trục $Oy$. Tính diện tích tam giác $OAB$ (với $O$ là gốc tọa độ).
+Gợi ý 1: Tìm tọa độ $A$ (cho $y = 0$) và $B$ (cho $x = 0$).
+Gợi ý 2: Áp dụng công thức diện tích tam giác vuông $S = \frac{1}{2} \cdot OA \cdot OB$ (nhớ lấy độ dài dương!).
+Đáp án: $0{,}25$
+Lời giải:
+1. Giao $Ox$: $x + 1 = 0 \Leftrightarrow x = -1 \Rightarrow A(-1; 0)$, suy ra $OA = |-1| = 1$.
+2. Giao $Oy$: $x = 0 \Rightarrow y = -\frac{1}{2} \Rightarrow B\left(0; -\frac{1}{2}\right)$, suy ra $OB = \left|-\frac{1}{2}\right| = 0{,}5$.
+3. Diện tích tam giác $OAB$: $S = \frac{1}{2} \cdot 1 \cdot 0{,}5 = 0{,}25$.
+Nếu sai: Độ dài đoạn thẳng luôn dương, đừng quên trị tuyệt đối khi tính $OA$ và $OB$. Xem lại Ví dụ 3 Bài 1.25.
+
+**Từ khóa tìm video**
+
+- Khảo sát hàm phân thức bậc nhất trên bậc nhất toán 12
+- Tiệm cận tâm đối xứng hàm nhất biến
+
+### Bài 1.26. Khảo sát hàm phân thức bậc hai trên bậc nhất
+
+**Cần nhớ**
+
+Hàm phân thức bậc hai trên bậc nhất (không rút gọn được cho mẫu) có dạng $y = \frac{ax^2 + bx + c}{px + q}$. Sau khi chia đa thức, ta luôn viết được về dạng quen thuộc:
+
+$$y = mx + n + \frac{k}{px + q} \quad (m \ne 0, k \ne 0)$$
+
+**Quy trình 4 bước khảo sát nhanh:**
+
+1. **Bước 1 (Tập xác định và tiệm cận):**
+   - Tập xác định: $D = \mathbb{R} \setminus \{x_0\}$ với $x_0 = -\frac{q}{p}$.
+   - Tiệm cận đứng (TCĐ): $x = x_0$.
+   - Tiệm cận xiên (TCX): $y = mx + n$ (phần thương sau khi chia đa thức).
+   - **Tâm đối xứng:** giao điểm $I(x_0; y_0)$ của TCĐ và TCX, với $y_0 = mx_0 + n$.
+2. **Bước 2 (Tính đạo hàm sau khi tách):** lấy đạo hàm từ dạng đã tách sẽ rất gọn:
+   $$y' = m - \frac{k \cdot p}{(px + q)^2}$$
+3. **Bước 3 (Tìm cực trị):** giải $y' = 0 \Leftrightarrow (px + q)^2 = \frac{k \cdot p}{m}$.
+   - Nếu $\frac{k \cdot p}{m} > 0$: hàm có **2 điểm cực trị** (một cực đại và một cực tiểu nằm đối xứng qua $I$).
+   - Nếu $\frac{k \cdot p}{m} < 0$: phương trình vô nghiệm, hàm **không có cực trị** (luôn đồng biến hoặc luôn nghịch biến trên từng khoảng).
+4. **Bước 4 (Lập bảng biến thiên):** chú ý hai vạch đôi tại $x_0$ và chiều mũi tên ở hai phía $\pm\infty$.
+
+**Vì sao**
+
+Khi nhìn hàm phân thức bậc hai trên bậc nhất ở dạng chưa tách $\frac{x^2 - 2x + 2}{x - 1}$, tính đạo hàm bằng quy tắc thương $\frac{u'v - uv'}{v^2}$ rất dễ nhầm dấu. Khi tách thành $x - 1 + \frac{1}{x - 1}$, bạn vừa nhìn ra ngay **TCX** ($y = x - 1$), vừa lấy đạo hàm chỉ trong một dòng: $y' = 1 - \frac{1}{(x - 1)^2}$!
+
+**Ví dụ mẫu**
+
+**Ví dụ 1 [Rất dễ].** Khảo sát hàm số $y = x + \frac{1}{x}$.
+
+**Lời giải:**
+
+1. **Tập xác định và tiệm cận:** $D = \mathbb{R} \setminus \{0\}$. TCĐ: $x = 0$. TCX: $y = x$. Tâm đối xứng $I(0; 0)$.
+2. **Đạo hàm và cực trị:** $y' = 1 - \frac{1}{x^2}$. Giải $y' = 0 \Leftrightarrow x^2 = 1 \Leftrightarrow x = -1$ hoặc $x = 1$.
+   - $y(-1) = -1 + (-1) = -2$; $y(1) = 1 + 1 = 2$.
+3. **Bảng biến thiên:**
+
+| $x$ | $-\infty$ | | $-1$ | | $0$ | | $1$ | | $+\infty$ |
+|---|---|---|---|---|---|---|---|---|---|
+| $y'$ | | $+$ | $0$ | $-$ | $\|$ | $-$ | $0$ | $+$ | |
+| $y$ | $-\infty$ | $\nearrow$ | $-2$ | $\searrow$ | $-\infty \| +\infty$ | $\searrow$ | $2$ | $\nearrow$ | $+\infty$ |
+
+4. **Kết luận:** cực đại tại $(-1; -2)$, cực tiểu tại $(1; 2)$. (Lưu ý thú vị: giá trị cực đại $-2$ lại **nhỏ hơn** giá trị cực tiểu $2$ do có vạch ngăn TCĐ ở giữa!)
+
+**Ví dụ 2 [Dễ].** Khảo sát hàm số $y = \frac{x^2 - 2x + 2}{x - 1}$.
+
+**Lời giải:**
+
+1. **Tách đa thức:** $x^2 - 2x + 2 = (x - 1)^2 + 1$, nên $y = x - 1 + \frac{1}{x - 1}$.
+2. **Tập xác định và tiệm cận:** $D = \mathbb{R} \setminus \{1\}$. TCĐ: $x = 1$; TCX: $y = x - 1$. Tâm đối xứng: $x_I = 1$, $y_I = 1 - 1 = 0 \Rightarrow I(1; 0)$.
+3. **Đạo hàm:** $y' = 1 - \frac{1}{(x - 1)^2} = 0 \Leftrightarrow (x - 1)^2 = 1 \Leftrightarrow x = 0$ hoặc $x = 2$.
+   - $y(0) = 0 - 1 + (-1) = -2$ (cực đại).
+   - $y(2) = 2 - 1 + 1 = 2$ (cực tiểu).
+4. **Kết luận:** cực đại $(-2)$ tại $x = 0$; cực tiểu $(2)$ tại $x = 2$; đồng biến trên $(-\infty; 0)$ và $(2; +\infty)$; nghịch biến trên $(0; 1)$ và $(1; 2)$.
+
+**Ví dụ 3 [Vừa].** Tìm tiệm cận, tâm đối xứng và các điểm cực trị của hàm số $y = \frac{x^2 + 3}{x + 1}$.
+
+**Lời giải:**
+
+1. **Tách đa thức:** $x^2 + 3 = (x^2 - 1) + 4 = (x - 1)(x + 1) + 4$, nên:
+   $$y = x - 1 + \frac{4}{x + 1}$$
+2. **Tiệm cận và tâm đối xứng:** TCĐ $x = -1$; TCX $y = x - 1$. Tâm đối xứng: $x_I = -1, y_I = -1 - 1 = -2 \Rightarrow I(-1; -2)$.
+3. **Đạo hàm:** $y' = 1 - \frac{4}{(x + 1)^2} = 0 \Leftrightarrow (x + 1)^2 = 4 \Leftrightarrow x + 1 = 2$ hoặc $x + 1 = -2$, tức $x = 1$ hoặc $x = -3$.
+4. **Giá trị cực trị:**
+   - Tại $x = -3$: $y(-3) = -3 - 1 + \frac{4}{-2} = -6$ (cực đại).
+   - Tại $x = 1$: $y(1) = 1 - 1 + \frac{4}{2} = 2$ (cực tiểu).
+5. **Kết luận:** cực đại tại $(-3; -6)$, cực tiểu tại $(1; 2)$.
+
+**Tự làm lại**
+
+Bạn hãy điền vào chỗ trống [......] để khảo sát hàm số $y = \frac{x^2 + 2x + 2}{x + 1}$:
+
+1. Tách tử số: $x^2 + 2x + 2 = (x + 1)^2 + 1 \Rightarrow y = x + 1 + \frac{1}{x + 1}$.
+2. TCĐ là $x =$ [......]; TCX là $y =$ [......].
+3. Đạo hàm: $y' = 1 - \frac{1}{(x + 1)^2} = 0 \Leftrightarrow x + 1 = \pm 1 \Leftrightarrow x =$ [......] hoặc $x =$ [......].
+4. Giá trị cực đại $y(-2) =$ [......]; giá trị cực tiểu $y(0) =$ [......].
+
+Lời giải:
+
+**Bước 2:** TCĐ là $x = -1$; TCX là $y = x + 1$.
+
+**Bước 3:** $x + 1 = -1 \Rightarrow x = -2$; $x + 1 = 1 \Rightarrow x = 0$.
+
+**Bước 4:** $y(-2) = -2 + 1 + \frac{1}{-1} = -2$ (cực đại); $y(0) = 0 + 1 + \frac{1}{1} = 2$ (cực tiểu).
+
+**Luyện tập**
+
+Câu 1. [Rất dễ] Đồ thị hàm số $y = x + \frac{4}{x}$ có giá trị cực tiểu bằng bao nhiêu?
+Gợi ý 1: Tính $y' = 1 - \frac{4}{x^2}$ và giải $y' = 0$.
+Gợi ý 2: Cực tiểu đạt tại nghiệm dương $x = 2$.
+Đáp án: $4$
+Lời giải:
+1. $y' = 1 - \frac{4}{x^2} = 0 \Leftrightarrow x = -2$ hoặc $x = 2$.
+2. Xét dấu: trên $(0; 2)$ có $y' < 0$, trên $(2; +\infty)$ có $y' > 0$.
+3. Giá trị cực tiểu: $y(2) = 2 + \frac{4}{2} = 4$.
+Nếu sai: Đề hỏi giá trị cực tiểu ($y = 4$), không phải hoành độ ($x = 2$). Xem lại Ví dụ 1 Bài 1.26.
+
+Câu 2. [Rất dễ] Khẳng định sau Đúng hay Sai: "Trong hàm phân thức bậc hai trên bậc nhất có hai cực trị, giá trị cực đại luôn lớn hơn giá trị cực tiểu."
+Gợi ý 1: Nhìn lại kết quả của Ví dụ 1: $y = x + \frac{1}{x}$.
+Gợi ý 2: So sánh giá trị cực đại $y(-1) = -2$ với giá trị cực tiểu $y(1) = 2$.
+Đáp án: Sai
+Lời giải:
+1. Ở Ví dụ 1 ($y = x + \frac{1}{x}$), giá trị cực đại là $y(-1) = -2$, giá trị cực tiểu là $y(1) = 2$.
+2. Ta thấy $-2 < 2$, do hai cực trị nằm ở hai nhánh tách rời bởi TCĐ $x = 0$. Khẳng định Sai.
+Nếu sai: Không được áp dụng quy tắc của hàm đa thức liên tục cho hàm phân thức bị ngắt quãng. Xem lại Ví dụ 1 Bài 1.26.
+
+Câu 3. [Rất dễ] Đồ thị hàm số $y = x - 2 + \frac{9}{x}$ có hai điểm cực trị. Tìm hoành độ dương trong hai điểm đó.
+Gợi ý 1: Tính đạo hàm $y' = 1 - \frac{9}{x^2}$.
+Gợi ý 2: Giải $y' = 0$ và chọn nghiệm lớn hơn $0$.
+Đáp án: $3$
+Lời giải:
+1. $y' = 1 - \frac{9}{x^2} = 0 \Leftrightarrow x^2 = 9 \Leftrightarrow x = 3$ hoặc $x = -3$.
+2. Hoành độ dương là $x = 3$.
+Nếu sai: Đừng quên $x = \sqrt{9} = 3$. Xem lại Ví dụ 1 Bài 1.26.
+
+Câu 4. [Rất dễ] Khẳng định sau Đúng hay Sai: "Tâm đối xứng của đồ thị hàm số $y = x - 1 + \frac{1}{x - 1}$ là điểm $I(1; 0)$."
+Gợi ý 1: Tìm phương trình TCĐ và TCX.
+Gợi ý 2: Thay $x = 1$ vào phương trình TCX để kiểm tra tung độ tâm đối xứng.
+Đáp án: Đúng
+Lời giải:
+1. TCĐ là $x = 1$; TCX là $y = x - 1$.
+2. Giao điểm của hai tiệm cận: $x_I = 1$, $y_I = 1 - 1 = 0 \Rightarrow I(1; 0)$. Khẳng định Đúng.
+Nếu sai: Nhớ thay $x_I$ vào TCX chứ không phải lấy số tự do. Xem lại Ví dụ 2 Bài 1.26.
+
+Câu 5. [Dễ] Cho hàm số $y = x + 1 + \frac{4}{x}$. Hãy tìm: a) giá trị cực đại; b) giá trị cực tiểu.
+Gợi ý 1: Giải $y' = 1 - \frac{4}{x^2} = 0$.
+Gợi ý 2: Thay từng nghiệm $x = -2$ và $x = 2$ vào $y$.
+Đáp án: a) $-3$; b) $5$
+Lời giải:
+1. $y' = 1 - \frac{4}{x^2} = 0 \Leftrightarrow x = -2$ (cực đại) hoặc $x = 2$ (cực tiểu).
+2. $y(-2) = -2 + 1 + \frac{4}{-2} = -3$; $y(2) = 2 + 1 + \frac{4}{2} = 5$.
+Nếu sai: Kiểm tra lại dấu của $\frac{4}{-2} = -2$. Xem lại Ví dụ 1 Bài 1.26.
+
+Câu 6. [Dễ] Hàm số nào sau đây **không có** cực trị?
+A. $y = x + \frac{1}{x}$
+B. $y = 2x + \frac{2}{x}$
+C. $y = x + \frac{9}{x}$
+D. $y = x - \frac{4}{x}$
+Gợi ý 1: Tính đạo hàm $y'$ của cả 4 hàm số.
+Gợi ý 2: Nếu $y'$ là tổng của hai số dương (luôn $> 0$), phương trình $y' = 0$ vô nghiệm.
+Đáp án: D
+Lời giải:
+1. Xét B: $y' = 2 - \frac{2}{x^2} = 0 \Leftrightarrow x = \pm 1$ (có cực trị).
+2. Xét D: $y' = 1 + \frac{4}{x^2} > 0$ với mọi $x \ne 0$, nên hàm luôn đồng biến trên từng khoảng và không có cực trị. Chọn D.
+Nếu sai: Nhớ đạo hàm của $-\frac{4}{x}$ là $+\frac{4}{x^2}$. Xem lại Bước 3 Cần nhớ Bài 1.26.
+
+Câu 7. [Dễ] Tìm tung độ tâm đối xứng $I$ của đồ thị hàm số $y = \frac{x^2 + 3x + 3}{x + 1}$.
+Gợi ý 1: Tách tử theo $(x + 1)$ để tìm TCĐ và TCX.
+Gợi ý 2: Thay hoành độ $x_I$ của TCĐ vào phương trình TCX.
+Đáp án: $1$
+Lời giải:
+1. $x^2 + 3x + 3 = x(x + 1) + 2(x + 1) + 1 \Rightarrow y = x + 2 + \frac{1}{x + 1}$.
+2. TCĐ $x = -1$; TCX $y = x + 2$.
+3. Tung độ tâm đối xứng: $y_I = -1 + 2 = 1$.
+Nếu sai: Chú ý thay $x = -1$ vào $x + 2$, không phải lấy số $2$. Xem lại Ví dụ 3 Bài 1.26.
+
+Câu 8. [Dễ] Cho hàm số $y = x - 3 + \frac{1}{x - 2}$. Hãy tìm: a) giá trị cực đại; b) giá trị cực tiểu.
+Gợi ý 1: Tính $y' = 1 - \frac{1}{(x - 2)^2}$ và giải $y' = 0$.
+Gợi ý 2: Thay hai nghiệm $x = 1$ và $x = 3$ vào $y$.
+Đáp án: a) $-3$; b) $1$
+Lời giải:
+1. $y' = 1 - \frac{1}{(x - 2)^2} = 0 \Leftrightarrow (x - 2)^2 = 1 \Leftrightarrow x = 1$ hoặc $x = 3$.
+2. Dấu $y'$: $+$ trên $(-\infty; 1)$, $-$ trên $(1; 2)$ và $(2; 3)$, $+$ trên $(3; +\infty)$.
+3. Cực đại $y(1) = 1 - 3 + (-1) = -3$; cực tiểu $y(3) = 3 - 3 + 1 = 1$.
+Nếu sai: Cẩn thận $\frac{1}{1 - 2} = -1$. Xem lại Ví dụ 2 Bài 1.26.
+
+Câu 9. [Vừa] Tâm đối xứng của đồ thị hàm số $y = \frac{x^2 + 4x + 5}{x + 2}$ là điểm nào sau đây?
+A. $(-2; 2)$
+B. $(2; 0)$
+C. $(-2; 0)$
+D. $(2; 4)$
+Gợi ý 1: Tách tử theo $(x + 2)$: nhận thấy $x^2 + 4x + 5 = (x + 2)^2 + 1$.
+Gợi ý 2: Tìm TCĐ, TCX rồi tính giao điểm $I$.
+Đáp án: C
+Lời giải:
+1. $y = \frac{(x + 2)^2 + 1}{x + 2} = x + 2 + \frac{1}{x + 2}$.
+2. TCĐ $x = -2$; TCX $y = x + 2$.
+3. Giao điểm: $x_I = -2$, $y_I = -2 + 2 = 0 \Rightarrow I(-2; 0)$. Chọn C.
+Nếu sai: Đừng quên $x + 2 = 0 \Leftrightarrow x = -2$. Xem lại Ví dụ 3 Bài 1.26.
+
+Câu 10. [Vừa] Hàm số $y = \frac{x^2 - 2x + 5}{x - 1}$ đạt cực tiểu tại điểm $x = x_0$. Tìm giá trị của $x_0$.
+Gợi ý 1: Tách tử: $x^2 - 2x + 5 = (x - 1)^2 + 4$.
+Gợi ý 2: Giải $y' = 0$ rồi xét dấu hai bên TCĐ $x = 1$.
+Đáp án: $3$
+Lời giải:
+1. $y = x - 1 + \frac{4}{x - 1}$.
+2. $y' = 1 - \frac{4}{(x - 1)^2} = 0 \Leftrightarrow (x - 1)^2 = 4 \Leftrightarrow x - 1 = 2$ hoặc $x - 1 = -2$, tức $x = 3$ hoặc $x = -1$.
+3. Dấu $y'$: trên $(1; 3)$ âm, trên $(3; +\infty)$ dương nên $x = 3$ là điểm cực tiểu.
+Nếu sai: Đừng quên cộng $1$ từ phương trình $x - 1 = 2$. Xem lại Ví dụ 3 Bài 1.26.
+
+**Từ khóa tìm video**
+
+- Khảo sát hàm phân thức bậc hai trên bậc nhất toán 12
+- Tiệm cận xiên và tâm đối xứng hàm hữu tỉ bậc hai trên bậc nhất

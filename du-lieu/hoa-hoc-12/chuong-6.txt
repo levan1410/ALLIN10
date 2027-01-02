@@ -1,0 +1,180 @@
+# HÓA HỌC 12, CHƯƠNG 6. Bản gọn đủ ý thi THPT, QĐ01 và V-ACT.
+
+[CHƯƠNG]
+Nhãn: CHƯƠNG 6 · ĐẠI CƯƠNG VỀ KIM LOẠI
+Tiêu đề: Đại cương về kim loại
+
+[BÀI HỌC]
+Nhãn: 8.1
+Tiêu đề: Đại cương kim loại và dãy điện hóa
+Nguyên tử kim loại thường có ít electron ở lớp ngoài cùng ($1, 2$ hoặc $3$ electron) và bán kính nguyên tử lớn hơn phi kim cùng chu kì, nên dễ **nhường electron** tạo ion dương (**cation**). Trong tinh thể, các nguyên tử kim loại liên kết với nhau bằng **liên kết kim loại** — lực hút tĩnh điện giữa các cation kim loại ở nút mạng và **"biển" electron tự do** chuyển động khắp tinh thể.
+
+**Bốn tính chất vật lí chung** (đều do các electron tự do gây ra):
+
+- **Tính dẻo:** dễ rèn, kéo sợi, dát mỏng (dẻo nhất là **$\ce{Au}$**).
+- **Tính dẫn điện:** giảm dần theo thứ tự **$\ce{Ag > Cu > Au > Al > Fe}$**.
+- **Tính dẫn nhiệt:** tương tự thứ tự dẫn điện.
+- **Ánh kim:** bề mặt sáng lấp lánh do electron tự do phản xạ ánh sáng.
+
+*(Các tính chất vật lí riêng đáng nhớ: nhẹ nhất là **$\ce{Li}$**, nặng nhất là **$\ce{Os}$**; nhiệt độ nóng chảy thấp nhất là **$\ce{Hg}$** ở $-39\,^\circ\text{C}$, cao nhất là **$\ce{W}$**; mềm nhất là **$\ce{Cs}$**, cứng nhất là **$\ce{Cr}$**.)*
+
+**Tính chất hóa học chung của kim loại:** kim loại chỉ có **tính khử** ($M \longrightarrow M^{n+} + n\text{e}$).
+
+- **Tác dụng với phi kim:** $\ce{Fe}$ gặp $\ce{Cl2}$ lên $\ce{FeCl3}$ ($\ce{Fe(III)}$), nhưng $\ce{Fe}$ gặp $\ce{S}$ chỉ lên $\ce{FeS}$ ($\ce{Fe(II)}$).
+- **Tác dụng với nước:** kim loại kiềm ($\ce{Li, Na, K}$) và kiềm thổ nặng ($\ce{Ca, Sr, Ba}$) phản ứng ngay ở nhiệt độ thường tạo base kiềm và khí $\ce{H2}$.
+- **Tác dụng với dung dịch acid:**
+  - *Acid không có tính oxi hóa mạnh ($\ce{HCl}$, $\ce{H2SO4}$ loãng):* chỉ kim loại đứng **trước $\ce{H}$** mới phản ứng và giải phóng khí $\ce{H2}$ (riêng $\ce{Fe}$ chỉ lên **$\ce{Fe^{2+}}$**).
+  - *Acid có tính oxi hóa mạnh ($\ce{HNO3}$, $\ce{H2SO4}$ đặc nóng):* phản ứng với hầu hết kim loại (trừ $\ce{Au, Pt}$), thường không sinh $\ce{H2}$. **Bẫy:** ba kim loại **$\ce{Al, Fe, Cr}$** bị **thụ động hóa** trong $\ce{HNO3}$ đặc nguội và $\ce{H2SO4}$ đặc nguội.
+- **Tác dụng với dung dịch muối:** kim loại mạnh hơn (đứng trước, trừ kim loại tan trong nước như $\ce{K, Na, Ca, Ba}$) đẩy kim loại yếu hơn ra khỏi dung dịch muối.
+
+**Dãy điện hóa của kim loại** (chiều từ trái sang phải: tính oxi hóa của ion **tăng**, tính khử của kim loại **giảm**):
+
+$$\ce{K^+ / Mg^{2+} / Al^{3+} / Zn^{2+} / Fe^{2+} / Ni^{2+} / Sn^{2+} / Pb^{2+} / 2H^+ / Cu^{2+} / Fe^{3+}(Fe^{2+}) / Ag^+ / Au^{3+}}$$
+
+**Chú ý cặp $\ce{Fe^{3+}/Fe^{2+}}$:** cặp này nằm giữa $\ce{Cu^{2+}/Cu}$ và $\ce{Ag+/Ag}$. Do đó $\ce{Cu}$ không tan trong $\ce{HCl}$ nhưng **tan được trong dung dịch $\ce{FeCl3}$** ($\ce{Cu + 2Fe^{3+} -> Cu^{2+} + 2Fe^{2+}}$), và khi cho $\ce{Fe}$ vào dung dịch $\ce{AgNO3}$ dư sẽ thu được muối $\ce{Fe(III)}$.
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ 1
+Tiêu đề: Phản ứng kim loại đẩy kim loại và kim loại tan trong acid loãng
+Cho $M_{\ce{Fe}} = 56$, $M_{\ce{Cu}} = 64\text{ g/mol}$, thể tích mol khí ở điều kiện chuẩn ($25\,^\circ\text{C}$, $1\text{ bar}$) là $24{,}79\text{ L/mol}$.
+
+a) Cho $11{,}2\text{ g}$ bột $\ce{Fe}$ tác dụng hoàn toàn với dung dịch $\ce{CuSO4}$ dư. Tính khối lượng $\ce{Cu}$ tạo thành và độ tăng khối lượng kim loại sau phản ứng.
+b) Cho $5{,}6\text{ g}$ bột $\ce{Fe}$ tác dụng hết với dung dịch $\ce{HCl}$ dư. Tính thể tích khí $\ce{H2}$ thu được ở điều kiện chuẩn.
+Lời giải:
+1. Giải ý a — tính số mol $\ce{Fe}$:
+
+$$n_{\ce{Fe}} = \frac{11{,}2}{56} = 0{,}20\text{ mol}$$
+
+2. Theo phương trình $\ce{Fe + CuSO4 -> FeSO4 + Cu}$, tỉ lệ mol là $1 : 1$, suy ra $n_{\ce{Cu}} = 0{,}20\text{ mol}$:
+
+$$m_{\ce{Cu}} = 0{,}20 \times 64 = 12{,}8\text{ g}$$
+
+3. Độ tăng khối lượng kim loại (lượng bám vào trừ đi lượng tan ra):
+
+$$\Delta m = m_{\ce{Cu}} - m_{\ce{Fe}} = 12{,}8 - 11{,}2 = +1{,}6\text{ g}$$
+
+4. Giải ý b — viết phương trình $\ce{Fe + 2HCl -> FeCl2 + H2}\uparrow$ ($\ce{Fe}$ chỉ lên hóa trị II):
+
+$$n_{\ce{Fe}} = \frac{5{,}6}{56} = 0{,}10\text{ mol} \implies n_{\ce{H2}} = 0{,}10\text{ mol} \implies V_{\ce{H2}} = 0{,}10 \times 24{,}79 = 2{,}479\text{ L} \approx 2{,}48\text{ L}$$
+
+[CÂU HỎI NHANH]
+Câu 1. Thứ tự **giảm dần** độ dẫn điện của bốn kim loại phổ biến nào sau đây là đúng?
+A. $\ce{Cu > Ag > Al > Au}$
+B. $\ce{Au > Ag > Cu > Al}$
+*C. $\ce{Ag > Cu > Au > Al}$
+D. $\ce{Al > Cu > Ag > Au}$
+Lời giải: Chọn C. Độ dẫn điện của kim loại giảm dần theo dãy chuẩn $\ce{Ag > Cu > Au > Al > Fe}$ (bạc dẫn điện tốt nhất, nhưng đồng và nhôm rẻ hơn nên được dùng làm dây dẫn thực tế).
+
+Câu 2. Nhóm kim loại nào sau đây bị **thụ động hóa** trong dung dịch $\ce{HNO3}$ đặc nguội và $\ce{H2SO4}$ đặc nguội?
+*A. $\ce{Al, Fe, Cr}$
+B. $\ce{Cu, Ag, Au}$
+C. $\ce{Na, K, Ca}$
+D. $\ce{Zn, Mg, Pb}$
+Lời giải: Chọn A. $\ce{Al, Fe, Cr}$ tạo màng oxide bền vững bao phủ bề mặt khi gặp $\ce{HNO3}$ đặc nguội hoặc $\ce{H2SO4}$ đặc nguội nên ngừng phản ứng (ứng dụng làm bồn chứa acid đặc).
+
+Câu 3. Nhúng một thanh $\ce{Zn}$ dư vào dung dịch chứa $0{,}10\text{ mol}$ $\ce{CuSO4}$ ($M_{\ce{Zn}} = 65$, $M_{\ce{Cu}} = 64\text{ g/mol}$). Sau khi phản ứng xảy ra hoàn toàn, khối lượng thanh kim loại thay đổi như thế nào (giả sử toàn bộ $\ce{Cu}$ bám vào thanh)?
+A. Tăng $0{,}1\text{ g}$
+B. Tăng $6{,}4\text{ g}$
+*C. Giảm $0{,}1\text{ g}$
+D. Không thay đổi
+Lời giải: Chọn C. Phương trình $\ce{Zn + CuSO4 -> ZnSO4 + Cu}$ có $n_{\ce{Zn}} = n_{\ce{Cu}} = 0{,}10\text{ mol}$. Độ biến thiên khối lượng thanh là $\Delta m = m_{\ce{Cu}} - m_{\ce{Zn}} = 0{,}10 \times (64 - 65) = -0{,}1\text{ g}$ (giảm $0{,}1\text{ g}$).
+
+Câu 4. Kim loại nào sau đây **không** phản ứng với dung dịch $\ce{HCl}$ loãng nhưng **tan được** trong dung dịch $\ce{FeCl3}$?
+A. $\ce{Fe}$
+*B. $\ce{Cu}$
+C. $\ce{Ag}$
+D. $\ce{Mg}$
+Lời giải: Chọn B. Trong dãy điện hóa, cặp $\ce{Cu^{2+}/Cu}$ đứng sau $\ce{2H+/H2}$ nên $\ce{Cu}$ không đẩy được $\ce{H2}$ khỏi $\ce{HCl}$; nhưng cặp $\ce{Cu^{2+}/Cu}$ đứng trước $\ce{Fe^{3+}/Fe^{2+}}$ nên xảy ra $\ce{Cu + 2Fe^{3+} -> Cu^{2+} + 2Fe^{2+}}$.
+
+Câu 5. Cho $8{,}1\text{ g}$ bột $\ce{Al}$ ($M = 27\text{ g/mol}$) tác dụng hoàn toàn với dung dịch $\ce{H2SO4}$ loãng dư. Thể tích khí $\ce{H2}$ thu được ở điều kiện chuẩn ($24{,}79\text{ L/mol}$) là bao nhiêu?
+*A. $11{,}16\text{ L}$
+B. $7{,}44\text{ L}$
+C. $5{,}58\text{ L}$
+D. $14{,}87\text{ L}$
+Lời giải: Chọn A. Số mol $\ce{Al}$ là $8{,}1 / 27 = 0{,}30\text{ mol}$. Theo phương trình $2\ce{Al + 3H2SO4 -> Al2(SO4)3 + 3H2}\uparrow$, ta có $n_{\ce{H2}} = 1{,}5 \times 0{,}30 = 0{,}45\text{ mol}$, suy ra $V_{\ce{H2}} = 0{,}45 \times 24{,}79 = 11{,}1555\text{ L} \approx 11{,}16\text{ L}$.
+
+[BÀI HỌC]
+Nhãn: 8.2
+Tiêu đề: Tách kim loại, hợp kim và ăn mòn kim loại
+Nguyên tắc chung để **tách kim loại** từ hợp chất tự nhiên là **khử ion kim loại thành nguyên tử kim loại** ($M^{n+} + n\text{e} \longrightarrow M$). Tùy độ hoạt động hóa học của kim loại, ta chọn 1 trong 3 phương pháp:
+
+| Phương pháp | Áp dụng cho nhóm kim loại | Cách làm & ví dụ tiêu biểu |
+|---|---|---|
+| **Điện phân nóng chảy** | Kim loại hoạt động mạnh (nhóm IA, IIA, $\ce{Al}$) | $2\ce{Al2O3} \xrightarrow{\text{đpnc, cryolite}} 4\ce{Al} + 3\ce{O2}\uparrow$; điện phân $\ce{NaCl}$ nóng chảy tạo $\ce{Na}$ |
+| **Nhiệt luyện** | Kim loại trung bình và yếu (sau $\ce{Al}$: $\ce{Zn, Fe, Sn, Pb, Cu}$...) | Dùng chất khử $\ce{CO, C, H2, Al}$ ở $t^\circ$ cao: $\ce{Fe2O3 + 3CO} \xrightarrow{t^\circ} 2\ce{Fe + 3CO2}$ |
+| **Thủy luyện** | Kim loại yếu ($\ce{Cu, Ag, Au}$) | Hòa tan vào dung dịch rồi dùng kim loại mạnh hơn đẩy ra: $\ce{Fe + CuSO4 -> FeSO4 + Cu}$ |
+
+**Bẫy hay gặp:** khí $\ce{CO}$ và $\ce{H2}$ **không** khử được các oxide bền của kim loại hoạt động mạnh như $\ce{MgO, Al2O3, CaO, Na2O, K2O}$.
+
+**Hợp kim** là vật liệu kim loại chứa một kim loại cơ bản và một hoặc nhiều nguyên tố khác (kim loại hoặc phi kim). So với kim loại nguyên chất tạo nên nó, hợp kim thường **cứng hơn**, **nhiệt độ nóng chảy thấp hơn**, nhưng dẫn điện và dẫn nhiệt kém hơn. Một số hợp kim cần nhớ: **gang** ($\ce{Fe}$ + $2\text{–}5\%\,\ce{C}$), **thép** ($\ce{Fe}$ + $< 2\%\,\ce{C}$), **thép không gỉ/inox** ($\ce{Fe, Cr, Ni}$), **đồng thau** ($\ce{Cu + Zn}$), **đồng thanh** ($\ce{Cu + Sn}$), **duralumin** ($\ce{Al}$ với $\ce{Cu, Mg, Mn}$).
+
+**Ăn mòn kim loại** là sự phá hủy kim loại hoặc hợp kim do tác dụng của môi trường (bản chất là quá trình oxi hóa $M \longrightarrow M^{n+} + n\text{e}$), chia thành hai loại:
+
+- **Ăn mòn hóa học:** kim loại phản ứng trực tiếp với khí/hơi (như $\ce{O2, Cl2, H2S}$ ở nhiệt độ cao), **không** phát sinh dòng điện.
+- **Ăn mòn điện hóa học:** **có** phát sinh dòng điện; xảy ra khi thỏa **đồng thời 3 điều kiện**:
+  1. Có ít nhất **2 điện cực khác bản chất** (2 kim loại khác nhau hoặc kim loại + phi kim dẫn điện như $\ce{Fe-C}$).
+  2. Hai điện cực **tiếp xúc trực tiếp** hoặc nối qua dây dẫn.
+  3. Cùng tiếp xúc với một **dung dịch chất điện li** (ví dụ không khí ẩm có hòa tan $\ce{CO2}$, nước biển).
+  - Trong cặp điện cực đó, kim loại có tính khử **mạnh hơn** làm **anode (`−`)** và **bị ăn mòn trước**.
+
+**Hai cách chống ăn mòn chính:** (1) **Bảo vệ bề mặt** (sơn, mạ điện, bôi dầu mỡ, tráng men); (2) **Bảo vệ điện hóa (cực dương hi sinh)** — gắn kim loại mạnh hơn (như $\ce{Zn, Mg}$) lên vật thép để $\ce{Zn/Mg}$ làm anode bị ăn mòn thay cho thép.
+
+[VÍ DỤ]
+Nhãn: VÍ DỤ 2
+Tiêu đề: Nhiệt luyện hỗn hợp oxide kim loại bằng khí $\ce{CO}$ dư
+Cho $M_{\ce{Fe}} = 56$, $M_{\ce{O}} = 16$, $M_{\ce{Al}} = 27\text{ g/mol}$ (suy ra $M_{\ce{Fe2O3}} = 160$, $M_{\ce{Al2O3}} = 102\text{ g/mol}$).
+
+a) Dẫn khí $\ce{CO}$ dư qua $32{,}0\text{ g}$ $\ce{Fe2O3}$ nung nóng đến phản ứng hoàn toàn. Tính khối lượng $\ce{Fe}$ thu được.
+b) Dẫn khí $\ce{CO}$ dư qua hỗn hợp gồm $16{,}0\text{ g}$ $\ce{Fe2O3}$ và $10{,}2\text{ g}$ $\ce{Al2O3}$ nung nóng đến phản ứng hoàn toàn. Tính khối lượng chất rắn còn lại.
+Lời giải:
+1. Giải ý a — tính số mol $\ce{Fe2O3}$:
+
+$$n_{\ce{Fe2O3}} = \frac{32{,}0}{160} = 0{,}20\text{ mol}$$
+
+2. Phương trình $\ce{Fe2O3 + 3CO} \xrightarrow{t^\circ} 2\ce{Fe + 3CO2}\uparrow$ cho tỉ lệ $1 : 2$, nên:
+
+$$n_{\ce{Fe}} = 2 \times 0{,}20 = 0{,}40\text{ mol} \implies m_{\ce{Fe}} = 0{,}40 \times 56 = 22{,}4\text{ g}$$
+
+3. Giải ý b — **lưu ý bẫy:** khí $\ce{CO}$ chỉ khử được $\ce{Fe2O3}$, **không** khử được $\ce{Al2O3}$.
+
+$$n_{\ce{Fe2O3}} = \frac{16{,}0}{160} = 0{,}10\text{ mol} \implies n_{\ce{Fe}} = 0{,}20\text{ mol} \implies m_{\ce{Fe}} = 0{,}20 \times 56 = 11{,}2\text{ g}$$
+
+4. Chất rắn sau phản ứng gồm $\ce{Fe}$ mới sinh và $\ce{Al2O3}$ chưa phản ứng:
+
+$$m_{\text{rắn}} = 11{,}2 + 10{,}2 = 21{,}4\text{ g}$$
+
+[CÂU HỎI NHANH]
+Câu 1. Trong công nghiệp, phương pháp chủ yếu để điều chế **aluminium ($\ce{Al}$)** từ quặng bauxite ($\ce{Al2O3}$) là gì?
+A. Thủy luyện bằng kim loại sắt
+B. Nhiệt luyện bằng khí $\ce{CO}$ dư
+C. Điện phân dung dịch $\ce{AlCl3}$
+*D. Điện phân nóng chảy $\ce{Al2O3}$
+Lời giải: Chọn D. Aluminium là kim loại hoạt động mạnh (đứng trước các kim loại nhiệt luyện như $\ce{Zn, Fe}$), nên không thể dùng $\ce{CO}$ hay điện phân dung dịch; bắt buộc phải dùng **điện phân nóng chảy $\ce{Al2O3}$** (có mặt cryolite).
+
+Câu 2. Dẫn khí $\ce{CO}$ dư qua ống sứ nung nóng chứa hỗn hợp $\ce{MgO}$, $\ce{Al2O3}$, $\ce{CuO}$ và $\ce{Fe2O3}$ đến phản ứng hoàn toàn. Chất rắn còn lại trong ống sứ gồm những chất nào?
+A. $\ce{Mg, Al, Cu, Fe}$
+B. $\ce{MgO, Al, Cu, Fe}$
+*C. $\ce{MgO, Al2O3, Cu, Fe}$
+D. $\ce{MgO, Al2O3, CuO, Fe}$
+Lời giải: Chọn C. Khí $\ce{CO}$ chỉ khử được oxide của kim loại đứng sau $\ce{Al}$ (tạo $\ce{Cu}$ và $\ce{Fe}$); các oxide bền như $\ce{MgO}$ và $\ce{Al2O3}$ không bị $\ce{CO}$ khử.
+
+Câu 3. Một vật bằng thép (hợp kim $\ce{Fe-C}$) để lâu ngoài không khí ẩm bị gỉ sét nhanh do ăn mòn điện hóa. Khẳng định nào sau đây **đúng**?
+A. $\ce{C}$ bị oxi hóa trước vì đóng vai trò anode
+*B. $\ce{Fe}$ đóng vai trò anode (cực âm) và bị oxi hóa thành ion $\ce{Fe^{2+}}$
+C. Không phát sinh dòng điện trong quá trình gỉ sét này
+D. $\ce{Fe}$ đóng vai trò cathode (cực dương) nên được bảo vệ
+Lời giải: Chọn B. Khi có $\ce{Fe}$, $\ce{C}$ tiếp xúc với không khí ẩm (dung dịch điện li yếu), ăn mòn điện hóa xảy ra: kim loại $\ce{Fe}$ có tính khử mạnh hơn đóng vai trò anode (cực âm) và bị oxi hóa trước.
+
+Câu 4. Để bảo vệ vỏ tàu biển bằng thép theo phương pháp **điện hóa (cực dương hi sinh)**, người ta gắn vào phần vỏ ngập dưới nước biển các khối kim loại nào sau đây?
+*A. Kẽm ($\ce{Zn}$)
+B. Đồng ($\ce{Cu}$)
+C. Bạc ($\ce{Ag}$)
+D. Chì ($\ce{Pb}$)
+Lời giải: Chọn A. Kim loại gắn vào phải có tính khử **mạnh hơn $\ce{Fe}$** để đóng vai trò anode bị ăn mòn thay cho thép. Trong bốn lựa chọn, chỉ $\ce{Zn}$ mạnh hơn $\ce{Fe}$ ($\ce{Cu, Ag, Pb}$ đều yếu hơn $\ce{Fe}$).
+
+Câu 5. Dẫn khí $\ce{CO}$ dư qua $24{,}0\text{ g}$ $\ce{CuO}$ ($M = 80\text{ g/mol}$) nung nóng với hiệu suất phản ứng $90\%$. Khối lượng $\ce{Cu}$ ($M = 64\text{ g/mol}$) thu được là bao nhiêu?
+A. $19{,}20\text{ g}$
+B. $15{,}36\text{ g}$
+C. $16{,}20\text{ g}$
+*D. $17{,}28\text{ g}$
+Lời giải: Chọn D. Số mol $\ce{CuO}$ ban đầu là $24{,}0 / 80 = 0{,}30\text{ mol}$. Với hiệu suất $90\%$, ta có $n_{\ce{Cu}} = 0{,}30 \times 0{,}90 = 0{,}27\text{ mol}$, suy ra $m_{\ce{Cu}} = 0{,}27 \times 64 = 17{,}28\text{ g}$.
